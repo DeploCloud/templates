@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted password manager server with persistent encrypted vault data.",
+  "shortDescription": "Lightweight password manager server with persistent encrypted vault data.",
   "category": "security",
   "developedBy": {
     "label": "Vaultwarden",

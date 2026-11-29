@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted game library server with a built-in web client, in-browser emulation, metadata scraping and cloud saves, using an embedded PostgreSQL database.",
+  "shortDescription": "Game library server with a built-in web client, in-browser emulation, metadata scraping and cloud saves, using an embedded PostgreSQL database.",
   "category": "media",
   "developedBy": {
     "label": "John Beresford",

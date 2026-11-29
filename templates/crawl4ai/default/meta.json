@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Crawl4AI server: a token-protected REST and MCP API that crawls websites with headless Chromium and returns LLM-ready markdown or structured data, plus a web playground.",
+  "shortDescription": "Crawl4AI server: a token-protected REST and MCP API that crawls websites with headless Chromium and returns LLM-ready markdown or structured data, plus a web playground.",
   "category": "ai",
   "developedBy": {
     "label": "unclecode",

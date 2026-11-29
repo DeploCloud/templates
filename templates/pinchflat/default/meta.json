@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted YouTube media manager that indexes channels and playlists and downloads new videos with yt-dlp, with optional podcast RSS feeds.",
+  "shortDescription": "YouTube media manager that indexes channels and playlists and downloads new videos with yt-dlp, with optional podcast RSS feeds.",
   "category": "media",
   "developedBy": {
     "label": "Kieran Eglin",

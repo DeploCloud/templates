@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted uptime monitoring for websites, services and alerting channels.",
+  "shortDescription": "Uptime monitoring for websites, services and alerting channels.",
   "category": "monitoring",
   "developedBy": {
     "label": "Uptime Kuma",

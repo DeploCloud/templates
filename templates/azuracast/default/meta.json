@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web radio management suite with built-in AutoDJ, Icecast, Liquidsoap, MariaDB and a web dashboard for running stations.",
+  "shortDescription": "Web radio management suite with built-in AutoDJ, Icecast, Liquidsoap, MariaDB and a web dashboard for running stations.",
   "category": "media",
   "developedBy": {
     "label": "AzuraCast",

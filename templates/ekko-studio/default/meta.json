@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI workspace for multi-agent chat, coding agents and visual workflows, shipped as one container with the Hermes Agent runtime built in.",
+  "shortDescription": "AI workspace for multi-agent chat, coding agents and visual workflows, shipped as one container with the Hermes Agent runtime built in.",
   "category": "ai",
   "developedBy": {
     "label": "EKKOLearnAI",

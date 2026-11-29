@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Telegram file downloader with a web UI, multi-account support and rule-based automatic downloads, stored in SQLite.",
+  "shortDescription": "Telegram file downloader with a web UI, multi-account support and rule-based automatic downloads, stored in SQLite.",
   "category": "media",
   "developedBy": {
     "label": "jarvis2f",

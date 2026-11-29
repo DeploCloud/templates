@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI workspace for chat, agents, deep research, documents, email, notes and calendar, with bundled ChromaDB and SearXNG.",
+  "shortDescription": "AI workspace for chat, agents, deep research, documents, email, notes and calendar, with bundled ChromaDB and SearXNG.",
   "category": "ai",
   "developedBy": {
     "label": "Odysseus",

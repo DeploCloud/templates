@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "One self-hosted app for shows, movies and music: browse, request, pick releases, fetch subtitles and send downloads to your existing downloader.",
+  "shortDescription": "One app for shows, movies and music: browse, request, pick releases, fetch subtitles and send downloads to your existing downloader.",
   "category": "media",
   "developedBy": {
     "label": "HolyArrs",

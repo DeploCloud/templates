@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Octobox for triaging GitHub notifications with archiving, starring and filters, backed by PostgreSQL and Redis.",
+  "shortDescription": "Octobox for triaging GitHub notifications with archiving, starring and filters, backed by PostgreSQL and Redis.",
   "category": "development",
   "developedBy": {
     "label": "Octobox",

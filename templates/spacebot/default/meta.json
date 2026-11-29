@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI agent for teams and communities with typed graph memory, background workers, a web dashboard and Discord, Slack and Telegram adapters.",
+  "shortDescription": "AI agent for teams and communities with typed graph memory, background workers, a web dashboard and Discord, Slack and Telegram adapters.",
   "category": "ai",
   "developedBy": {
     "label": "Spacedrive",

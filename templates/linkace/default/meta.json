@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted bookmark archive with tags, lists, dead-link checks and Wayback Machine backups, backed by MariaDB, Meilisearch and Redis.",
+  "shortDescription": "Bookmark archive with tags, lists, dead-link checks and Wayback Machine backups, backed by MariaDB, Meilisearch and Redis.",
   "category": "productivity",
   "developedBy": {
     "label": "Kevin Woblick",

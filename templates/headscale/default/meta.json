@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted mesh VPN coordination server with persistent state.",
+  "shortDescription": "Mesh VPN coordination server with persistent state.",
   "category": "networking",
   "developedBy": {
     "label": "Headscale",

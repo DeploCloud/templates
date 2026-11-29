@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Atuin sync server that stores end-to-end encrypted shell history from your machines in PostgreSQL.",
+  "shortDescription": "Atuin sync server that stores end-to-end encrypted shell history from your machines in PostgreSQL.",
   "category": "development",
   "developedBy": {
     "label": "Atuin",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted wiki that stores pages as Markdown files on disk, with SQLite for users and search, tree navigation and a built-in Markdown editor.",
+  "shortDescription": "Wiki that stores pages as Markdown files on disk, with SQLite for users and search, tree navigation and a built-in Markdown editor.",
   "category": "productivity",
   "developedBy": {
     "label": "Patrick Erber",

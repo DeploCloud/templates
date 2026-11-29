@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted internet speed monitor that runs scheduled Ookla speed tests and charts download, upload and ping history.",
+  "shortDescription": "Internet speed monitor that runs scheduled Ookla speed tests and charts download, upload and ping history.",
   "category": "monitoring",
   "developedBy": {
     "label": "Alex Justesen",

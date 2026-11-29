@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted push server for the Bark iOS app: send custom notifications to your iPhone through a simple HTTP API, with an MCP endpoint for AI agents.",
+  "shortDescription": "Push server for the Bark iOS app: send custom notifications to your iPhone through a simple HTTP API, with an MCP endpoint for AI agents.",
   "category": "communication",
   "developedBy": {
     "label": "Finb",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted personal finance and bookkeeping app running as a single container with a built-in SQLite database.",
+  "shortDescription": "Personal finance and bookkeeping app running as a single container with a built-in SQLite database.",
   "category": "finance",
   "developedBy": {
     "label": "MaysWind",

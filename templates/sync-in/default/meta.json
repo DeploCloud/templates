@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted platform for file storage, sharing, synchronization and collaboration, with spaces, share links, WebDAV and desktop sync, backed by MariaDB.",
+  "shortDescription": "Platform for file storage, sharing, synchronization and collaboration, with spaces, share links, WebDAV and desktop sync, backed by MariaDB.",
   "category": "storage",
   "developedBy": {
     "label": "Sync-in",

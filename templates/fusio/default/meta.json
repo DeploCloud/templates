@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted API management platform and gateway with a backend app, developer portal and MySQL database.",
+  "shortDescription": "API management platform and gateway with a backend app, developer portal and MySQL database.",
   "category": "development",
   "developedBy": {
     "label": "Apioo",

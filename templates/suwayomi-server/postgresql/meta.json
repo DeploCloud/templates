@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted manga reader server running Tachiyomi/Mihon extensions, with a web UI and GraphQL API, storing its library in PostgreSQL.",
+  "shortDescription": "Manga reader server running Tachiyomi/Mihon extensions, with a web UI and GraphQL API, storing its library in PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "Suwayomi",

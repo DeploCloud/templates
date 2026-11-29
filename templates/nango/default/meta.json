@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Free self-hosted Nango for API auth and proxy: dashboard, API, Connect UI and PostgreSQL, with the dashboard behind basic auth.",
+  "shortDescription": "Free edition of Nango for API auth and proxy: dashboard, API, Connect UI and PostgreSQL, with the dashboard behind basic auth.",
   "category": "development",
   "developedBy": {
     "label": "Nango",

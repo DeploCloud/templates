@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted paste bin, file sharing and URL shortener with expiring uploads, raw links, QR codes and optional end-to-end encryption.",
+  "shortDescription": "Paste bin, file sharing and URL shortener with expiring uploads, raw links, QR codes and optional end-to-end encryption.",
   "category": "productivity",
   "developedBy": {
     "label": "Daniel Szabo",

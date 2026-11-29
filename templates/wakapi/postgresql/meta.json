@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted WakaTime-compatible backend for coding statistics, backed by a bundled PostgreSQL 17 database.",
+  "shortDescription": "WakaTime-compatible backend for coding statistics, backed by a bundled PostgreSQL 17 database.",
   "category": "development",
   "developedBy": {
     "label": "Ferdinand Mütsch",

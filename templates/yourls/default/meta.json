@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted URL shortener with click statistics, a bookmarklet and an API, backed by a bundled MySQL database.",
+  "shortDescription": "URL shortener with click statistics, a bookmarklet and an API, backed by a bundled MySQL database.",
   "category": "productivity",
   "developedBy": {
     "label": "YOURLS",

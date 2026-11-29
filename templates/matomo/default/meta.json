@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web analytics with persistent reports and configuration.",
+  "shortDescription": "Web analytics with persistent reports and configuration.",
   "category": "analytics",
   "developedBy": {
     "label": "Matomo",

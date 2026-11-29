@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted personal finance and bookkeeping app backed by a bundled PostgreSQL database for regular use.",
+  "shortDescription": "Personal finance and bookkeeping app backed by a bundled PostgreSQL database for regular use.",
   "category": "finance",
   "developedBy": {
     "label": "MaysWind",

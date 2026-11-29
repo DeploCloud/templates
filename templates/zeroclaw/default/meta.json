@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI agent runtime with a web dashboard for chat, memory, cron jobs, tools and multi-channel messaging, using your own LLM provider keys.",
+  "shortDescription": "AI agent runtime with a web dashboard for chat, memory, cron jobs, tools and multi-channel messaging, using your own LLM provider keys.",
   "category": "ai",
   "developedBy": {
     "label": "ZeroClaw Labs",

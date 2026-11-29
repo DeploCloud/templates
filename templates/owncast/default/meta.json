@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted live video streaming server with built-in chat, a viewer web page and an admin dashboard, fed from OBS or any RTMP broadcasting software.",
+  "shortDescription": "Live video streaming server with built-in chat, a viewer web page and an admin dashboard, fed from OBS or any RTMP broadcasting software.",
   "category": "media",
   "developedBy": {
     "label": "Owncast",

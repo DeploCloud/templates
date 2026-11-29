@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted newsletter app with subscriber lists, segmentation, templates and campaigns, served on admin, sandbox and public hostnames with MariaDB and Redis.",
+  "shortDescription": "Newsletter app with subscriber lists, segmentation, templates and campaigns, served on admin, sandbox and public hostnames with MariaDB and Redis.",
   "category": "email",
   "developedBy": {
     "label": "Mailtrain",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted drone flight log analyzer for DJI, Litchi and other logs, with maps, telemetry charts, tags, exports and password-protected profiles.",
+  "shortDescription": "Drone flight log analyzer for DJI, Litchi and other logs, with maps, telemetry charts, tags, exports and password-protected profiles.",
   "category": "analytics",
   "developedBy": {
     "label": "Arpan Ghosh",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Complete self-hosted product analytics and feature flags stack for teams running PostHog on their own server.",
+  "shortDescription": "Complete product analytics and feature flags stack for teams running PostHog on their own server.",
   "category": "analytics",
   "developedBy": {
     "label": "PostHog",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted warranty tracker for products, expiry dates, receipts and manuals, with multi-user accounts and a bundled PostgreSQL database.",
+  "shortDescription": "Warranty tracker for products, expiry dates, receipts and manuals, with multi-user accounts and a bundled PostgreSQL database.",
   "category": "productivity",
   "developedBy": {
     "label": "sassanix",

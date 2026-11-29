@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted job scheduler with visual workflows, server monitoring, alerting and incident tickets, running a conductor with a built-in local worker.",
+  "shortDescription": "Job scheduler with visual workflows, server monitoring, alerting and incident tickets, running a conductor with a built-in local worker.",
   "category": "automation",
   "developedBy": {
     "label": "PixlCore",

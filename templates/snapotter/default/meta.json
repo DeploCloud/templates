@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file toolkit to convert, compress, edit, OCR and transcribe images, video, audio, PDFs and documents through a web UI, REST API and pipelines.",
+  "shortDescription": "File toolkit to convert, compress, edit, OCR and transcribe images, video, audio, PDFs and documents through a web UI, REST API and pipelines.",
   "category": "media",
   "developedBy": {
     "label": "SnapOtter",

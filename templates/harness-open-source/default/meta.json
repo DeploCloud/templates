@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted developer platform with Git hosting, pull requests, code review and artifact registries, backed by SQLite.",
+  "shortDescription": "Developer platform with Git hosting, pull requests, code review and artifact registries, backed by SQLite.",
   "category": "development",
   "developedBy": {
     "label": "Harness",

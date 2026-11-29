@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted visual CMS with a canvas editor, content engine and static publisher, running on a single Bun server backed by SQLite.",
+  "shortDescription": "Visual CMS with a canvas editor, content engine and static publisher, running on a single Bun server backed by SQLite.",
   "category": "cms",
   "developedBy": {
     "label": "CoreBunch",

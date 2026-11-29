@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Markdown knowledge base with team workspaces, offline PWA support, MySQL storage and an S3-compatible file store.",
+  "shortDescription": "Markdown knowledge base with team workspaces, offline PWA support, MySQL storage and an S3-compatible file store.",
   "category": "productivity",
   "developedBy": {
     "label": "Smaug6739",

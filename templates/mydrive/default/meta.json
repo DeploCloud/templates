@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted cloud file storage similar to Google Drive, with AES-256 encrypted files on disk, MongoDB metadata, sharing and media thumbnails.",
+  "shortDescription": "Cloud file storage similar to Google Drive, with AES-256 encrypted files on disk, MongoDB metadata, sharing and media thumbnails.",
   "category": "storage",
   "developedBy": {
     "label": "Kyle Hoell",

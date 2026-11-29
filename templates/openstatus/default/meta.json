@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted status page and incident dashboard in the lightweight setup: a libSQL database and no automated monitoring or analytics.",
+  "shortDescription": "Status page and incident dashboard in the lightweight setup: a libSQL database and no automated monitoring or analytics.",
   "category": "monitoring",
   "developedBy": {
     "label": "OpenStatus",

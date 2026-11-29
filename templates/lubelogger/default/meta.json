@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted vehicle maintenance and fuel mileage tracker storing records in a built-in LiteDB database file.",
+  "shortDescription": "Vehicle maintenance and fuel mileage tracker storing records in a built-in LiteDB database file.",
   "category": "productivity",
   "developedBy": {
     "label": "Hargata Softworks",

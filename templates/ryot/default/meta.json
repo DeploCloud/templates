@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted tracker for movies, shows, books, video games, music and workouts, backed by PostgreSQL.",
+  "shortDescription": "Tracker for movies, shows, books, video games, music and workouts, backed by PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "IgnisDa",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI gateway that routes OpenAI-compatible requests across many LLM providers with fallback, quotas and a web dashboard.",
+  "shortDescription": "AI gateway that routes OpenAI-compatible requests across many LLM providers with fallback, quotas and a web dashboard.",
   "category": "ai",
   "developedBy": {
     "label": "Cheaper Inference",

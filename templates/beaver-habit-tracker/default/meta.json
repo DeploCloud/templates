@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted habit tracker without goals: tick off daily habits, review streaks and notes, with a SQLite database and a REST API.",
+  "shortDescription": "Habit tracker without goals: tick off daily habits, review streaks and notes, with a SQLite database and a REST API.",
   "category": "productivity",
   "developedBy": {
     "label": "daya0576",

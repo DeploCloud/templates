@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted visual CMS with a canvas editor, content engine and static publisher, running on a single Bun server backed by PostgreSQL for multiple authors.",
+  "shortDescription": "Visual CMS with a canvas editor, content engine and static publisher, running on a single Bun server backed by PostgreSQL for multiple authors.",
   "category": "cms",
   "developedBy": {
     "label": "CoreBunch",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web archiving that saves URLs as HTML, PDF, screenshots, WARC and media, with a web UI, REST API and full-text search.",
+  "shortDescription": "Web archiving that saves URLs as HTML, PDF, screenshots, WARC and media, with a web UI, REST API and full-text search.",
   "category": "storage",
   "developedBy": {
     "label": "ArchiveBox",

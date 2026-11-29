@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted client file sharing portal with accounts, groups and share links, backed by MySQL and Redis with persistent uploads.",
+  "shortDescription": "Client file sharing portal with accounts, groups and share links, backed by MySQL and Redis with persistent uploads.",
   "category": "storage",
   "developedBy": {
     "label": "ProjectSend",

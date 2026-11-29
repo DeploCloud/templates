@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted platform for uploading, sharing, embedding and live streaming terminal session recordings made with the asciinema CLI.",
+  "shortDescription": "Platform for uploading, sharing, embedding and live streaming terminal session recordings made with the asciinema CLI.",
   "category": "development",
   "developedBy": {
     "label": "asciinema",

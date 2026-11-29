@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted AI assistant with a web console for chat, model providers, skills and chat app channels.",
+  "shortDescription": "Lightweight AI assistant with a web console for chat, model providers, skills and chat app channels.",
   "category": "ai",
   "developedBy": {
     "label": "Sipeed",

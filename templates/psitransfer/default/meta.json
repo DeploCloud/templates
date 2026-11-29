@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file sharing without accounts: resumable uploads of large files, expiring buckets, one-time downloads and password-protected download links.",
+  "shortDescription": "File sharing without accounts: resumable uploads of large files, expiring buckets, one-time downloads and password-protected download links.",
   "category": "storage",
   "developedBy": {
     "label": "Christoph Wiechert",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted image optimizer that compresses, resizes and converts images entirely in the visitor's browser, with EXIF removal and offline support.",
+  "shortDescription": "Image optimizer that compresses, resizes and converts images entirely in the visitor's browser, with EXIF removal and offline support.",
   "category": "media",
   "developedBy": {
     "label": "civilblur",

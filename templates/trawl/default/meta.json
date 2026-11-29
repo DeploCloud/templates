@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted scraping engine that passes Cloudflare and other browser challenges and CAPTCHAs, with a native scrape API, a FlareSolverr-compatible /v1 endpoint, MCP tools for AI agents and a metrics dashboard.",
+  "shortDescription": "Scraping engine that passes Cloudflare and other browser challenges and CAPTCHAs, with a native scrape API, a FlareSolverr-compatible /v1 endpoint, MCP tools for AI agents and a metrics dashboard.",
   "category": "networking",
   "developedBy": {
     "label": "germondai",

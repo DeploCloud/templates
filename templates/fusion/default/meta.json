@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted RSS and Atom reader with unread tracking, bookmarks, search, feed groups, keyboard shortcuts and a Fever API for mobile clients.",
+  "shortDescription": "Lightweight RSS and Atom reader with unread tracking, bookmarks, search, feed groups, keyboard shortcuts and a Fever API for mobile clients.",
   "category": "productivity",
   "developedBy": {
     "label": "0x2E",

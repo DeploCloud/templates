@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted organizer for adult video and image collections with metadata scraping, tagging and in-browser streaming.",
+  "shortDescription": "Organizer for adult video and image collections with metadata scraping, tagging and in-browser streaming.",
   "category": "media",
   "developedBy": {
     "label": "Stash",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music streaming server with a web player, mobile app API and an embedded SQLite database.",
+  "shortDescription": "Music streaming server with a web player, mobile app API and an embedded SQLite database.",
   "category": "media",
   "developedBy": {
     "label": "Black Candy",

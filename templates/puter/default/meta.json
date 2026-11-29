@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web desktop with a file system, built-in apps and a developer API, backed by SQLite and S3-compatible object storage.",
+  "shortDescription": "Web desktop with a file system, built-in apps and a developer API, backed by SQLite and S3-compatible object storage.",
   "category": "productivity",
   "developedBy": {
     "label": "Puter Technologies",

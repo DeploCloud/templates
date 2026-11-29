@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted URL shortener with a REST API, visit tracking and custom slugs, backed by PostgreSQL.",
+  "shortDescription": "URL shortener with a REST API, visit tracking and custom slugs, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "Shlink",

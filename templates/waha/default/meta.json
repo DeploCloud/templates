@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted WhatsApp HTTP API with a web dashboard, Swagger docs and webhooks, storing sessions and media on persistent volumes.",
+  "shortDescription": "WhatsApp HTTP API with a web dashboard, Swagger docs and webhooks, storing sessions and media on persistent volumes.",
   "category": "communication",
   "developedBy": {
     "label": "devlikeapro",

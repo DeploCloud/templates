@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Realtime self-hosted recipe app with recipe imports, meal planning and shared grocery lists, backed by PostgreSQL and Valkey.",
+  "shortDescription": "Realtime recipe app with recipe imports, meal planning and shared grocery lists, backed by PostgreSQL and Valkey.",
   "category": "productivity",
   "developedBy": {
     "label": "Norish",

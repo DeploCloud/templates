@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted family planner with tasks, calendar, budget, meals and shopping lists, backed by an encrypted SQLite database on a persistent volume.",
+  "shortDescription": "Family planner with tasks, calendar, budget, meals and shopping lists, backed by an encrypted SQLite database on a persistent volume.",
   "category": "productivity",
   "developedBy": {
     "label": "Ulaş Kalaycı",

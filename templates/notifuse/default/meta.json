@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted newsletter, email marketing and transactional email platform with a visual MJML editor, automations and a PostgreSQL database.",
+  "shortDescription": "Newsletter, email marketing and transactional email platform with a visual MJML editor, automations and a PostgreSQL database.",
   "category": "email",
   "developedBy": {
     "label": "Notifuse",

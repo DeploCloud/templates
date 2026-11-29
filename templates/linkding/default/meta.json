@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted bookmark manager with tags, search, Markdown notes, a REST API and browser extensions, using a built-in SQLite database.",
+  "shortDescription": "Bookmark manager with tags, search, Markdown notes, a REST API and browser extensions, using a built-in SQLite database.",
   "category": "productivity",
   "developedBy": {
     "label": "Sascha Ißbrücker",

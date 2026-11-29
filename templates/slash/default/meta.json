@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted link shortener for sharing human-readable s/ shortcuts and collections, stored in SQLite.",
+  "shortDescription": "Link shortener for sharing human-readable s/ shortcuts and collections, stored in SQLite.",
   "category": "productivity",
   "developedBy": {
     "label": "yourselfhosted",

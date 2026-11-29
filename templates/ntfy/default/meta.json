@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted publish-subscribe notification server.",
+  "shortDescription": "Publish-subscribe notification server.",
   "category": "communication",
   "developedBy": {
     "label": "ntfy",

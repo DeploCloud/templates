@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted groceries and household management: stock tracking, shopping lists, recipes, meal plans, chores and batteries, with a REST API.",
+  "shortDescription": "Groceries and household management: stock tracking, shopping lists, recipes, meal plans, chores and batteries, with a REST API.",
   "category": "productivity",
   "developedBy": {
     "label": "Bernd Bestel",

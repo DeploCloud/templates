@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted music streaming server with a web player, Subsonic/OpenSubsonic API, podcasts, playlists and a recommendation engine.",
+  "shortDescription": "Lightweight music streaming server with a web player, Subsonic/OpenSubsonic API, podcasts, playlists and a recommendation engine.",
   "category": "media",
   "developedBy": {
     "label": "Emeric Poupon",

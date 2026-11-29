@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music streaming server with a web player, search, per-user playlists and support for large music collections.",
+  "shortDescription": "Music streaming server with a web player, search, per-user playlists and support for large music collections.",
   "category": "media",
   "developedBy": {
     "label": "Antoine Gersant",

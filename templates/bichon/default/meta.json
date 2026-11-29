@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted email archiver in Rust that downloads mail from IMAP accounts, indexes it for full-text search and serves a web UI and REST API.",
+  "shortDescription": "Email archiver in Rust that downloads mail from IMAP accounts, indexes it for full-text search and serves a web UI and REST API.",
   "category": "email",
   "developedBy": {
     "label": "rustmailer",

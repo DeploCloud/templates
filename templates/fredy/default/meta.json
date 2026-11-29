@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted real estate finder that watches European property portals and sends new listings to Slack, Telegram, email, ntfy or Discord.",
+  "shortDescription": "Real estate finder that watches European property portals and sends new listings to Slack, Telegram, email, ntfy or Discord.",
   "category": "automation",
   "developedBy": {
     "label": "Christian Kellner (orangecoding)",

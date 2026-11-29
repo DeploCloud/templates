@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted image hosting and sharing platform with private share links, collections, tags, API keys and ShareX uploads.",
+  "shortDescription": "Image hosting and sharing platform with private share links, collections, tags, API keys and ShareX uploads.",
   "category": "media",
   "developedBy": {
     "label": "Andrii Kryvoviaz",

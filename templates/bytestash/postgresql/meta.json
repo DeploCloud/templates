@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted code snippet manager with sharing, an API and an MCP endpoint, backed by a bundled PostgreSQL database.",
+  "shortDescription": "Code snippet manager with sharing, an API and an MCP endpoint, backed by a bundled PostgreSQL database.",
   "category": "development",
   "developedBy": {
     "label": "Jordan Dalby",

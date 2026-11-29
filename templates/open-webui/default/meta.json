@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted chat interface for local language models and OpenAI-compatible APIs.",
+  "shortDescription": "Chat interface for local language models and OpenAI-compatible APIs.",
   "category": "ai",
   "developedBy": {
     "label": "Open WebUI",

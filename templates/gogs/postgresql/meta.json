@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Lightweight self-hosted Git service with repositories, issues, pull requests and wikis, backed by a bundled PostgreSQL database.",
+  "shortDescription": "Lightweight Git service with repositories, issues, pull requests and wikis, backed by a bundled PostgreSQL database.",
   "category": "development",
   "developedBy": {
     "label": "Gogs",

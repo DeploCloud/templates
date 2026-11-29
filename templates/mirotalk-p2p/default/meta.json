@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted peer-to-peer WebRTC video meetings in the browser with screen sharing, chat, whiteboard and recording.",
+  "shortDescription": "Peer-to-peer WebRTC video meetings in the browser with screen sharing, chat, whiteboard and recording.",
   "category": "communication",
   "developedBy": {
     "label": "Miroslav Pejic",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file synchronization with persistent libraries and configuration.",
+  "shortDescription": "File synchronization with persistent libraries and configuration.",
   "category": "storage",
   "developedBy": {
     "label": "Seafile",

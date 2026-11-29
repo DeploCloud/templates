@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AT Protocol Personal Data Server that hosts your Bluesky accounts, posts and media and federates them with the Bluesky network.",
+  "shortDescription": "AT Protocol Personal Data Server that hosts your Bluesky accounts, posts and media and federates them with the Bluesky network.",
   "category": "communication",
   "developedBy": {
     "label": "Bluesky",

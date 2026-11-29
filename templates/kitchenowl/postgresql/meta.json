@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted grocery list, recipe manager and meal planner for households, backed by a PostgreSQL database.",
+  "shortDescription": "Grocery list, recipe manager and meal planner for households, backed by a PostgreSQL database.",
   "category": "productivity",
   "developedBy": {
     "label": "Tom Bursch",

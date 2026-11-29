@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted IPTVnator web player for M3U playlists, Xtream Codes and Stalker portals, with a shared server-side source library.",
+  "shortDescription": "IPTVnator web player for M3U playlists, Xtream Codes and Stalker portals, with a shared server-side source library.",
   "category": "media",
   "developedBy": {
     "label": "4gray",

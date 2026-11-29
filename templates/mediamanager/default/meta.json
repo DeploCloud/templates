@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted manager for movie and TV libraries that searches indexers, sends downloads to torrent or usenet clients and organizes the files, backed by PostgreSQL.",
+  "shortDescription": "Manager for movie and TV libraries that searches indexers, sends downloads to torrent or usenet clients and organizes the files, backed by PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "Maximilian Dorninger",

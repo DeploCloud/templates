@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted server management with SSH terminals, remote desktop, file manager and tunnels in the browser, backed by an encrypted SQLite database.",
+  "shortDescription": "Server management with SSH terminals, remote desktop, file manager and tunnels in the browser, backed by an encrypted SQLite database.",
   "category": "networking",
   "developedBy": {
     "label": "Termix",

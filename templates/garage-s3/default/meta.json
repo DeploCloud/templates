@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Distributed S3-compatible object storage built for self-hosting across multiple machines without a single point of failure.",
+  "shortDescription": "Distributed S3-compatible object storage built to run across multiple machines without a single point of failure.",
   "category": "storage",
   "developedBy": {
     "label": "Deuxfleurs",

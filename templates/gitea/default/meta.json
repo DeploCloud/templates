@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted Git service with repositories, issues, pull requests and SQLite storage.",
+  "shortDescription": "Lightweight Git service with repositories, issues, pull requests and SQLite storage.",
   "category": "development",
   "developedBy": {
     "label": "Gitea",

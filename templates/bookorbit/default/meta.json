@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted library and reading platform for ebooks, PDFs, comics and audiobooks, with a web reader, OPDS, Kobo and KOReader sync, backed by PostgreSQL.",
+  "shortDescription": "Library and reading platform for ebooks, PDFs, comics and audiobooks, with a web reader, OPDS, Kobo and KOReader sync, backed by PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "BookOrbit",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted social media scheduler with a Temporal workflow engine, PostgreSQL, Redis and local media storage.",
+  "shortDescription": "Social media scheduler with a Temporal workflow engine, PostgreSQL, Redis and local media storage.",
   "category": "communication",
   "developedBy": {
     "label": "Gitroom",

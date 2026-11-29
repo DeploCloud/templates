@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted kanban board that stores every lane as a directory and every card as a Markdown file.",
+  "shortDescription": "Kanban board that stores every lane as a directory and every card as a Markdown file.",
   "category": "productivity",
   "developedBy": {
     "label": "Matheus Baldissara",

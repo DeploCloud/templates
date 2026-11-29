@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Twenty CRM with its API, worker, PostgreSQL and Redis services.",
+  "shortDescription": "Twenty CRM with its API, worker, PostgreSQL and Redis services.",
   "category": "productivity",
   "developedBy": {
     "label": "Twenty",

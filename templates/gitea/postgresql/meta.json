@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Lightweight self-hosted Git service with repositories, issues, pull requests and PostgreSQL storage.",
+  "shortDescription": "Lightweight Git service with repositories, issues, pull requests and PostgreSQL storage.",
   "category": "development",
   "developedBy": {
     "label": "Gitea",

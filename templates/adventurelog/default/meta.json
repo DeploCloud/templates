@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted travel tracker and trip planner with an interactive world map, itineraries and a bundled PostGIS database.",
+  "shortDescription": "Travel tracker and trip planner with an interactive world map, itineraries and a bundled PostGIS database.",
   "category": "productivity",
   "developedBy": {
     "label": "Sean Morley",

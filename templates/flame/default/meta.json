@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted startpage for your server with built-in editors for apps, bookmarks, search queries and themes, stored in SQLite.",
+  "shortDescription": "Startpage for your server with built-in editors for apps, bookmarks, search queries and themes, stored in SQLite.",
   "category": "productivity",
   "developedBy": {
     "label": "Pawel Malak",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted live streaming server with a web UI that pulls network video sources, serves HLS to a built-in player and restreams to YouTube, Twitch and other RTMP/SRT targets.",
+  "shortDescription": "Live streaming server with a web UI that pulls network video sources, serves HLS to a built-in player and restreams to YouTube, Twitch and other RTMP/SRT targets.",
   "category": "media",
   "developedBy": {
     "label": "datarhei",

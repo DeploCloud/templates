@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Simple self-hosted bookmark manager with offline page archives, backed by a bundled PostgreSQL database.",
+  "shortDescription": "Simple bookmark manager with offline page archives, backed by a bundled PostgreSQL database.",
   "category": "productivity",
   "developedBy": {
     "label": "go-shiori",

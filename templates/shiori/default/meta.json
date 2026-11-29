@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Simple self-hosted bookmark manager with offline page archives, stored in SQLite on a persistent volume.",
+  "shortDescription": "Simple bookmark manager with offline page archives, stored in SQLite on a persistent volume.",
   "category": "productivity",
   "developedBy": {
     "label": "go-shiori",

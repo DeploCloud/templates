@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted database backup manager with a web UI, scheduler and queue worker in one container, storing its own data in SQLite.",
+  "shortDescription": "Database backup manager with a web UI, scheduler and queue worker in one container, storing its own data in SQLite.",
   "category": "database",
   "developedBy": {
     "label": "David Courtey",

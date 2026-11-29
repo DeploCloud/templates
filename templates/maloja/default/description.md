@@ -1,4 +1,4 @@
-Maloja is a self-hosted scrobble database that records the music you play and turns it into charts and listening statistics. Scrobblers connect through its native API or any client that supports a custom ListenBrainz or GNU FM server.
+Maloja is a scrobble database that records the music you play and turns it into charts and listening statistics. Scrobblers connect through its native API or any client that supports a custom ListenBrainz or GNU FM server.
 
 Settings, the scrobble database, API keys, custom images and backups all live in a single persistent `/data` volume.
 

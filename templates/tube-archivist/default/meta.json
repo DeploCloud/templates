@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted YouTube media server that downloads videos with yt-dlp, indexes their metadata in Elasticsearch and plays them in a web interface.",
+  "shortDescription": "YouTube media server that downloads videos with yt-dlp, indexes their metadata in Elasticsearch and plays them in a web interface.",
   "category": "media",
   "developedBy": {
     "label": "Tube Archivist",

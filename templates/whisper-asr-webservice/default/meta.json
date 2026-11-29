@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Whisper speech recognition REST API on CPU with transcription, translation, language detection and subtitle output, plus a Swagger UI to try it.",
+  "shortDescription": "Whisper speech recognition REST API on CPU with transcription, translation, language detection and subtitle output, plus a Swagger UI to try it.",
   "category": "ai",
   "developedBy": {
     "label": "Ahmet Oner",

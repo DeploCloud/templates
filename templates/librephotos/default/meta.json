@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo and video library with face recognition, semantic search and maps, in one container with SQLite.",
+  "shortDescription": "Photo and video library with face recognition, semantic search and maps, in one container with SQLite.",
   "category": "media",
   "developedBy": {
     "label": "LibrePhotos",

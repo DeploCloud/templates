@@ -1,6 +1,6 @@
 {
   "name": "Hardcover",
-  "shortDescription": "Self-hosted book metadata server for Readarr community forks, sourcing curated data from the Hardcover API and caching it in PostgreSQL.",
+  "shortDescription": "Book metadata server for Readarr community forks, sourcing curated data from the Hardcover API and caching it in PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "blampe",

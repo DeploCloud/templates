@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music discovery, download and streaming server with flows, playlist imports, a browser player and a Subsonic API.",
+  "shortDescription": "Music discovery, download and streaming server with flows, playlist imports, a browser player and a Subsonic API.",
   "category": "media",
   "developedBy": {
     "label": "lklynet",

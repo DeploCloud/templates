@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted job search workspace that keeps one career profile, drafts tailored resumes and cover letters with AI and tracks every application, backed by PostgreSQL.",
+  "shortDescription": "Job search workspace that keeps one career profile, drafts tailored resumes and cover letters with AI and tracks every application, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "AienTech",

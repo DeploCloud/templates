@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web reader and archive manager for manga and comics in zip, rar, cbz, 7z, PDF and EPUB formats, with tagging and an API.",
+  "shortDescription": "Web reader and archive manager for manga and comics in zip, rar, cbz, 7z, PDF and EPUB formats, with tagging and an API.",
   "category": "media",
   "developedBy": {
     "label": "Difegue",

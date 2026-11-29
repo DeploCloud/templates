@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Federated, self-hosted video platform with channels, playlists and ActivityPub federation, backed by PostgreSQL and Redis.",
+  "shortDescription": "Federated, video platform with channels, playlists and ActivityPub federation, backed by PostgreSQL and Redis.",
   "category": "media",
   "developedBy": {
     "label": "Framasoft",

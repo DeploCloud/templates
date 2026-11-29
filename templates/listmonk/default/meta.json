@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted newsletter and mailing list manager with subscriber management, campaigns, templates and analytics, backed by PostgreSQL.",
+  "shortDescription": "Newsletter and mailing list manager with subscriber management, campaigns, templates and analytics, backed by PostgreSQL.",
   "category": "email",
   "developedBy": {
     "label": "Kailash Nadh",

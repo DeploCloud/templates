@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Web UI that mirrors GitHub repositories, issues, wikis and releases to a self-hosted Gitea or Forgejo instance on a schedule.",
+  "shortDescription": "Web UI that mirrors GitHub repositories, issues, wikis and releases to a Gitea or Forgejo instance on a schedule.",
   "category": "development",
   "developedBy": {
     "label": "RayLabs",

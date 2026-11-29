@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web interface for searching and requesting books and audiobooks across configurable sources, with multi-user requests and a download queue.",
+  "shortDescription": "Web interface for searching and requesting books and audiobooks across configurable sources, with multi-user requests and a download queue.",
   "category": "media",
   "developedBy": {
     "label": "calibrain",

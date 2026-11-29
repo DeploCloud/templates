@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Dnote sync server: stores notes from the Dnote command line client in SQLite and exposes them through a REST API, with a web page for accounts.",
+  "shortDescription": "Dnote sync server: stores notes from the Dnote command line client in SQLite and exposes them through a REST API, with a web page for accounts.",
   "category": "productivity",
   "developedBy": {
     "label": "Dnote",

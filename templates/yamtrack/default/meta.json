@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted tracker for movies, TV shows, anime, manga, games, books, comics and board games, with SQLite storage and a Redis-backed task queue.",
+  "shortDescription": "Tracker for movies, TV shows, anime, manga, games, books, comics and board games, with SQLite storage and a Redis-backed task queue.",
   "category": "media",
   "developedBy": {
     "label": "FuzzyGrim",

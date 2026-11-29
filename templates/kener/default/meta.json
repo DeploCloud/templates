@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted status page with uptime monitoring, incidents and alerts, using SQLite and a bundled Redis queue.",
+  "shortDescription": "Status page with uptime monitoring, incidents and alerts, using SQLite and a bundled Redis queue.",
   "category": "monitoring",
   "developedBy": {
     "label": "Raj Nandan Sharma",

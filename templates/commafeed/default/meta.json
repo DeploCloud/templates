@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Google Reader inspired self-hosted RSS reader with an embedded H2 database, OPML import and Fever and Google Reader APIs.",
+  "shortDescription": "Google Reader inspired RSS reader with an embedded H2 database, OPML import and Fever and Google Reader APIs.",
   "category": "productivity",
   "developedBy": {
     "label": "Athou",

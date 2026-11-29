@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Spotify listening tracker that polls your history and shows statistics in a web dashboard, backed by MongoDB.",
+  "shortDescription": "Spotify listening tracker that polls your history and shows statistics in a web dashboard, backed by MongoDB.",
   "category": "media",
   "developedBy": {
     "label": "Yooooomi",

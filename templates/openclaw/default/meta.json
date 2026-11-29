@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted personal AI assistant gateway with a web Control UI for chat, model providers, tools and messaging channels.",
+  "shortDescription": "Personal AI assistant gateway with a web Control UI for chat, model providers, tools and messaging channels.",
   "category": "ai",
   "developedBy": {
     "label": "OpenClaw",

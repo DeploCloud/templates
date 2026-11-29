@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted notification gateway with a web UI and REST API that relays alerts to more than 150 services such as Telegram, Discord, Slack and email.",
+  "shortDescription": "Notification gateway with a web UI and REST API that relays alerts to more than 150 services such as Telegram, Discord, Slack and email.",
   "category": "communication",
   "developedBy": {
     "label": "Chris Caron",

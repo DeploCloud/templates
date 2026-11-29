@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted email platform for transactional mail, campaigns, inbound email and delivery analytics.",
+  "shortDescription": "Email platform for transactional mail, campaigns, inbound email and delivery analytics.",
   "category": "email",
   "developedBy": {
     "label": "Reloop Labs",

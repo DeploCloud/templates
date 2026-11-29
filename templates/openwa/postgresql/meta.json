@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted WhatsApp API gateway with REST API, webhooks and web dashboard, backed by a bundled PostgreSQL database.",
+  "shortDescription": "WhatsApp API gateway with REST API, webhooks and web dashboard, backed by a bundled PostgreSQL database.",
   "category": "communication",
   "developedBy": {
     "label": "Yudhi Armyndharis",

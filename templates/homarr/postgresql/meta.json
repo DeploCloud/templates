@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted Homarr dashboard backed by a dedicated PostgreSQL database for larger installations.",
+  "shortDescription": "Homarr dashboard backed by a dedicated PostgreSQL database for larger installations.",
   "category": "other",
   "developedBy": {
     "label": "Homarr",

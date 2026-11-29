@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI chat and enterprise search with connectors, RAG over your documents, OpenSearch indexing and local embedding model servers.",
+  "shortDescription": "AI chat and enterprise search with connectors, RAG over your documents, OpenSearch indexing and local embedding model servers.",
   "category": "ai",
   "developedBy": {
     "label": "Onyx",

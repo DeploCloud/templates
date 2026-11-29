@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted tournament system for round-robin, single elimination and Swiss formats, with a Next.js frontend, FastAPI backend and PostgreSQL.",
+  "shortDescription": "Tournament system for round-robin, single elimination and Swiss formats, with a Next.js frontend, FastAPI backend and PostgreSQL.",
   "category": "other",
   "developedBy": {
     "label": "Erik Vroon",

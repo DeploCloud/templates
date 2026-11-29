@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted sync server for Anki flashcards that keeps collections and media in sync across desktop and mobile clients.",
+  "shortDescription": "Sync server for Anki flashcards that keeps collections and media in sync across desktop and mobile clients.",
   "category": "productivity",
   "developedBy": {
     "label": "Ankitects",

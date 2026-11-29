@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted code snippet manager with sharing, an API and an MCP endpoint, storing data in SQLite.",
+  "shortDescription": "Code snippet manager with sharing, an API and an MCP endpoint, storing data in SQLite.",
   "category": "development",
   "developedBy": {
     "label": "Jordan Dalby",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Supabase Studio interface for a self-hosted Supabase stack.",
+  "shortDescription": "Supabase Studio interface for a Supabase stack.",
   "category": "development",
   "developedBy": {
     "label": "Supabase",

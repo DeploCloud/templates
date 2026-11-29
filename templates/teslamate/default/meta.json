@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted data logger for Tesla vehicles that records drives, charging and battery health in PostgreSQL, with bundled Grafana dashboards.",
+  "shortDescription": "Data logger for Tesla vehicles that records drives, charging and battery health in PostgreSQL, with bundled Grafana dashboards.",
   "category": "analytics",
   "developedBy": {
     "label": "TeslaMate",

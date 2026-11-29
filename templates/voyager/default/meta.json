@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted copy of the Voyager progressive web app, a mobile-first client for Lemmy and PieFed served by nginx.",
+  "shortDescription": "Copy of the Voyager progressive web app, a mobile-first client for Lemmy and PieFed served by nginx.",
   "category": "communication",
   "developedBy": {
     "label": "Alexander Harding",

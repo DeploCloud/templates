@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted fitness tracker for runs, rides and swims with GPX, TCX and FIT imports and Strava and Garmin Connect sync, backed by PostgreSQL.",
+  "shortDescription": "Fitness tracker for runs, rides and swims with GPX, TCX and FIT imports and Strava and Garmin Connect sync, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "Endurain",

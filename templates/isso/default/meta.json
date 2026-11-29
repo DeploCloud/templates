@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted comment server for static sites and blogs, with a SQLite database and a moderation admin page.",
+  "shortDescription": "Lightweight comment server for static sites and blogs, with a SQLite database and a moderation admin page.",
   "category": "communication",
   "developedBy": {
     "label": "Isso",

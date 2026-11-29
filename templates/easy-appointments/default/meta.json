@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted appointment scheduler with a public booking page, provider calendars, working plans and email notifications, backed by MySQL.",
+  "shortDescription": "Appointment scheduler with a public booking page, provider calendars, working plans and email notifications, backed by MySQL.",
   "category": "productivity",
   "developedBy": {
     "label": "Alex Tselegidis",

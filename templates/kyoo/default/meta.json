@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted media library for movies, series and anime with automatic metadata and on-demand transcoding.",
+  "shortDescription": "Media library for movies, series and anime with automatic metadata and on-demand transcoding.",
   "category": "media",
   "developedBy": {
     "label": "Zoe Roux",

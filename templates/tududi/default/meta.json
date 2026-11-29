@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted task and project manager with areas, notes, tags, recurring tasks, CalDAV sync and a REST API, backed by PostgreSQL.",
+  "shortDescription": "Task and project manager with areas, notes, tags, recurring tasks, CalDAV sync and a REST API, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "Chris Veleris",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI answering engine that searches the web through a bundled SearXNG instance and answers with cited sources, using local or cloud LLM providers.",
+  "shortDescription": "AI answering engine that searches the web through a bundled SearXNG instance and answers with cited sources, using local or cloud LLM providers.",
   "category": "ai",
   "developedBy": {
     "label": "ItzCrazyKns",

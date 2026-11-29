@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted search aggregator with its result indexer on PostgreSQL, for busy public instances that outgrow SQLite.",
+  "shortDescription": "Search aggregator with its result indexer on PostgreSQL, for busy public instances that outgrow SQLite.",
   "category": "productivity",
   "developedBy": {
     "label": "degoog-org",

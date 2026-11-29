@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted manga reader server running Tachiyomi/Mihon extensions, with a web UI, GraphQL API and an embedded H2 database.",
+  "shortDescription": "Manga reader server running Tachiyomi/Mihon extensions, with a web UI, GraphQL API and an embedded H2 database.",
   "category": "media",
   "developedBy": {
     "label": "Suwayomi",

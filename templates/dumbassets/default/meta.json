@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Simple self-hosted asset tracker for physical items, their components, warranties and maintenance, with photo and receipt uploads and Apprise notifications.",
+  "shortDescription": "Simple asset tracker for physical items, their components, warranties and maintenance, with photo and receipt uploads and Apprise notifications.",
   "category": "productivity",
   "developedBy": {
     "label": "DumbWare",

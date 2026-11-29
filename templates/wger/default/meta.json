@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted workout, nutrition and weight tracker with PostgreSQL, Redis, Celery workers and the PowerSync service for the mobile app.",
+  "shortDescription": "Workout, nutrition and weight tracker with PostgreSQL, Redis, Celery workers and the PowerSync service for the mobile app.",
   "category": "productivity",
   "developedBy": {
     "label": "wger project",

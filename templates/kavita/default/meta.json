@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted reading server for manga, comics and ebooks with a web reader, metadata, reading progress and multi-user libraries.",
+  "shortDescription": "Reading server for manga, comics and ebooks with a web reader, metadata, reading progress and multi-user libraries.",
   "category": "media",
   "developedBy": {
     "label": "Kareadita",

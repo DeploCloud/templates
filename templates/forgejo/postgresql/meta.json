@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Community-driven self-hosted Git forge with repositories, issues, pull requests and PostgreSQL storage.",
+  "shortDescription": "Community-driven Git forge with repositories, issues, pull requests and PostgreSQL storage.",
   "category": "development",
   "developedBy": {
     "label": "Forgejo",

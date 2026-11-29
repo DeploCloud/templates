@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Stremio addon that merges addons, debrid services and Usenet into one filtered, sorted stream list, with a built-in web app.",
+  "shortDescription": "Stremio addon that merges addons, debrid services and Usenet into one filtered, sorted stream list, with a built-in web app.",
   "category": "media",
   "developedBy": {
     "label": "Viren070",

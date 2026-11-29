@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Convex reactive backend with its admin dashboard, storing data in SQLite and local files on a persistent volume.",
+  "shortDescription": "Convex reactive backend with its admin dashboard, storing data in SQLite and local files on a persistent volume.",
   "category": "database",
   "developedBy": {
     "label": "Convex",

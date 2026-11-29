@@ -1,6 +1,6 @@
 {
   "name": "Web UI",
-  "shortDescription": "Distributed S3-compatible object storage for self-hosting, bundled with a web UI for managing buckets and access keys.",
+  "shortDescription": "Distributed S3-compatible object storage, bundled with a web UI for managing buckets and access keys.",
   "category": "storage",
   "developedBy": {
     "label": "Deuxfleurs",

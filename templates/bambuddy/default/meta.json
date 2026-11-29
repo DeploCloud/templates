@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted command center for Bambu Lab 3D printers: live monitoring, camera streams, print archive, queue, filament inventory and statistics, using a built-in SQLite database.",
+  "shortDescription": "Command center for Bambu Lab 3D printers: live monitoring, camera streams, print archive, queue, filament inventory and statistics, using a built-in SQLite database.",
   "category": "automation",
   "developedBy": {
     "label": "maziggy",

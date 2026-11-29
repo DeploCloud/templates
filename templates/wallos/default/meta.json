@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted personal subscription tracker for recurring expenses, budgets, payment reminders and spending statistics, backed by SQLite.",
+  "shortDescription": "Personal subscription tracker for recurring expenses, budgets, payment reminders and spending statistics, backed by SQLite.",
   "category": "finance",
   "developedBy": {
     "label": "Miguel Ribeiro",

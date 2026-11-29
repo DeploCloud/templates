@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Privacy-friendly, cookie-free web analytics with a self-hosted dashboard and a bundled PostgreSQL database.",
+  "shortDescription": "Privacy-friendly, cookie-free web analytics with a dashboard and a bundled PostgreSQL database.",
   "category": "analytics",
   "developedBy": {
     "label": "R. Miles McCain",

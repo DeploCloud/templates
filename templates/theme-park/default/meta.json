@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted server for the theme.park CSS themes and skins that restyle more than 50 self-hosted apps such as Sonarr, Radarr, Plex and qBittorrent.",
+  "shortDescription": "Server for the theme.park CSS themes and skins that restyle more than 50 apps such as Sonarr, Radarr, Plex and qBittorrent.",
   "category": "other",
   "developedBy": {
     "label": "theme.park",

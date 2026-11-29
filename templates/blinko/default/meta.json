@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted note-taking app for short card-style notes with Markdown, tags and optional AI search over your notes, backed by PostgreSQL.",
+  "shortDescription": "Note-taking app for short card-style notes with Markdown, tags and optional AI search over your notes, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "Blinko",

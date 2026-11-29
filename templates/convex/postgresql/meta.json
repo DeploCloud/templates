@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted Convex reactive backend with its admin dashboard, storing documents in a bundled PostgreSQL 17 database instead of SQLite.",
+  "shortDescription": "Convex reactive backend with its admin dashboard, storing documents in a bundled PostgreSQL 17 database instead of SQLite.",
   "category": "database",
   "developedBy": {
     "label": "Convex",

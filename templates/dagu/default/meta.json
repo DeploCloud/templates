@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted workflow orchestrator that runs YAML-defined DAGs of shell commands, SSH and HTTP steps, with a built-in scheduler and web UI.",
+  "shortDescription": "Workflow orchestrator that runs YAML-defined DAGs of shell commands, SSH and HTTP steps, with a built-in scheduler and web UI.",
   "category": "automation",
   "developedBy": {
     "label": "Dagu",

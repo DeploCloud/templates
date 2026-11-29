@@ -1,6 +1,6 @@
 {
   "name": "SQLite",
-  "shortDescription": "Self-hosted photo gallery that indexes a photo folder into albums, a timeline, places and faces, with a built-in SQLite database.",
+  "shortDescription": "Photo gallery that indexes a photo folder into albums, a timeline, places and faces, with a built-in SQLite database.",
   "category": "media",
   "developedBy": {
     "label": "Photoview",

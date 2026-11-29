@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted trail database to upload, plan, map and share hikes and other outdoor routes, with PocketBase and Meilisearch.",
+  "shortDescription": "Trail database to upload, plan, map and share hikes and other outdoor routes, with PocketBase and Meilisearch.",
   "category": "productivity",
   "developedBy": {
     "label": "open-wanderer",

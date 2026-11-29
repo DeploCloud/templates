@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted database backup manager with a web UI, storing its own data in a bundled PostgreSQL database instead of SQLite.",
+  "shortDescription": "Database backup manager with a web UI, storing its own data in a bundled PostgreSQL database instead of SQLite.",
   "category": "database",
   "developedBy": {
     "label": "David Courtey",

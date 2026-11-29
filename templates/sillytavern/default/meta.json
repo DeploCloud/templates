@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted LLM chat frontend for roleplay and character chats that connects to OpenAI, Claude, Ollama, KoboldCpp and many other text and image APIs.",
+  "shortDescription": "LLM chat frontend for roleplay and character chats that connects to OpenAI, Claude, Ollama, KoboldCpp and many other text and image APIs.",
   "category": "ai",
   "developedBy": {
     "label": "SillyTavern",

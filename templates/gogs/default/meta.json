@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted Git service with repositories, issues, pull requests and wikis, backed by an embedded SQLite database.",
+  "shortDescription": "Lightweight Git service with repositories, issues, pull requests and wikis, backed by an embedded SQLite database.",
   "category": "development",
   "developedBy": {
     "label": "Gogs",

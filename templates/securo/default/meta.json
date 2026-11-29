@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted personal finance manager with accounts, budgets, bank sync, reports and multi-currency support, backed by PostgreSQL and Redis.",
+  "shortDescription": "Personal finance manager with accounts, budgets, bank sync, reports and multi-currency support, backed by PostgreSQL and Redis.",
   "category": "finance",
   "developedBy": {
     "label": "Securo",

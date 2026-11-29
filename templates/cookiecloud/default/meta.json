@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted sync server for the CookieCloud browser extension, storing end-to-end encrypted cookies and local storage.",
+  "shortDescription": "Sync server for the CookieCloud browser extension, storing end-to-end encrypted cookies and local storage.",
   "category": "productivity",
   "developedBy": {
     "label": "easychen",

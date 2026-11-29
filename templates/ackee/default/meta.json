@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted, cookie-free website analytics with a minimal dashboard and GraphQL API, backed by MongoDB.",
+  "shortDescription": "Cookie-free website analytics with a minimal dashboard and GraphQL API, backed by MongoDB.",
   "category": "analytics",
   "developedBy": {
     "label": "Tobias Reich",

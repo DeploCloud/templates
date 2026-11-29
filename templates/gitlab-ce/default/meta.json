@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted GitLab with persistent repositories and CI data.",
+  "shortDescription": "GitLab with persistent repositories and CI data.",
   "category": "development",
   "developedBy": {
     "label": "GitLab CE",

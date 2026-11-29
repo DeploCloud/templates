@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Homelab dashboard that opens your self-hosted apps inside one tab, with an embedding proxy for apps that refuse iframes, split view and built-in auth.",
+  "shortDescription": "Homelab dashboard that opens your apps inside one tab, with an embedding proxy for apps that refuse iframes, split view and built-in auth.",
   "category": "productivity",
   "developedBy": {
     "label": "mescon",

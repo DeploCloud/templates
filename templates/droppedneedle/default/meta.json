@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music request and discovery app with a web player and Subsonic and Jellyfin APIs. This variant bundles no download client, so music arrives through drop imports or download plugins.",
+  "shortDescription": "Music request and discovery app with a web player and Subsonic and Jellyfin APIs. This variant bundles no download client, so music arrives through drop imports or download plugins.",
   "category": "media",
   "developedBy": {
     "label": "DroppedNeedle",

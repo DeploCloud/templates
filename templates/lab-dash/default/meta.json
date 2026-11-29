@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted homelab start page with a drag-and-drop grid of app shortcuts, service health checks and widgets for media, download and DNS tools.",
+  "shortDescription": "Homelab start page with a drag-and-drop grid of app shortcuts, service health checks and widgets for media, download and DNS tools.",
   "category": "other",
   "developedBy": {
     "label": "Anthony Gress",

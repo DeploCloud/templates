@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted book metadata server for Readarr and its community forks, sourcing data from Goodreads and caching it in PostgreSQL.",
+  "shortDescription": "Book metadata server for Readarr and its community forks, sourcing data from Goodreads and caching it in PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "blampe",

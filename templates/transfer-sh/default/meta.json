@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file sharing server: upload files with curl or the web page and share short download links, stored on a local volume.",
+  "shortDescription": "File sharing server: upload files with curl or the web page and share short download links, stored on a local volume.",
   "category": "storage",
   "developedBy": {
     "label": "dutchcoders",

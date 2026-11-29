@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Git server with CI/CD, code review, issue boards and package registry, backed by its embedded database.",
+  "shortDescription": "Git server with CI/CD, code review, issue boards and package registry, backed by its embedded database.",
   "category": "development",
   "developedBy": {
     "label": "OneDev",

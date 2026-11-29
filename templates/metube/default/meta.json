@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web UI for yt-dlp that downloads video, audio, subtitles and thumbnails from YouTube and hundreds of other sites, with playlist, channel and subscription support.",
+  "shortDescription": "Web UI for yt-dlp that downloads video, audio, subtitles and thumbnails from YouTube and hundreds of other sites, with playlist, channel and subscription support.",
   "category": "media",
   "developedBy": {
     "label": "alexta69",

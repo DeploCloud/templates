@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted RudderStack data plane that collects customer events over a Segment-compatible HTTP API and routes them to tools and warehouses.",
+  "shortDescription": "RudderStack data plane that collects customer events over a Segment-compatible HTTP API and routes them to tools and warehouses.",
   "category": "analytics",
   "developedBy": {
     "label": "RudderStack",

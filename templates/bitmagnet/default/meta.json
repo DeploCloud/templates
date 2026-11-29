@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted BitTorrent indexer that crawls the DHT, classifies content and serves a search web UI, GraphQL API and Torznab endpoint, backed by PostgreSQL.",
+  "shortDescription": "BitTorrent indexer that crawls the DHT, classifies content and serves a search web UI, GraphQL API and Torznab endpoint, backed by PostgreSQL.",
   "category": "media",
   "developedBy": {
     "label": "bitmagnet",

@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted Telegram file downloader with a web UI, multi-account support and rule-based automatic downloads, backed by a PostgreSQL database.",
+  "shortDescription": "Telegram file downloader with a web UI, multi-account support and rule-based automatic downloads, backed by a PostgreSQL database.",
   "category": "media",
   "developedBy": {
     "label": "jarvis2f",

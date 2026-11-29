@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Open-Meteo weather forecast API that reads the public Open-Meteo dataset on demand and caches it locally.",
+  "shortDescription": "Open-Meteo weather forecast API that reads the public Open-Meteo dataset on demand and caches it locally.",
   "category": "development",
   "developedBy": {
     "label": "Open-Meteo",

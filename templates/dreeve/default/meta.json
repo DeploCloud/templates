@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted dashboard for sports and fitness data, importing FIT, TCX and GPX files or syncing from Strava, with a background import daemon.",
+  "shortDescription": "Dashboard for sports and fitness data, importing FIT, TCX and GPX files or syncing from Strava, with a background import daemon.",
   "category": "productivity",
   "developedBy": {
     "label": "Robin Ingelbrecht",

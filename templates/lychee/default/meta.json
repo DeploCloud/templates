@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo management and sharing with albums, a queue worker for image processing and a MariaDB database.",
+  "shortDescription": "Photo management and sharing with albums, a queue worker for image processing and a MariaDB database.",
   "category": "media",
   "developedBy": {
     "label": "LycheeOrg",

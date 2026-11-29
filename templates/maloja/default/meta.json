@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music scrobble database that turns your listening history into personal statistics and charts.",
+  "shortDescription": "Music scrobble database that turns your listening history into personal statistics and charts.",
   "category": "media",
   "developedBy": {
     "label": "krateng",

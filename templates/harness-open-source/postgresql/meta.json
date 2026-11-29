@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted developer platform with Git hosting, pull requests, code review and artifact registries, backed by PostgreSQL.",
+  "shortDescription": "Developer platform with Git hosting, pull requests, code review and artifact registries, backed by PostgreSQL.",
   "category": "development",
   "developedBy": {
     "label": "Harness",

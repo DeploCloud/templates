@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted server monitoring dashboard with real-time metrics collected by agents, history charts, alerts and a web terminal.",
+  "shortDescription": "Lightweight server monitoring dashboard with real-time metrics collected by agents, history charts, alerts and a web terminal.",
   "category": "monitoring",
   "developedBy": {
     "label": "Komari Monitor",

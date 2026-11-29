@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted push notification server with a REST API, real-time WebSocket delivery and a web UI, using SQLite storage.",
+  "shortDescription": "Push notification server with a REST API, real-time WebSocket delivery and a web UI, using SQLite storage.",
   "category": "communication",
   "developedBy": {
     "label": "Gotify",

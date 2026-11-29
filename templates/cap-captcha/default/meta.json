@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted proof-of-work CAPTCHA server with a dashboard for site keys, rules and analytics, using Valkey and an embedded DuckDB event store.",
+  "shortDescription": "Proof-of-work CAPTCHA server with a dashboard for site keys, rules and analytics, using Valkey and an embedded DuckDB event store.",
   "category": "security",
   "developedBy": {
     "label": "tiagozip",

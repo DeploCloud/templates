@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file storage, synchronization and collaboration for teams and personal data.",
+  "shortDescription": "File storage, synchronization and collaboration for teams and personal data.",
   "category": "storage",
   "developedBy": {
     "label": "Nextcloud",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted research notebook for collecting PDFs, web pages, audio and video, chatting with those sources and generating podcasts with the AI provider you choose.",
+  "shortDescription": "Research notebook for collecting PDFs, web pages, audio and video, chatting with those sources and generating podcasts with the AI provider you choose.",
   "category": "ai",
   "developedBy": {
     "label": "Luis Novo",

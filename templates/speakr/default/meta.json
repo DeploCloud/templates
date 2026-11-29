@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted audio transcription with speaker diarization, AI summaries and chat over recordings, using an OpenAI-compatible or self-hosted speech API.",
+  "shortDescription": "Audio transcription with speaker diarization, AI summaries and chat over recordings, using an OpenAI-compatible or speech API.",
   "category": "ai",
   "developedBy": {
     "label": "Murtaza Nasir",

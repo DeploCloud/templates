@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file converter and compressor for images, video, audio, documents, spreadsheets, subtitles and fonts, with user accounts and a REST API.",
+  "shortDescription": "File converter and compressor for images, video, audio, documents, spreadsheets, subtitles and fonts, with user accounts and a REST API.",
   "category": "productivity",
   "developedBy": {
     "label": "Transmute",

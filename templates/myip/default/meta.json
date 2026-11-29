@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted IP toolbox: IP and geolocation lookup, WebRTC and DNS leak tests, speed test, MTR, Whois and connectivity checks.",
+  "shortDescription": "IP toolbox: IP and geolocation lookup, WebRTC and DNS leak tests, speed test, MTR, Whois and connectivity checks.",
   "category": "networking",
   "developedBy": {
     "label": "jason5ng32",

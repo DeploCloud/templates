@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Minimal self-hosted to-do list with multiple lists, optional PIN protection and file-based JSON storage.",
+  "shortDescription": "Minimal to-do list with multiple lists, optional PIN protection and file-based JSON storage.",
   "category": "productivity",
   "developedBy": {
     "label": "DumbWare",

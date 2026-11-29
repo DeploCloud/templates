@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Privacy-friendly self-hosted web analytics with a lightweight dashboard.",
+  "shortDescription": "Privacy-friendly web analytics with a lightweight dashboard.",
   "category": "analytics",
   "developedBy": {
     "label": "Plausible",

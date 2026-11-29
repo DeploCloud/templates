@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo gallery with EXIF parsing, Live and Motion Photos, albums and a map explorer, backed by SQLite with local, S3 or OpenList photo storage.",
+  "shortDescription": "Photo gallery with EXIF parsing, Live and Motion Photos, albums and a map explorer, backed by SQLite with local, S3 or OpenList photo storage.",
   "category": "media",
   "developedBy": {
     "label": "HoshinoSuzumi",

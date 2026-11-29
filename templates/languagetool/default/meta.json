@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted LanguageTool HTTP server providing the grammar, style and spell checking API for 25+ languages.",
+  "shortDescription": "LanguageTool HTTP server providing the grammar, style and spell checking API for 25+ languages.",
   "category": "productivity",
   "developedBy": {
     "label": "LanguageTool",

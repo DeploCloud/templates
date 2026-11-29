@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo manager that automatically tags, organizes and searches your library.",
+  "shortDescription": "Photo manager that automatically tags, organizes and searches your library.",
   "category": "media",
   "developedBy": {
     "label": "PhotoPrism",

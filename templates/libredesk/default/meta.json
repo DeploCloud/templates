@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted customer support desk for email, live chat and WhatsApp, with PostgreSQL, Redis and persistent uploads.",
+  "shortDescription": "Customer support desk for email, live chat and WhatsApp, with PostgreSQL, Redis and persistent uploads.",
   "category": "communication",
   "developedBy": {
     "label": "Abhinav Raut",

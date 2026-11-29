@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo and video gallery with tagging, similar image search, face and object detection, run by a bundled local AI API server.",
+  "shortDescription": "Photo and video gallery with tagging, similar image search, face and object detection, run by a bundled local AI API server.",
   "category": "media",
   "developedBy": {
     "label": "Sebastian Felis",

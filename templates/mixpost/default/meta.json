@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted social media scheduler to create, schedule and publish posts across social networks, with MySQL and Redis included.",
+  "shortDescription": "Social media scheduler to create, schedule and publish posts across social networks, with MySQL and Redis included.",
   "category": "communication",
   "developedBy": {
     "label": "Inovector",

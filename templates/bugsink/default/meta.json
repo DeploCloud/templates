@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted error tracking compatible with Sentry SDKs, backed by PostgreSQL, with stacktraces, local variables and alerts.",
+  "shortDescription": "Error tracking compatible with Sentry SDKs, backed by PostgreSQL, with stacktraces, local variables and alerts.",
   "category": "monitoring",
   "developedBy": {
     "label": "Bugsink",

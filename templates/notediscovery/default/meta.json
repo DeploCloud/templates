@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted knowledge base that stores notes as plain Markdown files, with full-text search, graph view, tags, templates and share links.",
+  "shortDescription": "Lightweight knowledge base that stores notes as plain Markdown files, with full-text search, graph view, tags, templates and share links.",
   "category": "productivity",
   "developedBy": {
     "label": "gamosoft",

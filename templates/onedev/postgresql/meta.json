@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted Git server with CI/CD, code review, issue boards and package registry, backed by a bundled PostgreSQL database.",
+  "shortDescription": "Git server with CI/CD, code review, issue boards and package registry, backed by a bundled PostgreSQL database.",
   "category": "development",
   "developedBy": {
     "label": "OneDev",

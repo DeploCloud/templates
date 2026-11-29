@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted reader that fetches article pages as a search engine crawler would, stripping ads, paywall overlays and other clutter.",
+  "shortDescription": "Reader that fetches article pages as a search engine crawler would, stripping ads, paywall overlays and other clutter.",
   "category": "productivity",
   "developedBy": {
     "label": "Arian Mollik Wasi",

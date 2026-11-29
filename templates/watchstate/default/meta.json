@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted service that syncs and backs up watch play state between Plex, Jellyfin and Emby, with a web UI, webhooks and scheduled imports.",
+  "shortDescription": "Service that syncs and backs up watch play state between Plex, Jellyfin and Emby, with a web UI, webhooks and scheduled imports.",
   "category": "media",
   "developedBy": {
     "label": "ArabCoders",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted ROM manager and in-browser player that scans a game library, fetches metadata and artwork, and stores saves and states.",
+  "shortDescription": "ROM manager and in-browser player that scans a game library, fetches metadata and artwork, and stores saves and states.",
   "category": "media",
   "developedBy": {
     "label": "RomM",

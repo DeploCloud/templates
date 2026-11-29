@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted download manager for HTTP, BitTorrent, magnet and ed2k links with a password-protected web UI and REST API.",
+  "shortDescription": "Download manager for HTTP, BitTorrent, magnet and ed2k links with a password-protected web UI and REST API.",
   "category": "media",
   "developedBy": {
     "label": "GopeedLab",

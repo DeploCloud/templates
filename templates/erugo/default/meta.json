@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file sharing with resumable uploads, human-readable share links, password protection, expiry dates and reverse shares.",
+  "shortDescription": "File sharing with resumable uploads, human-readable share links, password protection, expiry dates and reverse shares.",
   "category": "storage",
   "developedBy": {
     "label": "Erugo",

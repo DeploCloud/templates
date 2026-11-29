@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted digital asset manager for 3D print files, backed by separate PostgreSQL and Redis services for better performance on large libraries.",
+  "shortDescription": "Digital asset manager for 3D print files, backed by separate PostgreSQL and Redis services for better performance on large libraries.",
   "category": "media",
   "developedBy": {
     "label": "Manyfold",

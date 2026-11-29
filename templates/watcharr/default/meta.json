@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted watched list for movies, TV series, anime and games, with user accounts and a SQLite database.",
+  "shortDescription": "Watched list for movies, TV series, anime and games, with user accounts and a SQLite database.",
   "category": "media",
   "developedBy": {
     "label": "sbondCo",

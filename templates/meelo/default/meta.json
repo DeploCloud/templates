@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted music server for collectors, with album releases, song versions, music videos, metadata providers and scrobbling, backed by PostgreSQL, Meilisearch and RabbitMQ.",
+  "shortDescription": "Music server for collectors, with album releases, song versions, music videos, metadata providers and scrobbling, backed by PostgreSQL, Meilisearch and RabbitMQ.",
   "category": "media",
   "developedBy": {
     "label": "Arthi-chaud",

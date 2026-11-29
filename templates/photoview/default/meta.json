@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted photo gallery that indexes a photo folder into albums, a timeline, places and faces, backed by MariaDB.",
+  "shortDescription": "Photo gallery that indexes a photo folder into albums, a timeline, places and faces, backed by MariaDB.",
   "category": "media",
   "developedBy": {
     "label": "Photoview",

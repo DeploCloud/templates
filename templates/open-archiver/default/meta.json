@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted email archiving with full-text search over emails and attachments, ingesting from IMAP, Google Workspace, Microsoft 365, PST, EML and mbox.",
+  "shortDescription": "Email archiving with full-text search over emails and attachments, ingesting from IMAP, Google Workspace, Microsoft 365, PST, EML and mbox.",
   "category": "email",
   "developedBy": {
     "label": "LogicLabs OU",

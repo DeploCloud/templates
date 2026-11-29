@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted TLS certificate manager to issue, renew, inventory and deploy certificates through ACME with DNS-01 providers, plus a web UI and REST API.",
+  "shortDescription": "TLS certificate manager to issue, renew, inventory and deploy certificates through ACME with DNS-01 providers, plus a web UI and REST API.",
   "category": "security",
   "developedBy": {
     "label": "Fabrizio Salmi",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Kanban board for teams with projects, cards, attachments and real-time updates, backed by PostgreSQL.",
+  "shortDescription": "Kanban board for teams with projects, cards, attachments and real-time updates, backed by PostgreSQL.",
   "category": "productivity",
   "developedBy": {
     "label": "PLANKA Software GmbH",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted dashboard that shows RSS feeds, Hacker News, weather, GitHub releases and more on one page, configured from a single YAML file.",
+  "shortDescription": "Lightweight dashboard that shows RSS feeds, Hacker News, weather, GitHub releases and more on one page, configured from a single YAML file.",
   "category": "productivity",
   "developedBy": {
     "label": "Glance",

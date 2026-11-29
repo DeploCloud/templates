@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted WhatsApp API gateway with REST API, webhooks and web dashboard, storing data in SQLite on a persistent volume.",
+  "shortDescription": "WhatsApp API gateway with REST API, webhooks and web dashboard, storing data in SQLite on a persistent volume.",
   "category": "communication",
   "developedBy": {
     "label": "Yudhi Armyndharis",

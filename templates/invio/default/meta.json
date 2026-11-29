@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight self-hosted invoicing with customers, products, PDF invoices and e-invoice exports such as Factur-X, FatturaPA and UBL, stored in SQLite.",
+  "shortDescription": "Lightweight invoicing with customers, products, PDF invoices and e-invoice exports such as Factur-X, FatturaPA and UBL, stored in SQLite.",
   "category": "finance",
   "developedBy": {
     "label": "kittendevv",

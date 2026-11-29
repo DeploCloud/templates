@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted location history tracker and Google Timeline alternative with maps, trips, stats and imports, backed by PostGIS and Redis.",
+  "shortDescription": "Location history tracker and Google Timeline alternative with maps, trips, stats and imports, backed by PostGIS and Redis.",
   "category": "productivity",
   "developedBy": {
     "label": "Freika",

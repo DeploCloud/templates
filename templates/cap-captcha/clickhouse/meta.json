@@ -1,6 +1,6 @@
 {
   "name": "ClickHouse",
-  "shortDescription": "Self-hosted proof-of-work CAPTCHA server with a dashboard for site keys and rules, storing analytics events in a bundled ClickHouse server next to Valkey.",
+  "shortDescription": "Proof-of-work CAPTCHA server with a dashboard for site keys and rules, storing analytics events in a bundled ClickHouse server next to Valkey.",
   "category": "security",
   "developedBy": {
     "label": "tiagozip",

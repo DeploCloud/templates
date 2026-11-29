@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted personal finance app for tracking accounts, net worth, budgets and transactions, with a background worker, PostgreSQL and Redis.",
+  "shortDescription": "Personal finance app for tracking accounts, net worth, budgets and transactions, with a background worker, PostgreSQL and Redis.",
   "category": "finance",
   "developedBy": {
     "label": "we-promise",

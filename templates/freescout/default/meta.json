@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted help desk and shared mailbox that turns support email into tickets, with a MariaDB database and persistent attachments.",
+  "shortDescription": "Help desk and shared mailbox that turns support email into tickets, with a MariaDB database and persistent attachments.",
   "category": "communication",
   "developedBy": {
     "label": "FreeScout",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted digital library for ebooks, comics and audiobooks with a built-in reader, metadata lookup, OPDS and Kobo/KOReader sync.",
+  "shortDescription": "Digital library for ebooks, comics and audiobooks with a built-in reader, metadata lookup, OPDS and Kobo/KOReader sync.",
   "category": "media",
   "developedBy": {
     "label": "Grimmory",

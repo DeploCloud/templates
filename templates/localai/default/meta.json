@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted AI engine with an OpenAI and Anthropic compatible API and a web UI for chat, image, speech and video models, running on CPU.",
+  "shortDescription": "AI engine with an OpenAI and Anthropic compatible API and a web UI for chat, image, speech and video models, running on CPU.",
   "category": "ai",
   "developedBy": {
     "label": "Ettore Di Giacinto",

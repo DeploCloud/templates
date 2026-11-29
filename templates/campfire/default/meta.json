@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted group chat by 37signals with rooms, direct messages, file attachments, search, @mentions, Web Push notifications and a bot API.",
+  "shortDescription": "Group chat by 37signals with rooms, direct messages, file attachments, search, @mentions, Web Push notifications and a bot API.",
   "category": "communication",
   "developedBy": {
     "label": "37signals",

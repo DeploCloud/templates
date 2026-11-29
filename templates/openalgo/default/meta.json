@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted algorithmic trading platform with a unified REST API, live market data WebSocket and web dashboard for Indian brokers.",
+  "shortDescription": "Algorithmic trading platform with a unified REST API, live market data WebSocket and web dashboard for Indian brokers.",
   "category": "finance",
   "developedBy": {
     "label": "Marketcalls",

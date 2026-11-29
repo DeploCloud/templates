@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Community-driven self-hosted Git forge with repositories, issues, pull requests and SQLite storage.",
+  "shortDescription": "Community-driven Git forge with repositories, issues, pull requests and SQLite storage.",
   "category": "development",
   "developedBy": {
     "label": "Forgejo",

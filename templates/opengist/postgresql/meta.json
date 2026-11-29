@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Git-powered self-hosted pastebin backed by a PostgreSQL database, with code search and Git clone and push over HTTP.",
+  "shortDescription": "Git-powered pastebin backed by a PostgreSQL database, with code search and Git clone and push over HTTP.",
   "category": "development",
   "developedBy": {
     "label": "Thomas Miceli",

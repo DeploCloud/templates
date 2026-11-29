@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted server management with SSH terminals, remote desktop, file manager and tunnels in the browser, storing hosts and plugin data in PostgreSQL.",
+  "shortDescription": "Server management with SSH terminals, remote desktop, file manager and tunnels in the browser, storing hosts and plugin data in PostgreSQL.",
   "category": "networking",
   "developedBy": {
     "label": "Termix",

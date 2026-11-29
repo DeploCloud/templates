@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted file management and sharing with a web UI, WebDAV and multiple storage providers, backed by PostgreSQL and Redis.",
+  "shortDescription": "File management and sharing with a web UI, WebDAV and multiple storage providers, backed by PostgreSQL and Redis.",
   "category": "storage",
   "developedBy": {
     "label": "Cloudreve",

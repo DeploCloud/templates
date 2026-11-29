@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted REST API that gives AI agents a sandboxed Linux computer: run commands, manage files, execute code and drive a browser or desktop.",
+  "shortDescription": "REST API that gives AI agents a sandboxed Linux computer: run commands, manage files, execute code and drive a browser or desktop.",
   "category": "ai",
   "developedBy": {
     "label": "Open WebUI",

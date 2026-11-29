@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Application dashboard and launcher that organizes links to your web apps and self-hosted services, with live stats for supported apps.",
+  "shortDescription": "Application dashboard and launcher that organizes links to your web apps and services, with live stats for supported apps.",
   "category": "productivity",
   "developedBy": {
     "label": "LinuxServer.io",

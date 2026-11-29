@@ -1,6 +1,6 @@
 {
   "name": "PostgreSQL",
-  "shortDescription": "Self-hosted music streaming server with a web player and mobile app API, backed by a bundled PostgreSQL database.",
+  "shortDescription": "Music streaming server with a web player and mobile app API, backed by a bundled PostgreSQL database.",
   "category": "media",
   "developedBy": {
     "label": "Black Candy",

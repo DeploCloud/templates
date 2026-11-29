@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted network video recorder with object, motion and face detection for IP cameras, running on the CPU with recordings kept on persistent volumes.",
+  "shortDescription": "Network video recorder with object, motion and face detection for IP cameras, running on the CPU with recordings kept on persistent volumes.",
   "category": "security",
   "developedBy": {
     "label": "roflcoopter",

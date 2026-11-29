@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted web IRC client that stays connected to your networks while you are offline, in private multi-user mode.",
+  "shortDescription": "Web IRC client that stays connected to your networks while you are offline, in private multi-user mode.",
   "category": "communication",
   "developedBy": {
     "label": "The Lounge",

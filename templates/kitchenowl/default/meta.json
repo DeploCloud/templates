@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted grocery list, recipe manager and meal planner for households, using an embedded SQLite database.",
+  "shortDescription": "Grocery list, recipe manager and meal planner for households, using an embedded SQLite database.",
   "category": "productivity",
   "developedBy": {
     "label": "Tom Bursch",

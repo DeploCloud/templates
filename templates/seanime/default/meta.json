@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted media server for anime and manga with AniList sync, torrent and debrid streaming, a manga reader and a password-protected web UI.",
+  "shortDescription": "Media server for anime and manga with AniList sync, torrent and debrid streaming, a manga reader and a password-protected web UI.",
   "category": "media",
   "developedBy": {
     "label": "5rahim",

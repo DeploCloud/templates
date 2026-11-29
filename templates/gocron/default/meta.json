@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted task scheduler that runs shell commands on cron schedules from a YAML file, with a web UI for run history, logs and manual triggers.",
+  "shortDescription": "Task scheduler that runs shell commands on cron schedules from a YAML file, with a web UI for run history, logs and manual triggers.",
   "category": "automation",
   "developedBy": {
     "label": "Florian Hoss",

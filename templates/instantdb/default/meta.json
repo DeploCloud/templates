@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Instant realtime backend with its dashboard, PostgreSQL database and S3-compatible file storage for auth, permissions, storage and presence.",
+  "shortDescription": "Instant realtime backend with its dashboard, PostgreSQL database and S3-compatible file storage for auth, permissions, storage and presence.",
   "category": "database",
   "developedBy": {
     "label": "Instant",

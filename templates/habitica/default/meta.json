@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted Habitica habit tracker that turns tasks and goals into a role-playing game, with a MongoDB replica set for storage.",
+  "shortDescription": "Habitica habit tracker that turns tasks and goals into a role-playing game, with a MongoDB replica set for storage.",
   "category": "productivity",
   "developedBy": {
     "label": "HabitRPG",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted home dashboard for organizing services, links and widgets with a zero-setup SQLite database.",
+  "shortDescription": "Home dashboard for organizing services, links and widgets with a zero-setup SQLite database.",
   "category": "other",
   "developedBy": {
     "label": "Homarr",

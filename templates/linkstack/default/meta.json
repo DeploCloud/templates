@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted link-in-bio profile pages with an admin panel, themes and a built-in SQLite database.",
+  "shortDescription": "Link-in-bio profile pages with an admin panel, themes and a built-in SQLite database.",
   "category": "cms",
   "developedBy": {
     "label": "LinkStack",

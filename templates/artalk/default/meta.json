@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted comment system for blogs and websites with an embeddable widget, admin dashboard and SQLite storage.",
+  "shortDescription": "Comment system for blogs and websites with an embeddable widget, admin dashboard and SQLite storage.",
   "category": "communication",
   "developedBy": {
     "label": "ArtalkJS",

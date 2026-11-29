@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Privacy-focused, self-hosted comment engine you embed into any website, with an embedded BoltDB store and no external database.",
+  "shortDescription": "Privacy-focused, comment engine you embed into any website, with an embedded BoltDB store and no external database.",
   "category": "communication",
   "developedBy": {
     "label": "Umputun",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted media server for streaming personal movies, shows, music and photos.",
+  "shortDescription": "Media server for streaming personal movies, shows, music and photos.",
   "category": "media",
   "developedBy": {
     "label": "Jellyfin",

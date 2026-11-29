@@ -1,1 +1,1 @@
-Headscale coordination server for self-hosted mesh VPN clients with persistent state.
+Headscale coordination server for mesh VPN clients with persistent state.

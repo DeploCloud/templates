@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted search aggregator that merges results from multiple engines, with plugins, themes and a local SQLite indexer.",
+  "shortDescription": "Search aggregator that merges results from multiple engines, with plugins, themes and a local SQLite indexer.",
   "category": "productivity",
   "developedBy": {
     "label": "degoog-org",

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Self-hosted notes and checklists app with a rich text Markdown editor, Kanban task projects, sharing and PGP encryption, storing everything as plain files.",
+  "shortDescription": "Notes and checklists app with a rich text Markdown editor, Kanban task projects, sharing and PGP encryption, storing everything as plain files.",
   "category": "productivity",
   "developedBy": {
     "label": "fccview",
