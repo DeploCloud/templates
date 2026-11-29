@@ -1,0 +1,41 @@
+services:
+  handbrake-init:
+    image: jlesage/handbrake:v26.11.2@sha256:354938c2f90b01bf021ae2a9802e634948b7cb9265de1700653ada95a65174c1
+    restart: "no"
+    user: "0:0"
+    # named volumes start root-owned; the app and file manager run as uid 1000
+    entrypoint: ["chown", "1000:1000", "/storage", "/watch", "/output"]
+    volumes:
+      - handbrake-storage:/storage
+      - handbrake-watch:/watch
+      - handbrake-output:/output
+
+  handbrake:
+    image: jlesage/handbrake:v26.11.2@sha256:354938c2f90b01bf021ae2a9802e634948b7cb9265de1700653ada95a65174c1
+    restart: unless-stopped
+    expose:
+      - 5800
+    environment:
+      TZ: ${TZ}
+      KEEP_APP_RUNNING: ${KEEP_APP_RUNNING}
+      WEB_AUTHENTICATION: ${WEB_AUTHENTICATION}
+      WEB_AUTHENTICATION_ALLOW_INSECURE: ${WEB_AUTHENTICATION_ALLOW_INSECURE}
+      WEB_AUTHENTICATION_USERNAME: ${WEB_AUTHENTICATION_USERNAME}
+      WEB_AUTHENTICATION_PASSWORD: ${WEB_AUTHENTICATION_PASSWORD}
+      WEB_FILE_MANAGER: ${WEB_FILE_MANAGER}
+      AUTOMATED_CONVERSION_PRESET: ${AUTOMATED_CONVERSION_PRESET}
+      AUTOMATED_CONVERSION_FORMAT: ${AUTOMATED_CONVERSION_FORMAT}
+    volumes:
+      - handbrake-config:/config
+      - handbrake-storage:/storage
+      - handbrake-watch:/watch
+      - handbrake-output:/output
+    depends_on:
+      handbrake-init:
+        condition: service_completed_successfully
+
+volumes:
+  handbrake-config: {}
+  handbrake-storage: {}
+  handbrake-watch: {}
+  handbrake-output: {}

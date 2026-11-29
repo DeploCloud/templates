@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "HandBrake video transcoder streamed to the browser, with a watch folder that converts dropped videos automatically to a chosen preset.",
+  "category": "media",
+  "developedBy": {
+    "label": "Jocelyn Le Sage",
+    "url": "https://github.com/jlesage"
+  },
+  "links": {
+    "github": "https://github.com/jlesage/docker-handbrake",
+    "website": "https://handbrake.fr/",
+    "docs": [
+      "https://github.com/jlesage/docker-handbrake#automatic-video-conversion",
+      "https://github.com/jlesage/docker-handbrake#web-file-manager",
+      "https://handbrake.fr/docs/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the WEB_AUTHENTICATION_USERNAME and generated WEB_AUTHENTICATION_PASSWORD values from the environment. HandBrake only sees files inside the container: upload videos to /storage or /watch with the file manager (folder icon in the web control panel) and download results from /output.",
+      "link": "https://github.com/jlesage/docker-handbrake#web-file-manager"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
