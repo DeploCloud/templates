@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight self-hosted bookmark manager with tags, search, automatic titles and icons, and a customizable dashboard.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "AlexSciFier",
+    "url": "https://github.com/AlexSciFier"
+  },
+  "links": {
+    "github": "https://github.com/AlexSciFier/neonlink",
+    "website": "https://github.com/AlexSciFier/neonlink",
+    "docs": [
+      "https://github.com/AlexSciFier/neonlink#installation"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered after deployment becomes the administrator. Register it right away."
+    }
+  ]
+}
