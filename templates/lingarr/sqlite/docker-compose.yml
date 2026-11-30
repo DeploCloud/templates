@@ -1,0 +1,19 @@
+services:
+  lingarr:
+    image: lingarr/lingarr:1.5.0@sha256:c448e581e0970525f6b29aad7db9e9389efe99d30e08b91498fddac68e831261
+    restart: unless-stopped
+    expose:
+      - 9876
+    environment:
+      ASPNETCORE_URLS: http://+:9876
+      DB_CONNECTION: sqlite
+      TZ: "${TZ}"
+    volumes:
+      - lingarr-config:/app/config
+      - lingarr-movies:/movies
+      - lingarr-tv:/tv
+
+volumes:
+  lingarr-config: {}
+  lingarr-movies: {}
+  lingarr-tv: {}

@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "lingarr"
+port = 9_876
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"

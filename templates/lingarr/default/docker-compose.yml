@@ -1,0 +1,44 @@
+services:
+  lingarr:
+    image: lingarr/lingarr:1.5.0@sha256:c448e581e0970525f6b29aad7db9e9389efe99d30e08b91498fddac68e831261
+    restart: unless-stopped
+    expose:
+      - 9876
+    environment:
+      ASPNETCORE_URLS: http://+:9876
+      DB_CONNECTION: mysql
+      DB_HOST: lingarr-db
+      DB_PORT: "3306"
+      DB_DATABASE: lingarr
+      DB_USERNAME: lingarr
+      DB_PASSWORD: "${DB_PASSWORD}"
+      TZ: "${TZ}"
+    volumes:
+      - lingarr-config:/app/config
+      - lingarr-movies:/movies
+      - lingarr-tv:/tv
+    depends_on:
+      lingarr-db:
+        condition: service_healthy
+
+  lingarr-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: lingarr
+      MARIADB_USER: lingarr
+      MARIADB_PASSWORD: "${DB_PASSWORD}"
+      MARIADB_ROOT_PASSWORD: "${DB_ROOT_PASSWORD}"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - lingarr-db:/var/lib/mysql
+
+volumes:
+  lingarr-config: {}
+  lingarr-movies: {}
+  lingarr-tv: {}
+  lingarr-db: {}
