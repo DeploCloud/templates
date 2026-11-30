@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+redis_password = "${password:32}"
+# Hex is valid base64: 43 chars plus padding decode to the 32-byte key Chevereto requires
+encryption_key = "${hash:43}="
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "chevereto"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+CHEVERETO_HOSTNAME = "${domain}"
+CHEVERETO_ENCRYPTION_KEY = "${encryption_key}"
+CHEVERETO_MAX_UPLOAD_SIZE = "2G"
+DB_NAME = "chevereto"
+DB_USER = "chevereto"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+REDIS_PASSWORD = "${redis_password}"
