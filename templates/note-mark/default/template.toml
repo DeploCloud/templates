@@ -1,0 +1,15 @@
+[variables]
+auth_secret = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "note-mark"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+AUTH_TOKEN__SECRET = "${auth_secret}"
+PUBLIC_URL = "https://${domain}"
+ENABLE_INTERNAL_SIGNUP = "true"

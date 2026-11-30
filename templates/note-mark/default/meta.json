@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted, web-based Markdown notes app storing notes as plain files, with note sharing, asset uploads and optional OIDC single sign-on.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "enchant97",
+    "url": "https://github.com/enchant97"
+  },
+  "links": {
+    "github": "https://github.com/enchant97/note-mark",
+    "website": "https://notemark.docs.enchantedcode.co.uk/",
+    "docs": [
+      "https://notemark.docs.enchantedcode.co.uk/docs/setup/install/",
+      "https://notemark.docs.enchantedcode.co.uk/docs/setup/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Public sign-up is open by default. After creating your account, set ENABLE_INTERNAL_SIGNUP to false and redeploy.",
+      "link": "https://notemark.docs.enchantedcode.co.uk/docs/setup/configuration/"
+    }
+  ]
+}

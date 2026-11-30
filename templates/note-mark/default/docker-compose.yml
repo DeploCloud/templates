@@ -1,0 +1,15 @@
+services:
+  note-mark:
+    image: ghcr.io/enchant97/note-mark:1.1.2@sha256:27d13ab1b0cbabaecad3158b4776cf093670dcd3ca0748312d4aa70c56412544
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      AUTH_TOKEN__SECRET: ${AUTH_TOKEN__SECRET}
+      PUBLIC_URL: ${PUBLIC_URL}
+      ENABLE_INTERNAL_SIGNUP: ${ENABLE_INTERNAL_SIGNUP}
+    volumes:
+      - note-mark-data:/data
+
+volumes:
+  note-mark-data: {}
