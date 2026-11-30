@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based virtual console for Dell iDRAC 6 servers that runs the Java KVM client inside the container, behind a password-protected gateway.",
+  "category": "networking",
+  "developedBy": {
+    "label": "DomiStyle",
+    "url": "https://github.com/DomiStyle"
+  },
+  "links": {
+    "github": "https://github.com/DomiStyle/docker-idrac6",
+    "website": "https://hub.docker.com/r/domistyle/idrac6",
+    "docs": [
+      "https://github.com/DomiStyle/docker-idrac6#configuration",
+      "https://github.com/jlesage/docker-baseimage-gui#web-file-manager"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set IDRAC_HOST, IDRAC_USER and IDRAC_PASSWORD to your iDRAC 6 controller before deploying; the controller must be reachable over HTTPS from this server. Sign in to the console with the IDRAC6_USERNAME and generated IDRAC6_PASSWORD values.",
+      "link": "https://github.com/DomiStyle/docker-idrac6#configuration"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
