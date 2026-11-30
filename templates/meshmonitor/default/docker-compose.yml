@@ -1,0 +1,28 @@
+services:
+  meshmonitor:
+    image: ghcr.io/yeraze/meshmonitor:4.18.0@sha256:0c2a5419cd1f37b02575911a9502aee3780d1a4d213b3c80370354c35cea45ab
+    restart: unless-stopped
+    expose:
+      - 3001
+    environment:
+      NODE_ENV: production
+      TZ: "${TZ}"
+      ALLOWED_ORIGINS: "${ALLOWED_ORIGINS}"
+      TRUST_PROXY: "true"
+      COOKIE_SECURE: "true"
+      SESSION_SECRET: "${SESSION_SECRET}"
+      ADMIN_USERNAME: "${ADMIN_USERNAME}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD}"
+      MESHTASTIC_NODE_IP: "${MESHTASTIC_NODE_IP}"
+      MESHTASTIC_NODE_PORT: "${MESHTASTIC_NODE_PORT}"
+    volumes:
+      - meshmonitor-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3001/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  meshmonitor-data: {}

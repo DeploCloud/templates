@@ -1,0 +1,48 @@
+services:
+  meshmonitor:
+    image: ghcr.io/yeraze/meshmonitor:4.18.0@sha256:0c2a5419cd1f37b02575911a9502aee3780d1a4d213b3c80370354c35cea45ab
+    restart: unless-stopped
+    expose:
+      - 3001
+    environment:
+      NODE_ENV: production
+      TZ: "${TZ}"
+      DATABASE_URL: "postgres://mesh:${DB_PASSWORD}@meshmonitor-db:5432/meshmonitor"
+      ALLOWED_ORIGINS: "${ALLOWED_ORIGINS}"
+      TRUST_PROXY: "true"
+      COOKIE_SECURE: "true"
+      SESSION_SECRET: "${SESSION_SECRET}"
+      ADMIN_USERNAME: "${ADMIN_USERNAME}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD}"
+      MESHTASTIC_NODE_IP: "${MESHTASTIC_NODE_IP}"
+      MESHTASTIC_NODE_PORT: "${MESHTASTIC_NODE_PORT}"
+    volumes:
+      - meshmonitor-data:/data
+    depends_on:
+      meshmonitor-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3001/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  meshmonitor-db:
+    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: meshmonitor
+      POSTGRES_USER: mesh
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+    volumes:
+      - meshmonitor-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mesh -d meshmonitor"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  meshmonitor-data: {}
+  meshmonitor-postgres: {}
