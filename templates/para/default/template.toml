@@ -1,0 +1,14 @@
+[variables]
+root_secret = "${password:40}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "para"
+port = 8080
+host = "${domain}"
+
+[config.env]
+PARA_APP_SECRET_KEY = "${secret:64}"
+PARA_ROOT_SECRET_OVERRIDE = "${root_secret}"
