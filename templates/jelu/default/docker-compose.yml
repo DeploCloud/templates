@@ -1,0 +1,17 @@
+services:
+  jelu:
+    image: wabayang/jelu:0.88.4@sha256:5b381c6e66df043e53215da8722576ab2a22ac01ecebd607b6541290df97f7aa
+    restart: unless-stopped
+    expose:
+      - 11111
+    volumes:
+      - jelu-config:/config
+      - jelu-database:/database
+      - jelu-images:/files/images
+      - jelu-imports:/files/imports
+
+volumes:
+  jelu-config: {}
+  jelu-database: {}
+  jelu-images: {}
+  jelu-imports: {}

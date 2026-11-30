@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted book tracker for read, reading and to-read lists, with automatic metadata import, reviews, stats and a REST API.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "bayang",
+    "url": "https://github.com/bayang"
+  },
+  "links": {
+    "github": "https://github.com/bayang/jelu",
+    "website": "https://bayang.github.io/jelu-web/",
+    "docs": [
+      "https://bayang.github.io/jelu-web/installation/docker/",
+      "https://bayang.github.io/jelu-web/configuration/",
+      "https://bayang.github.io/jelu-web/usage/first/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created on first visit gets admin rights. Open the app right after deploying to claim it.",
+      "link": "https://bayang.github.io/jelu-web/usage/first/"
+    }
+  ]
+}
