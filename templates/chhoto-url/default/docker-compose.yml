@@ -1,0 +1,28 @@
+services:
+  chhoto-url:
+    image: sintan1729/chhoto-url:7.11.10-alpine@sha256:29175cf0d34eb19b8bc7ae969836c3dc2ade4080e3cda7674f2c87b9236a0460
+    restart: unless-stopped
+    expose:
+      - 4567
+    environment:
+      CHHOTO_DB_URL: /data/urls.sqlite
+      CHHOTO_SQLITE_USE_WAL_MODE: "True"
+      CHHOTO_SITE_URL: ${CHHOTO_SITE_URL}
+      CHHOTO_PASSWORD: ${CHHOTO_PASSWORD}
+      CHHOTO_API_KEY: ${CHHOTO_API_KEY}
+      CHHOTO_SESSION_MASTER_KEY: ${CHHOTO_SESSION_MASTER_KEY}
+      CHHOTO_EXIT_ON_NO_AUTH: "True"
+      CHHOTO_REDIRECT_METHOD: ${CHHOTO_REDIRECT_METHOD}
+      CHHOTO_SLUG_STYLE: ${CHHOTO_SLUG_STYLE}
+      CHHOTO_TRY_LONGER_SLUG: "True"
+    volumes:
+      - chhoto-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:1729/healthz || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  chhoto-data: {}

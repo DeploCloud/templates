@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Minimal self-hosted URL shortener written in Rust, with a password-protected web UI, a REST API and a SQLite database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "SinTan1729",
+    "url": "https://github.com/SinTan1729"
+  },
+  "links": {
+    "github": "https://github.com/SinTan1729/chhoto-url",
+    "website": "https://chhoto.link",
+    "docs": [
+      "https://github.com/SinTan1729/chhoto-url/blob/main/docs/INSTALLATION.md",
+      "https://github.com/SinTan1729/chhoto-url/blob/main/docs/CLI.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the generated CHHOTO_PASSWORD from the app's environment variables. Use CHHOTO_API_KEY in the X-API-Key header for API access."
+    }
+  ]
+}
