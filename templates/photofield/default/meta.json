@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Fast, non-invasive photo gallery that browses large folders of photos in a zoomable view without modifying the originals.",
+  "category": "media",
+  "developedBy": {
+    "label": "SmilyOrg",
+    "url": "https://github.com/SmilyOrg"
+  },
+  "links": {
+    "github": "https://github.com/SmilyOrg/photofield",
+    "website": "https://photofield.dev/",
+    "docs": [
+      "https://photofield.dev/quick-start",
+      "https://photofield.dev/configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Photofield has no login: anyone with the URL can browse every photo. It has no upload either, so copy your photos into the photofield-photos volume yourself."
+    }
+  ]
+}

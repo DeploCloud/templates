@@ -1,0 +1,15 @@
+services:
+  photofield:
+    image: ghcr.io/smilyorg/photofield:v0.25.1@sha256:f2e362f80a698feca12cfbd120c11e4f9ec34dc5119a98a8de985982e18acae4
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PHOTOFIELD_DATA_DIR: /app/data
+    volumes:
+      - photofield-data:/app/data
+      - photofield-photos:/app/photos
+
+volumes:
+  photofield-data: {}
+  photofield-photos: {}
