@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted Q&A knowledge base for teams, backed by its own Para server with embedded H2 storage and Lucene search.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Erudika",
+    "url": "https://erudika.com"
+  },
+  "links": {
+    "github": "https://github.com/Erudika/scoold",
+    "website": "https://scoold.com",
+    "docs": [
+      "https://scoold.com/documentation/deployment/docker/",
+      "https://scoold.com/documentation/reference/configuration/",
+      "https://scoold.com/documentation/intro/architecture/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the first visitor runs the setup wizard at /start and creates the admin account."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[variables]
+para_root_secret = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "scoold"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+DOMAIN = "${domain}"
+PARA_ROOT_SECRET = "${para_root_secret}"
+SCOOLD_APP_SECRET_KEY = "${password:48}"
+SCOOLD_PARA_ENDPOINT = "http://scoold-para:8080"
+SCOOLD_JAVA_OPTS = "-Dconfig.file=/scoold/data/scoold-application.conf"
