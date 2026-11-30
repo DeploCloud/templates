@@ -1,0 +1,28 @@
+services:
+  ots:
+    image: ghcr.io/luzifer/ots:v1.24.0@sha256:79511c6d3a9460bc61104ed3da5131862423cce25e4c19761bde49f148cb3fc1
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      STORAGE_TYPE: redis
+      REDIS_URL: redis://default:${REDIS_PASSWORD}@ots-redis:6379/0
+      SECRET_EXPIRY: ${SECRET_EXPIRY}
+    depends_on:
+      ots-redis:
+        condition: service_healthy
+
+  ots-redis:
+    image: valkey/valkey:9.2.1-alpine@sha256:3ad5a213cb1bc2fd4a113c89b6248a88655a6bf1dda69519d04e03cd3e3d2742
+    restart: unless-stopped
+    command: ["valkey-server", "--requirepass", "${REDIS_PASSWORD}", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "valkey-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - ots-redis-data:/data
+
+volumes:
+  ots-redis-data: {}
