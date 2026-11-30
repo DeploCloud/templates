@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "crosswatch"
+port = 8_787
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
