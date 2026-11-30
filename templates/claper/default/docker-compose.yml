@@ -1,0 +1,44 @@
+services:
+  claper:
+    image: ghcr.io/claperco/claper:3.3.0@sha256:cbf4cecc407754a43c6473eeabd9042a0115f9fc5f2acf3b1b0a873040ec2421
+    restart: unless-stopped
+    expose:
+      - 4000
+    environment:
+      BASE_URL: "${BASE_URL}"
+      DATABASE_URL: "${DATABASE_URL}"
+      SECRET_KEY_BASE: "${SECRET_KEY_BASE}"
+      SECURE_COOKIE: "true"
+      PRESENTATION_STORAGE: local
+      PRESENTATION_STORAGE_DIR: /app/uploads
+      MAIL_TRANSPORT: local
+      ENABLE_ACCOUNT_CREATION: "${ENABLE_ACCOUNT_CREATION}"
+    volumes:
+      - claper-uploads:/app/uploads
+    healthcheck:
+      test: ["CMD-SHELL", "curl --fail http://localhost:4000 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      claper-db:
+        condition: service_healthy
+  claper-db:
+    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: claper
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      POSTGRES_DB: claper
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claper -d claper"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - claper-db:/var/lib/postgresql/data
+
+volumes:
+  claper-uploads: {}
+  claper-db: {}

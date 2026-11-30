@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Interactive presentation tool that lets an audience join with a code to answer polls, ask questions and react live during talks.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Claper",
+    "url": "https://github.com/ClaperCo"
+  },
+  "links": {
+    "github": "https://github.com/ClaperCo/Claper",
+    "website": "https://claper.co",
+    "docs": [
+      "https://docs.claper.co/self-hosting/quick-start.html",
+      "https://docs.claper.co/self-hosting/configuration.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "A default admin account is created on first start: admin@claper.co with password claper. Sign in and change it right away.",
+      "link": "https://docs.claper.co/self-hosting/quick-start.html"
+    }
+  ]
+}
