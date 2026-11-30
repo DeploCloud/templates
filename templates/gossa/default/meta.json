@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Fast, minimal web file server with a drag-and-drop uploader, file browser, video streaming, picture viewer, PDF viewer and note editor.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Pierre Dubouilh",
+    "url": "https://github.com/pldubouilh"
+  },
+  "links": {
+    "github": "https://github.com/pldubouilh/gossa",
+    "docs": [
+      "https://github.com/pldubouilh/gossa/blob/master/readme.md",
+      "https://github.com/pldubouilh/gossa/blob/master/support/readme.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Gossa has no login of its own, so the template puts it behind HTTP basic auth: sign in with GOSSA_USERNAME and GOSSA_PASSWORD from the environment variables."
+    }
+  ]
+}

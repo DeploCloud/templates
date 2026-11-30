@@ -1,0 +1,37 @@
+services:
+  gossa:
+    image: pldubouilh/gossa:v1.1.2@sha256:bc9e7325e422ff0e9c9439fc6575d6c8f398ede7393ea5983f9502874bbe13ba
+    restart: unless-stopped
+    expose:
+      - 8001
+    environment:
+      READONLY: ${GOSSA_READONLY}
+    volumes:
+      - gossa-data:/shared
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1:8001/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  # gossa has no login by design, so the public route goes through this basic auth gate
+  gossa-gateway:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GOSSA_USERNAME: ${GOSSA_USERNAME}
+      GOSSA_PASSWORD: ${GOSSA_PASSWORD}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - export GOSSA_PASSWORD_HASH="$$(caddy hash-password --plaintext "$$GOSSA_PASSWORD")" && exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      gossa:
+        condition: service_healthy
+
+volumes:
+  gossa-data: {}
