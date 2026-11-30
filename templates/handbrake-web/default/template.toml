@@ -1,0 +1,7 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "handbrake-web"
+port = 9_999
+host = "${domain}"

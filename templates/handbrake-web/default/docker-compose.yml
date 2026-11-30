@@ -1,0 +1,41 @@
+services:
+  # /data and /video are not in the images, so the volumes start root-owned; both apps run as 65532
+  handbrake-web-init:
+    image: busybox:1.38.0@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "65532:65532", "/data", "/video"]
+    volumes:
+      - handbrake-web-data:/data
+      - handbrake-web-video:/video
+
+  handbrake-web:
+    image: ghcr.io/thenickoftime/handbrake-web-server:0.8.1@sha256:6aa18122e08299cf05edf0aa6135d9c97d92839933f5377f8fde59978430e543
+    restart: unless-stopped
+    expose:
+      - 9999
+    volumes:
+      - handbrake-web-data:/data
+      - handbrake-web-video:/video
+    depends_on:
+      handbrake-web-init:
+        condition: service_completed_successfully
+
+  handbrake-web-worker:
+    image: ghcr.io/thenickoftime/handbrake-web-worker:0.8.1@sha256:4676054730c16fb7081d7c4f7b546272a022010e8adbb893df9d274885dfbc5e
+    restart: unless-stopped
+    environment:
+      WORKER_ID: handbrake-web-worker
+      SERVER_URL: handbrake-web
+      SERVER_PORT: 9999
+    volumes:
+      - handbrake-web-video:/video
+    depends_on:
+      handbrake-web-init:
+        condition: service_completed_successfully
+      handbrake-web:
+        condition: service_started
+
+volumes:
+  handbrake-web-data: {}
+  handbrake-web-video: {}
