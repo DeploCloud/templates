@@ -1,0 +1,25 @@
+services:
+  discount-bandit:
+    image: cybrarist/discount-bandit:v4.0.5@sha256:1dc30c25f5bdfe50cc288108fb4627182f4532d4f02173db4baa1d9a152a1f9f
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      ASSET_URL: ${ASSET_URL}
+      APP_TIMEZONE: ${APP_TIMEZONE}
+      THEME_COLOR: ${THEME_COLOR}
+      CRON: ${CRON}
+      EXCHANGE_RATE_API_KEY: ${EXCHANGE_RATE_API_KEY}
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /app/database/sqlite/database.sqlite
+    volumes:
+      - discount-bandit-db:/app/database/sqlite
+      - discount-bandit-public:/app/storage/app/public
+      - discount-bandit-logs:/logs
+
+volumes:
+  discount-bandit-db: {}
+  discount-bandit-public: {}
+  discount-bandit-logs: {}

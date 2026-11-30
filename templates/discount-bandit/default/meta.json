@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Multi-user self-hosted price tracker for Amazon, AliExpress, eBay and custom stores, with notifications when a product matches your price criteria. Backed by SQLite.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Cybrarist",
+    "url": "https://github.com/Cybrarist"
+  },
+  "links": {
+    "github": "https://github.com/Cybrarist/Discount-Bandit",
+    "website": "https://discount-bandit.cybrarist.com",
+    "docs": [
+      "https://discount-bandit.cybrarist.com/installation/docker-compose",
+      "https://discount-bandit.cybrarist.com/installation/environments",
+      "https://discount-bandit.cybrarist.com/faqs"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Only the first account can register and it becomes the administrator. Open the app right after deployment and create it at /register.",
+      "link": "https://discount-bandit.cybrarist.com/getting-started"
+    }
+  ]
+}

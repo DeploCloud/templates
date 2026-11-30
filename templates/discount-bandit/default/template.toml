@@ -1,0 +1,19 @@
+[variables]
+app_key = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "discount-bandit"
+port = 80
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+ASSET_URL = "https://${domain}"
+APP_TIMEZONE = "UTC"
+THEME_COLOR = "Red"
+CRON = "*/5 * * * *"
+EXCHANGE_RATE_API_KEY = ""
