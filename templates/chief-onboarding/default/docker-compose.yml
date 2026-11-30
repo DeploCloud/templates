@@ -1,0 +1,37 @@
+services:
+  chief-onboarding:
+    image: chiefonboarding/chiefonboarding:v2.5.2@sha256:8ed7293ba9dfe44f8572298ba707f5191fee848f15aff000817af2a6eb6be141
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+      DATABASE_URL: postgres://chiefonboarding:${DB_PASSWORD}@chief-onboarding-db:5432/chiefonboarding
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS}
+      BASE_URL: ${BASE_URL}
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    depends_on:
+      chief-onboarding-db:
+        condition: service_healthy
+  chief-onboarding-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: chiefonboarding
+      POSTGRES_USER: chiefonboarding
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chiefonboarding -d chiefonboarding"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - chief-onboarding-db:/var/lib/postgresql/data
+
+volumes:
+  chief-onboarding-db: {}
