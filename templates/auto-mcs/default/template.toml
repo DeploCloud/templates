@@ -1,0 +1,15 @@
+[variables]
+web_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "auto-mcs"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+WEB_USERNAME = "admin"
+WEB_PASSWORD = "${web_password}"
+TZ = "UTC"
