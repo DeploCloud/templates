@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Danbooru-style image board for tagging, searching and sharing images and videos, with a PostgreSQL database.",
+  "category": "media",
+  "developedBy": {
+    "label": "rr-",
+    "url": "https://github.com/rr-"
+  },
+  "links": {
+    "github": "https://github.com/rr-/szurubooru",
+    "docs": [
+      "https://github.com/rr-/szurubooru/blob/master/doc/INSTALL.md",
+      "https://github.com/rr-/szurubooru/blob/master/server/config.yaml.dist",
+      "https://github.com/rr-/szurubooru/blob/master/doc/API.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered becomes the administrator. Register it right after deployment, before sharing the URL.",
+      "link": "https://github.com/rr-/szurubooru/blob/master/doc/INSTALL.md"
+    }
+  ]
+}
