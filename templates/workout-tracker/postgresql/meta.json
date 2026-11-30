@@ -1,0 +1,24 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted workout tracker for GPX, TCX and FIT activities with maps, statistics and heatmaps, backed by a bundled PostgreSQL database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Jo Vandeginste",
+    "url": "https://github.com/jovandeginste"
+  },
+  "links": {
+    "github": "https://github.com/jovandeginste/workout-tracker",
+    "docs": [
+      "https://github.com/jovandeginste/workout-tracker#getting-started",
+      "https://github.com/jovandeginste/workout-tracker#configuration",
+      "https://github.com/jovandeginste/workout-tracker/blob/master/docker/docker-compose.yaml"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first start creates a default admin user with username admin and password admin. Sign in and change this password immediately.",
+      "link": "https://github.com/jovandeginste/workout-tracker#configuration"
+    }
+  ]
+}
