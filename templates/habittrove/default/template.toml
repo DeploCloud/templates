@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "habittrove"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+AUTH_SECRET = "${base64:32}"

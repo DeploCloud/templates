@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Gamified habit tracker where completed habits earn coins to spend on wishlist rewards, with multi-user support and daily backups.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "dohsimpson",
+    "url": "https://github.com/dohsimpson"
+  },
+  "links": {
+    "github": "https://github.com/dohsimpson/HabitTrove",
+    "website": "https://demo.habittrove.com/",
+    "docs": [
+      "https://github.com/dohsimpson/HabitTrove#docker-deployment"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first start creates an admin user with no password. Sign in as admin and set a password immediately."
+    }
+  ]
+}

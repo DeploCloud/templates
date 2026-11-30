@@ -1,0 +1,15 @@
+services:
+  habittrove:
+    image: dohsimpson/habittrove:v0.2.31@sha256:21c2c6dfe26380964b79e72655b9274748a112c33c3508262bdc4317642b1286
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      AUTH_SECRET: ${AUTH_SECRET}
+    volumes:
+      - habittrove-data:/app/data
+      - habittrove-backups:/app/backups
+
+volumes:
+  habittrove-data: {}
+  habittrove-backups: {}
