@@ -1,0 +1,22 @@
+services:
+  pmm-server:
+    image: percona/pmm-server:3.11.0@sha256:4c8b09c781b91b0994f324be1602e41f406196f5ca2e9ae11d826a9a6fb74970
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GF_SECURITY_ADMIN_PASSWORD}
+      PMM_PUBLIC_ADDRESS: ${PMM_PUBLIC_ADDRESS}
+      PMM_CLICKHOUSE_CONFIG: ${PMM_CLICKHOUSE_CONFIG}
+      PMM_DATA_RETENTION: ${PMM_DATA_RETENTION}
+    volumes:
+      - pmm-data:/srv
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://127.0.0.1:8080/v1/server/readyz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+
+volumes:
+  pmm-data: {}
