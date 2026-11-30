@@ -1,0 +1,29 @@
+services:
+  kiwix:
+    image: ghcr.io/kiwix/kiwix-serve:3.8.2@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ZIM_URLS: ${ZIM_URLS}
+    # Downloads each ZIM in ZIM_URLS once, then serves every ZIM in /data.
+    entrypoint: ["/usr/bin/dumb-init", "--", "/bin/sh", "-c"]
+    command:
+      - |
+        for url in $$ZIM_URLS; do
+          zim="$$(basename "$$url")"
+          [ -f "$$zim" ] && continue
+          wget -O "$$zim.part" "$$url" && mv "$$zim.part" "$$zim" || rm -f "$$zim.part"
+        done
+        exec kiwix-serve --port=8080 --skipInvalid /data/*.zim
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 5m
+    volumes:
+      - kiwix-data:/data
+
+volumes:
+  kiwix-data: {}
