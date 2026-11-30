@@ -1,0 +1,46 @@
+services:
+  workout-tracker:
+    image: ghcr.io/jovandeginste/workout-tracker:2.10.1@sha256:7fc2c00ce6a8bc26f6939631d4b988fef395bbd895b6a3847d778deb28488ec8
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      WT_JWT_ENCRYPTION_KEY: ${WT_JWT_ENCRYPTION_KEY}
+      WT_DATABASE_DRIVER: postgres
+      WT_DSN: host=workout-tracker-db user=${POSTGRES_USER} password=${POSTGRES_PASSWORD} dbname=${POSTGRES_DB} port=5432 sslmode=disable TimeZone=${TZ}
+      WT_REGISTRATION_DISABLED: ${WT_REGISTRATION_DISABLED}
+      TZ: ${TZ}
+    volumes:
+      - workout-tracker-data:/data
+      - workout-tracker-imports:/imports
+    healthcheck:
+      test: ["CMD", "curl", "-sSLf", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    depends_on:
+      workout-tracker-db:
+        condition: service_healthy
+
+  workout-tracker-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    shm_size: 128mb
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - workout-tracker-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  workout-tracker-data: {}
+  workout-tracker-imports: {}
+  workout-tracker-db: {}

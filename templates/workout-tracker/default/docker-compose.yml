@@ -1,0 +1,25 @@
+services:
+  workout-tracker:
+    image: ghcr.io/jovandeginste/workout-tracker:2.10.1@sha256:7fc2c00ce6a8bc26f6939631d4b988fef395bbd895b6a3847d778deb28488ec8
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      WT_JWT_ENCRYPTION_KEY: ${WT_JWT_ENCRYPTION_KEY}
+      WT_DATABASE_DRIVER: sqlite
+      WT_DSN: /data/database.db
+      WT_REGISTRATION_DISABLED: ${WT_REGISTRATION_DISABLED}
+      TZ: ${TZ}
+    volumes:
+      - workout-tracker-data:/data
+      - workout-tracker-imports:/imports
+    healthcheck:
+      test: ["CMD", "curl", "-sSLf", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  workout-tracker-data: {}
+  workout-tracker-imports: {}

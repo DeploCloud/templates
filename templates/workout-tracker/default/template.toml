@@ -1,0 +1,15 @@
+[variables]
+jwt_key = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "workout-tracker"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+WT_JWT_ENCRYPTION_KEY = "${jwt_key}"
+WT_REGISTRATION_DISABLED = "false"
+TZ = "UTC"
