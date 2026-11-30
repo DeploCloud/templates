@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Client/server network backup for Windows, macOS and Linux with image and file backups, managed from a web interface.",
+  "category": "storage",
+  "developedBy": {
+    "label": "UrBackup",
+    "url": "https://www.urbackup.org"
+  },
+  "links": {
+    "github": "https://github.com/uroni/urbackup_backend",
+    "website": "https://www.urbackup.org",
+    "docs": [
+      "https://www.urbackup.org/administration_manual.html",
+      "https://github.com/uroni/urbackup-server-docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web interface has no login until you add an admin account. Create one right away under Settings > Users."
+    },
+    {
+      "type": "warning",
+      "message": "LAN discovery is not available behind the proxy. Connect clients in Internet mode over WebSocket: under Settings > Internet set the server name to wss://<your domain>/socket, then install clients from the preconfigured installers in the web interface."
+    }
+  ]
+}

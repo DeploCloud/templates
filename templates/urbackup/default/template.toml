@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "urbackup"
+port = 55_414
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
