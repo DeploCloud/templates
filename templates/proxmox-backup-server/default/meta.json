@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Proxmox Backup Server in a container: deduplicated, compressed and encrypted backups for Proxmox VE guests and hosts, managed from a web UI.",
+  "category": "storage",
+  "developedBy": {
+    "label": "ayufan",
+    "url": "https://github.com/ayufan"
+  },
+  "links": {
+    "github": "https://github.com/ayufan/pve-backup-server-dockerfiles",
+    "website": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+    "docs": [
+      "https://github.com/ayufan/pve-backup-server-dockerfiles#readme",
+      "https://pbs.proxmox.com/docs/storage.html",
+      "https://pbs.proxmox.com/docs/pve-integration.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with realm Proxmox Backup authentication server and the default password pbspbs, then change it immediately.",
+      "link": "https://github.com/ayufan/pve-backup-server-dockerfiles#run"
+    },
+    {
+      "type": "info",
+      "message": "This is an unofficial container build of Proxmox Backup Server. ZFS, the host shell and PAM authentication are not available."
+    }
+  ]
+}
