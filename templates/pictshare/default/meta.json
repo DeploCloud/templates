@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted image, video and text hosting with on-the-fly resizing, filters and a simple upload API.",
+  "category": "media",
+  "developedBy": {
+    "label": "Haschek Solutions",
+    "url": "https://github.com/HaschekSolutions"
+  },
+  "links": {
+    "github": "https://github.com/HaschekSolutions/pictshare",
+    "website": "https://www.pictshare.net",
+    "docs": [
+      "https://github.com/HaschekSolutions/pictshare/blob/master/rtfm/DOCKER.md",
+      "https://github.com/HaschekSolutions/pictshare/blob/master/rtfm/CONFIG.md",
+      "https://github.com/HaschekSolutions/pictshare/blob/master/rtfm/API.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Uploads require the generated UPLOAD_CODE, and the admin panel at /admin uses the generated ADMIN_PASSWORD. Both are in the environment variables."
+    }
+  ]
+}

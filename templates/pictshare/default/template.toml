@@ -1,0 +1,19 @@
+[variables]
+admin_password = "${password:24}"
+upload_code = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "pictshare"
+port = 80
+host = "${domain}"
+
+[config.env]
+URL = "https://${domain}/"
+TITLE = "PictShare"
+MAX_UPLOAD_SIZE = "100"
+ADMIN_PASSWORD = "${admin_password}"
+UPLOAD_CODE = "${upload_code}"
+TRUSTED_PROXIES = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
