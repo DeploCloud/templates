@@ -1,0 +1,15 @@
+services:
+  shaper:
+    image: taleshape/shaper:0.27.2@sha256:ca3cf337fefaec2154a1030129621a02fed8177d8206da9e072b7bc1e980eca1
+    restart: unless-stopped
+    expose:
+      - 5454
+    environment:
+      SHAPER_ADMIN_EMAIL: ${SHAPER_ADMIN_EMAIL}
+      SHAPER_ADMIN_PASSWORD: ${SHAPER_ADMIN_PASSWORD}
+      SHAPER_DUCKDB_SECRET_DIR: ${SHAPER_DUCKDB_SECRET_DIR}
+    volumes:
+      - shaper-data:/data
+
+volumes:
+  shaper-data: {}
