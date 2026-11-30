@@ -1,0 +1,24 @@
+services:
+  flashpaper:
+    image: ghcr.io/andrewpaglusch/flashpaper:2.6.1@sha256:7c36cf64eb3ceb80ce107bbc79adb53bdf684c90ca8bc1ba81dda1e8aafe5c9a
+    restart: unless-stopped
+    expose:
+      - "80"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsm3 http://localhost/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    volumes:
+      - flashpaper-data:/var/www/html/data
+    environment:
+      BASE_URL: ${BASE_URL}
+      RETURN_FULL_URL: "true"
+      MAX_SECRET_LENGTH: ${MAX_SECRET_LENGTH}
+      PRUNE_ENABLED: "true"
+      PRUNE_MIN_DAYS: ${PRUNE_MIN_DAYS}
+      PRUNE_MAX_DAYS: ${PRUNE_MAX_DAYS}
+
+volumes:
+  flashpaper-data:
