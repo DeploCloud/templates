@@ -1,0 +1,21 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "manage-my-damn-life"
+port = 3000
+host = "${domain}"
+
+[config.env]
+NEXT_BASE_URL = "https://${domain}/"
+DB_NAME = "mmdl"
+DB_USER = "mmdl"
+DB_PASS = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+AES_PASSWORD = "${password:48}"
+NEXTAUTH_SECRET = "${base64:32}"
+DISABLE_USER_REGISTRATION = "false"
