@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Uptime and SSL monitoring with HTTP, TCP, DNS, ICMP and push monitors, status pages, notifications and a REST API.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Kuvasz Uptime",
+    "url": "https://github.com/kuvasz-uptime"
+  },
+  "links": {
+    "github": "https://github.com/kuvasz-uptime/kuvasz",
+    "website": "https://kuvasz-uptime.dev/",
+    "docs": [
+      "https://kuvasz-uptime.dev/setup/installation/",
+      "https://kuvasz-uptime.dev/setup/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated ADMIN_PASSWORD from the environment variables."
+    }
+  ]
+}
