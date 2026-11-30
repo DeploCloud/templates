@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted Stremio metadata addon that aggregates catalogs, artwork and search from TMDB, TVDB, MyAnimeList, AniList, IMDb and more, configured per user.",
+  "category": "media",
+  "developedBy": {
+    "label": "cedya77",
+    "url": "https://github.com/cedya77"
+  },
+  "links": {
+    "github": "https://github.com/cedya77/aiometadata",
+    "docs": [
+      "https://github.com/cedya77/aiometadata/blob/dev/docs/ENVIRONMENT_VARIABLES.md",
+      "https://github.com/cedya77/aiometadata/blob/dev/README.md#2-self-hosting-docker-compose",
+      "https://github.com/cedya77/aiometadata/blob/dev/docs/image-cache.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Metadata providers need API keys: each user enters their own TMDB (and optional TVDB, Fanart.tv, MDBList) keys on /configure, or set server-wide BUILT_IN_*_API_KEY variables. The admin dashboard at /dashboard asks for the value of the ADMIN_KEY environment variable.",
+      "link": "https://github.com/cedya77/aiometadata/blob/dev/docs/ENVIRONMENT_VARIABLES.md"
+    }
+  ]
+}
