@@ -1,0 +1,22 @@
+[variables]
+application_secret = "${hash:64}"
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "movary"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APPLICATION_SECRET = "${application_secret}"
+APPLICATION_URL = "https://${domain}"
+TIMEZONE = "UTC"
+TMDB_ENABLE_IMAGE_CACHING = "0"
+DB_NAME = "movary"
+DB_USER = "movary"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"

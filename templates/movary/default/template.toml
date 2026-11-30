@@ -1,0 +1,17 @@
+[variables]
+application_secret = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "movary"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APPLICATION_SECRET = "${application_secret}"
+APPLICATION_URL = "https://${domain}"
+TIMEZONE = "UTC"
+DATABASE_MODE = "sqlite"
+TMDB_ENABLE_IMAGE_CACHING = "0"
