@@ -1,0 +1,15 @@
+services:
+  grafana-image-renderer:
+    image: grafana/grafana-image-renderer:v5.12.12@sha256:7ec15ea713a82d0cc16aaf1575b5416a6f8b178f475f4d1685e3322a5ce3fae3
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      AUTH_TOKEN: ${AUTH_TOKEN}
+      GOMEMLIMIT: ${GOMEMLIMIT}
+    healthcheck:
+      test: ["CMD", "/usr/bin/grafana-image-renderer", "healthcheck"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 30s
