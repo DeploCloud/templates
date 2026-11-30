@@ -1,0 +1,18 @@
+services:
+  mediaelch:
+    image: lscr.io/linuxserver/mediaelch:v2.12.0-ls158@sha256:f4aea30ee8e0a098f9fb89701d03298766cf54848dce69eb330f3ce2a4c277d2
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - mediaelch-config:/config
+
+volumes:
+  mediaelch-config: {}
