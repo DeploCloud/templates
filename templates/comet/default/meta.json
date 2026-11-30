@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Stremio and Kodi add-on that searches torrent indexers and debrid services, with an admin dashboard and a PostgreSQL cache.",
+  "category": "media",
+  "developedBy": {
+    "label": "g0ldyy",
+    "url": "https://github.com/g0ldyy"
+  },
+  "links": {
+    "github": "https://github.com/g0ldyy/comet",
+    "docs": [
+      "https://github.com/g0ldyy/comet/blob/main/docs/README.md",
+      "https://github.com/g0ldyy/comet/blob/main/docs/beginner/02-configure-and-install-stremio.md",
+      "https://github.com/g0ldyy/comet/blob/main/.env-sample"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "All scrapers are disabled by default. Enable the ones you want with SCRAPE_* environment variables, then add your debrid service on the /configure page before installing the add-on.",
+      "link": "https://github.com/g0ldyy/comet/blob/main/.env-sample"
+    },
+    {
+      "type": "info",
+      "message": "The admin dashboard at /admin uses the generated ADMIN_DASHBOARD_PASSWORD environment variable."
+    }
+  ]
+}
