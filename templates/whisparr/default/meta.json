@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Adult movie collection manager for Usenet and BitTorrent users that monitors RSS feeds, grabs releases through your download clients and renames them.",
+  "category": "media",
+  "developedBy": {
+    "label": "Whisparr",
+    "url": "https://whisparr.com/"
+  },
+  "links": {
+    "github": "https://github.com/Whisparr/Whisparr",
+    "website": "https://whisparr.com/",
+    "docs": [
+      "https://wiki.servarr.com/whisparr",
+      "https://wiki.servarr.com/whisparr/installation/docker",
+      "https://wiki.servarr.com/whisparr/settings"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the web interface right after deploying: Whisparr asks you to choose an authentication method and create the login on first visit. Until you do, anyone with the URL reaches that setup screen.",
+      "link": "https://wiki.servarr.com/whisparr/settings"
+    }
+  ]
+}

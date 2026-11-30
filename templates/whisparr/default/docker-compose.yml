@@ -1,0 +1,18 @@
+services:
+  whisparr:
+    image: ghcr.io/hotio/whisparr:v2-2.3.0-release.455@sha256:28f969c1a3818a69151c18b19289ff94bedc64653cd094464bb8b25b937e1b19
+    restart: unless-stopped
+    expose:
+      - 6969
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      UMASK: ${UMASK}
+      TZ: ${TZ}
+    volumes:
+      - whisparr-config:/config
+      - whisparr-data:/data
+
+volumes:
+  whisparr-config: {}
+  whisparr-data: {}
