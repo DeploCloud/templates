@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Web interface for managing multiple qBittorrent instances from one place, with a mobile PWA, cross-seed, Prowlarr search and RSS rules.",
+  "category": "media",
+  "developedBy": {
+    "label": "mkbula",
+    "url": "https://github.com/mkbula"
+  },
+  "links": {
+    "github": "https://github.com/mkbula/qbitwebui",
+    "website": "https://mkbula.github.io/qbitwebui/",
+    "docs": [
+      "https://mkbula.github.io/qbitwebui/guide/getting-started",
+      "https://mkbula.github.io/qbitwebui/guide/configuration",
+      "https://mkbula.github.io/qbitwebui/guide/docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first start an admin account is created and its password is printed in the logs. Change it after logging in. Sign-up is disabled; set DISABLE_REGISTRATION to false to let others register their own accounts. You also need a reachable qBittorrent instance with its WebUI enabled."
+    }
+  ]
+}
