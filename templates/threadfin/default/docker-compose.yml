@@ -1,0 +1,21 @@
+services:
+  threadfin:
+    image: fyb3roptik/threadfin:1.2.37@sha256:96122ab220e14b881cbd40d7f8c7b022e1f9c6ecfe05aca2ab801e0321dc0d61
+    restart: unless-stopped
+    expose:
+      - 34400
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - threadfin-conf:/home/threadfin/conf
+      - threadfin-temp:/tmp/threadfin
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null \"http://$$(hostname -i | cut -d' ' -f1):34400/web/\""]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  threadfin-conf: {}
+  threadfin-temp: {}

@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "threadfin"
+port = 34_400
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
