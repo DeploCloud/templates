@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Notification assistant that forwards Gotify messages to the iGotify iOS app as push notifications, deployed together with its own Gotify server.",
+  "category": "communication",
+  "developedBy": {
+    "label": "androidseb25",
+    "url": "https://github.com/androidseb25"
+  },
+  "links": {
+    "github": "https://github.com/androidseb25/iGotify-Notification-Assistent",
+    "docs": [
+      "https://github.com/androidseb25/iGotify-Notification-Assistent/wiki#docker",
+      "https://github.com/androidseb25/iGotify-Notification-Assistent/wiki#first-start",
+      "https://github.com/androidseb25/iGotify-Notification-Assistent#automatic-device-registration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Gotify is served on the gotify. subdomain of the app domain, which must resolve to this server. Sign in to Gotify as admin with the generated GOTIFY_DEFAULTUSER_PASS, then in the iOS app enter the Gotify URL and the app domain as the notification assistant URL.",
+      "link": "https://github.com/androidseb25/iGotify-Notification-Assistent/wiki#first-start"
+    }
+  ]
+}

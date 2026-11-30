@@ -1,0 +1,43 @@
+services:
+  igotify:
+    image: ghcr.io/androidseb25/igotify-notification-assist:v1.6.1.0@sha256:cb1432ab8963d08177936463ecf3b6dc227c2992f4574befb79e98c643f048e6
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      GOTIFY_REGISTRATION_URLS: ${GOTIFY_REGISTRATION_URLS}
+      ENABLE_CONSOLE_LOG: ${ENABLE_CONSOLE_LOG}
+      ENABLE_SCALAR_UI: ${ENABLE_SCALAR_UI}
+    volumes:
+      - igotify-data:/app/data
+    depends_on:
+      igotify-gotify:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/Version"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  igotify-gotify:
+    image: gotify/server:3.1.1@sha256:44fc5bbd1c0618878e33073d38c2c13126b48f245c3fe12236b1da48eb203b86
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GOTIFY_DEFAULTUSER_NAME: ${GOTIFY_DEFAULTUSER_NAME}
+      GOTIFY_DEFAULTUSER_PASS: ${GOTIFY_DEFAULTUSER_PASS}
+      GOTIFY_SERVER_SECURECOOKIE: "true"
+    volumes:
+      - gotify-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  igotify-data: {}
+  gotify-data: {}
