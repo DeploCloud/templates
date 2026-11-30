@@ -1,0 +1,27 @@
+services:
+  mollysocket:
+    image: ghcr.io/mollyim/mollysocket:1.7.1@sha256:8a32df68d9e6f3f2f379747bd598f1a9a488f4b257dfd0d10f63ed44320fcd6e
+    restart: unless-stopped
+    # generate the VAPID key once into the data volume, then start the server
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - "{ [ -s /data/vapid.key ] || mollysocket vapid gen > /data/vapid.key; } && MOLLY_VAPID_KEY_FILE=/data/vapid.key exec mollysocket server"
+    expose:
+      - 8020
+    volumes:
+      - mollysocket-data:/data
+    environment:
+      MOLLY_HOST: 0.0.0.0
+      MOLLY_PORT: 8020
+      MOLLY_DB: /data/mollysocket.db
+      MOLLY_ALLOWED_ENDPOINTS: '["*"]'
+      MOLLY_ALLOWED_UUIDS: '["*"]'
+      RUST_LOG: info
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O - http://127.0.0.1:8020/discover | grep -q mollysocket"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  mollysocket-data: {}
