@@ -1,0 +1,15 @@
+services:
+  buggregator:
+    image: ghcr.io/buggregator/server:2.16.1@sha256:5b5bf5a7d57a004eed63dc55629414b352604ac3b9bb86ec02e81f9afd4ce6ff
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_DSN: file:/data/buggregator.db?_pragma=journal_mode(WAL)
+      STORAGE_MODE: filesystem
+      STORAGE_PATH: /data/storage
+    volumes:
+      - buggregator-data:/data
+
+volumes:
+  buggregator-data: {}
