@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "wastebin"
+port = 8_088
+host = "${domain}"
+
+[config.env]
+WASTEBIN_BASE_URL = "https://${domain}"
+WASTEBIN_SIGNING_KEY = "${hash:128}"
+WASTEBIN_PASSWORD_SALT = "${password:32}"

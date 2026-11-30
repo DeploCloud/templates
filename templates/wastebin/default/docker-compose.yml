@@ -1,0 +1,19 @@
+services:
+  wastebin:
+    image: quxfoo/wastebin:3.9.0@sha256:d441b009827b896b67d7df5d7bf849cc5cff970c505cb50d72c946c3d3fd0a5e
+    restart: unless-stopped
+    # scratch image runs as uid 10001; a fresh named volume is root-owned
+    user: "0:0"
+    expose:
+      - 8088
+    environment:
+      WASTEBIN_DATABASE_PATH: /data/state.db
+      WASTEBIN_BASE_URL: ${WASTEBIN_BASE_URL}
+      WASTEBIN_SIGNING_KEY: ${WASTEBIN_SIGNING_KEY}
+      WASTEBIN_PASSWORD_SALT: ${WASTEBIN_PASSWORD_SALT}
+      TMPDIR: /data
+    volumes:
+      - wastebin-data:/data
+
+volumes:
+  wastebin-data: {}
