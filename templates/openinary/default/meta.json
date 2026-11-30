@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted media server that stores images and videos and transforms them on the fly through URL parameters, with a web dashboard and API.",
+  "category": "media",
+  "developedBy": {
+    "label": "Openinary",
+    "url": "https://github.com/openinary"
+  },
+  "links": {
+    "github": "https://github.com/openinary/openinary",
+    "website": "https://openinary.dev",
+    "docs": [
+      "https://openinary.dev/docs/quickstart",
+      "https://openinary.dev/docs/configuration/server",
+      "https://openinary.dev/docs/configuration/storage"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the first visitor to /setup creates the admin account. Create an API key from your profile afterwards to use the API."
+    }
+  ]
+}
