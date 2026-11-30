@@ -1,0 +1,35 @@
+{
+  "name": "Default",
+  "shortDescription": "Soularr reads the wanted albums from Lidarr, downloads them from Soulseek through slskd and hands the finished folders back to Lidarr for import. Ships Lidarr and slskd on shared storage.",
+  "category": "media",
+  "developedBy": {
+    "label": "mrusse",
+    "url": "https://github.com/mrusse"
+  },
+  "links": {
+    "github": "https://github.com/mrusse/soularr",
+    "website": "https://soularr.net",
+    "docs": [
+      "https://github.com/mrusse/soularr#readme",
+      "https://github.com/mrusse/soularr/blob/main/config.ini",
+      "https://wiki.servarr.com/lidarr/quick-start-guide",
+      "https://github.com/slskd/slskd/blob/master/docs/config.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Nothing is downloaded until slskd can log in to Soulseek: set SLSKD_SLSK_USERNAME and SLSKD_SLSK_PASSWORD in the environment variables and redeploy. Soulseek registers an unused name on its first login.",
+      "link": "https://github.com/slskd/slskd/blob/master/docs/config.md#username-and-password"
+    },
+    {
+      "type": "warning",
+      "message": "Lidarr runs on the lidarr. subdomain and asks for its login on first visit: open it right after deploying, keep Authentication Required set to Enabled, add /media/music as the root folder and mark albums as wanted.",
+      "link": "https://wiki.servarr.com/lidarr/quick-start-guide"
+    },
+    {
+      "type": "info",
+      "message": "The Soularr web UI asks for HTTP basic auth: user admin with SOULARR_PASSWORD. slskd runs on the slskd. subdomain with user slskd and SLSKD_PASSWORD. Both subdomains need DNS records pointing at this server."
+    }
+  ]
+}
