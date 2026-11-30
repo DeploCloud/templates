@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "glass-keep"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+JWT_SECRET = "${secret:64}"
+INITIAL_ADMIN_USERNAME = "admin"
+INITIAL_ADMIN_PASSWORD = "${admin_password}"
+ALLOW_REGISTRATION = "false"
+TRUST_PROXY = "1"

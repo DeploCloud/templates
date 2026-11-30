@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep-style notes app with Markdown, checklists, images, tags, sharing and an optional local CPU AI assistant, backed by SQLite on a persistent volume.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Nikunj Singh",
+    "url": "https://github.com/nikunjsingh93"
+  },
+  "links": {
+    "github": "https://github.com/nikunjsingh93/react-glass-keep",
+    "docs": [
+      "https://github.com/nikunjsingh93/react-glass-keep#readme",
+      "https://github.com/nikunjsingh93/react-glass-keep/blob/main/docs/local-ai.md",
+      "https://github.com/nikunjsingh93/react-glass-keep/blob/main/docs/updating.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated INITIAL_ADMIN_PASSWORD from this app's environment settings. It only applies to an empty database; change the password later in the Admin Panel. New account registration is off; create users from the Admin Panel or set ALLOW_REGISTRATION to true."
+    }
+  ]
+}
