@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+auth_secret = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ztnet"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+NEXTAUTH_SECRET = "${auth_secret}"
+NEXTAUTH_URL = "https://${domain}"

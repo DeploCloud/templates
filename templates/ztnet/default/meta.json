@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Web UI for a private ZeroTier network controller with multi-user and organization support, bundled with its own ZeroTier controller and PostgreSQL.",
+  "category": "networking",
+  "developedBy": {
+    "label": "sinamics",
+    "url": "https://github.com/sinamics"
+  },
+  "links": {
+    "github": "https://github.com/sinamics/ztnet",
+    "website": "https://ztnet.network",
+    "docs": [
+      "https://ztnet.network/installation/docker-compose",
+      "https://ztnet.network/installation/options",
+      "https://ztnet.network/usage/backup-restore"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account you register becomes the administrator. Register it right after deployment."
+    },
+    {
+      "type": "warning",
+      "message": "The controller's UDP port 9993 is not published, so ZeroTier members reach it through NAT traversal or ZeroTier relays. Private root (custom planet) servers need a public UDP port and are not usable here."
+    }
+  ]
+}
