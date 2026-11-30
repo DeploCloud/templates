@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted time tracking and invoicing with timers, projects, clients, reports and PDF invoices, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "DRYTRIX",
+    "url": "https://github.com/DRYTRIX"
+  },
+  "links": {
+    "github": "https://github.com/DRYTRIX/TimeTracker",
+    "website": "https://timetracker.drytrix.com",
+    "docs": [
+      "https://github.com/DRYTRIX/TimeTracker/blob/main/INSTALLATION.md",
+      "https://github.com/DRYTRIX/TimeTracker/blob/main/docs/admin/configuration/DOCKER_COMPOSE_SETUP.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The admin account is created without a password: sign in right after deploy with username \"admin\" and the password you want to set (at least 8 characters). Whoever signs in first as admin claims it."
+    }
+  ]
+}

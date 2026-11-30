@@ -1,0 +1,20 @@
+[variables]
+db_password = "${password:32}"
+secret_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "timetracker"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+DOMAIN = "${domain}"
+DB_PASSWORD = "${db_password}"
+SECRET_KEY = "${secret_key}"
+ADMIN_USERNAMES = "admin"
+ALLOW_SELF_REGISTER = "false"
+TZ = "Europe/Brussels"
+CURRENCY = "EUR"

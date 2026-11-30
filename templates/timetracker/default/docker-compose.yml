@@ -1,0 +1,66 @@
+services:
+  # attachments go to /app/uploads, which is not in the image and /app is root-owned
+  timetracker-init:
+    image: ghcr.io/drytrix/timetracker:5.22.0@sha256:76dcce0a52700bc70ee9fa5be87d9880e4db0db7545c8f22811069eb211a268a
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "1000:1000", "/app/uploads"]
+    volumes:
+      - timetracker-attachments:/app/uploads
+
+  timetracker:
+    image: ghcr.io/drytrix/timetracker:5.22.0@sha256:76dcce0a52700bc70ee9fa5be87d9880e4db0db7545c8f22811069eb211a268a
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DATABASE_URL: "postgresql+psycopg2://timetracker:${DB_PASSWORD}@timetracker-db:5432/timetracker"
+      SECRET_KEY: "${SECRET_KEY}"
+      APP_BASE_URL: "https://${DOMAIN}"
+      PREFERRED_URL_SCHEME: https
+      SESSION_COOKIE_SECURE: "true"
+      REMEMBER_COOKIE_SECURE: "true"
+      CSRF_COOKIE_SECURE: "true"
+      ADMIN_USERNAMES: "${ADMIN_USERNAMES}"
+      ALLOW_SELF_REGISTER: "${ALLOW_SELF_REGISTER}"
+      TZ: "${TZ}"
+      CURRENCY: "${CURRENCY}"
+      ENABLE_TELEMETRY: "false"
+      REDIS_ENABLED: "false"
+      WTF_CSRF_TRUSTED_ORIGINS: "https://${DOMAIN}"
+    volumes:
+      - timetracker-data:/data
+      - timetracker-uploads:/app/app/static/uploads
+      - timetracker-attachments:/app/uploads
+    depends_on:
+      timetracker-init:
+        condition: service_completed_successfully
+      timetracker-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "-s", "-o", "/dev/null", "http://localhost:8080/_health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  timetracker-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: timetracker
+      POSTGRES_USER: timetracker
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U timetracker -d timetracker"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - timetracker-db:/var/lib/postgresql/data
+
+volumes:
+  timetracker-data:
+  timetracker-uploads:
+  timetracker-attachments:
+  timetracker-db:
