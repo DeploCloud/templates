@@ -1,0 +1,106 @@
+services:
+  superdesk-server:
+    image: sourcefabricoss/superdesk-server:latest@sha256:28a86a44144ef0e5f19f59b5d934d38a07bc64ec140658a942fd25cb031abc47
+    restart: unless-stopped
+    # upstream start.sh seeds admin/admin; seed the admin with a generated password instead
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - >-
+        cd /opt/superdesk &&
+        honcho run python3 manage.py app:initialize_data &&
+        honcho run python3 manage.py users:create -u "$$ADMIN_USERNAME" -p "$$ADMIN_PASSWORD" -e "$$ADMIN_EMAIL" --admin &&
+        exec honcho start
+    expose:
+      - 5000
+      - 5100
+      - 5400
+    environment:
+      SUPERDESK_URL: https://${DOMAIN}/api
+      SUPERDESK_CLIENT_URL: https://${DOMAIN}
+      CONTENTAPI_URL: https://${DOMAIN}/capi
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY}
+      CELERY_WORKER_CONCURRENCY: ${CELERY_WORKER_CONCURRENCY}
+      MONGO_URI: mongodb://superdesk-mongodb/superdesk
+      CONTENTAPI_MONGO_URI: mongodb://superdesk-mongodb/superdesk_capi
+      PUBLICAPI_MONGO_URI: mongodb://superdesk-mongodb/superdesk_papi
+      LEGAL_ARCHIVE_URI: mongodb://superdesk-mongodb/superdesk_legal
+      ARCHIVED_URI: mongodb://superdesk-mongodb/superdesk_archive
+      ELASTICSEARCH_URL: http://superdesk-elastic:9200
+      ELASTICSEARCH_INDEX: superdesk
+      CELERY_BROKER_URL: redis://superdesk-redis:6379/1
+      REDIS_URL: redis://superdesk-redis:6379/1
+      DEFAULT_TIMEZONE: ${DEFAULT_TIMEZONE}
+      SECRET_KEY: ${SECRET_KEY}
+      ADMIN_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+    depends_on:
+      superdesk-mongodb:
+        condition: service_healthy
+      superdesk-redis:
+        condition: service_healthy
+      superdesk-elastic:
+        condition: service_healthy
+
+  superdesk-client:
+    image: sourcefabricoss/superdesk-client:latest@sha256:51238b78fd9896a638485d93640c572c7bdca0b80ed4bc4d7de6bdfce77d78d0
+    restart: unless-stopped
+    # the published bundle has localhost:8080 baked in, which upstream start.sh does not rewrite
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - >-
+        cd /opt/superdesk/client/dist &&
+        sed -i -e "s#http://localhost:8080/api#$$SUPERDESK_URL#g" -e "s#ws://localhost:8080/ws#$$SUPERDESK_WS_URL#g" *.js &&
+        exec /opt/superdesk/start.sh nginx -g "daemon off;"
+    expose:
+      - 80
+    environment:
+      SUPERDESK_URL: https://${DOMAIN}/api
+      SUPERDESK_WS_URL: wss://${DOMAIN}/ws
+    depends_on:
+      - superdesk-server
+
+  superdesk-mongodb:
+    image: mongo:6.0.27@sha256:03cda579c8caad6573cb98c2b3d5ff5ead452a6450561129b89595b4b9c18de2
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - superdesk-mongodb-data:/data/db
+      - superdesk-mongodb-config:/data/configdb
+
+  superdesk-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - superdesk-redis-data:/data
+
+  superdesk-elastic:
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.17.29@sha256:3f55a7f6f29b95345dc33808d6e914f81d125d4ca90a414e26c81a3521400980
+    restart: unless-stopped
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms512m -Xmx512m
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+    volumes:
+      - superdesk-elastic-data:/usr/share/elasticsearch/data
+
+volumes:
+  superdesk-mongodb-data:
+  superdesk-mongodb-config:
+  superdesk-redis-data:
+  superdesk-elastic-data:
