@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Web viewer and server for GPS tracks recorded and uploaded by the uLogger Android client, with maps, track stats and GPX/KML export.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Bartek Fabiszewski",
+    "url": "https://github.com/bfabiszewski"
+  },
+  "links": {
+    "github": "https://github.com/bfabiszewski/ulogger-server",
+    "docs": [
+      "https://github.com/bfabiszewski/ulogger-server#docker",
+      "https://github.com/bfabiszewski/ulogger-android"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The image ships with a default admin account (user admin, password admin). Log in right after deploying and change the password."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

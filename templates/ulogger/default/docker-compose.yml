@@ -1,0 +1,12 @@
+services:
+  ulogger:
+    image: bfabiszewski/ulogger:v1.0@sha256:c8ccf539d2c5975353e4f29b2dee5b5feb46bc7d0472f226a55660882692091a
+    restart: unless-stopped
+    expose:
+      - "80"
+    volumes:
+      - ulogger-data:/data
+      - ./mariadb-local.cnf:/etc/my.cnf:ro
+
+volumes:
+  ulogger-data: {}

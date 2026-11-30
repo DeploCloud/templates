@@ -1,0 +1,14 @@
+[config]
+
+[[config.domains]]
+serviceName = "ulogger"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "mariadb-local.cnf"
+content = """[mysqld]
+bind-address = 127.0.0.1
+"""
+
+[config.env]
