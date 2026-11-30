@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "local-content-share"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+DEFAULT_EXPIRY = ""

@@ -1,0 +1,13 @@
+services:
+  local-content-share:
+    image: tanq16/local-content-share:main@sha256:135f89c69456ec1ad104eba5b832bbe912e1fd0a9c1a9708a1e5e686762f314b
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DEFAULT_EXPIRY: ${DEFAULT_EXPIRY}
+    volumes:
+      - local-content-share-data:/app/data
+
+volumes:
+  local-content-share-data: {}

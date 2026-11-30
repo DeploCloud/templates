@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Share text snippets, files and links between devices from a browser, with a Markdown notepad and per-item expiration.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Tanq16",
+    "url": "https://github.com/Tanq16"
+  },
+  "links": {
+    "github": "https://github.com/Tanq16/local-content-share",
+    "docs": [
+      "https://github.com/Tanq16/local-content-share#installation-and-usage",
+      "https://github.com/Tanq16/local-content-share#tips-and-notes"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The app has no built-in authentication: anyone who reaches the URL can view, upload and delete content. Put authentication in front of it before sharing the address."
+    }
+  ]
+}
