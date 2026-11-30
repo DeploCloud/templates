@@ -1,0 +1,43 @@
+services:
+  rachoon:
+    image: ghcr.io/ad-on-is/rachoon:v1.3.9@sha256:03d24604996b0138bbc2e6c7b41e59af49be0142d0de698d975cff12a4fe46db
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_NAME: ${APP_NAME}
+      DB_CONNECTION: pg
+      PG_HOST: rachoon-db
+      PG_PORT: "5432"
+      PG_USER: ${PG_USER}
+      PG_PASSWORD: ${PG_PASSWORD}
+      PG_DB_NAME: ${PG_DB_NAME}
+      GOTENBERG_URL: http://rachoon-gotenberg:3000
+    depends_on:
+      rachoon-db:
+        condition: service_healthy
+      rachoon-gotenberg:
+        condition: service_started
+
+  rachoon-gotenberg:
+    image: gotenberg/gotenberg:8.40.0@sha256:53073e798c8ef39ea2187e44cb67bab77894ea2509100b94c4fe3b461f7b2996
+    restart: unless-stopped
+
+  rachoon-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${PG_USER}
+      POSTGRES_PASSWORD: ${PG_PASSWORD}
+      POSTGRES_DB: ${PG_DB_NAME}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - rachoon-db:/var/lib/postgresql/data
+
+volumes:
+  rachoon-db: {}
