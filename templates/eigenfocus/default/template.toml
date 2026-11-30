@@ -1,0 +1,15 @@
+[variables]
+http_auth_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "eigenfocus"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+DEFAULT_HOST_URL = "https://${domain}"
+HTTP_AUTH_USER = "admin"
+HTTP_AUTH_PASSWORD = "${http_auth_password}"
