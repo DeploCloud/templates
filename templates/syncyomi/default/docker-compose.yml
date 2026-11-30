@@ -1,0 +1,19 @@
+services:
+  syncyomi:
+    image: ghcr.io/syncyomi/syncyomi:v1.7.4@sha256:7d51b3fa619e6913ca175b9f3b2d1cf8d96c87dd7a51c521f97667d5a07bead5
+    restart: unless-stopped
+    expose:
+      - 8282
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - syncyomi-config:/config
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8282/api/healthz/liveness"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  syncyomi-config: {}

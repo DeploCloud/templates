@@ -1,0 +1,30 @@
+[variables]
+db_password = "${password:32}"
+session_secret = "${secret:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "syncyomi"
+port = 8_282
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "config.toml"
+content = """host = "0.0.0.0"
+port = 8282
+logLevel = "INFO"
+checkForUpdates = true
+sessionSecret = "${session_secret}"
+databaseType = "postgres"
+postgresHost = "syncyomi-db"
+postgresPort = 5432
+postgresDatabase = "syncyomi"
+postgresUser = "syncyomi"
+postgresPass = "${db_password}"
+postgresSslMode = "disable"
+"""
+
+[config.env]
+TZ = "UTC"
+DB_PASSWORD = "${db_password}"

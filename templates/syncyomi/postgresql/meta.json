@@ -1,0 +1,22 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted sync server for TachiyomiSY, Komikku and other forks: keeps manga library and reading progress in step across devices, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "SyncYomi",
+    "url": "https://github.com/syncyomi"
+  },
+  "links": {
+    "github": "https://github.com/syncyomi/syncyomi",
+    "docs": [
+      "https://github.com/syncyomi/syncyomi/blob/main/docs/operations.md",
+      "https://github.com/syncyomi/syncyomi/blob/main/docs/clients.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the web UI right after deploying to create the account, then create an API key under Settings > API Keys and enter it with your domain in the app's sync settings."
+    }
+  ]
+}
