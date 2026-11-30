@@ -1,0 +1,30 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted video game library manager backed by a PostgreSQL database instead of the embedded H2 database.",
+  "category": "media",
+  "developedBy": {
+    "label": "Gameyfin",
+    "url": "https://gameyfin.org"
+  },
+  "links": {
+    "github": "https://github.com/gameyfin/gameyfin",
+    "website": "https://gameyfin.org",
+    "docs": [
+      "https://gameyfin.org/installation/docker/",
+      "https://gameyfin.org/installation/getting-started/",
+      "https://gameyfin.org/configuration/system/",
+      "https://gameyfin.org/configuration/startup/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The setup wizard on first visit creates the administrator account, so complete it right after deployment. Metadata plugins are not preinstalled: add one from the plugin marketplace during setup.",
+      "link": "https://gameyfin.org/installation/getting-started/"
+    },
+    {
+      "type": "warning",
+      "message": "APP_KEY encrypts stored settings. Keep the generated value: a backup restored with a different key cannot decrypt them."
+    }
+  ]
+}
