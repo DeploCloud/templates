@@ -1,0 +1,18 @@
+services:
+  livestreamdvr:
+    image: mrbrax/twitchautomator:master@sha256:405ead3fef1c42ad8a38dd5dbd9c72ddeeed4e065739ceb90631fa9debc0bb4a
+    restart: unless-stopped
+    expose:
+      - "8080"
+    volumes:
+      - livestreamdvr-data:/usr/local/share/twitchautomator/data
+    environment:
+      NODE_ENV: production
+      TCD_ENABLE_FILES_API: "0"
+      TCD_EXPOSE_LOGS_TO_PUBLIC: "0"
+      TCD_MIGRATE_OLD_VOD_JSON: "0"
+      TCD_APP_URL: ${TCD_APP_URL}
+      TCD_PASSWORD: ${TCD_PASSWORD}
+
+volumes:
+  livestreamdvr-data:
