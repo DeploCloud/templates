@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Offline content server that serves Wikipedia and other ZIM archives in the browser, with full-text search and an OPDS catalog.",
+  "category": "other",
+  "developedBy": {
+    "label": "Kiwix",
+    "url": "https://kiwix.org/"
+  },
+  "links": {
+    "github": "https://github.com/kiwix/kiwix-tools",
+    "website": "https://kiwix.org/",
+    "docs": [
+      "https://kiwix-tools.readthedocs.io/en/latest/kiwix-serve.html",
+      "https://github.com/kiwix/kiwix-tools/blob/main/docker/server/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "The default ZIM_URLS fetches a small sample archive. To serve other content, set ZIM_URLS to space-separated ZIM download URLs from the Kiwix library and restart. Full Wikipedia archives need over 100 GB of disk.",
+      "link": "https://library.kiwix.org/"
+    }
+  ]
+}
