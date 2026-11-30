@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based cloud IDE forked from Codiad: edit, organize and manage code projects on your server with a lightweight PHP editor, file manager and plugin support.",
+  "category": "development",
+  "developedBy": {
+    "label": "Atheos",
+    "url": "https://github.com/Atheos"
+  },
+  "links": {
+    "github": "https://github.com/Atheos/Atheos",
+    "website": "https://www.atheos.io/",
+    "docs": [
+      "https://github.com/Atheos/Atheos/blob/main/docs/installation/index.md",
+      "https://github.com/Atheos/Atheos-Docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the site right after deploying: the first visitor runs the installer and creates the admin account and first project. Until then anyone who reaches the URL can claim the instance."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
