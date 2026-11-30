@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Modern web player for Navidrome and other Subsonic-compatible music servers, with lyrics, radio, playlists and scrobbling.",
+  "category": "media",
+  "developedBy": {
+    "label": "Victor Alves",
+    "url": "https://github.com/victoralvesf"
+  },
+  "links": {
+    "github": "https://github.com/victoralvesf/aonsoku",
+    "website": "https://aonsoku.vercel.app",
+    "docs": [
+      "https://github.com/victoralvesf/aonsoku#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Aonsoku is only a client: it needs an existing Navidrome or Subsonic-compatible server that the browser can reach over HTTPS. Enter its URL on the login screen, or set SERVER_URL to pre-fill it."
+    }
+  ]
+}
