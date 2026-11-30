@@ -1,0 +1,17 @@
+services:
+  stremio:
+    image: tsaridas/stremio-docker:v1.3.16@sha256:4e14aefecf87c5ecea8a1fb4adac2a57b248a5be8ce3948eea74bdcb6f454a43
+    restart: unless-stopped
+    expose:
+      - "8080"
+    environment:
+      NO_CORS: "1"
+      AUTO_SERVER_URL: "1"
+      CASTING_DISABLED: "1"
+      USERNAME: ${STREMIO_USERNAME}
+      PASSWORD: ${STREMIO_PASSWORD}
+    volumes:
+      - stremio-data:/root/.stremio-server
+
+volumes:
+  stremio-data:
