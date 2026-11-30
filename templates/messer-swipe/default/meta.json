@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Group swipe app for picking what to watch, where each visitor connects their own Jellyfin, Plex, Emby or TMDB account, backed by SQLite.",
+  "category": "media",
+  "developedBy": {
+    "label": "Jakob Bjelver",
+    "url": "https://github.com/jakobbjelver"
+  },
+  "links": {
+    "github": "https://github.com/jakobbjelver/messer-swipe",
+    "website": "https://swipe.messer.wtf",
+    "docs": [
+      "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/configuration.md",
+      "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/deployment.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Visitors connect their own media server or TMDB API read access token during onboarding. Servers on private or LAN addresses are refused in this mode, so the media server must be reachable on a public URL.",
+      "link": "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/configuration.md"
+    }
+  ]
+}

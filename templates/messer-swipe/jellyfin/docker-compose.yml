@@ -1,0 +1,25 @@
+services:
+  messer-swipe:
+    image: ghcr.io/jakobbjelver/messer-swipe:2.7.0@sha256:420dc4998a8f615d6a6c4aaf0f62334493a634a6a710369c644227aaa7e383cc
+    restart: unless-stopped
+    expose:
+      - 4321
+    environment:
+      PROVIDER: jellyfin
+      PROVIDER_LOCK: "true"
+      JELLYFIN_URL: ${JELLYFIN_URL}
+      AUTH_SECRET: ${AUTH_SECRET}
+      APP_PUBLIC_URL: ${APP_PUBLIC_URL}
+      USE_SECURE_COOKIES: ${USE_SECURE_COOKIES}
+      DATABASE_URL: file:/app/data/swiparr.db
+    volumes:
+      - messer-swipe-data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:4321/api/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  messer-swipe-data: {}

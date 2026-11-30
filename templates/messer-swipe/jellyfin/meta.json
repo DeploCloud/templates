@@ -1,0 +1,24 @@
+{
+  "name": "Jellyfin",
+  "shortDescription": "Group swipe app for picking what to watch, locked to one Jellyfin server so every member logs in with a Jellyfin account and matches sync back.",
+  "category": "media",
+  "developedBy": {
+    "label": "Jakob Bjelver",
+    "url": "https://github.com/jakobbjelver"
+  },
+  "links": {
+    "github": "https://github.com/jakobbjelver/messer-swipe",
+    "website": "https://swipe.messer.wtf",
+    "docs": [
+      "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/configuration.md",
+      "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/deployment.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set JELLYFIN_URL to a Jellyfin server address the container can reach before deploying. The first Jellyfin user who logs in becomes the admin.",
+      "link": "https://github.com/jakobbjelver/messer-swipe/blob/master/docs/configuration.md"
+    }
+  ]
+}

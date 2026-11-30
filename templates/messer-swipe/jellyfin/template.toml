@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "messer-swipe"
+port = 4_321
+host = "${domain}"
+
+[config.env]
+JELLYFIN_URL = ""
+AUTH_SECRET = "${secret:48}"
+APP_PUBLIC_URL = "https://${domain}"
+USE_SECURE_COOKIES = "true"
