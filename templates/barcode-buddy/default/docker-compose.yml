@@ -1,0 +1,17 @@
+services:
+  barcode-buddy:
+    image: f0rc3/barcodebuddy:v1.9.0.1@sha256:f2496ffce1c2b8216be6a8046255fd546b495ef8c98458b47099710341830d5a
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - barcode-buddy-config:/config
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost/login.php"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  barcode-buddy-config: {}
