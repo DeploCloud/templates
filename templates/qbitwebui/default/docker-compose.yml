@@ -1,0 +1,15 @@
+services:
+  qbitwebui:
+    image: ghcr.io/mkbula/qbitwebui:2.45.0@sha256:16902a917228443595d5faf5953d38e8a635d57b6054dbd7dbd86d49d4d6c782
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      DISABLE_REGISTRATION: ${DISABLE_REGISTRATION}
+      DATA_PATH: ${DATA_PATH}
+    volumes:
+      - qbitwebui-data:/data
+
+volumes:
+  qbitwebui-data: {}

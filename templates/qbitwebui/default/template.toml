@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "qbitwebui"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+ENCRYPTION_KEY = "${secret:64}"
+DISABLE_REGISTRATION = "true"
+DATA_PATH = "/data"
