@@ -1,0 +1,23 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Floppy media tracker backed by a bundled PostgreSQL database instead of SQLite, with Redis for caching and background jobs.",
+  "category": "media",
+  "developedBy": {
+    "label": "dannyvfilms",
+    "url": "https://github.com/dannyvfilms"
+  },
+  "links": {
+    "github": "https://github.com/dannyvfilms/Floppy",
+    "docs": [
+      "https://github.com/dannyvfilms/Floppy/blob/latest/docs/deployment.md#postgresql",
+      "https://github.com/dannyvfilms/Floppy/wiki/6.-Admin-and-Operations"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Public sign-up is open by default. Create your account, then set REGISTRATION to False in the environment and redeploy so strangers cannot register.",
+      "link": "https://github.com/dannyvfilms/Floppy/blob/latest/docs/deployment.md#environment-variables"
+    }
+  ]
+}

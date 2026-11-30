@@ -1,0 +1,71 @@
+services:
+  floppy:
+    image: ghcr.io/dannyvfilms/floppy:26.11.26@sha256:656fa8b598efffbc153def00684f2519348d5e27848daced65664efe90ed6be8
+    restart: unless-stopped
+    stop_grace_period: 150s
+    expose:
+      - 8000
+    environment:
+      SECRET: ${SECRET}
+      URLS: ${URLS}
+      TZ: ${TZ}
+      REGISTRATION: ${REGISTRATION}
+      REDIS_URL: redis://floppy-redis:6379
+      DB_HOST: floppy-db
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      USE_X_FORWARDED_PROTO: "True"
+      SESSION_COOKIE_SECURE: "True"
+      CSRF_COOKIE_SECURE: "True"
+      DEMO_ACCOUNT_ENABLED: "False"
+    # First-run migrations outlast the deploy window; the image's "starting" 503 page counts as alive.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys,urllib.request as u\np=open('/tmp/floppy-runtime/server-port').read().strip()\ntry: u.urlopen('http://127.0.0.1:'+p+'/health/',timeout=10)\nexcept u.HTTPError as e: sys.exit(b'Floppy is starting' not in e.read())"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+      start_period: 300s
+      start_interval: 5s
+    volumes:
+      - floppy-data:/floppy/db
+      - floppy-backups:/floppy/backups
+    depends_on:
+      floppy-db:
+        condition: service_healthy
+      floppy-redis:
+        condition: service_healthy
+
+  floppy-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - floppy-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  floppy-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--save", "", "--maxmemory", "256mb", "--maxmemory-policy", "volatile-lru"]
+    volumes:
+      - floppy-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  floppy-data: {}
+  floppy-backups: {}
+  floppy-postgres: {}
+  floppy-redis: {}
