@@ -1,0 +1,14 @@
+[variables]
+stremio_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "stremio"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+STREMIO_USERNAME = "admin"
+STREMIO_PASSWORD = "${stremio_password}"

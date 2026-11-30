@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Stremio streaming server bundled with the Stremio web player and ffmpeg in one container, served on a single HTTPS address.",
+  "category": "media",
+  "developedBy": {
+    "label": "tsaridas",
+    "url": "https://github.com/tsaridas"
+  },
+  "links": {
+    "github": "https://github.com/tsaridas/stremio-docker",
+    "website": "https://www.stremio.com/",
+    "docs": [
+      "https://github.com/tsaridas/stremio-docker#configuration-options",
+      "https://github.com/tsaridas/stremio-docker/wiki/Introduction"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The instance is protected by HTTP basic authentication: sign in with the username and password from the STREMIO_USERNAME and STREMIO_PASSWORD environment variables."
+    }
+  ]
+}
