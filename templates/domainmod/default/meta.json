@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted manager for domains, registrar accounts, hosting, SSL certificates and expiry reminders, backed by MariaDB.",
+  "category": "networking",
+  "developedBy": {
+    "label": "DomainMOD",
+    "url": "https://domainmod.org"
+  },
+  "links": {
+    "github": "https://github.com/domainmod/domainmod",
+    "website": "https://domainmod.org",
+    "docs": [
+      "https://domainmod.org/docs/",
+      "https://hub.docker.com/r/domainmod/domainmod",
+      "https://domainmod.org/docs/userguide/backup-restore/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first visitor runs the installer and chooses the administrator username and password."
+    },
+    {
+      "type": "warning",
+      "message": "DOMAINMOD_SECRET_KEY encrypts users' MFA secrets and is not part of DomainMOD's backups. Keep a copy; if it changes, users with MFA need a recovery code."
+    }
+  ]
+}

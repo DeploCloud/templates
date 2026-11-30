@@ -1,0 +1,20 @@
+[variables]
+db_password = "${hash:48}"
+db_root_password = "${hash:48}"
+secret_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "domainmod"
+port = 80
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+DOMAINMOD_DATABASE = "domainmod"
+DOMAINMOD_USER = "domainmod"
+DOMAINMOD_PASSWORD = "${db_password}"
+MARIADB_ROOT_PASSWORD = "${db_root_password}"
+DOMAINMOD_SECRET_KEY = "${secret_key}"
