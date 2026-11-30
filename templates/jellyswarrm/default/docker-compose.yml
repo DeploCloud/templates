@@ -1,0 +1,22 @@
+services:
+  jellyswarrm:
+    image: ghcr.io/llukas22/jellyswarrm:1.0.0@sha256:d60beac8e488d47bad5bf3dad89ade0c33820b6c9ba7e2b3c02763825254271e
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      JELLYSWARRM_USERNAME: ${JELLYSWARRM_USERNAME}
+      JELLYSWARRM_PASSWORD: ${JELLYSWARRM_PASSWORD}
+      JELLYSWARRM_PUBLIC_ADDRESS: ${JELLYSWARRM_PUBLIC_ADDRESS}
+      JELLYSWARRM_SERVER_NAME: ${JELLYSWARRM_SERVER_NAME}
+    volumes:
+      - jellyswarrm-data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:3000/ready > /dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  jellyswarrm-data: {}

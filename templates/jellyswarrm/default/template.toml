@@ -1,0 +1,16 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "jellyswarrm"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+JELLYSWARRM_USERNAME = "admin"
+JELLYSWARRM_PASSWORD = "${admin_password}"
+JELLYSWARRM_PUBLIC_ADDRESS = "https://${domain}"
+JELLYSWARRM_SERVER_NAME = "Jellyswarrm"

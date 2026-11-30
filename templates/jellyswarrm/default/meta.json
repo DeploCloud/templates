@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Reverse proxy that merges several Jellyfin servers into one, with a bundled Jellyfin web client, user mapping and an admin UI.",
+  "category": "media",
+  "developedBy": {
+    "label": "LLukas22",
+    "url": "https://github.com/LLukas22"
+  },
+  "links": {
+    "github": "https://github.com/LLukas22/Jellyswarrm",
+    "docs": [
+      "https://github.com/LLukas22/Jellyswarrm/blob/main/docs/config.md",
+      "https://github.com/LLukas22/Jellyswarrm/blob/main/docs/ui.md",
+      "https://github.com/LLukas22/Jellyswarrm/blob/main/docs/health-monitoring.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /ui and sign in as admin with the generated JELLYSWARRM_PASSWORD from the environment, then add your Jellyfin servers under Servers. Nothing is playable until at least one Jellyfin server is connected.",
+      "link": "https://github.com/LLukas22/Jellyswarrm/blob/main/docs/ui.md"
+    }
+  ]
+}
