@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "cloudlog"
+port = 80
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}/"
+DB_NAME = "cloudlog"
+DB_USER = "cloudlog"
+DB_PASSWORD = "${db_password}"
