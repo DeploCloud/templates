@@ -1,0 +1,37 @@
+[config]
+
+[[config.domains]]
+serviceName = "starbase-80"
+port = 4_173
+host = "${domain}"
+
+[config.env]
+TITLE = "Starbase 80"
+LOGO = "/logo.png"
+THEME = "auto"
+NEWWINDOW = "true"
+
+[[config.mounts]]
+filePath = "config.json"
+content = """
+[
+	{
+		"category": "Services",
+		"services": [
+			{
+				"name": "Starbase 80 docs",
+				"uri": "https://github.com/notclickable-jordan/starbase-80#readme",
+				"description": "Edit config.json",
+				"icon": "github"
+			},
+			{
+				"name": "Material icon",
+				"uri": "https://icon-sets.iconify.design/mdi/",
+				"description": "mdi- prefix",
+				"icon": "mdi-cloud",
+				"iconColor": "blue-500"
+			}
+		]
+	}
+]
+"""
