@@ -1,0 +1,19 @@
+services:
+  nzbget:
+    image: nzbgetcom/nzbget:v26.3@sha256:f451d98066cbc0c108146420a61a60f7638de50e067738951461e0105eeaa56d
+    restart: unless-stopped
+    expose:
+      - 6789
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      NZBGET_USER: ${NZBGET_USER}
+      NZBGET_PASS: ${NZBGET_PASS}
+    volumes:
+      - nzbget-config:/config
+      - nzbget-downloads:/downloads
+
+volumes:
+  nzbget-config: {}
+  nzbget-downloads: {}

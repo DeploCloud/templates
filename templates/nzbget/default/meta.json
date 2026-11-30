@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Fast, lightweight Usenet downloader that fetches NZB jobs, then repairs and unpacks them, managed from a web interface and JSON-RPC API.",
+  "category": "media",
+  "developedBy": {
+    "label": "NZBGet",
+    "url": "https://nzbget.com/"
+  },
+  "links": {
+    "github": "https://github.com/nzbgetcom/nzbget",
+    "website": "https://nzbget.com/",
+    "docs": [
+      "https://nzbget.com/documentation/",
+      "https://nzbget.com/documentation/installation-on-docker/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as nzbget with the generated NZBGET_PASS from the environment settings. The login is applied from the environment on every start, so change it there rather than in Settings. You need an account with a Usenet provider and must add its server under Settings > News-Servers.",
+      "link": "https://nzbget.com/documentation/installation-on-docker/"
+    }
+  ]
+}
