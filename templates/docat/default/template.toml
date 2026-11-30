@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "docat"
+port = 80
+host = "${domain}"
+
+[config.env]
+MAX_UPLOAD_SIZE = "100M"

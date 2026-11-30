@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Versioned static documentation hosting: upload docs built with mkdocs, Sphinx or any generator and browse every project and version from one web UI.",
+  "category": "development",
+  "developedBy": {
+    "label": "docat-org",
+    "url": "https://github.com/docat-org"
+  },
+  "links": {
+    "github": "https://github.com/docat-org/docat",
+    "docs": [
+      "https://github.com/docat-org/docat#getting-started",
+      "https://github.com/docat-org/docat/blob/main/doc/getting-started.md",
+      "https://github.com/docat-org/docat#authentication"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "By default anyone who can reach the URL can upload new projects and versions. Claim each project to get a token for changes, and protect POST, PUT and DELETE calls with HTTP basic auth if the instance is public.",
+      "link": "https://github.com/docat-org/docat#authentication"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
