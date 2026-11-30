@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "remux"
+port = 3000
+host = "${domain}"
+
+[config.env]
+PORT = "3000"
