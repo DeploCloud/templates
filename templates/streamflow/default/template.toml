@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "streamflow"
+port = 7_575
+host = "${domain}"
+
+[config.env]
+SESSION_SECRET = "${secret:64}"
+BASE_URL = "https://${domain}"
+TZ = "UTC"

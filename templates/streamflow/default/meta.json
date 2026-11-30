@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Web panel that streams uploaded videos to YouTube, Facebook and other RTMP platforms, with scheduling and real-time monitoring.",
+  "category": "media",
+  "developedBy": {
+    "label": "Bang Tutorial",
+    "url": "https://github.com/bangtutorial"
+  },
+  "links": {
+    "github": "https://github.com/bangtutorial/streamflow",
+    "website": "https://youtube.com/bangtutorial",
+    "docs": [
+      "https://github.com/bangtutorial/streamflow#-docker-deployment"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created on the setup page becomes the administrator. Open the app right after deployment to claim it."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    },
+    {
+      "type": "destructive",
+      "message": "HTTPS is required: the session cookie is marked secure, so logging in over plain HTTP does not work."
+    }
+  ]
+}
