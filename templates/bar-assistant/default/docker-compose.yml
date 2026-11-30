@@ -1,0 +1,66 @@
+services:
+  bar-assistant:
+    image: barassistant/server:6.13.1@sha256:4117a0e73c94b505557683118c134f7f011b6719e546f062687331e44df5774e
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APP_URL: "https://${DOMAIN}/bar"
+      MEILISEARCH_HOST: http://bar-assistant-meilisearch:7700
+      MEILISEARCH_KEY: "${MEILI_MASTER_KEY}"
+      REDIS_HOST: bar-assistant-redis
+      CACHE_DRIVER: redis
+      SESSION_DRIVER: redis
+      ALLOW_REGISTRATION: "${ALLOW_REGISTRATION}"
+    volumes:
+      - bar-assistant-data:/var/www/cocktails/storage/bar-assistant
+    depends_on:
+      bar-assistant-meilisearch:
+        condition: service_healthy
+      bar-assistant-redis:
+        condition: service_healthy
+
+  # Web client; its extra nginx server on 8081 routes /bar and /search on the same domain
+  salt-rim:
+    image: barassistant/salt-rim:5.12.0@sha256:7d40a6b98cfac7fb0b82e28a082c168c5219fbcba739a5590d8b74065bd35782
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      API_URL: "https://${DOMAIN}/bar"
+      MEILISEARCH_URL: "https://${DOMAIN}/search"
+      ALLOW_REGISTRATION: "${ALLOW_REGISTRATION}"
+    volumes:
+      - ./bar-assistant-proxy.conf:/etc/nginx/conf.d/bar-assistant-proxy.conf:ro
+    depends_on:
+      - bar-assistant
+
+  bar-assistant-meilisearch:
+    image: getmeili/meilisearch:v1.58.0@sha256:cee0d2e31191594ff8e1651eb144aabd95b389a0bc3532327ecfb9ed91dffe7e
+    restart: unless-stopped
+    expose:
+      - 7700
+    environment:
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_ENV: production
+      MEILI_MASTER_KEY: "${MEILI_MASTER_KEY}"
+    volumes:
+      - bar-assistant-meilisearch:/meili_data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:7700/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  bar-assistant-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+volumes:
+  bar-assistant-data: {}
+  bar-assistant-meilisearch: {}

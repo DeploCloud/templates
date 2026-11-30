@@ -1,0 +1,44 @@
+[variables]
+meili_master_key = "${secret:48}"
+
+[config]
+
+[[config.domains]]
+serviceName = "salt-rim"
+port = 8_081
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "bar-assistant-proxy.conf"
+content = """server {
+    listen 8081;
+    server_name _;
+    client_max_body_size 100M;
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    set $api_upstream bar-assistant:8080;
+    set $search_upstream bar-assistant-meilisearch:7700;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_read_timeout 300s;
+
+    location /bar/ {
+        rewrite ^/bar/(.*)$ /$1 break;
+        proxy_pass http://$api_upstream;
+    }
+
+    location /search/ {
+        rewrite ^/search/(.*)$ /$1 break;
+        proxy_pass http://$search_upstream;
+    }
+
+    location / {
+        proxy_pass http://127.0.0.1:8080;
+    }
+}
+"""
+
+[config.env]
+DOMAIN = "${domain}"
+MEILI_MASTER_KEY = "${meili_master_key}"
+ALLOW_REGISTRATION = "true"
