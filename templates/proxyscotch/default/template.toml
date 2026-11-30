@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "proxyscotch"
+port = 9_159
+host = "${domain}"
+
+[config.env]
+PROXYSCOTCH_TOKEN = ""
+PROXYSCOTCH_ALLOWED_ORIGINS = "*"
+PROXYSCOTCH_BANNED_OUTPUTS = ""
+PROXYSCOTCH_BANNED_DESTS = ""
