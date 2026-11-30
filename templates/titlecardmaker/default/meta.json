@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Automated title card maker for Plex, Jellyfin and Emby, with a web interface for series, templates and custom card styles.",
+  "category": "media",
+  "developedBy": {
+    "label": "CollinHeist",
+    "url": "https://github.com/CollinHeist"
+  },
+  "links": {
+    "github": "https://github.com/TitleCardMaker/TitleCardMaker",
+    "website": "https://titlecardmaker.com/",
+    "docs": [
+      "https://titlecardmaker.com/getting_started/",
+      "https://titlecardmaker.com/user_guide/connections/",
+      "https://titlecardmaker.com/user_guide/environment_variables/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Authentication is off by default. Enable Require Authentication on the Connections page right after the first start; the temporary login is admin / password and must be changed immediately.",
+      "link": "https://titlecardmaker.com/user_guide/connections/#authentication"
+    }
+  ]
+}

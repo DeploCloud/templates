@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "titlecardmaker"
+port = 4_242
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"

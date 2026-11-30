@@ -1,0 +1,19 @@
+services:
+  titlecardmaker:
+    image: ghcr.io/titlecardmaker/titlecardmaker:latest@sha256:a3327ca6281c47229b6a14ac415a1fa42513e1f2d6477cac48e858ae0ed23761
+    restart: unless-stopped
+    expose:
+      - 4242
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - titlecardmaker-config:/config
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://127.0.0.1:4242/api/healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 3m
+
+volumes:
+  titlecardmaker-config: {}
