@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Scratch-off style travel map with world and country maps, visit dates and photo album links, stored in a persistent volume.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ad3m3r5",
+    "url": "https://github.com/ad3m3r5"
+  },
+  "links": {
+    "github": "https://github.com/ad3m3r5/scratch-map",
+    "docs": [
+      "https://github.com/ad3m3r5/scratch-map/blob/main/docs/INSTALL.md",
+      "https://github.com/ad3m3r5/scratch-map/blob/main/docs/MAPS.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Scratch-Map has no built-in authentication: anyone with the URL can edit your maps. Protect the domain with an access control layer if it should stay private."
+    }
+  ]
+}
