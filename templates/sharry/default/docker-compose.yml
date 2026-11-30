@@ -1,0 +1,47 @@
+services:
+  sharry:
+    image: eikek0/sharry:v1.17.0@sha256:e70cf90528c1e1d8c991e0f3c1e5e76a121e68152e262cbeebdb0de84ca8b4f6
+    restart: unless-stopped
+    expose:
+      - 9090
+    environment:
+      SHARRY_BASE_URL: ${SHARRY_BASE_URL}
+      SHARRY_BIND_ADDRESS: 0.0.0.0
+      SHARRY_BIND_PORT: 9090
+      SHARRY_BACKEND_JDBC_URL: jdbc:postgresql://sharry-db:5432/sharry
+      SHARRY_BACKEND_JDBC_USER: sharry
+      SHARRY_BACKEND_JDBC_PASSWORD: ${DB_PASSWORD}
+      SHARRY_BACKEND_AUTH_SERVER_SECRET: ${SHARRY_BACKEND_AUTH_SERVER_SECRET}
+      SHARRY_BACKEND_AUTH_FIXED_ENABLED: "true"
+      SHARRY_BACKEND_AUTH_FIXED_USER: admin
+      SHARRY_BACKEND_AUTH_FIXED_PASSWORD: ${SHARRY_BACKEND_AUTH_FIXED_PASSWORD}
+      SHARRY_BACKEND_SIGNUP_MODE: ${SHARRY_BACKEND_SIGNUP_MODE}
+      SHARRY_BACKEND_SIGNUP_INVITE_PASSWORD: ${SHARRY_BACKEND_SIGNUP_INVITE_PASSWORD}
+      SHARRY_BACKEND_SHARE_MAX_SIZE: ${SHARRY_BACKEND_SHARE_MAX_SIZE}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:9090/api/v2/open/info/version"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      sharry-db:
+        condition: service_healthy
+
+  sharry-db:
+    image: postgres:19.0@sha256:bb6e70add742cd868fb62cb3b2f67d1dd2bdd2b65a521e778420748753687c60
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sharry
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: sharry
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sharry -d sharry"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - sharry-db:/var/lib/postgresql
+
+volumes:
+  sharry-db: {}
