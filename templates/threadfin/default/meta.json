@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "M3U and XMLTV proxy that turns IPTV playlists into an HDHomeRun-style tuner for Plex DVR, Emby and Jellyfin Live TV, with channel mapping and filtering.",
+  "category": "media",
+  "developedBy": {
+    "label": "Threadfin",
+    "url": "https://github.com/Threadfin"
+  },
+  "links": {
+    "github": "https://github.com/Threadfin/Threadfin",
+    "docs": [
+      "https://github.com/Threadfin/Threadfin#readme",
+      "https://github.com/xteve-project/xTeVe-Documentation/blob/master/en/configuration.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI is at /web/ and the setup wizard is open to the first visitor. Finish the wizard right after deploying, then enable web authentication under Settings, because Threadfin ships with authentication turned off."
+    }
+  ]
+}
