@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Web tool to browse the raw data collections exposed by a UniFi Network Application through the classic or the official API, protected by a login.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Art of WiFi",
+    "url": "https://artofwifi.net"
+  },
+  "links": {
+    "github": "https://github.com/Art-of-WiFi/UniFi-API-browser",
+    "docs": [
+      "https://github.com/Art-of-WiFi/UniFi-API-browser#configuration",
+      "https://github.com/Art-of-WiFi/UniFi-API-browser/wiki/Docker-Hosting",
+      "https://github.com/scyto/docker-UnifiBrowser#required-environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Point UNIFI_URL (no port, no trailing slash) and UNIFI_PORT at your UniFi controller (443 on UniFi OS consoles, 8443 on legacy self-hosted controllers, 11443 on UniFi OS Server) and set either UNIFI_API_KEY (official API) or UNIFI_USER and UNIFI_PASSWORD (a local admin account without MFA). The controller must be reachable from this server.",
+      "link": "https://github.com/scyto/docker-UnifiBrowser#required-environment-variables"
+    },
+    {
+      "type": "info",
+      "message": "Log in to the browser as APIBROWSER_USER (admin) with the generated APIBROWSER_PASSWORD."
+    }
+  ]
+}
