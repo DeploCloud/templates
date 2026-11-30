@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Barcode scanning companion for Grocy that adds, consumes and tracks products from scans, with a web UI and REST API.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Marc Ole Bulling",
+    "url": "https://github.com/Forceu"
+  },
+  "links": {
+    "github": "https://github.com/Forceu/barcodebuddy",
+    "docs": [
+      "https://barcodebuddy-documentation.readthedocs.io/en/latest/",
+      "https://barcodebuddy-documentation.readthedocs.io/en/latest/setup.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first visitor creates the only login account. Setup then requires the URL and an API key of an existing Grocy instance."
+    }
+  ]
+}
