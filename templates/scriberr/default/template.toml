@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "scriberr"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+ALLOWED_ORIGINS = "https://${domain}"

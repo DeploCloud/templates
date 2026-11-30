@@ -1,0 +1,36 @@
+services:
+  scriberr:
+    image: ghcr.io/rishikanthc/scriberr:v1.2.0@sha256:9e36448fb5a6003b28cd3d9ac783e8cbef5ed916936c20ec353a55fa380484f4
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APP_ENV: production
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS}
+      UV_CACHE_DIR: /app/whisperx-env/.uv-cache
+    volumes:
+      - scriberr-data:/app/data
+      - scriberr-env:/app/whisperx-env
+    depends_on:
+      scriberr-setup:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8080/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30m
+
+  # The app opens its port only after the Python envs and models are installed: do that once here.
+  scriberr-setup:
+    image: ghcr.io/rishikanthc/scriberr:v1.2.0@sha256:9e36448fb5a6003b28cd3d9ac783e8cbef5ed916936c20ec353a55fa380484f4
+    restart: "no"
+    command: ["bash", "-c", "/app/scriberr & until curl -fsS http://localhost:8080/health >/dev/null 2>&1; do kill -0 $$! 2>/dev/null || exit 1; sleep 5; done; kill $$!; wait $$!; exit 0"]
+    environment:
+      UV_CACHE_DIR: /app/whisperx-env/.uv-cache
+    volumes:
+      - scriberr-env:/app/whisperx-env
+
+volumes:
+  scriberr-data: {}
+  scriberr-env: {}
