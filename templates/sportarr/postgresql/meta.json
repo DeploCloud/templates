@@ -1,0 +1,24 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Sports PVR that monitors leagues and events, searches Usenet and torrent indexers for releases, and organizes them into your library, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "Sportarr",
+    "url": "https://github.com/Sportarr"
+  },
+  "links": {
+    "github": "https://github.com/Sportarr/Sportarr",
+    "website": "https://sportarr.net",
+    "docs": [
+      "https://wiki.sportarr.net/getting-started/database/",
+      "https://wiki.sportarr.net/getting-started/initial-setup/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI has no login until you set an authentication method under Settings > General > Security. Sportarr also needs a download client and indexers (for example through Prowlarr) that you add yourself, and the download folder must be reachable from this container.",
+      "link": "https://wiki.sportarr.net/getting-started/initial-setup/"
+    }
+  ]
+}
