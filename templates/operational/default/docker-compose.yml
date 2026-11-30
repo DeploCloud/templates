@@ -1,0 +1,60 @@
+services:
+  operational:
+    image: ghcr.io/operational-co/operational.co:0.4.0@sha256:48b5fa069d46e8170004d67a479283bec6aeedc593da68ebd87193122c8c6e61
+    restart: unless-stopped
+    expose:
+      - "80"
+    depends_on:
+      operational-db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: mysql://operational:${DB_PASSWORD}@operational-db:3306/operational
+      NODE_ENV: production
+      PORT: "2000"
+      APP_URL: ${APP_URL}
+      API_URL: ${API_URL}
+      VITE_API_URL: ${API_URL}
+      SECRET: ${SECRET}
+      MCP_OAUTH_SECRET: ${MCP_OAUTH_SECRET}
+      VAPID_EMAIL: ${VAPID_EMAIL}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY}
+      VITE_PUSH_SERVER_KEY: ${VAPID_PUBLIC_KEY}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      RESEND: ${RESEND}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USERNAME: ${SMTP_USERNAME}
+      SMTP_PASSWORD: ${SMTP_PASSWORD}
+      REMOVE_EVENTS_AFTER: ${REMOVE_EVENTS_AFTER}
+      REMOVE_TEST_EVENTS_AFTER: ${REMOVE_TEST_EVENTS_AFTER}
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - operational-uploads:/monorepo/backend/public/uploads
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost/backend/ > /dev/null"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  operational-db:
+    image: mysql:8.4.9@sha256:c36050afdca850f23cef85703f84c7531a5ae155a11b5ee1c60acb09937c4084
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: operational
+      MYSQL_USER: operational
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - operational-db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  operational-uploads:
+  operational-db-data:

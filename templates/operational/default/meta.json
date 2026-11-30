@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Event tracking for your product with a live feed, dashboards and push notifications, backed by MySQL.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Operational",
+    "url": "https://github.com/operational-co"
+  },
+  "links": {
+    "github": "https://github.com/operational-co/operational.co",
+    "website": "https://operational.co",
+    "docs": [
+      "https://operational.co/selfhosted/install-via-docker",
+      "https://operational.co/selfhosted/setup-env",
+      "https://operational.co/selfhosted/onboarding",
+      "https://operational.co/selfhosted/setup-pwa-and-push-notifications"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the onboarding creates the single owner account, and no other account can sign up afterwards. Push notifications need a VAPID key pair set in VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY, plus VAPID_EMAIL in the form mailto:you@example.com.",
+      "link": "https://operational.co/selfhosted/onboarding"
+    }
+  ]
+}
