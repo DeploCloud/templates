@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Syncs reading progress between Audiobookshelf audiobooks and ebook readers like KOReader, with a built-in KoSync server and a web dashboard.",
+  "category": "media",
+  "developedBy": {
+    "label": "cporcellijr",
+    "url": "https://github.com/cporcellijr"
+  },
+  "links": {
+    "github": "https://github.com/cporcellijr/bookbridge",
+    "website": "https://cporcellijr.github.io/bookbridge/",
+    "docs": [
+      "https://cporcellijr.github.io/bookbridge/getting-started/",
+      "https://cporcellijr.github.io/bookbridge/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created on the web UI becomes the admin. Create it right after deploying.",
+      "link": "https://cporcellijr.github.io/bookbridge/getting-started/"
+    }
+  ]
+}
