@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Alternative web interface for an existing Plex Media Server, with playback, search, watchlist, reviews and watch-together sessions.",
+  "category": "media",
+  "developedBy": {
+    "label": "Ipmake",
+    "url": "https://github.com/Ipmake"
+  },
+  "links": {
+    "github": "https://github.com/Ipmake/NevuForPlex",
+    "docs": [
+      "https://github.com/Ipmake/NevuForPlex#installation",
+      "https://github.com/Ipmake/NevuForPlex#environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Nevu needs an existing Plex Media Server. PLEX_SERVER defaults to a Plex app from this catalog in the same environment (http://plex:32400); for another server set it to that server's URL, starting with http:// or https:// and without a trailing slash, then redeploy. Users sign in with their Plex account.",
+      "link": "https://github.com/Ipmake/NevuForPlex#environment-variables"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "nevu"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+PLEX_SERVER = "http://plex:32400"
+DISABLE_TLS_VERIFY = "false"
+DISABLE_NEVU_SYNC = "false"
+DISABLE_GLOBAL_REVIEWS = "false"
+DISABLE_REQUEST_LOGGING = "true"
