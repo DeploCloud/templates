@@ -1,0 +1,66 @@
+services:
+  chevereto:
+    image: ghcr.io/chevereto/chevereto:4.5.9@sha256:ba5bd78efffb667ed513cb6c46cc17c655a2e8ba5fbb7b2e68c8a29796f7ed73
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      CHEVERETO_DB_HOST: chevereto-db
+      CHEVERETO_DB_PORT: "3306"
+      CHEVERETO_DB_NAME: ${DB_NAME}
+      CHEVERETO_DB_USER: ${DB_USER}
+      CHEVERETO_DB_PASS: ${DB_PASSWORD}
+      CHEVERETO_HOSTNAME: ${CHEVERETO_HOSTNAME}
+      CHEVERETO_HOSTNAME_PATH: /
+      CHEVERETO_HTTPS: "1"
+      CHEVERETO_HEADER_CLIENT_IP: X-Real-IP
+      CHEVERETO_ENCRYPTION_KEY: ${CHEVERETO_ENCRYPTION_KEY}
+      CHEVERETO_MAX_UPLOAD_SIZE: ${CHEVERETO_MAX_UPLOAD_SIZE}
+      CHEVERETO_MAX_POST_SIZE: ${CHEVERETO_MAX_UPLOAD_SIZE}
+      CHEVERETO_SESSION_SAVE_HANDLER: redis
+      CHEVERETO_SESSION_SAVE_PATH: "tcp://chevereto-redis:6379?auth[]=${REDIS_PASSWORD}&prefix=chv:SESSION:"
+      CHEVERETO_CACHE_DRIVER: redis
+      CHEVERETO_CACHE_HOST: chevereto-redis
+      CHEVERETO_CACHE_PORT: "6379"
+      CHEVERETO_CACHE_PASSWORD: ${REDIS_PASSWORD}
+    volumes:
+      - chevereto-images:/var/www/html/images
+    depends_on:
+      chevereto-db:
+        condition: service_healthy
+      chevereto-redis:
+        condition: service_healthy
+
+  chevereto-db:
+    image: mysql:8.4.13@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - chevereto-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}" --silent']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  chevereto-redis:
+    image: redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    volumes:
+      - chevereto-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "--no-auth-warning", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  chevereto-images: {}
+  chevereto-db: {}
+  chevereto-redis: {}

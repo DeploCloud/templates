@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted image and video hosting platform with albums, user accounts and an upload API, backed by MySQL and Redis.",
+  "category": "media",
+  "developedBy": {
+    "label": "Chevereto",
+    "url": "https://chevereto.com"
+  },
+  "links": {
+    "github": "https://github.com/chevereto/chevereto",
+    "website": "https://chevereto.com",
+    "docs": [
+      "https://v4-docs.chevereto.com/",
+      "https://github.com/chevereto/docker/blob/4.5/docs/PURE-DOCKER.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the site right after deploying: the first visitor completes the installer and creates the administrator account."
+    }
+  ]
+}
