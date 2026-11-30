@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted file sharing with buckets, share links, MFA and audit logs, using SQLite and a bundled RustFS object store.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Safebucket",
+    "url": "https://github.com/safebucket"
+  },
+  "links": {
+    "github": "https://github.com/safebucket/safebucket",
+    "website": "https://docs.safebucket.io",
+    "docs": [
+      "https://docs.safebucket.io/getting-started/local-lite-deployment",
+      "https://docs.safebucket.io/configuration/environment-variables",
+      "https://docs.safebucket.io/configuration/notification-providers/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with ADMIN_EMAIL and the generated ADMIN_PASSWORD shown in the app's environment settings."
+    },
+    {
+      "type": "warning",
+      "message": "Invitation and password reset emails are not sent until you set NOTIFIER__TYPE=smtp and add the NOTIFIER__SMTP__* variables to the safebucket service.",
+      "link": "https://docs.safebucket.io/configuration/notification-providers/"
+    }
+  ]
+}

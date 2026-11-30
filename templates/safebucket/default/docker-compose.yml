@@ -1,0 +1,89 @@
+services:
+  safebucket:
+    image: ghcr.io/safebucket/safebucket:0.9.0@sha256:a79ca35cc985847c2d3e242abd7d828727c4e5f5d77f2ac4ee71b42fbcb6330d
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APP__PROFILE: default
+      APP__PORT: "8080"
+      APP__API_URL: ${PUBLIC_URL}
+      APP__WEB_URL: ${PUBLIC_URL}
+      APP__ALLOWED_ORIGINS: ${PUBLIC_URL}
+      APP__TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+      APP__STATIC_FILES__ENABLED: "true"
+      APP__TOKEN_SECRET: ${TOKEN_SECRET}
+      APP__MFA_ENCRYPTION_KEY: ${MFA_ENCRYPTION_KEY}
+      APP__ADMIN_EMAIL: ${ADMIN_EMAIL}
+      APP__ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      APP__TRASH_RETENTION_DAYS: ${TRASH_RETENTION_DAYS}
+      APP__MAX_UPLOAD_SIZE: ${MAX_UPLOAD_SIZE}
+      DATABASE__TYPE: sqlite
+      DATABASE__SQLITE__PATH: /app/data/safebucket.db
+      CACHE__TYPE: memory
+      STORAGE__TYPE: rustfs
+      STORAGE__RUSTFS__BUCKET_NAME: safebucket-objects
+      STORAGE__RUSTFS__ENDPOINT: safebucket-storage:9000
+      # browsers reach RustFS on the public URL under /safebucket-objects (see template.toml)
+      STORAGE__RUSTFS__EXTERNAL_ENDPOINT: ${PUBLIC_URL}
+      STORAGE__RUSTFS__ACCESS_KEY: ${STORAGE_ACCESS_KEY}
+      STORAGE__RUSTFS__SECRET_KEY: ${STORAGE_SECRET_KEY}
+      EVENTS__TYPE: memory
+      EVENTS__QUEUES__NOTIFICATIONS__NAME: safebucket-notifications
+      EVENTS__QUEUES__BUCKET_EVENTS__NAME: safebucket-bucket-events
+      EVENTS__QUEUES__OBJECT_DELETION__NAME: safebucket-object-deletion
+      NOTIFIER__TYPE: filesystem
+      NOTIFIER__FILESYSTEM__DIRECTORY: /app/data/notifications
+      ACTIVITY__TYPE: filesystem
+      ACTIVITY__FILESYSTEM__DIRECTORY: /app/data/activity
+      AUTH__PROVIDERS__KEYS: local
+      AUTH__PROVIDERS__LOCAL__NAME: local
+      AUTH__PROVIDERS__LOCAL__TYPE: local
+      AUTH__PROVIDERS__LOCAL__SHARING__ALLOWED: "true"
+      GOGC: "50"
+    volumes:
+      - safebucket-data:/app/data
+    depends_on:
+      safebucket-bucket-init:
+        condition: service_completed_successfully
+
+  safebucket-storage:
+    image: rustfs/rustfs:1.0.7@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment:
+      RUSTFS_ACCESS_KEY: ${STORAGE_ACCESS_KEY}
+      RUSTFS_SECRET_KEY: ${STORAGE_SECRET_KEY}
+      RUSTFS_CONSOLE_ENABLE: "false"
+    volumes:
+      - safebucket-storage:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:9000/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  safebucket-bucket-init:
+    image: amazon/aws-cli:2.42.5@sha256:4e569d37c0b93893f660946f9b00a442b1172b1c4ba86338a3a1af3937ed62b5
+    restart: "no"
+    environment:
+      AWS_ACCESS_KEY_ID: ${STORAGE_ACCESS_KEY}
+      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY}
+      AWS_REGION: us-east-1
+      AWS_RETRY_MODE: standard
+      AWS_MAX_ATTEMPTS: "5"
+      BUCKET_NAME: safebucket-objects
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        until aws s3api head-bucket --bucket "$${BUCKET_NAME}" --endpoint-url http://safebucket-storage:9000 2>/dev/null; do
+          aws s3api create-bucket --bucket "$${BUCKET_NAME}" --endpoint-url http://safebucket-storage:9000 || sleep 2
+        done
+    depends_on:
+      safebucket-storage:
+        condition: service_healthy
+
+volumes:
+  safebucket-data: {}
+  safebucket-storage: {}
