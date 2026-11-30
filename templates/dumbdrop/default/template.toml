@@ -1,0 +1,17 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "dumbdrop"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}/"
+DUMBDROP_TITLE = "DumbDrop"
+DUMBDROP_PIN = ""
+MAX_FILE_SIZE = "1024"
+AUTO_UPLOAD = "false"
+SHOW_FILE_LIST = "false"
+ALLOWED_EXTENSIONS = ""
+APPRISE_URL = ""

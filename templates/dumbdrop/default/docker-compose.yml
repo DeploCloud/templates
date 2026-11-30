@@ -1,0 +1,29 @@
+services:
+  dumbdrop:
+    image: dumbwareio/dumbdrop:latest@sha256:8a377413d4e041410ec734deb1ad085caa3adfeebeab0f6f342272d234b86e52
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - dumbdrop-uploads:/app/uploads
+    environment:
+      NODE_ENV: production
+      UPLOAD_DIR: /app/uploads
+      BASE_URL: ${BASE_URL}
+      DUMBDROP_TITLE: ${DUMBDROP_TITLE}
+      DUMBDROP_PIN: ${DUMBDROP_PIN}
+      MAX_FILE_SIZE: ${MAX_FILE_SIZE}
+      AUTO_UPLOAD: ${AUTO_UPLOAD}
+      SHOW_FILE_LIST: ${SHOW_FILE_LIST}
+      ALLOWED_EXTENSIONS: ${ALLOWED_EXTENSIONS}
+      APPRISE_URL: ${APPRISE_URL}
+      TRUST_PROXY: "true"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:3000/login.html || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  dumbdrop-uploads: {}
