@@ -1,0 +1,26 @@
+services:
+  nakama:
+    image: ghcr.io/ahmadrosid/nakama:0.4.77@sha256:f603e09fd866cc8ca754cec7a1da72e815a20e091f552e5d5912b577b46598a5
+    restart: unless-stopped
+    expose:
+      - 4310
+    environment:
+      # Hex plus "A=" forms the canonical base64 of 32 bytes the server requires.
+      NAKAMA_SECRETS_KEY: ${NAKAMA_SECRETS_KEY}
+      NAKAMA_WEB_PUBLIC_URL: ${NAKAMA_WEB_PUBLIC_URL}
+      NAKAMA_TRUST_PROXY: "true"
+      NAKAMA_CONFIG_DIR: /nakama/data
+      NAKAMA_BACKUP_DIR: /nakama/backups
+    volumes:
+      - nakama-data:/nakama/data
+      - nakama-backups:/nakama/backups
+    healthcheck:
+      test: ["CMD", "bun", "-e", "fetch('http://127.0.0.1:4310/health').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  nakama-data: {}
+  nakama-backups: {}
