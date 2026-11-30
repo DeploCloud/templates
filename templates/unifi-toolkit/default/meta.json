@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Web dashboard for UniFi OS consoles with Wi-Fi Stalker client tracking, Threat Watch IDS/IPS events, Network Pulse monitoring and House Arrest lockdowns.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Crosstalk Solutions",
+    "url": "https://github.com/Crosstalk-Solutions"
+  },
+  "links": {
+    "github": "https://github.com/Crosstalk-Solutions/unifi-toolkit",
+    "website": "https://github.com/Crosstalk-Solutions/unifi-toolkit",
+    "docs": [
+      "https://github.com/Crosstalk-Solutions/unifi-toolkit/blob/main/docs/INSTALLATION.md",
+      "https://github.com/Crosstalk-Solutions/unifi-toolkit/blob/main/docs/QUICKSTART.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated AUTH_PASSWORD from the environment, then enter your UniFi OS console URL and API key in the web UI. The console must be reachable from this server (local IP or VPN); cloud access via unifi.ui.com is not supported."
+    }
+  ]
+}

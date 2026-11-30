@@ -1,0 +1,16 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "unifi-toolkit"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+ENCRYPTION_KEY = "${base64:43}="
+DOMAIN = "${domain}"
+AUTH_USERNAME = "admin"
+AUTH_PASSWORD = "${admin_password}"
