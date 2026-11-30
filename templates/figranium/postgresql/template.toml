@@ -1,0 +1,25 @@
+[variables]
+master_key = "${hash:64}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "figranium"
+port = 11_345
+host = "${domain}"
+
+[config.env]
+PORT = "11345"
+NODE_ENV = "production"
+TRUST_PROXY = "1"
+SESSION_COOKIE_SECURE = "1"
+MASTER_KEY = "${master_key}"
+FIGRANIUM_TELEMETRY_ENABLED = "false"
+DB_TYPE = "postgres"
+DB_POSTGRESDB_HOST = "figranium-db"
+DB_POSTGRESDB_PORT = "5432"
+DB_POSTGRESDB_DATABASE = "figranium"
+DB_POSTGRESDB_USER = "figranium"
+DB_POSTGRESDB_PASSWORD = "${db_password}"
