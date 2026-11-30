@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "recipya"
+port = 8_078
+host = "${domain}"
+
+[config.env]
+RECIPYA_SERVER_URL = "https://${domain}"
+RECIPYA_SERVER_IS_PROD = "true"
+RECIPYA_SERVER_NO_SIGNUPS = "false"

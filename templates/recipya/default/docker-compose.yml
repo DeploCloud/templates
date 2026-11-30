@@ -1,0 +1,18 @@
+services:
+  recipya:
+    image: reaper99/recipya:v1.2.2@sha256:7f7ec3aeb88cf68ce0ada1d2f0e1b241cfd70ff4b36f46602c57acef259e1186
+    restart: unless-stopped
+    expose:
+      - 8078
+    environment:
+      RECIPYA_SERVER_PORT: 8078
+      RECIPYA_SERVER_URL: ${RECIPYA_SERVER_URL}
+      RECIPYA_SERVER_IS_PROD: ${RECIPYA_SERVER_IS_PROD}
+      RECIPYA_SERVER_NO_SIGNUPS: ${RECIPYA_SERVER_NO_SIGNUPS}
+      RECIPYA_SERVER_AUTOLOGIN: "false"
+      RECIPYA_SERVER_IS_DEMO: "false"
+    volumes:
+      - recipya-data:/root/.config/Recipya
+
+volumes:
+  recipya-data: {}
