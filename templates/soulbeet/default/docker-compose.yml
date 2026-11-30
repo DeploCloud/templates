@@ -1,0 +1,60 @@
+services:
+  soulbeet:
+    image: docccccc/soulbeet:v0.10.0@sha256:c08a98c3f67c48c853251d556238e70188aa04a36cb62d1190eac96702a7f6e5
+    restart: unless-stopped
+    expose:
+      - 9765
+    environment:
+      DATABASE_URL: sqlite:/data/soulbeet.db
+      DOWNLOAD_PATH: /downloads
+      NAVIDROME_URL: http://soulbeet-navidrome:4533
+      NAVIDROME_MUSIC_PATH: /music
+      PUBLIC_URL: ${PUBLIC_URL}
+    volumes:
+      - soulbeet-data:/data
+      - soulbeet-downloads:/downloads
+      - soulbeet-music:/music
+    depends_on:
+      - soulbeet-navidrome
+      - soulbeet-slskd
+    healthcheck:
+      test: ["CMD", "/usr/bin/python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9765/healthz', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 1m
+
+  soulbeet-navidrome:
+    image: deluan/navidrome:0.64.2@sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52
+    restart: unless-stopped
+    expose:
+      - 4533
+    environment:
+      ND_MUSICFOLDER: /music
+    volumes:
+      - soulbeet-navidrome:/data
+      - soulbeet-music:/music
+
+  soulbeet-slskd:
+    image: slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843
+    restart: unless-stopped
+    expose:
+      - 5030
+    environment:
+      SLSKD_REMOTE_CONFIGURATION: "true"
+      SLSKD_NO_HTTPS: "true"
+      SLSKD_USERNAME: slskd
+      SLSKD_PASSWORD: ${SLSKD_PASSWORD}
+      SLSKD_API_KEY: ${SLSKD_API_KEY}
+      SLSKD_SLSK_USERNAME: ${SLSKD_SLSK_USERNAME}
+      SLSKD_SLSK_PASSWORD: ${SLSKD_SLSK_PASSWORD}
+    volumes:
+      - soulbeet-slskd:/app
+      - soulbeet-downloads:/app/downloads
+
+volumes:
+  soulbeet-data: {}
+  soulbeet-downloads: {}
+  soulbeet-music: {}
+  soulbeet-navidrome: {}
+  soulbeet-slskd: {}
