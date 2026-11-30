@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch Plex content in sync with friends: a web app and socket server that keeps Plex players in shared rooms playing, pausing and seeking together.",
+  "category": "media",
+  "developedBy": {
+    "label": "SyncLounge",
+    "url": "https://github.com/synclounge"
+  },
+  "links": {
+    "github": "https://github.com/synclounge/synclounge",
+    "website": "https://synclounge.tv",
+    "docs": [
+      "https://github.com/synclounge/synclounge#documentation",
+      "https://github.com/synclounge/synclounge/blob/master/config/defaults.js"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Every user signs in with their own Plex account and needs access to a Plex Media Server. Without the AUTHENTICATION variable the instance is open to any Plex user who knows its URL."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
