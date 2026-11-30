@@ -1,0 +1,21 @@
+[variables]
+admin_password = "${password:24}"
+secret_key = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "superdesk-client"
+port = 80
+host = "${domain}"
+
+[config.env]
+DOMAIN = "${domain}"
+ADMIN_USERNAME = "admin"
+ADMIN_PASSWORD = "${admin_password}"
+ADMIN_EMAIL = "admin@example.com"
+SECRET_KEY = "${secret_key}"
+DEFAULT_TIMEZONE = "UTC"
+WEB_CONCURRENCY = "2"
+CELERY_WORKER_CONCURRENCY = "2"

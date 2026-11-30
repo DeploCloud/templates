@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Newsroom platform for creating, curating, planning and publishing news, with MongoDB, Elasticsearch and Redis bundled.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Sourcefabric",
+    "url": "https://www.sourcefabric.org/"
+  },
+  "links": {
+    "github": "https://github.com/superdesk/superdesk",
+    "website": "https://www.superdesk.org/",
+    "docs": [
+      "https://superdesk.readthedocs.io/en/latest/",
+      "https://superdesk.readthedocs.io/en/latest/settings.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with ADMIN_USERNAME and the generated ADMIN_PASSWORD from the environment. The admin account is created only on the first start, so changing these values later has no effect. The first start initializes the database and search index and can take a few minutes."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
