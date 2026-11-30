@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source data catalog with lineage, a glossary, governed SQL queries and an MCP server, backed by PostgreSQL.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Marmot",
+    "url": "https://github.com/marmotdata"
+  },
+  "links": {
+    "github": "https://github.com/marmotdata/marmot",
+    "website": "https://marmotdata.io",
+    "docs": [
+      "https://marmotdata.io/docs/Deploy/Docker-Compose",
+      "https://marmotdata.io/docs/Configure"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the password admin right after deployment; Marmot then asks you to choose a new password."
+    }
+  ]
+}
