@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Private, self-hosted YouTube client with the familiar layout, per-user libraries, subscriptions and history, no Google account and no tracking.",
+  "category": "media",
+  "developedBy": {
+    "label": "biolend83",
+    "url": "https://github.com/biolend83"
+  },
+  "links": {
+    "github": "https://github.com/biolend83/tubehaus",
+    "website": "https://biolend83.github.io/tubehaus/",
+    "docs": [
+      "https://github.com/biolend83/tubehaus#quick-start-docker",
+      "https://github.com/biolend83/tubehaus#configuration",
+      "https://github.com/biolend83/tubehaus#troubleshooting"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit TubeHaus asks for a 6-digit setup code before it creates the admin account. The code is printed in the logs of the tubehaus service."
+    },
+    {
+      "type": "warning",
+      "message": "This template runs without the Cloudflare WARP detour, which needs extra container capabilities. YouTube may answer datacenter addresses with \"confirm you're not a bot\"; set a proxy of your own in HT_PROXY (host:port) if videos fail to play."
+    }
+  ]
+}
