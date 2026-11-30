@@ -1,0 +1,17 @@
+services:
+  oryx:
+    image: ossrs/oryx:7.15.26@sha256:fcc6978b9b5ab43f10c2c7824e22cc1634aa5b84379372f09b3736882d7a527f
+    restart: unless-stopped
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+    expose:
+      - 2022
+    environment:
+      MGMT_PASSWORD: ${MGMT_PASSWORD}
+    volumes:
+      - oryx-data:/data
+
+volumes:
+  oryx-data: {}
