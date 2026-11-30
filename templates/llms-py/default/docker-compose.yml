@@ -1,0 +1,29 @@
+services:
+  llms-py:
+    image: ghcr.io/servicestack/llms:4.0.30@sha256:bb74f45fc2891eaacca7fcc8c471e100f8278129581ee1ec9cf30eb354f18334
+    restart: unless-stopped
+    # Seed the admin user once so the UI is never served without a login.
+    command: ["sh", "-c", "python /opt/bootstrap-admin.py && exec llms --serve 8000"]
+    expose:
+      - 8000
+    environment:
+      LLMS_ADMIN_PASSWORD: ${LLMS_ADMIN_PASSWORD}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY}
+    volumes:
+      - llms-data:/home/llms/.llms
+      - ./bootstrap-admin.py:/opt/bootstrap-admin.py:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000').read()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  llms-data:

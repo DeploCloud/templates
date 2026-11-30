@@ -1,0 +1,34 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+[[config.mounts]]
+filePath = "bootstrap-admin.py"
+content = """
+import hashlib, json, os, secrets, time
+
+path = os.path.expanduser("~/.llms/user/default/credentials/users.json")
+if not os.path.exists(path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    salt = secrets.token_hex(16)
+    digest = hashlib.sha256((salt + os.environ["LLMS_ADMIN_PASSWORD"]).encode("utf-8")).hexdigest()
+    users = {"admin": {"password_hash": f"{salt}:{digest}", "created": time.time(), "roles": ["Admin"]}}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(users, f, indent=2)
+    print("Created admin user")
+"""
+
+[[config.domains]]
+serviceName = "llms-py"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+LLMS_ADMIN_PASSWORD = "${admin_password}"
+OPENAI_API_KEY = ""
+ANTHROPIC_API_KEY = ""
+GOOGLE_API_KEY = ""
+OPENROUTER_API_KEY = ""
+GROQ_API_KEY = ""
+MISTRAL_API_KEY = ""
+DEEPSEEK_API_KEY = ""
