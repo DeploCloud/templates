@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "flixor"
+port = 80
+host = "${domain}"
+
+[config.env]
+SESSION_SECRET = "${secret:64}"

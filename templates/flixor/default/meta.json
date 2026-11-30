@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Modern web client for Plex with a streaming-style interface, Trakt integration and in-browser playback with FFmpeg remuxing.",
+  "category": "media",
+  "developedBy": {
+    "label": "Flixor",
+    "url": "https://github.com/Flixorui"
+  },
+  "links": {
+    "github": "https://github.com/Flixorui/flixor",
+    "docs": [
+      "https://github.com/Flixorui/flixor#web-app-docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Flixor has no media of its own: sign in with a Plex account that has access to a Plex Media Server."
+    }
+  ]
+}
