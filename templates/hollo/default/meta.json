@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Federated single-user microblogging server with a Mastodon-compatible API, PostgreSQL storage and local media files.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Fedify",
+    "url": "https://github.com/fedify-dev"
+  },
+  "links": {
+    "github": "https://github.com/fedify-dev/hollo",
+    "website": "https://docs.hollo.social/",
+    "docs": [
+      "https://docs.hollo.social/install/docker/",
+      "https://docs.hollo.social/install/env/",
+      "https://docs.hollo.social/install/setup/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /setup on your domain right after the first deploy to create the login credentials, then create your account. The domain cannot be changed once Hollo is set up."
+    }
+  ]
+}
