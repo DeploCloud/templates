@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Home bar manager with a cocktail recipe library, ingredient shelf tracking and instant search, served with the Salt Rim web client.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Karlo Mikus",
+    "url": "https://github.com/karlomikus"
+  },
+  "links": {
+    "github": "https://github.com/karlomikus/bar-assistant",
+    "website": "https://barassistant.app",
+    "docs": [
+      "https://docs.barassistant.app/setup/",
+      "https://docs.barassistant.app/faq/",
+      "https://docs.barassistant.app/setup/mailing/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open to anyone who can reach the domain. Create your account, then set ALLOW_REGISTRATION to false and redeploy to close sign-ups.",
+      "link": "https://docs.barassistant.app/setup/"
+    }
+  ]
+}
