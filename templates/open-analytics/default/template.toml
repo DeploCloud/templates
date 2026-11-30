@@ -1,0 +1,46 @@
+[variables]
+api_domain = "api.${domain}"
+collector_domain = "collector.${domain}"
+realtime_domain = "realtime.${domain}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "open-analytics"
+port = 3_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "open-analytics-api"
+port = 8_082
+host = "${api_domain}"
+
+[[config.domains]]
+serviceName = "open-analytics-collector"
+port = 8_083
+host = "${collector_domain}"
+
+[[config.domains]]
+serviceName = "open-analytics-realtime"
+port = 8_084
+host = "${realtime_domain}"
+
+[config.env]
+APP_URL = "https://${domain}"
+API_URL = "https://${api_domain}"
+COLLECTOR_URL = "https://${collector_domain}"
+REALTIME_URL = "https://${realtime_domain}"
+POSTGRES_PASSWORD = "${password:32}"
+CH_INGEST_PASSWORD = "${password:32}"
+CH_READ_PASSWORD = "${password:32}"
+CH_MAINTENANCE_PASSWORD = "${password:32}"
+CH_MIGRATION_PASSWORD = "${password:32}"
+VALKEY_QUEUE_PASSWORD = "${password:32}"
+VALKEY_REALTIME_PASSWORD = "${password:32}"
+OA_AUTH_KEY = "${base64:64}"
+TRIAL_IDENTITY_SECRET = "${base64:64}"
+OA_CREDENTIAL_SOURCE_KEY = "${base64:64}"
+OA_ANONYMOUS_IDENTITY_KEY = "${base64:64}"
+EMAIL_FROM = "Open Analytics <analytics@${domain}>"
