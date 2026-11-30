@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Unified UI and API for processing and training images for facial recognition, fed by Frigate or other NVRs and backed by CompreFace, DeepStack or CodeProject.AI.",
+  "category": "security",
+  "developedBy": {
+    "label": "skrashevich",
+    "url": "https://github.com/skrashevich"
+  },
+  "links": {
+    "github": "https://github.com/skrashevich/double-take",
+    "docs": [
+      "https://github.com/skrashevich/double-take#configuration",
+      "https://github.com/skrashevich/double-take#authentication"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Password protection is enabled and the first visitor sets the password, so open the app right after deploying.",
+      "link": "https://github.com/skrashevich/double-take#authentication"
+    },
+    {
+      "type": "warning",
+      "message": "Recognition needs an external detector (CompreFace, DeepStack, CodeProject.AI, Amazon Rekognition or Facebox) and usually an MQTT broker and Frigate, all set on the Config page.",
+      "link": "https://github.com/skrashevich/double-take#configuration"
+    }
+  ]
+}
