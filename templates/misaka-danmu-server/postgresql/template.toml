@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:20}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "misaka-danmu-server"
+port = 7_768
+host = "${domain}"
+
+[config.env]
+TZ = "Asia/Shanghai"
+DB_NAME = "danmuapi"
+DB_USER = "danmuapi"
+DB_PASSWORD = "${db_password}"
+JWT_SECRET_KEY = "${base64:32}"
+ADMIN_INITIAL_PASSWORD = "${admin_password}"
