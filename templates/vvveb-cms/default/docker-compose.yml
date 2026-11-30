@@ -1,0 +1,38 @@
+services:
+  vvveb:
+    image: vvveb/vvvebcms:php8.5-fpm-alpine@sha256:d75341129bc934a3043e8245d5e9958b72a7f3f14db652a21bf9553fcf60d1e8
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      DB_ENGINE: mysqli
+      DB_HOST: vvveb-db
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - vvveb-html:/var/www/html
+    depends_on:
+      vvveb-db:
+        condition: service_healthy
+
+  vvveb-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${DB_DATABASE}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - vvveb-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  vvveb-html: {}
+  vvveb-db: {}

@@ -1,0 +1,24 @@
+{
+  "name": "SQLite",
+  "shortDescription": "Single-container Vvveb CMS that stores its content in an SQLite database on the application volume.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Ziadin Givan",
+    "url": "https://github.com/givanz"
+  },
+  "links": {
+    "github": "https://github.com/givanz/Vvveb",
+    "website": "https://www.vvveb.com",
+    "docs": [
+      "https://docs.vvveb.com/installation",
+      "https://docs.vvveb.com/docker-install"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the site right after deploying to finish the web installer with the SQLite engine selected, then create the admin account. Until the installer is done, anyone who reaches the URL can run it. The installer also sets a random admin login path (vadmin- followed by random characters) and signs you in there: bookmark it, because /admin stops working after the install.",
+      "link": "https://docs.vvveb.com/installation"
+    }
+  ]
+}
