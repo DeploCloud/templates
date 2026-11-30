@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Z-Wave control panel and MQTT gateway built on Z-Wave JS, using a network-attached Z-Wave controller reached over TCP.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Z-Wave JS",
+    "url": "https://github.com/zwave-js"
+  },
+  "links": {
+    "github": "https://github.com/zwave-js/zwave-js-ui",
+    "website": "https://zwave-js.github.io/zwave-js-ui/",
+    "docs": [
+      "https://zwave-js.github.io/zwave-js-ui/#/getting-started/docker",
+      "https://zwave-js.github.io/zwave-js-ui/#/getting-started/quick-start",
+      "https://zwave-js.github.io/zwave-js-ui/#/usage/setup",
+      "https://zwave-js.github.io/zwave-js-ui/#/guide/env-vars"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Login is off by default and the UI is open to anyone. Right after deploying, enable Auth in Settings > General; then sign in as admin with the DEFAULT_PASSWORD value.",
+      "link": "https://zwave-js.github.io/zwave-js-ui/#/usage/setup"
+    },
+    {
+      "type": "warning",
+      "message": "Requires a Z-Wave controller reachable over the network (for example a ser2net bridge at tcp://192.168.1.50:6638), entered under Settings > Z-Wave > Serial Port. USB sticks cannot be passed into the container.",
+      "link": "https://zwave-js.github.io/zwave-js-ui/#/usage/setup"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+services:
+  z-wave-js-ui:
+    image: zwavejs/zwave-js-ui:11.27.0@sha256:0f3ad23ccf5ff2256ad8cc060ab0fc987b8f52a8427eac337f93b058fa628f35
+    restart: unless-stopped
+    stop_signal: SIGINT
+    expose:
+      - 8091
+    environment:
+      TZ: ${TZ}
+      SESSION_SECRET: ${SESSION_SECRET}
+      DEFAULT_USERNAME: ${DEFAULT_USERNAME}
+      DEFAULT_PASSWORD: ${DEFAULT_PASSWORD}
+      TRUST_PROXY: ${TRUST_PROXY}
+      # TLS ends at the proxy, so the UI HTTPS toggle must not switch the backend to HTTPS
+      FORCE_DISABLE_SSL: ${FORCE_DISABLE_SSL}
+    volumes:
+      - z-wave-js-ui-store:/usr/src/app/store
+
+volumes:
+  z-wave-js-ui-store: {}
