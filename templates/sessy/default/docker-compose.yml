@@ -1,0 +1,21 @@
+services:
+  sessy:
+    image: ghcr.io/marckohlbrugge/sessy:sha-2d27ff7@sha256:b445245cd8b4b4bca78ad6e0e727d09ac16663ce4643415a62251d0e9ae0d093
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      HTTP_AUTH_USERNAME: ${HTTP_AUTH_USERNAME}
+      HTTP_AUTH_PASSWORD: ${HTTP_AUTH_PASSWORD}
+    volumes:
+      - sessy-storage:/rails/storage
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/up"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  sessy-storage:
