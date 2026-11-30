@@ -1,0 +1,19 @@
+[variables]
+app_key = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "larapaper"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+FORCE_HTTPS = "true"
+TRUSTED_PROXIES = "*"
+APP_TIMEZONE = "UTC"
+PHP_OPCACHE_ENABLE = "1"
+TRMNL_PROXY_REFRESH_MINUTES = "15"
