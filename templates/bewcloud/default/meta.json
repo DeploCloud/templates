@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted personal cloud with files, notes, photos, news, expenses, contacts and calendars, backed by PostgreSQL and Radicale.",
+  "category": "storage",
+  "developedBy": {
+    "label": "bewCloud",
+    "url": "https://github.com/bewcloud"
+  },
+  "links": {
+    "github": "https://github.com/bewcloud/bewcloud",
+    "website": "https://bewcloud.com",
+    "docs": [
+      "https://github.com/bewcloud/bewcloud#self-host-it",
+      "https://github.com/bewcloud/bewcloud/blob/main/FAQ.md",
+      "https://github.com/bewcloud/bewcloud/blob/main/bewcloud.config.sample.ts"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign up right after deploying: the first account created becomes the admin, even with signups disabled.",
+      "link": "https://github.com/bewcloud/bewcloud#self-host-it"
+    }
+  ]
+}

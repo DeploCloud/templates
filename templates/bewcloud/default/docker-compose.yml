@@ -1,0 +1,71 @@
+services:
+  # /app/data-files is not in the image, so the volume starts root-owned; the app runs as deno (1993)
+  bewcloud-init:
+    image: ghcr.io/bewcloud/bewcloud:v4.23.1@sha256:2dcd7523b7fe56f509bcd9bc4723a617b2029d54e33a4abac3ee8cd6ee700afe
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "1993:1993", "/app/data-files"]
+    volumes:
+      - bewcloud-files:/app/data-files
+
+  bewcloud:
+    image: ghcr.io/bewcloud/bewcloud:v4.23.1@sha256:2dcd7523b7fe56f509bcd9bc4723a617b2029d54e33a4abac3ee8cd6ee700afe
+    restart: unless-stopped
+    # migrations are idempotent, so they run on every start
+    command: ["sh", "-c", "deno task migrate-db && exec deno task preview"]
+    expose:
+      - 8000
+    environment:
+      PORT: "8000"
+      POSTGRESQL_HOST: bewcloud-db
+      POSTGRESQL_PORT: "5432"
+      POSTGRESQL_USER: bewcloud
+      POSTGRESQL_DBNAME: bewcloud
+      POSTGRESQL_PASSWORD: ${POSTGRESQL_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      PASSWORD_SALT: ${PASSWORD_SALT}
+      MFA_KEY: ${MFA_KEY}
+      MFA_SALT: ${MFA_SALT}
+      BEWCLOUD_BASE_URL: ${BEWCLOUD_BASE_URL}
+    volumes:
+      - bewcloud-files:/app/data-files
+      - ./bewcloud.config.ts:/app/bewcloud.config.ts:ro
+    depends_on:
+      bewcloud-init:
+        condition: service_completed_successfully
+      bewcloud-db:
+        condition: service_healthy
+      bewcloud-radicale:
+        condition: service_started
+
+  bewcloud-db:
+    image: postgres:18.7@sha256:eb63372c1e05c755f55fa30cbd07aecc443676fc6c0fa90b9002d01537841e1a
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bewcloud
+      POSTGRES_PASSWORD: ${POSTGRESQL_PASSWORD}
+      POSTGRES_DB: bewcloud
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bewcloud -d bewcloud"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - bewcloud-db:/var/lib/postgresql
+
+  # CalDAV/CardDAV backend; bewCloud proxies it and passes the user in X-Remote-User
+  bewcloud-radicale:
+    image: tomsquest/docker-radicale:3.7.8.0@sha256:29a9098ef9851605ca37ef3a3d5e885594c7fe91731fb6edb3194a56cfc6c54e
+    restart: unless-stopped
+    init: true
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - bewcloud-radicale:/data
+      - ./radicale.conf:/config/config:ro
+
+volumes:
+  bewcloud-files: {}
+  bewcloud-db: {}
+  bewcloud-radicale: {}
