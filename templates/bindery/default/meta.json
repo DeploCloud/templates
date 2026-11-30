@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Ebook and audiobook manager that follows authors, searches Usenet and torrent indexers, and imports finished downloads into your library.",
+  "category": "media",
+  "developedBy": {
+    "label": "vavallee",
+    "url": "https://github.com/vavallee"
+  },
+  "links": {
+    "github": "https://github.com/vavallee/bindery",
+    "website": "https://getbindery.dev",
+    "docs": [
+      "https://github.com/vavallee/bindery/blob/main/docs/DEPLOYMENT.md",
+      "https://github.com/vavallee/bindery/blob/main/docs/QUICKSTART.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first visit creates the administrator account. Indexers and a download client must be added in Settings before anything downloads."
+    }
+  ]
+}

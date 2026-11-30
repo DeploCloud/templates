@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "bindery"
+port = 8_787
+host = "${domain}"
+
+[config.env]
+BINDERY_LOG_LEVEL = "info"
+BINDERY_TRUSTED_PROXY = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"

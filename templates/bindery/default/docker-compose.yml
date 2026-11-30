@@ -1,0 +1,27 @@
+services:
+  bindery:
+    image: ghcr.io/vavallee/bindery:1.53.3@sha256:ef2f2c70c55fec187ac2a4834fa2820161dd7831503fc91e6b04f1e2e8f0d126
+    restart: unless-stopped
+    # distroless image has no chown; fresh named volumes are root-owned
+    user: "0:0"
+    expose:
+      - 8787
+    environment:
+      BINDERY_PORT: "8787"
+      BINDERY_LOG_LEVEL: ${BINDERY_LOG_LEVEL}
+      BINDERY_TRUSTED_PROXY: ${BINDERY_TRUSTED_PROXY}
+    volumes:
+      - bindery-config:/config
+      - bindery-books:/books
+      - bindery-downloads:/downloads
+    healthcheck:
+      test: ["CMD", "/bindery", "healthcheck"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  bindery-config: {}
+  bindery-books: {}
+  bindery-downloads: {}
