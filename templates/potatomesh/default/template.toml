@@ -1,0 +1,20 @@
+[variables]
+api_token = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "potatomesh"
+port = 41_447
+host = "${domain}"
+
+[config.env]
+API_TOKEN = "${api_token}"
+INSTANCE_DOMAIN = "https://${domain}"
+SITE_NAME = "PotatoMesh"
+MAP_CENTER = "38.761944,-27.090833"
+MESHTASTIC_PRESET = "#LongFast"
+MESHTASTIC_FREQ = "915MHz"
+FEDERATION = "1"
+PRIVATE = "0"

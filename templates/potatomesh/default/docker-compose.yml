@@ -1,0 +1,31 @@
+services:
+  potatomesh:
+    image: ghcr.io/l5yth/potato-mesh-web-linux-amd64:1.0.0@sha256:0a1e9e018f4c71a9437ba3e92638f746f0138071589a30ed546bf1101e6c12f8
+    restart: unless-stopped
+    command: ["ruby", "app.rb", "-p", "41447", "-o", "0.0.0.0"]
+    expose:
+      - "41447"
+    environment:
+      API_TOKEN: ${API_TOKEN}
+      INSTANCE_DOMAIN: ${INSTANCE_DOMAIN}
+      SITE_NAME: ${SITE_NAME}
+      MAP_CENTER: ${MAP_CENTER}
+      MESHTASTIC_PRESET: ${MESHTASTIC_PRESET}
+      MESHTASTIC_FREQ: ${MESHTASTIC_FREQ}
+      FEDERATION: ${FEDERATION}
+      PRIVATE: ${PRIVATE}
+    volumes:
+      - potatomesh-data:/app/.local/share/potato-mesh
+      - potatomesh-config:/app/.config/potato-mesh
+      - potatomesh-pages:/app/pages
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:41447/version"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  potatomesh-data:
+  potatomesh-config:
+  potatomesh-pages:

@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Federated community dashboard for Meshtastic, Meshcore and Reticulum LoRa meshes with a live node map, chat log, telemetry and an ingest API.",
+  "category": "networking",
+  "developedBy": {
+    "label": "l5yth",
+    "url": "https://github.com/l5yth"
+  },
+  "links": {
+    "github": "https://github.com/l5yth/potato-mesh",
+    "website": "https://potatomesh.net",
+    "docs": [
+      "https://github.com/l5yth/potato-mesh/blob/main/README.md",
+      "https://github.com/l5yth/potato-mesh/blob/main/DOCKER.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The dashboard stays empty until an ingestor connected to a LoRa radio posts to it. Run the PotatoMesh ingestor next to your radio with INSTANCE_DOMAIN set to this app's URL and API_TOKEN copied from this app's environment."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
