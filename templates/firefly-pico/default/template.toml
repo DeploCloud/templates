@@ -1,0 +1,15 @@
+[variables]
+app_key = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "firefly-pico"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+FIREFLY_URL = "https://firefly.example.com"
+APP_KEY = "${app_key}"
+TZ = "UTC"
