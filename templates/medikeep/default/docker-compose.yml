@@ -1,0 +1,53 @@
+services:
+  medikeep:
+    image: ghcr.io/afairgiant/medikeep:v0.75.0@sha256:2e3059e8f3262a5cc5ae21db75526f105754197ace90d56be6b624e43fbaa943
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DB_HOST: medikeep-db
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      SECRET_KEY: ${SECRET_KEY}
+      ADMIN_DEFAULT_PASSWORD: ${ADMIN_DEFAULT_PASSWORD}
+      TZ: ${TZ}
+      LOG_LEVEL: INFO
+      DEBUG: "false"
+      ENABLE_API_DOCS: "false"
+      ENABLE_SSL: "false"
+    volumes:
+      - medikeep-uploads:/app/uploads
+      - medikeep-logs:/app/logs
+      - medikeep-backups:/app/backups
+    depends_on:
+      medikeep-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+
+  medikeep-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - medikeep-db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  medikeep-uploads: {}
+  medikeep-logs: {}
+  medikeep-backups: {}
+  medikeep-db-data: {}
