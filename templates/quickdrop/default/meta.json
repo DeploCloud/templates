@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted file sharing, pastebin and URL shortener with password-protected encrypted uploads, expiring share links and a web admin panel.",
+  "category": "storage",
+  "developedBy": {
+    "label": "RoastSlav",
+    "url": "https://github.com/RoastSlav"
+  },
+  "links": {
+    "github": "https://github.com/RoastSlav/quickdrop",
+    "docs": [
+      "https://github.com/RoastSlav/quickdrop#installation",
+      "https://github.com/RoastSlav/quickdrop#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /admin/setup right after the first deploy to set the admin password; until then anyone reaching the instance can claim it.",
+      "link": "https://github.com/RoastSlav/quickdrop#admin-panel"
+    }
+  ]
+}

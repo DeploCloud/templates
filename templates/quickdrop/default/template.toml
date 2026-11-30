@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "quickdrop"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+SERVER_SERVLET_SESSION_COOKIE_SECURE = "true"
