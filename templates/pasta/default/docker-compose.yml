@@ -1,0 +1,15 @@
+services:
+  pasta:
+    image: cglatot/pasta:3.0.0@sha256:01f77d8ac9eb3fc203e648d8e33ae4c16c8007ec2b1fbfc95b652d6043014db1
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      PORT: 80
+      PASTA_MODE: server
+      PASTA_CONFIG_DIR: /config
+    volumes:
+      - pasta-config:/config
+
+volumes:
+  pasta-config: {}
