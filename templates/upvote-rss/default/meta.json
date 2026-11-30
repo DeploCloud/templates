@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Generates filtered RSS feeds from Reddit, Hacker News, Lemmy, Lobsters, PieFed, Mbin and GitHub, with optional article content and AI summaries.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "John Warne",
+    "url": "https://github.com/johnwarne"
+  },
+  "links": {
+    "github": "https://github.com/johnwarne/upvote-rss",
+    "website": "https://www.upvote-rss.com/",
+    "docs": [
+      "https://github.com/johnwarne/upvote-rss#environment-variables",
+      "https://github.com/johnwarne/upvote-rss#reddit-app-setup"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Reddit feeds need a Reddit app: set REDDIT_USER, REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET in the environment. Other platforms work without setup.",
+      "link": "https://github.com/johnwarne/upvote-rss#reddit-app-setup"
+    }
+  ]
+}
