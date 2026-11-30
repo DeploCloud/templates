@@ -1,0 +1,9 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "meshtastic-web"
+port = 8_080
+host = "${domain}"
+
+[config.env]

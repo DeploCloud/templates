@@ -1,0 +1,6 @@
+services:
+  meshtastic-web:
+    image: ghcr.io/meshtastic/web:2.8.0@sha256:c351469fc02b3cb6db4ae0c79220ba0dd503e0cf13603cb20d9b5284dc4aa48f
+    restart: unless-stopped
+    expose:
+      - 8080
