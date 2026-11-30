@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Media server that plays your own movies and TV shows and streams from torrent, debrid, Usenet and IPTV sources, with watch tracking, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "Hound Media Server",
+    "url": "https://github.com/Hound-Media-Server"
+  },
+  "links": {
+    "github": "https://github.com/Hound-Media-Server/hound",
+    "website": "https://hound-media-server.github.io/hound-site/",
+    "docs": [
+      "https://hound-media-server.github.io/hound-site/installation.html",
+      "https://hound-media-server.github.io/hound-site/provider.html",
+      "https://hound-media-server.github.io/hound-site/library.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first start creates the account admin with password \"password\". Log in and change it right away.",
+      "link": "https://hound-media-server.github.io/hound-site/installation.html"
+    },
+    {
+      "type": "warning",
+      "message": "Hound cannot play or download anything until you add a stream provider (for example an AIOStreams manifest URL) under Provider Profiles in the admin panel.",
+      "link": "https://hound-media-server.github.io/hound-site/provider.html"
+    }
+  ]
+}

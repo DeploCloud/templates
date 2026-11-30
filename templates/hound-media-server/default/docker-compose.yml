@@ -1,0 +1,38 @@
+services:
+  hound-media-server:
+    image: houndmediaserver/hound:0.4.4-beta@sha256:be713bf5007466d0e732cb9accdc0ab4f7ad3994d52375d2e583b24cd930c069
+    restart: unless-stopped
+    expose:
+      - 2323
+    depends_on:
+      hound-media-server-db:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: hound-media-server-db
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: hound_db
+      POSTGRES_USER: hound
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      HOUND_SECRET: ${HOUND_SECRET}
+    volumes:
+      - "hound-data:/app/Hound Data"
+
+  hound-media-server-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hound_db
+      POSTGRES_USER: hound
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - hound-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hound -d hound_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  hound-data: {}
+  hound-db: {}
