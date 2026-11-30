@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Spotnet client and newznab-compatible Usenet indexer with a web UI, scheduled spot retrieval and a bundled MySQL database.",
+  "category": "media",
+  "developedBy": {
+    "label": "Spotweb",
+    "url": "https://github.com/spotweb"
+  },
+  "links": {
+    "github": "https://github.com/spotweb/spotweb",
+    "docs": [
+      "https://github.com/spotweb/spotweb/wiki",
+      "https://github.com/edv/docker-spotweb#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the default password spotweb and change it right away. Registration is open by default, and spots only appear after you add a Usenet (NNTP) server account in the settings."
+    }
+  ]
+}
