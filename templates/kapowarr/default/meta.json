@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Comic book library manager in the style of the *arr suite that finds, downloads, renames and organizes comic volumes using ComicVine metadata.",
+  "category": "media",
+  "developedBy": {
+    "label": "Casvt",
+    "url": "https://github.com/Casvt"
+  },
+  "links": {
+    "github": "https://github.com/Casvt/Kapowarr",
+    "website": "https://casvt.github.io/Kapowarr/",
+    "docs": [
+      "https://casvt.github.io/Kapowarr/installation/docker/",
+      "https://casvt.github.io/Kapowarr/installation/setup_after_installation/",
+      "https://casvt.github.io/Kapowarr/settings/general/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI is open without login on first start. Enable authentication under Settings > General right away, then add a ComicVine API key and the root folder /comics.",
+      "link": "https://casvt.github.io/Kapowarr/installation/setup_after_installation/"
+    }
+  ]
+}
