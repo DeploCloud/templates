@@ -1,0 +1,17 @@
+services:
+  posterr:
+    image: petersem/posterr:v1.21.18@sha256:414716fac8de3c5328745426a65074fda3ded943337863349e76badede0b08e5
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      TZ: ${TZ}
+      NODE_ENV: production
+      BASEPATH: ""
+    volumes:
+      - posterr-config:/usr/src/app/config
+      - posterr-custom:/usr/src/app/public/custom
+
+volumes:
+  posterr-config: {}
+  posterr-custom: {}
