@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "airsonic-refix"
+port = 80
+host = "${domain}"
+
+[config.env]
+SERVER_URL = ""
