@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fenrus"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+REVERSE_PROXY_FORWARDED_HEADERS = "true"
+REVERSE_PROXY_NETWORK = "172.16.0.0"
+REVERSE_PROXY_PREFIX = "12"

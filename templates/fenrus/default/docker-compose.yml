@@ -1,0 +1,16 @@
+services:
+  fenrus:
+    image: revenz/fenrus:26.10@sha256:7728749bb98c3b0862c853ebf9f741d7e43fddcd84a1ddb8ac73d03ae9741f99
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      TZ: ${TZ}
+      ReverseProxySettings__UseForwardedHeaders: ${REVERSE_PROXY_FORWARDED_HEADERS}
+      ReverseProxySettings__KnownIPv4Network__IpAddress: ${REVERSE_PROXY_NETWORK}
+      ReverseProxySettings__KnownIPv4Network__PrefixLength: ${REVERSE_PROXY_PREFIX}
+    volumes:
+      - fenrus-data:/app/data
+
+volumes:
+  fenrus-data: {}

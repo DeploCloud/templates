@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Personal home page and dashboard with quick links, smart app widgets, search and per-user configurable groups.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "revenz",
+    "url": "https://github.com/revenz"
+  },
+  "links": {
+    "github": "https://github.com/revenz/Fenrus",
+    "docs": [
+      "https://github.com/revenz/Fenrus#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Register on the login page right after deploying: the first user created becomes the admin. Then turn off open registrations under System if others should not sign up."
+    }
+  ]
+}
