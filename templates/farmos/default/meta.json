@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based farm record keeping for assets, logs, maps and plans, with a PostgreSQL database and persistent site files.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "farmOS",
+    "url": "https://farmos.org/"
+  },
+  "links": {
+    "github": "https://github.com/farmOS/farmOS",
+    "website": "https://farmos.org/",
+    "docs": [
+      "https://farmos.org/hosting/docker/",
+      "https://farmos.org/hosting/install/",
+      "https://farmos.org/guide/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visit opens the web installer. Choose PostgreSQL and enter database name farm, user farm, the password from the FARMOS_DB_PASSWORD variable and, under Advanced options, host farmos-db. The account created there becomes the administrator.",
+      "link": "https://farmos.org/hosting/install/"
+    }
+  ]
+}
