@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source resource scheduling and booking system with a MariaDB database and a background job runner for reminders.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "LibreBooking",
+    "url": "https://github.com/LibreBooking"
+  },
+  "links": {
+    "github": "https://github.com/LibreBooking/librebooking",
+    "website": "https://librebooking.readthedocs.io/",
+    "docs": [
+      "https://librebooking.readthedocs.io/en/latest/INSTALLATION.html",
+      "https://librebooking.readthedocs.io/en/latest/BASIC-CONFIGURATION.html",
+      "https://github.com/LibreBooking/docker/blob/master/SETUP.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After deploying, open /Web/install, enter LB_INSTALL_PASSWORD, use the database user and password from LB_DATABASE_USER and LB_DATABASE_PASSWORD, leave the create database and create user options unchecked, then register the first account with the LB_ADMIN_EMAIL address to get admin rights."
+    }
+  ]
+}
