@@ -1,0 +1,17 @@
+services:
+  sharkord:
+    image: sharkord/sharkord:v0.0.32@sha256:4ecf67d929a6138682fe2fca41b798c2cdd7c39797e11f9835266a67d6c6286b
+    restart: unless-stopped
+    expose:
+      - 4991
+    volumes:
+      - sharkord-data:/home/bun/.config/sharkord
+    healthcheck:
+      test: ["CMD", "bun", "-e", "fetch('http://127.0.0.1:4991/healthz').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  sharkord-data: {}
