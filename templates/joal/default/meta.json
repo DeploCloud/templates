@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Ratio emulator that announces fake seeding stats to BitTorrent trackers, controlled from a token-protected web UI.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Anthony Raymond",
+    "url": "https://github.com/anthonyraymond"
+  },
+  "links": {
+    "github": "https://github.com/anthonyraymond/joal",
+    "docs": [
+      "https://github.com/anthonyraymond/joal#how-to-use"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI lives at https://<your domain>/<JOAL_PATH_PREFIX>/ui/ and the root URL returns nothing. In the UI connection settings enter your domain, port 443, the JOAL_PATH_PREFIX and the JOAL_SECRET_TOKEN values from the environment variables."
+    }
+  ]
+}

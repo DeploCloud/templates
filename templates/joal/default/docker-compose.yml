@@ -1,0 +1,30 @@
+services:
+  joal:
+    image: anthonyraymond/joal:2.1.37@sha256:fc942567c5649b29377e50aa0ca934e4750534d02b4ecf5a0eda3984630f35d7
+    restart: unless-stopped
+    expose:
+      - 8080
+    # JOAL refuses to start without config.json and a clients folder in /data
+    entrypoint:
+      - sh
+      - -c
+      - |
+        mkdir -p /data/clients /data/torrents
+        [ -f /data/config.json ] || cp /seed/config.json /data/config.json
+        cp /seed/clients/*.client /data/clients/
+        exec java -jar /joal/joal.jar "$$@"
+      - joal
+    command:
+      - --joal-conf=/data
+      - --spring.main.web-environment=true
+      - --server.port=8080
+      - --joal.ui.path.prefix=${JOAL_PATH_PREFIX}
+      - --joal.ui.secret-token=${JOAL_SECRET_TOKEN}
+    volumes:
+      - joal-data:/data
+      - ./config.json:/seed/config.json:ro
+      - ./qbittorrent-5.1.4.client:/seed/clients/qbittorrent-5.1.4.client:ro
+      - ./deluge-2.1.1.client:/seed/clients/deluge-2.1.1.client:ro
+
+volumes:
+  joal-data: {}
