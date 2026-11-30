@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fluidcalendar"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+DATABASE_URL = "postgresql://fluid:${db_password}@fluidcalendar-db:5432/fluid_calendar"
+NEXTAUTH_URL = "https://${domain}"
+NEXTAUTH_SECRET = "${base64:48}"
