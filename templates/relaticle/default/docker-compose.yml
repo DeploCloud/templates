@@ -1,0 +1,139 @@
+x-relaticle-env: &relaticle-env
+  APP_NAME: Relaticle
+  APP_ENV: production
+  APP_KEY: ${APP_KEY}
+  APP_DEBUG: "false"
+  APP_TIMEZONE: ${APP_TIMEZONE}
+  APP_URL: ${APP_URL}
+  TRUSTED_HOSTS: localhost
+  REQUIRE_EMAIL_VERIFICATION: ${REQUIRE_EMAIL_VERIFICATION}
+  LOG_CHANNEL: stderr
+  LOG_LEVEL: warning
+  DB_CONNECTION: pgsql
+  DB_HOST: relaticle-db
+  DB_PORT: "5432"
+  DB_DATABASE: relaticle
+  DB_USERNAME: relaticle
+  DB_PASSWORD: ${DB_PASSWORD}
+  REDIS_HOST: relaticle-redis
+  REDIS_PORT: "6379"
+  REDIS_PASSWORD: ${REDIS_PASSWORD}
+  CACHE_STORE: redis
+  SESSION_DRIVER: redis
+  QUEUE_CONNECTION: redis
+  BROADCAST_CONNECTION: reverb
+  BROADCAST_REVERB_HOST: relaticle-reverb
+  BROADCAST_REVERB_PORT: "8080"
+  BROADCAST_REVERB_SCHEME: http
+  ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+  OPENAI_API_KEY: ${OPENAI_API_KEY}
+  MAIL_MAILER: ${MAIL_MAILER}
+  MAIL_HOST: ${MAIL_HOST}
+  MAIL_PORT: ${MAIL_PORT}
+  MAIL_USERNAME: ${MAIL_USERNAME}
+  MAIL_PASSWORD: ${MAIL_PASSWORD}
+  MAIL_ENCRYPTION: ${MAIL_ENCRYPTION}
+  MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
+  MAIL_FROM_NAME: Relaticle
+  AUTORUN_ENABLED: "false"
+
+x-relaticle: &relaticle
+  image: ghcr.io/relaticle/relaticle:3.11.1@sha256:f14e4b3d04e7340aec565f12d52f019a876694a43b3daa20fd826278bd0892ab
+  restart: unless-stopped
+  environment: *relaticle-env
+  volumes:
+    - relaticle-storage:/var/www/html/storage/app
+
+services:
+  relaticle:
+    <<: *relaticle
+    expose:
+      - 8080
+    environment:
+      <<: *relaticle-env
+      # Only the web container runs migrations and cache warmup on start.
+      AUTORUN_ENABLED: "true"
+      AUTORUN_LARAVEL_MIGRATION: "true"
+      AUTORUN_LARAVEL_MIGRATION_ISOLATION: "true"
+    volumes:
+      - relaticle-storage:/var/www/html/storage/app
+      - ./reverb.conf:/etc/nginx/server-opts.d/reverb.conf:ro
+    depends_on:
+      relaticle-db:
+        condition: service_healthy
+      relaticle-redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/up"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+
+  relaticle-horizon:
+    <<: *relaticle
+    command: ["php", "/var/www/html/artisan", "horizon"]
+    stop_signal: SIGTERM
+    volumes:
+      - relaticle-storage:/var/www/html/storage/app
+      - ./horizon-environments.php:/var/www/html/config/horizon/environments.php:ro
+    depends_on:
+      relaticle:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "healthcheck-horizon"]
+      start_period: 10s
+
+  relaticle-scheduler:
+    <<: *relaticle
+    command: ["php", "/var/www/html/artisan", "schedule:work"]
+    stop_signal: SIGTERM
+    depends_on:
+      relaticle:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "healthcheck-schedule"]
+      start_period: 10s
+
+  relaticle-reverb:
+    <<: *relaticle
+    command: ["php", "/var/www/html/artisan", "reverb:start", "--host=0.0.0.0", "--port=8080"]
+    stop_signal: SIGTERM
+    depends_on:
+      relaticle:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "healthcheck-reverb"]
+      start_period: 10s
+
+  relaticle-db:
+    image: postgres:17.12-alpine@sha256:526f86d93c6ea08fd3f1fe5605650cacc781b2c6013169a0ad8f42c7d3d84f32
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: relaticle
+      POSTGRES_USER: relaticle
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - relaticle-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U relaticle -d relaticle"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  relaticle-redis:
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    volumes:
+      - relaticle-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "--no-auth-warning", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  relaticle-storage: {}
+  relaticle-db: {}
+  relaticle-redis: {}

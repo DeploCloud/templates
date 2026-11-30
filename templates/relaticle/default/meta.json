@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source CRM for companies, people, opportunities, tasks and notes, with a REST API, an MCP server for AI agents, PostgreSQL and Redis.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Relaticle",
+    "url": "https://github.com/relaticle"
+  },
+  "links": {
+    "github": "https://github.com/relaticle/relaticle",
+    "website": "https://relaticle.com",
+    "docs": [
+      "https://relaticle.com/developers/self-hosting",
+      "https://relaticle.com/developers/mcp"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "No account exists after the first deploy. Open a terminal in the relaticle container, run php artisan make:filament-user, pick the app panel, then sign in at /app. Mail is only written to the logs until you set the MAIL_* variables.",
+      "link": "https://relaticle.com/developers/self-hosting"
+    }
+  ]
+}
