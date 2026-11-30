@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Email test server for development that accepts all SMTP mail and shows the formatted message, headers, raw source and attachments in a live web UI with a JSON API.",
+  "category": "development",
+  "developedBy": {
+    "label": "Tweede golf",
+    "url": "https://tweedegolf.nl"
+  },
+  "links": {
+    "github": "https://github.com/tweedegolf/mailcrab",
+    "docs": [
+      "https://github.com/tweedegolf/mailcrab#installation-and-usage",
+      "https://github.com/tweedegolf/mailcrab/blob/main/reverse_proxy.md",
+      "https://hub.docker.com/r/marlonb/mailcrab"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "MailCrab has no login: anyone who can reach the domain can read and delete caught mail. Add a credential under Settings -> Access to put the app behind HTTP basic auth.",
+      "link": "https://deplo.build/docs/guides/networking/domains-and-https#http-basic-auth"
+    },
+    {
+      "type": "info",
+      "message": "Only the web UI is published. The SMTP server is reachable only from apps in the same environment at mailcrab:1025 and needs no TLS. Messages are kept in memory and are lost on restart."
+    }
+  ]
+}

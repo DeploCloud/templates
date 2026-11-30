@@ -1,0 +1,17 @@
+services:
+  mailcrab:
+    image: marlonb/mailcrab:v1.10.0@sha256:dd0e3933e35200ed9956aeb76bb27fc700dd452bd6586448107ccf8fe411c0a1
+    restart: unless-stopped
+    expose:
+      - 1080
+      - 1025
+    environment:
+      HTTP_PORT: 1080
+      SMTP_PORT: 1025
+      MAILCRAB_RETENTION_PERIOD: ${MAILCRAB_RETENTION_PERIOD}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:1080/api/version"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

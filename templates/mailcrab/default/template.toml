@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mailcrab"
+port = 1_080
+host = "${domain}"
+
+[config.env]
+MAILCRAB_RETENTION_PERIOD = "86400"
