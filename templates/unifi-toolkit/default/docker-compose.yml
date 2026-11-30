@@ -1,0 +1,29 @@
+services:
+  unifi-toolkit:
+    image: ghcr.io/crosstalk-solutions/unifi-toolkit:1.13.6@sha256:1b955163482e1434e27af8ed09a4d2366b1005b7d044fc97c9925d2b3123f9b6
+    restart: unless-stopped
+    # The app only accepts a bcrypt hash, so derive it from the generated password at start.
+    command:
+      - python
+      - -c
+      - "import os, bcrypt; os.environ['AUTH_PASSWORD_HASH'] = bcrypt.hashpw(os.environ['AUTH_PASSWORD'].encode(), bcrypt.gensalt()).decode(); os.execvp('python', ['python', 'run.py'])"
+    expose:
+      - "8000"
+    environment:
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      DEPLOYMENT_TYPE: production
+      DOMAIN: ${DOMAIN}
+      AUTH_USERNAME: ${AUTH_USERNAME}
+      AUTH_PASSWORD: ${AUTH_PASSWORD}
+      LOG_LEVEL: INFO
+    volumes:
+      - unifi-toolkit-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  unifi-toolkit-data:
