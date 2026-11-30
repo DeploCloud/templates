@@ -1,0 +1,47 @@
+services:
+  plmail:
+    image: ghcr.io/karatektus/pl_mail:0.4.5@sha256:52c8723bf13ba022291e4eb21166d11030dc9b0a1be4c7aedccfedd1f65106d6
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 35s
+    expose:
+      - "80"
+    environment:
+      APP_ENV: prod
+      APP_ALL_IN_ONE: "1"
+      APP_STORAGE_DIR: /app/var/data
+      APP_SECRETS_DIR: /app/var/data/secrets
+      APP_SECRETS_FILE: /app/var/data/secrets/generated.env
+      APP_PUBLIC_URL: ${APP_PUBLIC_URL}
+      DEFAULT_URI: ${APP_PUBLIC_URL}
+      DATABASE_URL: postgresql://plmail:${DB_PASSWORD}@plmail-db:5432/plmail?serverVersion=18&charset=utf8
+    volumes:
+      - plmail-data:/app/var/data
+      - plmail-caddy-data:/data
+      - plmail-caddy-config:/config
+    depends_on:
+      plmail-db:
+        condition: service_healthy
+
+  plmail-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: plmail
+      POSTGRES_USER: plmail
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "pg_stat_statements.track=top"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U plmail -d plmail"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    volumes:
+      - plmail-db-data:/var/lib/postgresql
+
+volumes:
+  plmail-data:
+  plmail-caddy-data:
+  plmail-caddy-config:
+  plmail-db-data:
