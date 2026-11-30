@@ -1,0 +1,13 @@
+[variables]
+root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "arcadedb"
+port = 2_480
+host = "${domain}"
+
+[config.env]
+ARCADEDB_ROOT_PASSWORD = "${root_password}"

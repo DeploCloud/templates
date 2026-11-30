@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Multi-model database for graphs, documents, key/value, time series and vectors, with the Studio web console and HTTP API.",
+  "category": "database",
+  "developedBy": {
+    "label": "Arcade Data",
+    "url": "https://arcadedb.com/"
+  },
+  "links": {
+    "github": "https://github.com/ArcadeData/arcadedb",
+    "website": "https://arcadedb.com/",
+    "docs": [
+      "https://docs.arcadedb.com/arcadedb/how-to/operations/docker",
+      "https://docs.arcadedb.com/arcadedb/tools/studio/main"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in to Studio as root with the password in the ARCADEDB_ROOT_PASSWORD environment variable. It is applied only on the first start; change it later from Studio, not by editing the variable."
+    }
+  ]
+}
