@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "tracefinity"
+port = 3000
+host = "${domain}"
+
+[config.env]
+GOOGLE_API_KEY = ""

@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn photos of your tools into traced outlines and custom gridfinity bins, exported as STL or 3MF for 3D printing.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Tracefinity",
+    "url": "https://github.com/tracefinity"
+  },
+  "links": {
+    "github": "https://github.com/tracefinity/tracefinity",
+    "docs": [
+      "https://github.com/tracefinity/tracefinity#readme",
+      "https://github.com/tracefinity/tracefinity/blob/main/docs/auth.md",
+      "https://github.com/tracefinity/tracefinity/blob/main/docs/resource-requirements.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor is prompted to create the administrator account. Open the app right after deployment to claim it.",
+      "link": "https://github.com/tracefinity/tracefinity/blob/main/docs/auth.md"
+    },
+    {
+      "type": "info",
+      "message": "Local tracing models need at least 2 GB of RAM and a CPU with AVX support. Set GOOGLE_API_KEY to trace with Gemini instead.",
+      "link": "https://github.com/tracefinity/tracefinity/blob/main/docs/resource-requirements.md"
+    }
+  ]
+}
