@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Nintendo Switch library manager with a web UI that identifies, verifies and organizes your files and serves them as a shop to Switch clients.",
+  "category": "media",
+  "developedBy": {
+    "label": "a1ex4",
+    "url": "https://github.com/a1ex4"
+  },
+  "links": {
+    "github": "https://github.com/a1ex4/ownfoil",
+    "docs": [
+      "https://github.com/a1ex4/ownfoil/blob/master/Install.md",
+      "https://github.com/a1ex4/ownfoil/blob/master/Usage.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated USER_ADMIN_PASSWORD from the environment. The web UI cannot upload games: copy your nsp, nsz, xci or xcz files into the games volume mounted at /games, then set the Shop URL to your domain in Settings.",
+      "link": "https://github.com/a1ex4/ownfoil/blob/master/Usage.md#first-steps"
+    }
+  ]
+}
