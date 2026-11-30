@@ -1,0 +1,37 @@
+services:
+  drop:
+    image: ghcr.io/drop-oss/drop:v0.3.5@sha256:c076aecec2f3b53bdb682c6f032ee12da825ee1bf31e0f99d4598c8d90699ec1
+    restart: unless-stopped
+    init: true
+    depends_on:
+      drop-db:
+        condition: service_healthy
+    expose:
+      - "3000"
+    volumes:
+      - drop-library:/library
+      - drop-data:/data
+    environment:
+      DATABASE_URL: postgres://drop:${DB_PASSWORD}@drop-db:5432/drop
+      EXTERNAL_URL: ${EXTERNAL_URL}
+
+  drop-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U drop -d drop"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    volumes:
+      - drop-db-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: drop
+      POSTGRES_DB: drop
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+
+volumes:
+  drop-library:
+  drop-data:
+  drop-db-data:
