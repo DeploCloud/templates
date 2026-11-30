@@ -1,0 +1,46 @@
+services:
+  "015":
+    image: fudaoyuanicu/015-app:0.16.0@sha256:6e9958013ba4ceedfb0635e198dab8dc85551902cca6ec1a5ba12cd041a0dc12
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - 015-uploads:/uploads
+      - ./config.yaml:/app/config.yaml:ro
+    depends_on:
+      015-redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:80/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  015-worker:
+    image: fudaoyuanicu/015-worker:0.16.0@sha256:57c7bbb3f51d76c371bdfb8796b89ca6ea260ac73abcf435912a35bdd37ad806
+    restart: unless-stopped
+    volumes:
+      - 015-uploads:/uploads
+      - ./config.yaml:/config.yaml:ro
+    depends_on:
+      015-redis:
+        condition: service_healthy
+
+  015-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD}
+    volumes:
+      - 015-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  015-uploads: {}
+  015-redis-data: {}

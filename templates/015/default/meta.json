@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted temporary file and text sharing with one-time links, expiring downloads, chunked resumable uploads and image compression.",
+  "category": "storage",
+  "developedBy": {
+    "label": "keven1024",
+    "url": "https://github.com/keven1024"
+  },
+  "links": {
+    "github": "https://github.com/keven1024/015",
+    "website": "https://send.keven.fyi",
+    "docs": [
+      "https://github.com/keven1024/015#readme",
+      "https://github.com/keven1024/015/blob/main/config.example.yaml"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "015 has no accounts or login: anyone who can reach the site can upload files and text, up to the upload.maximum quota set in config.yaml (100GiB by default). Lower it or restrict access if the instance should not be public.",
+      "link": "https://github.com/keven1024/015/blob/main/config.example.yaml"
+    }
+  ]
+}
