@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "opentodo"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+OPENTODO_BASE_URL = "https://${domain}"
+OPENTODO_ALLOW_SIGNUP = "false"
