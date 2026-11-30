@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted game distribution platform: import your game library and download it to the Drop desktop client, with a web store, collections and metadata, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "Drop OSS",
+    "url": "https://github.com/Drop-OSS"
+  },
+  "links": {
+    "github": "https://github.com/Drop-OSS/drop",
+    "website": "https://droposs.org",
+    "docs": [
+      "https://droposs.org/docs/admin/quickstart/",
+      "https://droposs.org/docs/admin/guides/creating-library/",
+      "https://droposs.org/docs/admin/guides/exposing/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first start Drop prints a one-time setup link (/setup?token=TOKEN) in the drop service logs. Open it to create the admin account before anyone else does.",
+      "link": "https://droposs.org/docs/admin/quickstart/"
+    }
+  ]
+}
