@@ -1,0 +1,14 @@
+services:
+  subs:
+    image: ghcr.io/ajnart/subs:3.0.0@sha256:f513b17f5a5c6b71a17d1092869dc4e0286304251db0813aff5b22900cc0767b
+    restart: unless-stopped
+    expose:
+      - 7574
+    environment:
+      SUBS_ORIGIN: ${SUBS_ORIGIN}
+      SUBS_SETUP_TOKEN: ${SUBS_SETUP_TOKEN}
+    volumes:
+      - subs-data:/data
+
+volumes:
+  subs-data: {}
