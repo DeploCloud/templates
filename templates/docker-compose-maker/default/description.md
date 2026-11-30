@@ -1,0 +1,1 @@
+Docker Compose Maker (DCM) is a static web app for picking self-hosted containers or stack templates, adjusting paths and settings, and exporting a `docker-compose.yaml` and `.env` file. The builder opens at `/compose/` on the assigned domain. It stores nothing on the server: your selection lives in the browser's local storage, so the template has no volumes and needs no setup.

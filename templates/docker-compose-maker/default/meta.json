@@ -1,0 +1,16 @@
+{
+  "name": "Default",
+  "shortDescription": "Web builder that turns a selection of self-hosted apps and templates into a ready-to-use docker-compose.yaml and .env file.",
+  "category": "development",
+  "developedBy": {
+    "label": "ajnart",
+    "url": "https://github.com/ajnart"
+  },
+  "links": {
+    "github": "https://github.com/ajnart/self-host",
+    "website": "https://self-host.fyi/compose",
+    "docs": [
+      "https://github.com/ajnart/self-host/blob/main/dcm/README.md"
+    ]
+  }
+}
