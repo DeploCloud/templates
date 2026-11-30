@@ -1,0 +1,22 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+
+[[config.mounts]]
+filePath = "initdb/create-databases.sql"
+content = """
+CREATE DATABASE "chaptarr-log" OWNER chaptarr;
+CREATE DATABASE "chaptarr-cache" OWNER chaptarr;
+"""
+
+[[config.domains]]
+serviceName = "chaptarr"
+port = 8789
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+TZ = "UTC"
+DB_PASSWORD = "${db_password}"

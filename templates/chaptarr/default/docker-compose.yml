@@ -1,0 +1,33 @@
+services:
+  chaptarr-init:
+    image: chaptarr/chaptarr:0.9.1000@sha256:bacb27cc04abe1900412df45ad5ad4e392368fe3e783012824b2ad768c72daa1
+    restart: "no"
+    entrypoint:
+      - /bin/sh
+      - -c
+      - mkdir -p /data/media/books/audiobooks /data/media/books/ebooks && chown "$$PUID:$$PGID" /data /data/media /data/media/books /data/media/books/audiobooks /data/media/books/ebooks
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+    volumes:
+      - chaptarr-data:/data
+
+  chaptarr:
+    image: chaptarr/chaptarr:0.9.1000@sha256:bacb27cc04abe1900412df45ad5ad4e392368fe3e783012824b2ad768c72daa1
+    restart: unless-stopped
+    expose:
+      - 8789
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+    volumes:
+      - chaptarr-config:/config
+      - chaptarr-data:/data
+    depends_on:
+      chaptarr-init:
+        condition: service_completed_successfully
+
+volumes:
+  chaptarr-config: {}
+  chaptarr-data: {}

@@ -1,0 +1,61 @@
+services:
+  chaptarr-init:
+    image: chaptarr/chaptarr:0.9.1000@sha256:bacb27cc04abe1900412df45ad5ad4e392368fe3e783012824b2ad768c72daa1
+    restart: "no"
+    entrypoint:
+      - /bin/sh
+      - -c
+      - mkdir -p /data/media/books/audiobooks /data/media/books/ebooks && chown "$$PUID:$$PGID" /data /data/media /data/media/books /data/media/books/audiobooks /data/media/books/ebooks
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+    volumes:
+      - chaptarr-data:/data
+
+  chaptarr:
+    image: chaptarr/chaptarr:0.9.1000@sha256:bacb27cc04abe1900412df45ad5ad4e392368fe3e783012824b2ad768c72daa1
+    restart: unless-stopped
+    expose:
+      - 8789
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      Chaptarr__Postgres__Host: chaptarr-db
+      Chaptarr__Postgres__Port: "5432"
+      Chaptarr__Postgres__User: chaptarr
+      Chaptarr__Postgres__Password: ${DB_PASSWORD}
+      Chaptarr__Postgres__MainDb: chaptarr-main
+      Chaptarr__Postgres__LogDb: chaptarr-log
+      Chaptarr__Postgres__CacheDb: chaptarr-cache
+    volumes:
+      - chaptarr-config:/config
+      - chaptarr-data:/data
+    depends_on:
+      chaptarr-init:
+        condition: service_completed_successfully
+      chaptarr-db:
+        condition: service_healthy
+
+  chaptarr-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: chaptarr
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: chaptarr-main
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -h 127.0.0.1 -U chaptarr -d chaptarr-main
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - chaptarr-db:/var/lib/postgresql
+      - ./initdb/create-databases.sql:/docker-entrypoint-initdb.d/create-databases.sql:ro
+
+volumes:
+  chaptarr-config: {}
+  chaptarr-data: {}
+  chaptarr-db: {}

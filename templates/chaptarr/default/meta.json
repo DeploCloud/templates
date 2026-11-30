@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Audiobook and eBook collection manager with narrator-aware metadata, using its built-in SQLite database.",
+  "category": "media",
+  "developedBy": {
+    "label": "Chaptarr",
+    "url": "https://github.com/Chaptarr"
+  },
+  "links": {
+    "github": "https://github.com/Chaptarr/chaptarr",
+    "website": "https://wiki.chaptarr.com/",
+    "docs": [
+      "https://wiki.chaptarr.com/en/inside-chaptarr/quickstart",
+      "https://github.com/Chaptarr/chaptarr#docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Create the login on first visit, then connect a download client and indexers in Settings. Root folders are /data/media/books/audiobooks and /data/media/books/ebooks."
+    }
+  ]
+}
