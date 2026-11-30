@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Bookmarking and web page snapshot service that preserves full page copies saved from its browser addon, with feeds and ActivityPub sharing.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Adam Tauber",
+    "url": "https://github.com/asciimoo"
+  },
+  "links": {
+    "github": "https://github.com/asciimoo/omnom",
+    "website": "https://omnom.zone/",
+    "docs": [
+      "https://github.com/asciimoo/omnom/wiki/Docker",
+      "https://github.com/asciimoo/omnom/wiki/Fediverse-support",
+      "https://github.com/asciimoo/omnom/wiki/API-documentation"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Signup is disabled and no SMTP is configured. Create the first user from the omnom container terminal with ./omnom create-user <username> <email> and open the one-time login link it prints. Later, ./omnom create-token <username> login prints a new link."
+    }
+  ]
+}

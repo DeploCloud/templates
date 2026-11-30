@@ -1,0 +1,46 @@
+[variables]
+
+[config]
+[[config.mounts]]
+filePath = "config.yml"
+content = """
+app:
+  log_level: "info"
+  results_per_page: 30
+  disable_signup: true
+  create_snapshot_from_webapp: false
+  webapp_snapshotter_timeout: 15
+  debug_sql: false
+server:
+  address: "0.0.0.0:7331"
+  base_url: "https://${domain}"
+  secure_cookie: true
+db:
+  type: "sqlite"
+  connection: "./config/db.sqlite3"
+storage:
+  fs:
+    root_dir: "./static/data"
+feed:
+  items_per_page: 20
+smtp:
+  host: ""
+  port: 25
+  username: ""
+  password: ""
+  sender: "Omnom <omnom@${domain}>"
+  tls: false
+  tls_allow_insecure: false
+  send_timeout: 10
+  connection_timeout: 5
+activitypub:
+  pubkey: "./config/public.pem"
+  privkey: "./config/private.pem"
+"""
+
+[[config.domains]]
+serviceName = "omnom"
+port = 7_331
+host = "${domain}"
+
+[config.env]
