@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "koreader-sync-server"
+port = 17_200
+host = "${domain}"
+
+[config.env]
+ENABLE_USER_REGISTRATION = "true"
