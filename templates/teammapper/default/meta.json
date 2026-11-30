@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Collaborative mind mapping server: create maps without an account, share them by link and edit them together in real time.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "b310 digital",
+    "url": "https://github.com/b310-digital"
+  },
+  "links": {
+    "github": "https://github.com/b310-digital/teammapper",
+    "website": "https://teammapper.org",
+    "docs": [
+      "https://github.com/b310-digital/teammapper#readme",
+      "https://github.com/b310-digital/teammapper/blob/main/teammapper-backend/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "Maps that nobody opens for 30 days are deleted automatically. Change DELETE_AFTER_DAYS to keep them longer."
+    }
+  ]
+}
