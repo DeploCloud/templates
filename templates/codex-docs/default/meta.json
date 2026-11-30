@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Documentation and knowledge base app built on the Editor.js block editor, with a local file database and uploads storage.",
+  "category": "cms",
+  "developedBy": {
+    "label": "CodeX",
+    "url": "https://github.com/codex-team"
+  },
+  "links": {
+    "github": "https://github.com/codex-team/codex.docs",
+    "website": "https://docs.codex.so",
+    "docs": [
+      "https://docs.codex.so/getting-started",
+      "https://docs.codex.so/configuration",
+      "https://docs.codex.so/authentication"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Editing requires signing in at /auth with the generated admin password, shown in the APP_CONFIG_auth_password environment variable."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

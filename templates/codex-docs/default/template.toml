@@ -1,0 +1,37 @@
+[variables]
+admin_password = "${password:24}"
+jwt_secret = "${secret:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "codex-docs"
+port = 3_000
+host = "${domain}"
+
+# the image ships no config file; auth secrets come from APP_CONFIG_* env
+[[config.mounts]]
+filePath = "docs-config.yaml"
+content = """port: 3000
+host: "0.0.0.0"
+uploads:
+  driver: "local"
+  local:
+    path: "./uploads"
+database:
+  driver: "local"
+  local:
+    path: "./db"
+frontend:
+  title: "CodeX Docs"
+  description: "Free Docs app powered by Editor.js ecosystem"
+  startPage: ""
+  carbon:
+    serve: ""
+    placement: ""
+  menu: []
+"""
+
+[config.env]
+APP_CONFIG_auth_password = "${admin_password}"
+APP_CONFIG_auth_secret = "${jwt_secret}"
