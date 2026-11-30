@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "tubehaus-web"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+PUBLIC_URL = "https://${domain}"
+HT_PROXY = ""

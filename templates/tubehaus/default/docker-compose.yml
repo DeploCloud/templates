@@ -1,0 +1,35 @@
+services:
+  tubehaus-web:
+    image: ghcr.io/biolend83/tubehaus-web:2.1.0@sha256:713ab6ba0c8a25c45d537ebc1f0a382851d2fb746b342e86b8b6fbf688538105
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      TUBEHAUS_SITE: ":8080"
+      TUBEHAUS_AUTH: auto
+      TUBEHAUS_SERVER: tubehaus:3010
+    depends_on:
+      tubehaus:
+        condition: service_healthy
+
+  tubehaus:
+    image: ghcr.io/biolend83/tubehaus:2.1.0@sha256:76678ad51752f40a8a83c466b4b1609a55280a6fb4779bb73db2c9a29f50410e
+    restart: unless-stopped
+    init: true
+    expose:
+      - 3010
+    environment:
+      HT_WARP: "0"
+      HT_PROXY: ${HT_PROXY}
+      HT_PUBLIC_URL: ${PUBLIC_URL}
+    volumes:
+      - tubehaus-data:/data
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3010/api/p/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+
+volumes:
+  tubehaus-data: {}
