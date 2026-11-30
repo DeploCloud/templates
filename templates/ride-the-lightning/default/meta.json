@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Ride The Lightning web UI bundled with an LND node on Bitcoin mainnet using the Neutrino light client, with an auto-created wallet and password login.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Ride The Lightning",
+    "url": "https://www.ridethelightning.info/"
+  },
+  "links": {
+    "github": "https://github.com/Ride-The-Lightning/RTL",
+    "website": "https://www.ridethelightning.info/",
+    "docs": [
+      "https://github.com/Ride-The-Lightning/RTL#readme",
+      "https://github.com/Ride-The-Lightning/RTL/blob/master/.github/docs/Application_configurations.md",
+      "https://github.com/Ride-The-Lightning/RTL/blob/master/.github/docs/Channel_backups.md",
+      "https://docs.lightning.engineering/lightning-network-tools/lnd/run-lnd"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the generated APP_PASSWORD from the environment variables. While it is set there, the password cannot be changed from the RTL settings page."
+    },
+    {
+      "type": "warning",
+      "message": "This node runs on Bitcoin mainnet with real funds. The wallet seed is saved to /root/.lnd/seed.txt on first start: open a terminal in the ride-the-lightning-lnd container, run cat /root/.lnd/seed.txt, back up the 24 words offline, then delete the file. Peers cannot open inbound connections on port 9735, so channels are opened outbound only.",
+      "link": "https://docs.lightning.engineering/lightning-network-tools/lnd/disaster-recovery"
+    }
+  ]
+}
