@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Monitors GitHub, GitLab, Codeberg and Forgejo repositories for new releases and sends email or Apprise notifications.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "iamspido",
+    "url": "https://github.com/iamspido"
+  },
+  "links": {
+    "github": "https://github.com/iamspido/github-release-monitor",
+    "docs": [
+      "https://github.com/iamspido/github-release-monitor#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit, enter the AUTH_SETUP_TOKEN value from the environment variables to create the admin account. Set GITHUB_ACCESS_TOKEN to avoid the 60 requests/hour GitHub API limit."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "github-release-monitor"
+port = 3000
+host = "${domain}"
+
+[config.env]
+AUTHENTICATION_METHOD = "Basic"
+BETTER_AUTH_SECRET = "${secret:64}"
+BETTER_AUTH_URL = "https://${domain}"
+AUTH_SETUP_TOKEN = "${password:40}"
+AUTH_ENABLE_SIGNUP = "false"
+AUTH_TRUST_PROXY_HEADERS = "true"
+AUTH_TRUSTED_PROXY_HOPS = "1"
+HTTPS = "true"
+GITHUB_ACCESS_TOKEN = ""
+TZ = "UTC"
+LOG_LEVEL = "info"
+MAIL_HOST = ""
+MAIL_PORT = "587"
+MAIL_USERNAME = ""
+MAIL_PASSWORD = ""
+MAIL_FROM_ADDRESS = ""
+MAIL_TO_ADDRESS = ""
+APPRISE_URL = ""

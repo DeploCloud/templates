@@ -1,0 +1,42 @@
+services:
+  # /app/data is not in the image, so the volume starts root-owned; the app runs as UID 1001
+  github-release-monitor-init:
+    image: ghcr.io/iamspido/github-release-monitor:2.6.1@sha256:f7897b561bde4ab433da2d019c30802ffca484d0304c897b2a7f936bdbd4f55a
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "1001:1001", "/app/data"]
+    volumes:
+      - github-release-monitor-data:/app/data
+
+  github-release-monitor:
+    image: ghcr.io/iamspido/github-release-monitor:2.6.1@sha256:f7897b561bde4ab433da2d019c30802ffca484d0304c897b2a7f936bdbd4f55a
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      AUTHENTICATION_METHOD: ${AUTHENTICATION_METHOD}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      BETTER_AUTH_URL: ${BETTER_AUTH_URL}
+      AUTH_SETUP_TOKEN: ${AUTH_SETUP_TOKEN}
+      AUTH_ENABLE_SIGNUP: ${AUTH_ENABLE_SIGNUP}
+      AUTH_TRUST_PROXY_HEADERS: ${AUTH_TRUST_PROXY_HEADERS}
+      AUTH_TRUSTED_PROXY_HOPS: ${AUTH_TRUSTED_PROXY_HOPS}
+      HTTPS: ${HTTPS}
+      GITHUB_ACCESS_TOKEN: ${GITHUB_ACCESS_TOKEN}
+      TZ: ${TZ}
+      LOG_LEVEL: ${LOG_LEVEL}
+      MAIL_HOST: ${MAIL_HOST}
+      MAIL_PORT: ${MAIL_PORT}
+      MAIL_USERNAME: ${MAIL_USERNAME}
+      MAIL_PASSWORD: ${MAIL_PASSWORD}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
+      MAIL_TO_ADDRESS: ${MAIL_TO_ADDRESS}
+      APPRISE_URL: ${APPRISE_URL}
+    volumes:
+      - github-release-monitor-data:/app/data
+    depends_on:
+      github-release-monitor-init:
+        condition: service_completed_successfully
+
+volumes:
+  github-release-monitor-data: {}
