@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Read-it-later and news reading app that collects articles from feeds, webhooks and a bookmarklet, with PostgreSQL storage.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Nicolas Carlier",
+    "url": "https://github.com/ncarlier"
+  },
+  "links": {
+    "github": "https://github.com/ncarlier/readflow",
+    "website": "https://about.readflow.app",
+    "docs": [
+      "https://github.com/ncarlier/readflow#configuration",
+      "https://docs.readflow.app/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated password stored in the readflow.htpasswd file mount. Add one name:{PLAIN}password line per extra user to that file and redeploy."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
