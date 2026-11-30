@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted copy of the Threema Web client, which mirrors the chats of the Threema mobile app in a desktop browser over an end-to-end encrypted connection.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Threema GmbH",
+    "url": "https://threema.com"
+  },
+  "links": {
+    "github": "https://github.com/threema-ch/threema-web",
+    "website": "https://threema.com",
+    "docs": [
+      "https://github.com/threema-ch/threema-web/blob/master/docs/docker.md",
+      "https://github.com/threema-ch/threema-web/blob/master/docs/self_hosting.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "This is only the browser client: pair it by scanning its QR code with the Threema app on your phone, which must stay online. Signaling, TURN relay and push still go through Threema's public servers unless you configure your own."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

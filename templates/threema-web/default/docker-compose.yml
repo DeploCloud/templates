@@ -1,0 +1,6 @@
+services:
+  threema-web:
+    image: threema/threema-web:v2.6.5@sha256:c1f8f1135f3e858dd6bfb4d498bff36a0fd016fdb0921fe0454c1790b5f611ec
+    restart: unless-stopped
+    expose:
+      - 80
