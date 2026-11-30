@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Headless auto-mcs, a Minecraft server manager for creating, updating and running Paper, Fabric, Forge and Vanilla servers from a browser console, with back-ups and playit.gg tunnels.",
+  "category": "other",
+  "developedBy": {
+    "label": "Kaleb Efflandt",
+    "url": "https://github.com/macarooni-man"
+  },
+  "links": {
+    "github": "https://github.com/macarooni-man/auto-mcs",
+    "website": "https://www.auto-mcs.com",
+    "docs": [
+      "https://github.com/macarooni-man/auto-mcs/blob/main/docker/README.md",
+      "https://www.auto-mcs.com/guides/deployment/docker",
+      "https://www.auto-mcs.com/guides/deployment/headless",
+      "https://www.auto-mcs.com/guides/networking/playit"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The browser console asks for HTTP basic auth: sign in with WEB_USERNAME and the generated WEB_PASSWORD from the environment. Then create and launch a server with commands such as server create paper:latest My Server.",
+      "link": "https://github.com/macarooni-man/auto-mcs/blob/main/docker/README.md"
+    },
+    {
+      "type": "warning",
+      "message": "Only the web console is routed over HTTPS; Minecraft ports such as 25565 and the Telepath API on 7001 are not published. Let players join through the built-in playit.gg integration, which needs a free playit.gg account.",
+      "link": "https://www.auto-mcs.com/guides/networking/playit"
+    }
+  ]
+}
