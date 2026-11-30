@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "comet"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+ADMIN_DASHBOARD_PASSWORD = "${admin_password}"
+PUBLIC_BASE_URL = "https://${domain}"
