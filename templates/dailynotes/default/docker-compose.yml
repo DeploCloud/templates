@@ -1,0 +1,21 @@
+services:
+  dailynotes:
+    image: xhenxhe/dailynotes:2026.10.29-00@sha256:d7edf179cec4b3aadc53ba14a4c626dc0f9562abcb6f30ab9cfe96aadbd4319b
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      API_SECRET_KEY: "${API_SECRET_KEY}"
+      DB_ENCRYPTION_KEY: "${DB_ENCRYPTION_KEY}"
+      APP_URL: "${APP_URL}"
+      PREVENT_SIGNUPS: "${PREVENT_SIGNUPS}"
+    volumes:
+      - dailynotes-config:/app/config
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+volumes:
+  dailynotes-config: {}
