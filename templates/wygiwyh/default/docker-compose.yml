@@ -1,0 +1,58 @@
+services:
+  wygiwyh-init:
+    image: eitchtee/wygiwyh:0.28.0@sha256:d8f08eaa3e19955400746059636da91211335206a77fcce562587c80c435c826
+    restart: "no"
+    user: "0:0"
+    # the image has no attachments folder, so a fresh volume starts root-owned
+    command: ["chown", "app:app", "/usr/src/app/attachments"]
+    volumes:
+      - wygiwyh-attachments:/usr/src/app/attachments
+
+  wygiwyh:
+    image: eitchtee/wygiwyh:0.28.0@sha256:d8f08eaa3e19955400746059636da91211335206a77fcce562587c80c435c826
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      URL: ${URL}
+      HTTPS_ENABLED: "true"
+      DEBUG: "false"
+      SECRET_KEY: ${SECRET_KEY}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS}
+      TZ: ${TZ}
+      SQL_DATABASE: wygiwyh
+      SQL_USER: wygiwyh
+      SQL_PASSWORD: ${SQL_PASSWORD}
+      SQL_HOST: wygiwyh-db
+      SQL_PORT: "5432"
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      WEB_CONCURRENCY: "1"
+      WEB_THREADS: "4"
+      TASK_WORKERS: "1"
+    volumes:
+      - wygiwyh-attachments:/usr/src/app/attachments
+    depends_on:
+      wygiwyh-init:
+        condition: service_completed_successfully
+      wygiwyh-db:
+        condition: service_healthy
+
+  wygiwyh-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: wygiwyh
+      POSTGRES_USER: wygiwyh
+      POSTGRES_PASSWORD: ${SQL_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wygiwyh -d wygiwyh"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - wygiwyh-db:/var/lib/postgresql
+
+volumes:
+  wygiwyh-attachments: {}
+  wygiwyh-db: {}
