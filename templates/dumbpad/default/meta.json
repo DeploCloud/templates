@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Simple self-hosted notepad with auto-save, multiple notepads, Markdown preview, fuzzy search, real-time collaborative editing and optional PIN protection.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "DumbWare",
+    "url": "https://github.com/DumbWareio"
+  },
+  "links": {
+    "github": "https://github.com/DumbWareio/DumbPad",
+    "website": "https://dumbware.io/",
+    "docs": [
+      "https://github.com/DumbWareio/DumbPad#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The notepads are open to anyone with the URL until you set DUMBPAD_PIN to a 4-10 digit PIN in the environment and redeploy.",
+      "link": "https://github.com/DumbWareio/DumbPad#configuration"
+    }
+  ]
+}
