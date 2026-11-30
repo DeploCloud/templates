@@ -1,0 +1,14 @@
+[variables]
+setup_token = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "subs"
+port = 7_574
+host = "${domain}"
+
+[config.env]
+SUBS_ORIGIN = "https://${domain}"
+SUBS_SETUP_TOKEN = "${setup_token}"
