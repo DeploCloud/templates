@@ -1,0 +1,19 @@
+[variables]
+admin_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "aiometadata"
+port = 3_232
+host = "${domain}"
+
+[config.env]
+PORT = "3232"
+HOST_NAME = "https://${domain}"
+NODE_ENV = "production"
+LOG_LEVEL = "info"
+DATABASE_URI = "sqlite://addon/data/db.sqlite"
+REDIS_URL = "redis://aiometadata-redis:6379"
+ADMIN_KEY = "${admin_key}"

@@ -1,0 +1,42 @@
+services:
+  aiometadata:
+    image: ghcr.io/cedya77/aiometadata:4.2.3@sha256:3e4f0b479de6c58b4ceac513df0b29e0adcd3e26afdc729f2b1f709072becf74
+    restart: unless-stopped
+    init: true
+    expose:
+      - 3232
+    environment:
+      PORT: ${PORT}
+      HOST_NAME: ${HOST_NAME}
+      NODE_ENV: ${NODE_ENV}
+      LOG_LEVEL: ${LOG_LEVEL}
+      DATABASE_URI: ${DATABASE_URI}
+      REDIS_URL: ${REDIS_URL}
+      ADMIN_KEY: ${ADMIN_KEY}
+    volumes:
+      - aiometadata-data:/app/addon/data
+    depends_on:
+      aiometadata-redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3232/health/live"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  aiometadata-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: redis-server --appendonly yes --save 3600 1
+    volumes:
+      - aiometadata-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  aiometadata-data: {}
+  aiometadata-redis: {}
