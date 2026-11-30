@@ -1,0 +1,22 @@
+[variables]
+admin_password = "${password:24}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "scryer"
+port = 8080
+host = "${domain}"
+
+[config.env]
+PUID = "0"
+PGID = "0"
+TZ = "Etc/UTC"
+SCRYER_PUBLIC_URL = "https://${domain}"
+SCRYER_AUTH_ENABLED = "true"
+SCRYER_ADMIN_PASSWORD = "${admin_password}"
+SCRYER_DB_URL = "postgres://scryer-db:5432/scryer?sslmode=disable"
+SCRYER_DB_USER = "scryer"
+SCRYER_DB_PASSWORD = "${db_password}"

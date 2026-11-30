@@ -1,0 +1,26 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted media manager for movies, TV series and anime that searches indexers, handles downloads and subtitles, and organizes your library, backed by PostgreSQL for large libraries.",
+  "category": "media",
+  "developedBy": {
+    "label": "Scryer Media",
+    "url": "https://github.com/scryer-media"
+  },
+  "links": {
+    "github": "https://github.com/scryer-media/scryer",
+    "website": "https://www.scryer.media/scryer/",
+    "docs": [
+      "https://www.scryer.media/scryer/docs/installation/docker/",
+      "https://www.scryer.media/scryer/docs/installation/configuration/",
+      "https://www.scryer.media/scryer/docs/installation/postgresql/",
+      "https://www.scryer.media/scryer/docs/installation/first-run-setup/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated SCRYER_ADMIN_PASSWORD from the environment variables; Scryer then asks you to choose a new password. Indexers and download clients are configured in the UI after login, and the download client must write to the same media volume mounted at /data.",
+      "link": "https://www.scryer.media/scryer/docs/installation/first-run-setup/"
+    }
+  ]
+}
