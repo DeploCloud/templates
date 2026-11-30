@@ -1,0 +1,22 @@
+services:
+  openinary:
+    image: openinary/openinary:v0.10.0@sha256:9ed738d63ec2a1d899df933d02ce9b2f9840fc3a23e76a54d161377f55ca0a3e
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - openinary-cache:/app/apps/api/cache
+      - openinary-public:/app/apps/api/public
+      - openinary-data:/app/data
+    environment:
+      NODE_ENV: production
+      MODE: fullstack
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      BETTER_AUTH_URL: ${BETTER_AUTH_URL}
+      API_SECRET: ${API_SECRET}
+      MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
+
+volumes:
+  openinary-cache: {}
+  openinary-public: {}
+  openinary-data: {}

@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "openinary"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+BETTER_AUTH_SECRET = "${secret:64}"
+BETTER_AUTH_URL = "https://${domain}"
+API_SECRET = "${secret:64}"
+MAX_FILE_SIZE_MB = "50"
