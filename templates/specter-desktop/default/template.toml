@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "specter-desktop"
+port = 25_441
+host = "${domain}"
+
+[config.env]
+SECRET_KEY = "${secret:48}"

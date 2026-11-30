@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Web wallet manager for Bitcoin Core and Electrum backends, built for hardware wallets, multisig setups and PSBT signing.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Cryptoadvance",
+    "url": "https://github.com/cryptoadvance"
+  },
+  "links": {
+    "github": "https://github.com/cryptoadvance/specter-desktop",
+    "website": "https://specter.solutions/",
+    "docs": [
+      "https://docs.specter.solutions/desktop/",
+      "https://docs.specter.solutions/desktop/connect-your-node/",
+      "https://docs.specter.solutions/desktop/install_guide/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Specter starts with no login. Right after deployment open Settings > Authentication and enable a password or multiple users, otherwise anyone with the URL can see your wallets.",
+      "link": "https://docs.specter.solutions/desktop/faq/"
+    },
+    {
+      "type": "warning",
+      "message": "No Bitcoin node is included. Connect Specter to your own Bitcoin Core RPC endpoint or to an Electrum server during the first-run setup."
+    }
+  ]
+}
