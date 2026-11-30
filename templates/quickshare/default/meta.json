@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Simple self-hosted file sharing server with resumable uploads, folder sharing links, multiple users and quotas, built with Go and React.",
+  "category": "storage",
+  "developedBy": {
+    "label": "ihexxa",
+    "url": "https://github.com/ihexxa"
+  },
+  "links": {
+    "github": "https://github.com/ihexxa/quickshare",
+    "website": "https://ihexxa.github.io/quickshare.site",
+    "docs": [
+      "https://github.com/ihexxa/quickshare#run-in-docker-recommended",
+      "https://github.com/ihexxa/quickshare/blob/main/docs/doc.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the admin user name and password from the DEFAULTADMIN and DEFAULTADMINPWD environment variables. They only apply on the first start; change the password in the UI afterwards."
+    }
+  ]
+}

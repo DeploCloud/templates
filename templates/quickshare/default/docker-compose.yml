@@ -1,0 +1,15 @@
+services:
+  quickshare:
+    image: hexxa/quickshare:v0.11.4@sha256:9da35e06cdd0de5fef48f27a4f156e9dda4ad4fc39ad0ed82bf787078f406a5a
+    restart: unless-stopped
+    expose:
+      - 8686
+    environment:
+      DEFAULTADMIN: ${DEFAULTADMIN}
+      DEFAULTADMINPWD: ${DEFAULTADMINPWD}
+      TOKENSECRET: ${TOKENSECRET}
+    volumes:
+      - quickshare-root:/quickshare/root
+
+volumes:
+  quickshare-root: {}

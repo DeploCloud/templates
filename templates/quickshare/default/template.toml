@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "quickshare"
+port = 8_686
+host = "${domain}"
+
+[config.env]
+DEFAULTADMIN = "admin"
+DEFAULTADMINPWD = "${password:24}"
+TOKENSECRET = "${secret:64}"
