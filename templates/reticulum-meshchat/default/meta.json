@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Web client for the Reticulum mesh network: encrypted LXMF messages and file transfers with Sideband and Nomad Network users, plus audio calls between MeshChat users.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Liam Cottle",
+    "url": "https://github.com/liamcottle"
+  },
+  "links": {
+    "github": "https://github.com/liamcottle/reticulum-meshchat",
+    "website": "https://meshchat.app",
+    "docs": [
+      "https://github.com/liamcottle/reticulum-meshchat/blob/master/docs/meshchat_on_docker.md",
+      "https://github.com/liamcottle/reticulum-meshchat#getting-started",
+      "https://reticulum.network/manual/interfaces.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "MeshChat has no login of its own, so the template puts it behind HTTP basic auth: sign in with MESHCHAT_USERNAME and MESHCHAT_PASSWORD from the environment variables."
+    },
+    {
+      "type": "warning",
+      "message": "Local network discovery does not reach other peers from inside the container. Add a TCP Client interface to a community or self-hosted Reticulum server on the Interfaces page to join the network; USB RNode radios are not available.",
+      "link": "https://reticulum.network/connect.html"
+    }
+  ]
+}

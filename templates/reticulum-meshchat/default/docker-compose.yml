@@ -1,0 +1,35 @@
+services:
+  reticulum-meshchat:
+    image: ghcr.io/liamcottle/reticulum-meshchat:v2.4.0@sha256:1abe9554002e2a8d7af0b99d63c1af42d1bc4199e3ce26063542cc6e5e121705
+    restart: unless-stopped
+    expose:
+      - 8000
+    volumes:
+      - meshchat-config:/config
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/status', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  # MeshChat has no login and its UI reads and sends messages as your identity
+  reticulum-meshchat-gateway:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      MESHCHAT_USERNAME: ${MESHCHAT_USERNAME}
+      MESHCHAT_PASSWORD: ${MESHCHAT_PASSWORD}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - test -n "$$MESHCHAT_PASSWORD" && export MESHCHAT_PASSWORD_HASH="$$(caddy hash-password --plaintext="$$MESHCHAT_PASSWORD")" && exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      reticulum-meshchat:
+        condition: service_healthy
+
+volumes:
+  meshchat-config: {}
