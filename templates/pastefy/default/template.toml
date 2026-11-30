@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "pastefy"
+port = 80
+host = "${domain}"
+
+[config.env]
+SERVER_NAME = "https://${domain}"
+DB_NAME = "pastefy"
+DB_USER = "pastefy"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+PASTEFY_LOGIN_REQUIRED = "false"
+PASTEFY_LOGIN_REQUIRED_CREATE = "false"
+PASTEFY_LOGIN_REQUIRED_READ = "false"
+PASTEFY_PUBLIC_PASTES = "false"
+OAUTH2_GITHUB_CLIENT_ID = "NONE"
+OAUTH2_GITHUB_CLIENT_SECRET = ""

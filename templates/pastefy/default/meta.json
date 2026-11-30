@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source pastebin with syntax highlighting, multi-file pastes, folders, encryption and a REST API, backed by MariaDB.",
+  "category": "development",
+  "developedBy": {
+    "label": "InteraApps",
+    "url": "https://github.com/interaapps"
+  },
+  "links": {
+    "github": "https://github.com/interaapps/pastefy",
+    "website": "https://pastefy.app",
+    "docs": [
+      "https://docs.pastefy.app/self-hosting/installation/docker-compose.html",
+      "https://docs.pastefy.app/self-hosting/configuration.html",
+      "https://docs.pastefy.app/self-hosting/oauth.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Pastefy has no local accounts: signing in needs an OAuth app. Set OAUTH2_GITHUB_CLIENT_ID and OAUTH2_GITHUB_CLIENT_SECRET (callback https://your-domain/api/v2/auth/oauth2/github/callback); other providers (Google, Discord, Twitch, InteraApps, OIDC) need their OAUTH2_* variables added to the pastefy service. Admin rights are granted by setting the user's type to ADMIN in the database.",
+      "link": "https://docs.pastefy.app/self-hosting/oauth.html"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
