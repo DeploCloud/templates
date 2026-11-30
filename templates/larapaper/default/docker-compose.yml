@@ -1,0 +1,24 @@
+services:
+  larapaper:
+    image: ghcr.io/usetrmnl/larapaper:0.49.0@sha256:583736516b288a67b8e169cd0106f9d44c098b5f76d01d59417aec89267bd94c
+    restart: unless-stopped
+    expose:
+      - "8080"
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      FORCE_HTTPS: ${FORCE_HTTPS}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+      APP_TIMEZONE: ${APP_TIMEZONE}
+      PHP_OPCACHE_ENABLE: ${PHP_OPCACHE_ENABLE}
+      TRMNL_PROXY_REFRESH_MINUTES: ${TRMNL_PROXY_REFRESH_MINUTES}
+      DB_DATABASE: database/storage/database.sqlite
+    volumes:
+      - larapaper-database:/var/www/html/database/storage
+      - larapaper-generated:/var/www/html/storage/app/public/images/generated
+      - larapaper-firmwares:/var/www/html/storage/app/public/firmwares
+
+volumes:
+  larapaper-database:
+  larapaper-generated:
+  larapaper-firmwares:

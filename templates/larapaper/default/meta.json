@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted TRMNL server (BYOS) built with Laravel to manage e-ink devices and render screens from plugins, recipes and the API.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "TRMNL",
+    "url": "https://github.com/usetrmnl"
+  },
+  "links": {
+    "github": "https://github.com/usetrmnl/larapaper",
+    "website": "https://usetrmnl.github.io/larapaper/",
+    "docs": [
+      "https://usetrmnl.github.io/larapaper/getting-started/installation/",
+      "https://usetrmnl.github.io/larapaper/getting-started/environment-variables/",
+      "https://usetrmnl.github.io/larapaper/getting-started/connecting-devices/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Register the first account right after deployment: it becomes the owner and further signup stays closed."
+    }
+  ]
+}
