@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Automatic livestream recorder that captures Twitch, YouTube and Kick streams when they go live, with chat dumps, chapters, a VOD player and exporters.",
+  "category": "media",
+  "developedBy": {
+    "label": "MrBrax",
+    "url": "https://github.com/MrBrax"
+  },
+  "links": {
+    "github": "https://github.com/MrBrax/LiveStreamDVR",
+    "docs": [
+      "https://github.com/MrBrax/LiveStreamDVR#docker-setup",
+      "https://github.com/MrBrax/LiveStreamDVR#environment-variables",
+      "https://github.com/MrBrax/LiveStreamDVR/blob/master/docs/API.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI login asks for the password in the generated TCD_PASSWORD environment variable. The environment variable overrides the in-app password setting, so change it there."
+    },
+    {
+      "type": "warning",
+      "message": "Recording needs a Twitch API client ID and secret from dev.twitch.tv, entered in Settings after the first start. Twitch EventSub webhooks also require the app to stay reachable over public HTTPS.",
+      "link": "https://dev.twitch.tv/console/apps"
+    }
+  ]
+}
