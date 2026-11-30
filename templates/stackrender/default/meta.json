@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Visual database schema designer that generates SQL for PostgreSQL, MySQL, MariaDB, SQLite, Oracle and SQL Server, and imports existing schemas.",
+  "category": "database",
+  "developedBy": {
+    "label": "StackRender",
+    "url": "https://github.com/stackrender"
+  },
+  "links": {
+    "github": "https://github.com/stackrender/stackrender",
+    "website": "https://stackrender.io",
+    "docs": [
+      "https://www.stackrender.io/docs/self-hosted",
+      "https://www.stackrender.io/docs/diagram-editor",
+      "https://github.com/stackrender/stackrender/blob/main/DOCKER.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    },
+    {
+      "type": "warning",
+      "message": "Diagrams are stored in each visitor's browser storage, not on the server. Export your schemas to keep a copy, since clearing the browser data deletes them."
+    }
+  ]
+}
