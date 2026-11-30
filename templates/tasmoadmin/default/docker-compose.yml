@@ -1,0 +1,11 @@
+services:
+  tasmoadmin:
+    image: ghcr.io/tasmoadmin/tasmoadmin:v5.1.2@sha256:c88e45c6776e24c8a4fbbfde774839eca51c38770f2dade0369c2186d5972899
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - tasmoadmin-data:/data
+
+volumes:
+  tasmoadmin-data: {}
