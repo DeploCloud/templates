@@ -1,0 +1,13 @@
+[variables]
+secret_key = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "wingfit"
+port = 8000
+host = "${domain}"
+
+[config.env]
+SECRET_KEY = "${secret_key}"

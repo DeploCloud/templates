@@ -1,0 +1,13 @@
+services:
+  wingfit:
+    image: ghcr.io/itskovacs/wingfit:5.3.1@sha256:fed5dcc1c8abdec6409f4272caa08f9a6f1d2a3c8e1f9a13b3459c2ffea8a360
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+    volumes:
+      - wingfit-storage:/app/storage
+
+volumes:
+  wingfit-storage: {}
