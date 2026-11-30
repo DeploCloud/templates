@@ -1,0 +1,14 @@
+services:
+  omnom:
+    image: ghcr.io/asciimoo/omnom:v0.9.0@sha256:afb0a9088ddef657d02c269dd53cbb39d44c00a9fd431b52d35ba575f993d2a6
+    restart: unless-stopped
+    expose:
+      - "7331"
+    volumes:
+      - ./config.yml:/omnom/config.yml
+      - omnom-config:/omnom/config
+      - omnom-data:/omnom/static/data
+
+volumes:
+  omnom-config:
+  omnom-data:
