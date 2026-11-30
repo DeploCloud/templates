@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "spotweb"
+port = 80
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+DB_NAME = "spotweb"
+DB_USER = "spotweb"
+DB_PASS = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+CRON_INTERVAL = "*/5 * * * *"

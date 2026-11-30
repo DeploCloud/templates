@@ -1,0 +1,47 @@
+services:
+  spotweb:
+    image: erikdevries/spotweb:latest@sha256:c1815b183a7e790054b389e97ca811b12620730b6293a1a7173d545681d4d3bb
+    restart: unless-stopped
+    # the cache mount point is not in the image, so hand the new volume to the php-fpm user
+    entrypoint: ["/bin/sh", "-c", "chown abc:abc /app/cache && exec /init"]
+    expose:
+      - 80
+    volumes:
+      - spotweb-cache:/app/cache
+    environment:
+      TZ: ${TZ}
+      DB_ENGINE: pdo_mysql
+      DB_HOST: spotweb-db
+      DB_PORT: 3306
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      CRON_INTERVAL: ${CRON_INTERVAL}
+    depends_on:
+      spotweb-db:
+        condition: service_healthy
+
+  spotweb-db:
+    image: mysql:8.4@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+    restart: unless-stopped
+    volumes:
+      - spotweb-db:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASS}
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"',
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  spotweb-cache: {}
+  spotweb-db: {}
