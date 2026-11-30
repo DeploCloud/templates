@@ -1,0 +1,17 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "signature-pdf"
+port = 80
+host = "${domain}"
+
+[config.env]
+SERVERNAME = "${domain}"
+DEFAULT_LANGUAGE = "en_US.UTF-8"
+UPLOAD_MAX_FILESIZE = "48M"
+POST_MAX_SIZE = "48M"
+MAX_FILE_UPLOADS = "401"
+PDF_STORAGE_ENCRYPTION = "true"
