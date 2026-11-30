@@ -1,0 +1,55 @@
+services:
+  ganymede:
+    image: ghcr.io/zibbp/ganymede:5.0.3@sha256:2e299b1b49443eb63b2f66c22df505c27019718ec9e989cb1f633354bb8555bc
+    restart: unless-stopped
+    stop_grace_period: 90s
+    expose:
+      - 4000
+    environment:
+      TZ: ${TZ}
+      DEBUG: ${DEBUG}
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      DB_NAME: ${DB_NAME}
+      DB_SSL: ${DB_SSL}
+      TWITCH_CLIENT_ID: ${TWITCH_CLIENT_ID}
+      TWITCH_CLIENT_SECRET: ${TWITCH_CLIENT_SECRET}
+    volumes:
+      - ganymede-videos:/data/videos
+      - ganymede-temp:/data/temp
+      - ganymede-logs:/data/logs
+      - ganymede-config:/data/config
+    healthcheck:
+      test: ["CMD-SHELL", "curl --fail http://localhost:4000/health || exit 1"]
+      interval: 60s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      ganymede-db:
+        condition: service_healthy
+
+  ganymede-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASS}
+      POSTGRES_DB: ${DB_NAME}
+    volumes:
+      - ganymede-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  ganymede-videos: {}
+  ganymede-temp: {}
+  ganymede-logs: {}
+  ganymede-config: {}
+  ganymede-db: {}

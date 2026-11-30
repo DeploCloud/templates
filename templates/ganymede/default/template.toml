@@ -1,0 +1,22 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ganymede"
+port = 4_000
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+DEBUG = "false"
+DB_HOST = "ganymede-db"
+DB_PORT = "5432"
+DB_USER = "ganymede"
+DB_PASS = "${db_password}"
+DB_NAME = "ganymede"
+DB_SSL = "disable"
+TWITCH_CLIENT_ID = ""
+TWITCH_CLIENT_SECRET = ""
