@@ -1,0 +1,20 @@
+[variables]
+db_password = "${password:32}"
+secret_key_base = "${hash:128}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "meme-search"
+port = 3000
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+SECRET_KEY_BASE = "${secret_key_base}"
+IMAGE_DESCRIPTION_PROVIDER = "openai"
+OPENAI_API_BASE_URL = "https://api.openai.com/v1"
+OPENAI_API_KEY = ""
+OPENAI_VISION_MODEL = "gpt-4o-mini"
+MEME_SEARCH_ALLOWED_HOSTS = "${domain},meme-search"

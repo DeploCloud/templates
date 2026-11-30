@@ -1,0 +1,29 @@
+{
+  "name": "OpenAI",
+  "shortDescription": "Self-hosted meme search engine that describes your images through an OpenAI-compatible vision API instead of a local model, for a much lighter stack.",
+  "category": "media",
+  "developedBy": {
+    "label": "neonwatty",
+    "url": "https://github.com/neonwatty"
+  },
+  "links": {
+    "github": "https://github.com/meme-search/meme-search",
+    "website": "https://meme-search.neonwatty.com/",
+    "docs": [
+      "https://github.com/meme-search/meme-search#installation-instructions",
+      "https://github.com/meme-search/meme-search/blob/main/docker-compose.openai.yml",
+      "https://github.com/meme-search/meme-search/blob/main/SECURITY.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set OPENAI_API_KEY (and optionally OPENAI_API_BASE_URL and OPENAI_VISION_MODEL for another OpenAI-compatible provider) or paste the key later under Settings, or descriptions cannot be generated. Your meme images are sent to that provider."
+    },
+    {
+      "type": "warning",
+      "message": "Meme Search has no built-in authentication: anyone who can open the URL can browse, upload, edit and delete memes and change settings. Put it behind an authenticating proxy or keep the domain private.",
+      "link": "https://github.com/meme-search/meme-search/blob/main/SECURITY.md"
+    }
+  ]
+}

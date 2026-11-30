@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted meme search engine that describes your images with a local vision model on the CPU and finds them by keyword or vector search.",
+  "category": "media",
+  "developedBy": {
+    "label": "neonwatty",
+    "url": "https://github.com/neonwatty"
+  },
+  "links": {
+    "github": "https://github.com/meme-search/meme-search",
+    "website": "https://meme-search.neonwatty.com/",
+    "docs": [
+      "https://github.com/meme-search/meme-search#installation-instructions",
+      "https://github.com/meme-search/meme-search#time-to-first-generation--downloading-models",
+      "https://github.com/meme-search/meme-search/blob/main/SECURITY.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Meme Search has no built-in authentication: anyone who can open the URL can browse, upload, edit and delete memes and change settings. Put it behind an authenticating proxy or keep the domain private.",
+      "link": "https://github.com/meme-search/meme-search/blob/main/SECURITY.md"
+    },
+    {
+      "type": "info",
+      "message": "The first description job downloads the selected vision model, so it takes several minutes. Larger models need several GB of RAM while generating."
+    }
+  ]
+}
