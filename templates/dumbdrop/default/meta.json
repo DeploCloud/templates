@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted drag and drop file uploader with directory uploads, resumable chunked transfers, optional PIN protection and Apprise notifications.",
+  "category": "storage",
+  "developedBy": {
+    "label": "DumbWare",
+    "url": "https://github.com/DumbWareio"
+  },
+  "links": {
+    "github": "https://github.com/DumbWareio/DumbDrop",
+    "website": "https://dumbware.io/",
+    "docs": [
+      "https://github.com/DumbWareio/DumbDrop#environment-variables",
+      "https://github.com/DumbWareio/DumbDrop#security"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Anyone with the URL can upload files until you set DUMBDROP_PIN to a numeric PIN of 4 to 10 digits in the environment and redeploy.",
+      "link": "https://github.com/DumbWareio/DumbDrop#environment-variables"
+    }
+  ]
+}
