@@ -1,0 +1,29 @@
+services:
+  silo:
+    image: ghcr.io/silo-server/silo-server:build-3157@sha256:775eaf93e3583193bbde65ce775e10c0c95f2637b0c02c22b5c8dec5a89a256d
+    restart: unless-stopped
+    # Lets Silo drain requests and stop the bundled PostgreSQL cleanly.
+    stop_grace_period: 2m
+    expose:
+      - 8080
+      - 8096
+    environment:
+      PORT: "8080"
+      JF_PORT: "8096"
+      ABS_PORT: "13378"
+      TZ: ${TZ}
+      SECRET_KEY: ${SECRET_KEY}
+      ENABLE_REDIS: ${ENABLE_REDIS}
+      SILO_PUBLIC_URL: ${SILO_PUBLIC_URL}
+      SILO_JELLYFIN_PUBLIC_URL: ${SILO_JELLYFIN_PUBLIC_URL}
+    volumes:
+      - silo-config:/config
+      - silo-media:/mnt/media:ro
+      - silo-transcode:/tmp/silo-transcode
+      - silo-download-artifacts:/tmp/silo-download-artifacts
+
+volumes:
+  silo-config:
+  silo-media:
+  silo-transcode:
+  silo-download-artifacts:

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted media server for films and series (audiobooks and ebooks in beta) with a web app, transcoding and a Jellyfin-compatible API, bundling PostgreSQL and Redis.",
+  "category": "media",
+  "developedBy": {
+    "label": "Silo Server",
+    "url": "https://github.com/Silo-Server"
+  },
+  "links": {
+    "github": "https://github.com/Silo-Server/silo-server",
+    "website": "https://siloserver.org",
+    "docs": [
+      "https://siloserver.org/docs/install",
+      "https://siloserver.org/docs/docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor completes onboarding and becomes the administrator. Open the app right after deploying and create your account."
+    },
+    {
+      "type": "warning",
+      "message": "Back up SECRET_KEY from the environment. Without it, the credentials Silo stores encrypted cannot be recovered after a restore."
+    },
+    {
+      "type": "info",
+      "message": "Silo is pre-release software: configuration and database migrations may change between builds. Back up before updating."
+    }
+  ]
+}
