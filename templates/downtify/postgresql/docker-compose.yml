@@ -1,0 +1,34 @@
+services:
+  downtify:
+    image: ghcr.io/henriquesebastiao/downtify:3.14.0@sha256:5f288efa615440aaa441798015de640da037e85e42d9ed790eb0138b5992eabd
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_URL: "${DATABASE_URL}"
+    volumes:
+      - downtify-downloads:/downloads
+      - downtify-data:/data
+    depends_on:
+      downtify-db:
+        condition: service_healthy
+
+  downtify-db:
+    image: postgres:17.11-alpine@sha256:e5d2edd28b1f8d40a0a6c0c9cdc545b19b56a0d5d88f94bc11a97d970d4700d0
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: music
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}"
+      POSTGRES_DB: music
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U music -d music"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - downtify-postgres:/var/lib/postgresql/data
+
+volumes:
+  downtify-downloads: {}
+  downtify-data: {}
+  downtify-postgres: {}

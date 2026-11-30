@@ -1,0 +1,14 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "downtify"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+DATABASE_URL = "postgresql://music:${db_password}@downtify-db:5432/music"

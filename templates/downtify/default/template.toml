@@ -1,0 +1,7 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "downtify"
+port = 8_000
+host = "${domain}"
