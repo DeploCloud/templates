@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "nzbget"
+port = 6789
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+TZ = "UTC"
+NZBGET_USER = "nzbget"
+NZBGET_PASS = "${admin_password}"
