@@ -1,0 +1,19 @@
+services:
+  jump:
+    image: daledavies/jump:v1.4.1@sha256:0a0c8ad93902ce2a332ce6517057111268a050dc0d518ab6d1a9520583c840b7
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SITENAME: ${SITENAME}
+    volumes:
+      - jump-backgrounds:/backgrounds
+      - jump-favicon:/favicon
+      - jump-search:/search
+      - jump-sites:/sites
+
+volumes:
+  jump-backgrounds: {}
+  jump-favicon: {}
+  jump-search: {}
+  jump-sites: {}
