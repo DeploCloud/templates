@@ -1,0 +1,11 @@
+services:
+  medama:
+    image: ghcr.io/medama-io/medama:v0.6.2@sha256:3ebc5e43f1ce8c5b846ba52fc086dc25467fb430eca8ee825a6b9e931d98044c
+    restart: unless-stopped
+    expose:
+      - 8080
+    volumes:
+      - medama-data:/app/data
+
+volumes:
+  medama-data: {}

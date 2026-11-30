@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Cookie-free, privacy-focused website analytics with a self-hosted dashboard and SQLite storage.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Medama",
+    "url": "https://github.com/medama-io"
+  },
+  "links": {
+    "github": "https://github.com/medama-io/medama",
+    "website": "https://oss.medama.io",
+    "docs": [
+      "https://oss.medama.io/deployment/docker",
+      "https://oss.medama.io/config/environment-variables",
+      "https://oss.medama.io/config/tracking-snippet"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first start creates a default account with the username admin and the password CHANGE_ME_ON_FIRST_LOGIN. Sign in and change the password in the settings right away."
+    }
+  ]
+}
