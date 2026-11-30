@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Visual project workspace that maps notes, files, tasks and Git repositories on a real-time collaborative infinite canvas.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "3xpyth0n",
+    "url": "https://github.com/3xpyth0n"
+  },
+  "links": {
+    "github": "https://github.com/3xpyth0n/ideon",
+    "website": "https://www.theideon.com",
+    "docs": [
+      "https://www.theideon.com/docs/installation",
+      "https://www.theideon.com/docs/configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the setup page creates the superadmin account, and whoever completes it first owns the instance."
+    }
+  ]
+}

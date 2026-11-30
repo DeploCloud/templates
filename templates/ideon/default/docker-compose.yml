@@ -1,0 +1,47 @@
+services:
+  ideon:
+    image: ghcr.io/3xpyth0n/ideon:1.2.1@sha256:5fd63b3ed6f3ed2250290848216a778f105289b0a167037d9e15efa9e91b77f9
+    restart: unless-stopped
+    depends_on:
+      ideon-db:
+        condition: service_healthy
+    expose:
+      - "3000"
+    environment:
+      APP_URL: ${APP_URL}
+      SECRET_KEY: ${SECRET_KEY}
+      DB_HOST: ideon-db
+      DB_PORT: "5432"
+      DB_NAME: ideon
+      DB_USER: ideon
+      DB_PASS: ${DB_PASSWORD}
+      TIMEZONE: UTC
+      LOG_LEVEL: info
+    volumes:
+      - ideon-data:/app/storage
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  ideon-db:
+    image: postgres:18-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ideon
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ideon
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ideon-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ideon -d ideon"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  ideon-data:
+  ideon-db-data:
