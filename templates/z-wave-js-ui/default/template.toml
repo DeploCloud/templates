@@ -1,0 +1,18 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "z-wave-js-ui"
+port = 8_091
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+SESSION_SECRET = "${secret:64}"
+DEFAULT_USERNAME = "admin"
+DEFAULT_PASSWORD = "${admin_password}"
+TRUST_PROXY = "1"
+FORCE_DISABLE_SSL = "true"
