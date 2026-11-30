@@ -1,0 +1,32 @@
+services:
+  reaparr:
+    image: reaparr/reaparr:0.40.0@sha256:58dde1ccabf135abbfe0e15bcda952f32921669891cd8fce30350091c2146c37
+    restart: unless-stopped
+    expose:
+      - "7000"
+    environment:
+      # media volumes are created root-owned; run the app user as root so it can write them
+      PUID: "0"
+      PGID: "0"
+      UMASK: "002"
+      TZ: ${TZ}
+      LOG_LEVEL: INFORMATION
+    volumes:
+      - reaparr-config:/Config
+      - reaparr-downloads:/Downloads
+      - reaparr-movies:/Movies
+      - reaparr-tvshows:/TvShows
+      - reaparr-music:/Music
+      - reaparr-photos:/Photos
+      - reaparr-other:/OtherVideos
+      - reaparr-games:/Games
+
+volumes:
+  reaparr-config:
+  reaparr-downloads:
+  reaparr-movies:
+  reaparr-tvshows:
+  reaparr-music:
+  reaparr-photos:
+  reaparr-other:
+  reaparr-games:

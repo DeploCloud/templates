@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Plex downloader that browses the libraries of Plex servers you have access to and downloads movies and TV shows to your own storage.",
+  "category": "media",
+  "developedBy": {
+    "label": "Reaparr",
+    "url": "https://github.com/Reaparr"
+  },
+  "links": {
+    "github": "https://github.com/Reaparr/Reaparr",
+    "website": "https://www.reaparr.rocks",
+    "docs": [
+      "https://www.reaparr.rocks/docs/getting-started",
+      "https://www.reaparr.rocks/docs/installation/docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Reaparr creates a default admin account on first start: username ReaparrRocks, password R€Aℙℙ@rr69 (also printed in the container logs). Log in and change these credentials in Settings right away."
+    }
+  ]
+}
