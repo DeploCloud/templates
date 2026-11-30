@@ -1,0 +1,24 @@
+services:
+  unifi-api-browser:
+    image: ghcr.io/scyto/docker-unifibrowser:3.1.0@sha256:68e7b6dd575b813eb401acb2e2901b997e81ed4fa587e2d6a73a49b22a263f72
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      UNIFIURL: ${UNIFI_URL}
+      PORT: ${UNIFI_PORT}
+      APIKEY: ${UNIFI_API_KEY}
+      VERIFYSSL: ${UNIFI_VERIFY_SSL}
+      USER: ${UNIFI_USER}
+      PASSWORD: ${UNIFI_PASSWORD}
+      DISPLAYNAME: ${UNIFI_DISPLAY_NAME}
+      APIBROWSER_USER: ${APIBROWSER_USER}
+      APIBROWSER_PASSWORD: ${APIBROWSER_PASSWORD}
+    volumes:
+      - ./users.php:/UniFi-API-browser/config/users.php:ro
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1:8000/') === false ? 1 : 0);"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

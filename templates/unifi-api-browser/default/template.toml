@@ -1,0 +1,32 @@
+[variables]
+browser_password = "${password:24}"
+
+[config]
+
+[[config.domains]]
+serviceName = "unifi-api-browser"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+UNIFI_URL = "https://192.168.1.1"
+UNIFI_PORT = "443"
+UNIFI_API_KEY = ""
+UNIFI_VERIFY_SSL = "false"
+UNIFI_USER = ""
+UNIFI_PASSWORD = ""
+UNIFI_DISPLAY_NAME = "UniFi Network"
+APIBROWSER_USER = "admin"
+APIBROWSER_PASSWORD = "${browser_password}"
+
+[[config.mounts]]
+filePath = "users.php"
+content = """<?php
+// Hashed at runtime so the login password can stay a plain generated variable.
+$users = [
+    [
+        'user_name' => (string) getenv('APIBROWSER_USER'),
+        'password'  => hash('sha512', (string) getenv('APIBROWSER_PASSWORD')),
+    ],
+];
+"""
