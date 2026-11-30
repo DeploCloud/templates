@@ -1,0 +1,28 @@
+services:
+  pictshare:
+    image: ghcr.io/hascheksolutions/pictshare:3.9.0@sha256:4a7392f947d76a80975801a0656b6fc44a1e9da3579b6aff7eecb19bf28038b1
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      URL: ${URL}
+      TITLE: ${TITLE}
+      MAX_UPLOAD_SIZE: ${MAX_UPLOAD_SIZE}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      UPLOAD_CODE: ${UPLOAD_CODE}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+    volumes:
+      - pictshare-data:/app/public/data
+      - pictshare-logs:/app/public/logs
+      - pictshare-redis:/var/lib/redis
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  pictshare-data:
+  pictshare-logs:
+  pictshare-redis:
