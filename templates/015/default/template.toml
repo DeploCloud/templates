@@ -1,0 +1,48 @@
+[variables]
+redis_password = "${password:32}"
+download_secret = "${password:48}"
+password_salt = "${password:32}"
+session_salt = "${password:48}"
+
+[config]
+
+[[config.domains]]
+serviceName = "015"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "config.yaml"
+content = """share:
+  download_secret: ${download_secret}
+  download_window: 12
+  password_salt: ${password_salt}
+  session_salt: ${session_salt}
+
+upload:
+  path: /uploads
+  maximum: 100GiB
+
+redis:
+  url: redis://:${redis_password}@015-redis:6379/0
+
+features:
+  file-share:
+    enabled: true
+  text-share:
+    enabled: true
+  file-image-compress:
+    enabled: true
+  file-image-convert:
+    enabled: true
+
+site:
+  url: https://${domain}
+  title:
+    en: '015'
+  desc:
+    en: 'Temporary file and text sharing.'
+"""
+
+[config.env]
+REDIS_PASSWORD = "${redis_password}"
