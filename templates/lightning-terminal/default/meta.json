@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightning Terminal web UI with an integrated LND node on Bitcoin mainnet using the Neutrino light client, plus Loop, Pool, Faraday and Taproot Assets.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Lightning Labs",
+    "url": "https://lightning.engineering/"
+  },
+  "links": {
+    "github": "https://github.com/lightninglabs/lightning-terminal",
+    "website": "https://terminal.lightning.engineering/",
+    "docs": [
+      "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/introduction",
+      "https://github.com/lightninglabs/lightning-terminal/blob/master/docs/config-lnd-integrated.md",
+      "https://github.com/lightninglabs/lightning-terminal/blob/master/docs/troubleshooting.md",
+      "https://docs.lightning.engineering/lightning-network-tools/lnd/disaster-recovery"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in to the web UI with the generated UI_PASSWORD from the environment variables."
+    },
+    {
+      "type": "warning",
+      "message": "This node runs on Bitcoin mainnet with real funds. The wallet seed is saved to /root/.lnd/seed.txt on first start: open a terminal in the lightning-terminal container, run cat /root/.lnd/seed.txt, back up the 24 words offline, then delete the file. Peers cannot open inbound connections on port 9735, so channels are opened outbound only.",
+      "link": "https://docs.lightning.engineering/lightning-network-tools/lnd/disaster-recovery"
+    }
+  ]
+}
