@@ -1,0 +1,13 @@
+services:
+  downtify:
+    image: ghcr.io/henriquesebastiao/downtify:3.14.0@sha256:5f288efa615440aaa441798015de640da037e85e42d9ed790eb0138b5992eabd
+    restart: unless-stopped
+    expose:
+      - 8000
+    volumes:
+      - downtify-downloads:/downloads
+      - downtify-data:/data
+
+volumes:
+  downtify-downloads: {}
+  downtify-data: {}

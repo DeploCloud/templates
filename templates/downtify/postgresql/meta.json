@@ -1,0 +1,25 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Downtify music downloader and player backed by a bundled PostgreSQL database for parallel downloads and many clients.",
+  "category": "media",
+  "developedBy": {
+    "label": "Henrique Sebastiao",
+    "url": "https://github.com/henriquesebastiao"
+  },
+  "links": {
+    "github": "https://github.com/henriquesebastiao/downtify",
+    "website": "https://downtify.henriquesebastiao.com/",
+    "docs": [
+      "https://downtify.henriquesebastiao.com/getting-started/docker-compose/",
+      "https://downtify.henriquesebastiao.com/getting-started/environment-variables/",
+      "https://downtify.henriquesebastiao.com/database/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the default account admin / downtify and change its password right away in Settings - General.",
+      "link": "https://downtify.henriquesebastiao.com/features/users/"
+    }
+  ]
+}
