@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "All-in-one live streaming and WebRTC server built on SRS and FFmpeg, with a web console for streams, recording, restreaming, virtual live and AI transcription.",
+  "category": "media",
+  "developedBy": {
+    "label": "ossrs",
+    "url": "https://github.com/ossrs"
+  },
+  "links": {
+    "github": "https://github.com/ossrs/oryx",
+    "website": "https://ossrs.io/oryx",
+    "docs": [
+      "https://ossrs.io/lts/en-us/docs/v7/doc/getting-started-oryx",
+      "https://ossrs.io/lts/en-us/faq-oryx",
+      "https://github.com/ossrs/oryx/blob/main/DEVELOPER.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Only HTTP is routed through the web domain. RTMP (1935/tcp), WebRTC media (8000/udp) and SRT (10080/udp) ingest need those ports published on the oryx service in the app's Compose file (this needs the Publish ports permission) before encoders like OBS can push streams.",
+      "link": "https://deplo.build/docs/advanced/compose-apps"
+    },
+    {
+      "type": "warning",
+      "message": "Sign in at https://<your domain>/mgmt/ with the MGMT_PASSWORD value. It is saved to /data/config/.env on first start, and that file wins on later starts: to change the password, edit MGMT_PASSWORD in that file and restart.",
+      "link": "https://ossrs.io/lts/en-us/docs/v7/doc/getting-started-oryx"
+    }
+  ]
+}
