@@ -1,0 +1,15 @@
+services:
+  layerling:
+    image: ghcr.io/henmedia/layerling:1.183.0@sha256:058e4e60af24c101879b38ef253a0a570171da86f26c8150fc3c59072577266c
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      NEXT_TELEMETRY_DISABLED: "1"
+    volumes:
+      - layerling-thumbnails:/app/.codex/project-thumbnails
+
+volumes:
+  layerling-thumbnails: {}

@@ -1,0 +1,17 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based 3D CAD for 3D printing: place shapes, cut holes, round edges and export printable STL, 3MF or STEP files.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "henmedia",
+    "url": "https://github.com/henmedia"
+  },
+  "links": {
+    "github": "https://github.com/henmedia/layerling",
+    "website": "https://layerling.com",
+    "docs": [
+      "https://github.com/henmedia/layerling#docker",
+      "https://layerling.com/guide/index.html"
+    ]
+  }
+}
