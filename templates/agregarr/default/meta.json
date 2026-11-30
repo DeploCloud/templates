@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Plex collection manager that builds and updates collections from Trakt, IMDb, TMDB, Letterboxd, MDBList and other lists, and can request missing titles.",
+  "category": "media",
+  "developedBy": {
+    "label": "Agregarr",
+    "url": "https://github.com/agregarr"
+  },
+  "links": {
+    "github": "https://github.com/agregarr/agregarr",
+    "website": "https://agregarr.org",
+    "docs": [
+      "https://agregarr.org/docs/installation/",
+      "https://agregarr.org/docs/setup/",
+      "https://agregarr.org/docs/placeholder-volumes/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Agregarr needs an existing Plex Media Server reachable from this server. The first Plex account to sign in becomes the admin, so sign in right after deployment with the account that owns your Plex server.",
+      "link": "https://agregarr.org/docs/setup/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "agregarr"
+port = 7_171
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
