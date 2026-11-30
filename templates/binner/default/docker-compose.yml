@@ -1,0 +1,29 @@
+services:
+  binner:
+    image: binnerofficial/binner:v2.6.25@sha256:31c9e28c00b8c4ed733e0845c510769f8da3053bae3068d3dc6c205a4804b724
+    restart: unless-stopped
+    environment:
+      BINNER_PORT: 8090
+      BINNER_USEHTTPS: ${BINNER_USEHTTPS}
+      BINNER_PUBLICURL: ${BINNER_PUBLICURL}
+    expose:
+      - 8090
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:8090/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    volumes:
+      - binner-config:/config
+      - binner-data:/data
+      - binner-userfiles:/userfiles
+      - binner-certificates:/certificates
+      - binner-logs:/logs
+
+volumes:
+  binner-config:
+  binner-data:
+  binner-userfiles:
+  binner-certificates:
+  binner-logs:
