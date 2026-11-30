@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "posterizarr"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+RUN_TIME = "disabled"
