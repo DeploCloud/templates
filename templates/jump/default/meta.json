@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted startpage with site links, search, a clock and live availability status for each listed site.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Dale Davies",
+    "url": "https://github.com/daledavies"
+  },
+  "links": {
+    "github": "https://github.com/daledavies/jump",
+    "docs": [
+      "https://github.com/daledavies/jump#environment-variables",
+      "https://github.com/daledavies/jump#sites"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sites are added by editing sites.json at the root of the jump-sites volume; there is no in-app editor.",
+      "link": "https://github.com/daledavies/jump#sites"
+    }
+  ]
+}
