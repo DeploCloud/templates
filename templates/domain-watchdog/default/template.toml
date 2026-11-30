@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "domain-watchdog"
+port = 80
+host = "${domain}"
+
+[config.env]
+APP_SECRET = "${hash:64}"
+JWT_PASSPHRASE = "${password:64}"
+DB_PASSWORD = "${db_password}"
+REGISTRATION_ENABLED = "true"
+MAILER_DSN = "null://null"
+MAILER_SENDER_EMAIL = "notifications@${domain}"

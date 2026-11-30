@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Monitors domain names over RDAP, keeps their full history, sends expiry and change alerts, and can backorder domains through registrar connectors.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Maël Gangloff",
+    "url": "https://github.com/maelgangloff"
+  },
+  "links": {
+    "github": "https://github.com/maelgangloff/domain-watchdog",
+    "website": "https://domainwatchdog.eu",
+    "docs": [
+      "https://domainwatchdog.eu/en/install-config/install/docker-compose/",
+      "https://domainwatchdog.eu/en/install-config/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open to anyone by default. Create your account, then set REGISTRATION_ENABLED to false. Email notifications need a real MAILER_DSN (SMTP or another Symfony Mailer transport)."
+    }
+  ]
+}
