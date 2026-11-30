@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "christmas-community"
+port = 80
+host = "${domain}"
+
+[config.env]
+SECRET = "${secret:64}"

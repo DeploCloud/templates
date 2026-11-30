@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Shared family Christmas wishlists where everyone adds gift ideas from links and quietly claims items so nobody buys the same present twice.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Wingysam",
+    "url": "https://github.com/Wingysam"
+  },
+  "links": {
+    "github": "https://github.com/Wingysam/Christmas-Community",
+    "docs": [
+      "https://github.com/Wingysam/Christmas-Community/blob/master/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first person to open the site creates the admin account. Open it right after deploying."
+    }
+  ]
+}
