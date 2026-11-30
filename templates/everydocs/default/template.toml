@@ -1,0 +1,50 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+[[config.mounts]]
+filePath = "config.js"
+content = """
+var config = {
+  url: '/api/',
+  language: 'en'
+}
+"""
+
+[[config.mounts]]
+filePath = "httpd.conf"
+content = """
+ServerRoot "/usr/local/apache2"
+Listen 80
+LoadModule mpm_event_module modules/mod_mpm_event.so
+LoadModule authz_core_module modules/mod_authz_core.so
+LoadModule mime_module modules/mod_mime.so
+LoadModule log_config_module modules/mod_log_config.so
+LoadModule unixd_module modules/mod_unixd.so
+LoadModule dir_module modules/mod_dir.so
+LoadModule proxy_module modules/mod_proxy.so
+LoadModule proxy_http_module modules/mod_proxy_http.so
+User daemon
+Group daemon
+ServerName localhost
+DocumentRoot "/usr/local/apache2/htdocs"
+<Directory "/usr/local/apache2/htdocs">
+    Require all granted
+</Directory>
+DirectoryIndex index.html
+TypesConfig conf/mime.types
+ErrorLog /proc/self/fd/2
+TransferLog /proc/self/fd/1
+ProxyPass /api/ http://everydocs:5678/
+ProxyPassReverse /api/ http://everydocs:5678/
+"""
+
+[[config.domains]]
+serviceName = "everydocs-web"
+port = 80
+host = "${domain}"
+
+[config.env]
+SECRET_KEY_BASE = "${hash:128}"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${password:32}"
