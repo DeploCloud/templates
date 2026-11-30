@@ -1,0 +1,23 @@
+services:
+  nutify:
+    image: dartsteven/nutify:0.3.0-amd64@sha256:dad3426724796237f29bf2f65b5a2250bf2cbf881403af8d88a7759a3cc8a840
+    restart: unless-stopped
+    expose:
+      - 5050
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+      NUTIFY_WEB_USER: nut
+      NUT_SERVICE_USER: nut
+      SKIP_PERMCHECK: "true"
+      LOG: "true"
+      LOG_LEVEL: INFO
+      SSL_ENABLED: "false"
+      SOCKETIO_ALLOWED_ORIGINS: ${SOCKETIO_ALLOWED_ORIGINS}
+    volumes:
+      - nutify-instance:/app/nutify/instance
+      - nutify-nut-config:/etc/nut
+      - nutify-logs:/app/nutify/logs
+volumes:
+  nutify-instance: {}
+  nutify-nut-config: {}
+  nutify-logs: {}
