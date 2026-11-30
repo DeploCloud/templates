@@ -1,0 +1,16 @@
+services:
+  vocechat:
+    image: privoce/vocechat-server:v0.5.41@sha256:729a6a96c748314301e4134a5ee26dc8f5398c41cd7bbad6f27886a53a272ae4
+    restart: unless-stopped
+    command:
+      - "--network.bind"
+      - "0.0.0.0:3000"
+      - "--network.frontend_url"
+      - "https://${DOMAIN}"
+    expose:
+      - "3000"
+    volumes:
+      - vocechat-data:/home/vocechat-server/data
+
+volumes:
+  vocechat-data:

@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight self-hosted chat server written in Rust, with channels, direct messages, file sharing, a bundled web client and an open API for bots and integrations.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Privoce",
+    "url": "https://github.com/Privoce"
+  },
+  "links": {
+    "github": "https://github.com/Privoce/vocechat-server-rust",
+    "website": "https://voce.chat",
+    "docs": [
+      "https://doc.voce.chat/install/docker-nginx",
+      "https://doc.voce.chat/setting/server-access-control",
+      "https://doc.voce.chat/setting/backup-migration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor runs the setup wizard and creates the administrator account. Open the app right after deployment and complete it."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
