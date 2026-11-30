@@ -1,0 +1,15 @@
+services:
+  viniplay:
+    image: ardovini/viniplay:0.11.0@sha256:60a7d15a4c6171fa3e778e1a9b4c54442fbb0e463028aefa87cf5e2b7be37bfc
+    restart: unless-stopped
+    expose:
+      - "8998"
+    environment:
+      SESSION_SECRET: ${SESSION_SECRET}
+    volumes:
+      - viniplay-data:/data
+      - viniplay-dvr:/dvr
+
+volumes:
+  viniplay-data:
+  viniplay-dvr:

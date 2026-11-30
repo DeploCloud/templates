@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted IPTV player that streams M3U playlists with an EPG TV guide, multi-view, DVR recording and multi-user management.",
+  "category": "media",
+  "developedBy": {
+    "label": "ardoviniandrea",
+    "url": "https://github.com/ardoviniandrea"
+  },
+  "links": {
+    "github": "https://github.com/ardoviniandrea/ViniPlay",
+    "docs": [
+      "https://github.com/ardoviniandrea/ViniPlay#-getting-started"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor is prompted to create the admin account. Open the app right after deployment and create it."
+    }
+  ]
+}
