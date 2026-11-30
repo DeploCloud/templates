@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted file sharing: upload files to share via public links, or let others send you files through alias pages.",
+  "category": "storage",
+  "developedBy": {
+    "label": "eikek",
+    "url": "https://github.com/eikek"
+  },
+  "links": {
+    "github": "https://github.com/eikek/sharry",
+    "website": "https://eikek.github.io/sharry/",
+    "docs": [
+      "https://eikek.github.io/sharry/doc/install",
+      "https://eikek.github.io/sharry/doc/configure",
+      "https://eikek.github.io/sharry/doc/webapp"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated SHARRY_BACKEND_AUTH_FIXED_PASSWORD from the environment. Sign-up is invite-only: create invitation keys from the admin menu using SHARRY_BACKEND_SIGNUP_INVITE_PASSWORD, or set SHARRY_BACKEND_SIGNUP_MODE to open or closed.",
+      "link": "https://eikek.github.io/sharry/doc/configure"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:24}"
+invite_password = "${password:24}"
+server_secret = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "sharry"
+port = 9_090
+host = "${domain}"
+
+[config.env]
+SHARRY_BASE_URL = "https://${domain}"
+DB_PASSWORD = "${db_password}"
+SHARRY_BACKEND_AUTH_SERVER_SECRET = "${server_secret}"
+SHARRY_BACKEND_AUTH_FIXED_PASSWORD = "${admin_password}"
+SHARRY_BACKEND_SIGNUP_MODE = "invite"
+SHARRY_BACKEND_SIGNUP_INVITE_PASSWORD = "${invite_password}"
+SHARRY_BACKEND_SHARE_MAX_SIZE = "1.5G"
