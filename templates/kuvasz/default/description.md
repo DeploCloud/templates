@@ -1,0 +1,1 @@
+Deploys Kuvasz, an uptime and SSL monitoring service, with a PostgreSQL database. Monitors, incidents, status pages and check history persist in the database volume. Sign in with the admin user and the generated ADMIN_PASSWORD from the environment variables. Notification integrations and monitors as code can be added to the mounted kuvasz.yml, which needs a restart to apply.

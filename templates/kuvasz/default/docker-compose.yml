@@ -1,0 +1,46 @@
+services:
+  kuvasz:
+    image: kuvaszmonitoring/kuvasz:4.9.0@sha256:83ae4feccf9d13962da96fabd11cdc24c9fc2b96cf6192a81fd6516432427964
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      TZ: "${TZ}"
+      DATABASE_HOST: kuvasz-db
+      DATABASE_PORT: "5432"
+      DATABASE_NAME: kuvasz
+      DATABASE_USER: kuvasz
+      DATABASE_PASSWORD: "${DB_PASSWORD}"
+      ADMIN_USER: "${ADMIN_USER}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD}"
+      MICRONAUT_SECURITY_TOKEN_JWT_SIGNATURES_SECRET_GENERATOR_SECRET: "${JWT_SECRET}"
+    volumes:
+      - ./kuvasz.yml:/config/kuvasz.yml:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --tries=1 --spider http://localhost:8080/api/v2/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      kuvasz-db:
+        condition: service_healthy
+  kuvasz-db:
+    image: postgres:19.0-trixie@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kuvasz
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      POSTGRES_DB: kuvasz
+      TZ: "${TZ}"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kuvasz -d kuvasz"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - kuvasz-db-data:/var/lib/postgresql
+
+volumes:
+  kuvasz-db-data: {}

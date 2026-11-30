@@ -1,0 +1,25 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:24}"
+jwt_secret = "${password:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "kuvasz"
+port = 8_080
+host = "${domain}"
+primary = true
+
+[[config.mounts]]
+filePath = "kuvasz.yml"
+content = """# Monitors, integrations and app settings, restart the app after editing.
+# see https://kuvasz-uptime.dev/setup/configuration/
+"""
+
+[config.env]
+TZ = "UTC"
+DB_PASSWORD = "${db_password}"
+ADMIN_USER = "admin"
+ADMIN_PASSWORD = "${admin_password}"
+JWT_SECRET = "${jwt_secret}"
