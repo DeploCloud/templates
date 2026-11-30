@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Explore the daily star history of any GitHub repository, alongside commits, PRs, issues, forks, contributors and mentions over time.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "emanuelef",
+    "url": "https://github.com/emanuelef"
+  },
+  "links": {
+    "github": "https://github.com/emanuelef/daily-stars-explorer",
+    "website": "https://emanuelef.github.io/daily-stars-explorer/",
+    "docs": [
+      "https://github.com/emanuelef/daily-stars-explorer#readme",
+      "https://github.com/emanuelef/daily-stars-explorer/blob/main/aggregate.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set PAT to a GitHub personal access token (no repository scopes needed). Star charts work without it at 60 requests per hour, but commits, PRs, issues, forks and contributors timelines require it."
+    },
+    {
+      "type": "warning",
+      "message": "The instance has no login: anyone who knows its URL can use it and spend your GitHub token's rate limit."
+    }
+  ]
+}

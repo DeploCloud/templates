@@ -1,0 +1,16 @@
+services:
+  daily-stars-explorer:
+    image: ghcr.io/emanuelef/daily-stars-explorer:20261016-1248@sha256:0e351d8606eb88f5550268229b473903bb9c9cf9975555b65fec2ad0f4dca1f5
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8080
+      PAT: ${PAT}
+      YOUTUBE_API_KEY: ${YOUTUBE_API_KEY}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
