@@ -1,0 +1,17 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fittrackee"
+port = 5_000
+host = "${domain}"
+
+[config.env]
+APP_SECRET_KEY = "${secret:64}"
+POSTGRES_PASSWORD = "${db_password}"
+UI_URL = "https://${domain}"
+EMAIL_URL = ""
+SENDER_EMAIL = ""
