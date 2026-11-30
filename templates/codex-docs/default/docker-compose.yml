@@ -1,0 +1,17 @@
+services:
+  codex-docs:
+    image: ghcr.io/codex-team/codex.docs:v2.3.3@sha256:c19cdeb3398d704a43760be24c287774f222ed7b882444fa207124a614ddd7ea
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      APP_CONFIG_auth_password: ${APP_CONFIG_auth_password}
+      APP_CONFIG_auth_secret: ${APP_CONFIG_auth_secret}
+    volumes:
+      - codex-docs-db:/usr/src/app/db
+      - codex-docs-uploads:/usr/src/app/uploads
+      - ./docs-config.yaml:/usr/src/app/docs-config.yaml:ro
+
+volumes:
+  codex-docs-db: {}
+  codex-docs-uploads: {}
