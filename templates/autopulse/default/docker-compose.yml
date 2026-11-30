@@ -1,0 +1,17 @@
+services:
+  autopulse:
+    image: ghcr.io/dan-online/autopulse:v2.1.0@sha256:fdd57294d206f890fad2ace6424a94ee3d64e35904a7fab15cd6798db7556824
+    restart: unless-stopped
+    expose:
+      - 2875
+    environment:
+      AUTOPULSE__APP__DATABASE_URL: "${AUTOPULSE_DATABASE_URL}"
+      AUTOPULSE__APP__SECURE_COOKIES: "true"
+      AUTOPULSE__AUTH__USERNAME: "${AUTOPULSE_USERNAME}"
+      AUTOPULSE__AUTH__PASSWORD: "${AUTOPULSE_PASSWORD}"
+      TZ: "${TZ}"
+    volumes:
+      - ./config.toml:/app/config.toml:ro
+      - autopulse-data:/data
+volumes:
+  autopulse-data: {}

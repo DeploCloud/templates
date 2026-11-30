@@ -1,0 +1,33 @@
+services:
+  autopulse:
+    image: ghcr.io/dan-online/autopulse:v2.1.0@sha256:fdd57294d206f890fad2ace6424a94ee3d64e35904a7fab15cd6798db7556824
+    restart: unless-stopped
+    expose:
+      - 2875
+    environment:
+      AUTOPULSE__APP__DATABASE_URL: "${AUTOPULSE_DATABASE_URL}"
+      AUTOPULSE__APP__SECURE_COOKIES: "true"
+      AUTOPULSE__AUTH__USERNAME: "${AUTOPULSE_USERNAME}"
+      AUTOPULSE__AUTH__PASSWORD: "${AUTOPULSE_PASSWORD}"
+      TZ: "${TZ}"
+    volumes:
+      - ./config.toml:/app/config.toml:ro
+    depends_on:
+      autopulse-db:
+        condition: service_healthy
+  autopulse-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pulse
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      POSTGRES_DB: autopulse
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pulse -d autopulse"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - autopulse-db:/var/lib/postgresql
+volumes:
+  autopulse-db: {}
