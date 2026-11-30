@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Auto-discovering network monitoring system for SNMP devices, with alerting, graphs and a dispatcher-based poller backed by MariaDB and Redis.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "LibreNMS",
+    "url": "https://github.com/librenms"
+  },
+  "links": {
+    "github": "https://github.com/librenms/docker",
+    "website": "https://www.librenms.org",
+    "docs": [
+      "https://github.com/librenms/docker#readme",
+      "https://docs.librenms.org/Installation/Docker/",
+      "https://docs.librenms.org/Support/Adding-a-Device/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor of the web UI is prompted to create the admin user. Open it right after deployment."
+    }
+  ]
+}
