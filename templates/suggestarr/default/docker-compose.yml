@@ -1,0 +1,22 @@
+services:
+  suggestarr:
+    image: ciuse99/suggestarr:v3.5.0@sha256:21ec7ecee0fbad8644005323c8f610db0a74dd5743d5559baa6686d770cf3d62
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      SUGGESTARR_PORT: "${SUGGESTARR_PORT}"
+      SUGGESTARR_ALLOWED_ORIGINS: "${SUGGESTARR_ALLOWED_ORIGINS}"
+      LOG_LEVEL: "${LOG_LEVEL}"
+      TZ: "${TZ}"
+    volumes:
+      - suggestarr-config:/app/config/config_files
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/api/health/live')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  suggestarr-config: {}

@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Automatically requests movies and TV shows similar to what you watch on Jellyfin, Plex or Emby, through Seer or Radarr and Sonarr.",
+  "category": "media",
+  "developedBy": {
+    "label": "giuseppe99barchetta",
+    "url": "https://github.com/giuseppe99barchetta"
+  },
+  "links": {
+    "github": "https://github.com/giuseppe99barchetta/SuggestArr",
+    "website": "https://giuseppe99barchetta.github.io/SuggestArr/",
+    "docs": [
+      "https://github.com/giuseppe99barchetta/SuggestArr/blob/main/docs/INSTALLATION.md",
+      "https://github.com/giuseppe99barchetta/SuggestArr/blob/main/docs/FEATURES.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created in the web UI becomes the administrator. The setup wizard then needs a TMDb API key, a Jellyfin, Plex or Emby server, and a Seer instance or Radarr and Sonarr reachable from this server.",
+      "link": "https://github.com/giuseppe99barchetta/SuggestArr/blob/main/docs/INSTALLATION.md#first-run-setup"
+    }
+  ]
+}
