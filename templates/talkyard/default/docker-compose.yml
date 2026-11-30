@@ -1,0 +1,121 @@
+services:
+  talkyard:
+    image: debiki/talkyard-web:v1.2026.007-5a7a3ef0a@sha256:381ee47b310d9c4a5f680f18f26cb4d3c810d8cb2579274c5f04a4a1e9fdbbea
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./talkyard-servers.conf:/etc/nginx/sites-enabled/talkyard-servers.conf:ro
+      - talkyard-web-generated:/etc/nginx/generated
+      - talkyard-pub-files:/var/talkyard/v1/pub-files:ro
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      # Nginx resolves the app address once at startup, so restart it whenever the app is recreated.
+      app:
+        condition: service_started
+        restart: true
+      cache:
+        condition: service_healthy
+
+  # app, cache, search and egressp are hostnames hardcoded in the upstream images.
+  app:
+    image: debiki/talkyard-app:v1.2026.007-5a7a3ef0a@sha256:dc2252d9d9a244739059502163aa5f07145177a644ea1a42e8a222983adb0df6
+    restart: unless-stopped
+    # Play Framework exits without an open stdin.
+    stdin_open: true
+    expose:
+      - 9000
+    volumes:
+      - ./play-framework.conf:/opt/talkyard/app/conf/app-prod-override.conf:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+      - talkyard-pub-files:/var/talkyard/v1/pub-files
+      - talkyard-priv-files:/var/talkyard/v1/priv-files
+    environment:
+      TALKYARD_HOSTNAME: ${TALKYARD_HOSTNAME}
+      BECOME_OWNER_EMAIL_ADDRESS: ${BECOME_OWNER_EMAIL_ADDRESS}
+      PLAY_SECRET_KEY: ${PLAY_SECRET_KEY}
+      PLAY_HEAP_MEMORY_MB: ${PLAY_HEAP_MEMORY_MB}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PASSWORD: ${SMTP_PASSWORD}
+      SMTP_FROM_ADDRESS: ${SMTP_FROM_ADDRESS}
+      http_proxy: http://egressp:4750
+      https_proxy: http://egressp:4750
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      talkyard-db:
+        condition: service_healthy
+      cache:
+        condition: service_healthy
+      search:
+        condition: service_started
+      egressp:
+        condition: service_started
+
+  talkyard-db:
+    image: debiki/talkyard-rdb:v1.2026.007-5a7a3ef0a@sha256:9f79b4aa5037e16ba15b4bbdf8f531ae4d461c8fc65dd9ac3fed71939df41021
+    restart: unless-stopped
+    volumes:
+      - ./postgres_password:/run/secrets/postgres_password:ro
+      - talkyard-pg-data:/var/lib/postgresql
+    environment:
+      # The image entrypoint copies the secret here, readable by the postgres user.
+      POSTGRES_PASSWORD_FILE: /tmp/postgres_password
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+  cache:
+    image: debiki/talkyard-cache:v1.2026.007-5a7a3ef0a@sha256:1d42121832098e85ef1e4ecdaa5864c80934bf1651f13ff2c70b83437a768d61
+    restart: unless-stopped
+    volumes:
+      - talkyard-redis-data:/data
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  search:
+    image: debiki/talkyard-search:v1.2026.007-5a7a3ef0a@sha256:7039112ffcf5282389820e607a5409fc98771ef078c33be700d8eed268398548
+    restart: unless-stopped
+    volumes:
+      - talkyard-es-data:/usr/share/elasticsearch/data
+      - talkyard-es-logs:/usr/share/elasticsearch/logs
+    environment:
+      ES_JAVA_OPTS: -Xms512m -Xmx512m
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    security_opt:
+      - no-new-privileges:true
+
+  egressp:
+    image: debiki/talkyard-egressp:v1.2026.007-5a7a3ef0a@sha256:77b1d2eec08062e2a84de0c9575b9027dc59d8b8a09553b6eebf5264db9c61b3
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  talkyard-web-generated: {}
+  talkyard-pub-files: {}
+  talkyard-priv-files: {}
+  talkyard-pg-data: {}
+  talkyard-redis-data: {}
+  talkyard-es-data: {}
+  talkyard-es-logs: {}

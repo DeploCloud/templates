@@ -1,0 +1,34 @@
+{
+  "name": "Default",
+  "shortDescription": "Talkyard forum software with Q&A topics, idea voting, chat channels and embedded blog comments, backed by PostgreSQL, Redis and Elasticsearch.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Debiki",
+    "url": "https://github.com/debiki"
+  },
+  "links": {
+    "github": "https://github.com/debiki/talkyard",
+    "website": "https://www.talkyard.io",
+    "docs": [
+      "https://github.com/debiki/talkyard-prod-one#readme",
+      "https://github.com/debiki/talkyard-prod-one#configuring-email",
+      "https://github.com/debiki/talkyard-prod-one#openauth-login"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set BECOME_OWNER_EMAIL_ADDRESS to your own email before the first sign-up. Whoever signs up with that address becomes the forum owner without email verification; while it is empty the setup page refuses to continue.",
+      "link": "https://github.com/debiki/talkyard-prod-one#readme"
+    },
+    {
+      "type": "warning",
+      "message": "Notifications and password resets need an SMTP server: fill in SMTP_HOST, SMTP_USER, SMTP_PASSWORD and SMTP_FROM_ADDRESS.",
+      "link": "https://github.com/debiki/talkyard-prod-one#configuring-email"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
