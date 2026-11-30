@@ -1,0 +1,18 @@
+services:
+  gameyfin:
+    image: ghcr.io/gameyfin/gameyfin:2.8.0@sha256:145c20555a2afd0d92fc88c6db03ebbfa8c22ce0691e099c848b8154034126b5
+    restart: unless-stopped
+    # The library volume is created root-owned; hand it to the app user so web uploads work.
+    entrypoint: ["/usr/bin/tini", "--", "/bin/sh", "-c", "chown gameyfin:gameyfin /games && exec /entrypoint.sh"]
+    expose:
+      - 8080
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+    volumes:
+      - gameyfin-data:/opt/gameyfin
+      - gameyfin-games:/games
+
+volumes:
+  gameyfin-data: {}
+  gameyfin-games: {}

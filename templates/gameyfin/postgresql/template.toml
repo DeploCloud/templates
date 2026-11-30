@@ -1,0 +1,18 @@
+[variables]
+app_key = "${hash:32}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "gameyfin"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+POSTGRES_DB = "gameyfin_db"
+POSTGRES_USER = "gfadmin"
+POSTGRES_PASSWORD = "${db_password}"

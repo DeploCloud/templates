@@ -1,0 +1,41 @@
+services:
+  gameyfin:
+    image: ghcr.io/gameyfin/gameyfin:2.8.0@sha256:145c20555a2afd0d92fc88c6db03ebbfa8c22ce0691e099c848b8154034126b5
+    restart: unless-stopped
+    # The library volume is created root-owned; hand it to the app user so web uploads work.
+    entrypoint: ["/usr/bin/tini", "--", "/bin/sh", "-c", "chown gameyfin:gameyfin /games && exec /entrypoint.sh"]
+    expose:
+      - 8080
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      SPRING_DATASOURCE_URL: jdbc:postgresql://gameyfin-db:5432/${POSTGRES_DB}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      SPRING_DATASOURCE_DRIVERCLASSNAME: org.postgresql.Driver
+    volumes:
+      - gameyfin-data:/opt/gameyfin
+      - gameyfin-games:/games
+    depends_on:
+      gameyfin-db:
+        condition: service_healthy
+
+  gameyfin-db:
+    image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - gameyfin-postgres:/var/lib/postgresql
+
+volumes:
+  gameyfin-data: {}
+  gameyfin-games: {}
+  gameyfin-postgres: {}

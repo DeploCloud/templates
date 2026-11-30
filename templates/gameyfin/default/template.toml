@@ -1,0 +1,14 @@
+[variables]
+app_key = "${hash:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "gameyfin"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
