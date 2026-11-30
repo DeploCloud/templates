@@ -1,0 +1,15 @@
+services:
+  ocular:
+    image: ghcr.io/simonwep/ocular:v2.4.1@sha256:466eaed7e3137f814438d980bfe3e6d9049f07d88a7adebd45d0cb13054a63df
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GENESIS_JWT_SECRET: ${GENESIS_JWT_SECRET}
+      GENESIS_JWT_TOKEN_EXPIRATION: ${GENESIS_JWT_TOKEN_EXPIRATION}
+      GENESIS_CREATE_USERS: ${GENESIS_CREATE_USERS}
+    volumes:
+      - ocular-data:/data/genesis
+
+volumes:
+  ocular-data: {}

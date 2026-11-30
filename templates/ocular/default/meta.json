@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Simple yearly budgeting app for tracking income and expenses, with a built-in API server storing every user's data on a persistent volume.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Simon Reinisch",
+    "url": "https://github.com/simonwep"
+  },
+  "links": {
+    "github": "https://github.com/simonwep/ocular",
+    "website": "https://simonwep.github.io/ocular",
+    "docs": [
+      "https://simonwep.github.io/ocular/pages/deploy.html",
+      "https://simonwep.github.io/ocular/pages/faq.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as user admin with the ADMIN_PASSWORD value from the environment. The account is created only on first start, so change the password later inside the app; admins add further users from the app.",
+      "link": "https://simonwep.github.io/ocular/pages/deploy.html"
+    }
+  ]
+}
