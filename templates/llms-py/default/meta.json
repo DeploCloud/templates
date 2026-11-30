@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted ChatGPT-style web UI and OpenAI-compatible API that routes chats to OpenAI, Anthropic, Google, OpenRouter, Groq, Ollama and many other providers.",
+  "category": "ai",
+  "developedBy": {
+    "label": "ServiceStack",
+    "url": "https://servicestack.net"
+  },
+  "links": {
+    "github": "https://github.com/ServiceStack/llms",
+    "website": "https://llmspy.org",
+    "docs": [
+      "https://llmspy.org/docs/deployment/docker",
+      "https://llmspy.org/docs/authentication/credentials",
+      "https://llmspy.org/docs/features/providers"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the password in the LLMS_ADMIN_PASSWORD variable. Set at least one provider API key (for example OPENAI_API_KEY or OPENROUTER_API_KEY) in the environment and redeploy before chatting.",
+      "link": "https://llmspy.org/docs/features/providers"
+    }
+  ]
+}
