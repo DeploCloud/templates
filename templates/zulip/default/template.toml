@@ -1,0 +1,25 @@
+[variables]
+postgres_password = "${password:32}"
+memcached_password = "${password:32}"
+rabbitmq_password = "${password:32}"
+redis_password = "${password:32}"
+secret_key = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "zulip"
+port = 80
+host = "${domain}"
+
+[config.env]
+ZULIP_EXTERNAL_HOST = "${domain}"
+ZULIP_ADMINISTRATOR = "admin@${domain}"
+ZULIP_POSTGRES_PASSWORD = "${postgres_password}"
+ZULIP_MEMCACHED_PASSWORD = "${memcached_password}"
+ZULIP_RABBITMQ_PASSWORD = "${rabbitmq_password}"
+ZULIP_REDIS_PASSWORD = "${redis_password}"
+ZULIP_SECRET_KEY = "${secret_key}"
+ZULIP_LOADBALANCER_IPS = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+ZULIP_QUEUE_WORKERS_MULTIPROCESS = "False"
