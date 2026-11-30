@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "tracktor"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+APP_SECRET = "${secret:64}"
+HTTP_MODE = "https"
+CORS_ORIGINS = "https://${domain}"

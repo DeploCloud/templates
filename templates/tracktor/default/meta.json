@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted vehicle manager for fuel logs, maintenance history, insurance and pollution certificates, reminders and expense reports.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Javed Hussain",
+    "url": "https://github.com/javedh-dev"
+  },
+  "links": {
+    "github": "https://github.com/javedh-dev/tracktor",
+    "docs": [
+      "https://github.com/javedh-dev/tracktor/blob/main/docs/installation.md",
+      "https://github.com/javedh-dev/tracktor/blob/main/docs/environment.md",
+      "https://github.com/javedh-dev/tracktor/blob/main/docs/authentication.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "No account exists after deploy: open the app and register the first user from the login page, which becomes the owner of the instance.",
+      "link": "https://github.com/javedh-dev/tracktor/blob/main/docs/authentication.md"
+    }
+  ]
+}
