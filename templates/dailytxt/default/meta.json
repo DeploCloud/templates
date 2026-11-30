@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Encrypted diary and journal web app with Markdown entries, tags, search, file uploads and multiple user accounts.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "PhiTux",
+    "url": "https://github.com/PhiTux"
+  },
+  "links": {
+    "github": "https://github.com/PhiTux/DailyTxT",
+    "docs": [
+      "https://github.com/PhiTux/DailyTxT#installation"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open so you can create the first account. Set ALLOW_REGISTRATION to false afterwards; the admin panel can reopen it for 5 minutes using the generated ADMIN_PASSWORD."
+    }
+  ]
+}
