@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight HTTP proxy server for Hoppscotch that relays API requests from the browser to bypass CORS restrictions.",
+  "category": "development",
+  "developedBy": {
+    "label": "Hoppscotch",
+    "url": "https://github.com/hoppscotch"
+  },
+  "links": {
+    "github": "https://github.com/hoppscotch/proxyscotch",
+    "website": "https://hoppscotch.io",
+    "docs": [
+      "https://github.com/hoppscotch/proxyscotch#servers-",
+      "https://github.com/hoppscotch/proxyscotch#docker-container"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The proxy is open to anyone by default, as upstream ships it. Set PROXYSCOTCH_ALLOWED_ORIGINS to your Hoppscotch origin and PROXYSCOTCH_BANNED_DESTS to hosts it must not reach. PROXYSCOTCH_TOKEN only works with a Hoppscotch build that sends the same token (VITE_PROXYSCOTCH_ACCESS_TOKEN); the hosted app cannot."
+    }
+  ]
+}

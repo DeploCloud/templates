@@ -1,0 +1,16 @@
+services:
+  proxyscotch:
+    image: hoppscotch/proxyscotch:v0.1.4@sha256:36e727ab01b97a68d9c712333cc81431342f581cf4b012833d6612d71b00bcb8
+    restart: unless-stopped
+    expose:
+      - "9159"
+    environment:
+      PROXYSCOTCH_TOKEN: ${PROXYSCOTCH_TOKEN}
+      PROXYSCOTCH_ALLOWED_ORIGINS: ${PROXYSCOTCH_ALLOWED_ORIGINS}
+      PROXYSCOTCH_BANNED_OUTPUTS: ${PROXYSCOTCH_BANNED_OUTPUTS}
+      PROXYSCOTCH_BANNED_DESTS: ${PROXYSCOTCH_BANNED_DESTS}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- --header 'Content-Type: application/json' http://127.0.0.1:9159/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
