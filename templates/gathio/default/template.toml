@@ -1,0 +1,33 @@
+[config]
+
+[[config.domains]]
+serviceName = "gathio"
+port = 3_000
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "config.toml"
+content = """[general]
+domain = "${domain}"
+port = "3000"
+email = "admin@${domain}"
+site_name = "Gathio"
+is_federated = true
+delete_after_days = 7
+email_logo_url = ""
+show_kofi = false
+show_public_event_list = false
+mail_service = "none"
+creator_email_addresses = []
+
+[database]
+mongodb_url = "mongodb://gathio-db:27017/gathio"
+
+[nodemailer]
+smtp_server = ""
+smtp_port = ""
+smtp_username = ""
+smtp_password = ""
+"""
+
+[config.env]

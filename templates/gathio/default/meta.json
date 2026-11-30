@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-destructing, shareable event pages that need no registration, with RSVPs, comments, event groups and ActivityPub federation.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Raphael Kabo",
+    "url": "https://github.com/lowercasename"
+  },
+  "links": {
+    "github": "https://github.com/lowercasename/gathio",
+    "website": "https://gath.io",
+    "docs": [
+      "https://docs.gath.io/running-gathio/installation/",
+      "https://docs.gath.io/running-gathio/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Email is off by default, so event creators only get their edit link on screen. To send emails, set mail_service to nodemailer, sendgrid or mailgun in the config.toml mount and fill in the matching section."
+    }
+  ]
+}

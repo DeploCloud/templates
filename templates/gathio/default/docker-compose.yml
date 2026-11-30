@@ -1,0 +1,29 @@
+services:
+  gathio:
+    image: ghcr.io/lowercasename/gathio:1.7.0@sha256:0c67298920cb9a999fed965de78d47ddae634b3fb2cd49d8d77728e7e8f83336
+    restart: unless-stopped
+    depends_on:
+      gathio-db:
+        condition: service_healthy
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+    volumes:
+      - ./config.toml:/app/config/config.toml:ro
+      - gathio-events:/app/public/events
+
+  gathio-db:
+    image: mongo:7.0.48@sha256:41e8195b2791692695e1dc9bd21cd51d0a3af05fff8ace9304a5c1acf94f1ae1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - gathio-db-data:/data/db
+
+volumes:
+  gathio-events: {}
+  gathio-db-data: {}
