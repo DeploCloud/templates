@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Statistics and analytics dashboard for Jellyfin with watch history, library stats, live sessions and optional AI recommendations.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Fredrik Burmester",
+    "url": "https://github.com/fredrikburmester"
+  },
+  "links": {
+    "github": "https://github.com/fredrikburmester/streamystats",
+    "docs": [
+      "https://github.com/fredrikburmester/streamystats#getting-started",
+      "https://github.com/fredrikburmester/streamystats#secrets-from-files"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After the first start, open the web UI and follow the setup wizard to connect your Jellyfin server with an administrator account. The initial sync can take a while on large libraries."
+    }
+  ]
+}
