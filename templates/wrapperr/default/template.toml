@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "wrapperr"
+port = 8_282
+host = "${domain}"
+
+[config.env]
+APPLICATION_URL = "https://${domain}"
