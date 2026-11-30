@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Web admin panel for Tasmota devices: device overview, sensor data, configuration, bulk firmware updates and network or MQTT autodiscovery.",
+  "category": "automation",
+  "developedBy": {
+    "label": "TasmoAdmin",
+    "url": "https://github.com/TasmoAdmin"
+  },
+  "links": {
+    "github": "https://github.com/TasmoAdmin/TasmoAdmin",
+    "docs": [
+      "https://github.com/TasmoAdmin/TasmoAdmin#readme",
+      "https://github.com/TasmoAdmin/TasmoAdmin/wiki/Guide-for-TasmoAdmin-on-Docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor to the login page registers the admin username and password. Open the app right after deploying to claim it."
+    },
+    {
+      "type": "warning",
+      "message": "TasmoAdmin talks to devices over HTTP by IP address. Your Tasmota devices must be reachable from this server, for example through a VPN or routed network."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Deploys the official TasmoAdmin image, an Nginx and PHP web panel for managing devices flashed with Tasmota firmware. The device list, settings, uploaded firmware files and the device password encryption key persist on the `/data` volume. The first visitor registers the admin account, and the Tasmota devices must be reachable over the network from this server.
