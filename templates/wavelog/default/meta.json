@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based amateur radio logbook for QSOs, awards and QSL tracking, with a bundled MariaDB database and persistent config and uploads.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Wavelog",
+    "url": "https://github.com/wavelog"
+  },
+  "links": {
+    "github": "https://github.com/wavelog/wavelog",
+    "website": "https://www.wavelog.org",
+    "docs": [
+      "https://docs.wavelog.org/getting-started/installation/docker/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After deploy, open https://<your-domain>/install and finish the web installer right away: whoever completes it creates the admin account. Use database host wavelog-db, database and user wavelog, and the DB_PASSWORD value from the environment variables."
+    }
+  ]
+}

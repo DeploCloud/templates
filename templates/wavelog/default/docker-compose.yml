@@ -1,0 +1,38 @@
+services:
+  wavelog:
+    image: ghcr.io/wavelog/wavelog:3.2.5@sha256:eb582a20ff496fccb25fda5d752dae9ed3728b213a6a45ed06214bbf0401b4c6
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      CI_ENV: docker
+    volumes:
+      - wavelog-config:/var/www/html/application/config/docker
+      - wavelog-uploads:/var/www/html/uploads
+      - wavelog-userdata:/var/www/html/userdata
+    depends_on:
+      wavelog-db:
+        condition: service_healthy
+
+  wavelog-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - wavelog-dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  wavelog-config: {}
+  wavelog-uploads: {}
+  wavelog-userdata: {}
+  wavelog-dbdata: {}
