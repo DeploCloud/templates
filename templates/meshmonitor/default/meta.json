@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Web dashboard for Meshtastic and MeshCore mesh networks: live node map, messages, telemetry, traceroutes and reports, stored in SQLite.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Yeraze",
+    "url": "https://github.com/Yeraze"
+  },
+  "links": {
+    "github": "https://github.com/Yeraze/meshmonitor",
+    "website": "https://meshmonitor.org/",
+    "docs": [
+      "https://meshmonitor.org/getting-started.html",
+      "https://meshmonitor.org/configuration/production.html",
+      "https://meshmonitor.org/configuration/reverse-proxy.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated ADMIN_PASSWORD; it is applied only on the first start. MeshMonitor needs a data source reachable from the server: set MESHTASTIC_NODE_IP to a Meshtastic node with TCP enabled before deploying, or add a Meshtastic, MeshCore or MQTT source later under Dashboard - Sources.",
+      "link": "https://meshmonitor.org/getting-started.html"
+    }
+  ]
+}
