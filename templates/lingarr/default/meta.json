@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Subtitle translator that turns subtitle files into your target languages with LibreTranslate, DeepL or AI providers, backed by MariaDB.",
+  "category": "media",
+  "developedBy": {
+    "label": "Lingarr",
+    "url": "https://github.com/lingarr-translate"
+  },
+  "links": {
+    "github": "https://github.com/lingarr-translate/lingarr",
+    "website": "https://lingarr.com",
+    "docs": [
+      "https://lingarr.com/getting-started/installation.html",
+      "https://lingarr.com/getting-started/configuration.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first visitor completes onboarding and creates the login."
+    },
+    {
+      "type": "warning",
+      "message": "Translation needs a service such as LibreTranslate, DeepL or an AI provider API key, configured under Settings. Subtitle files must be on the /movies and /tv volumes, also when Radarr and Sonarr are connected."
+    }
+  ]
+}
