@@ -1,0 +1,44 @@
+services:
+  misaka-danmu-server:
+    image: l429609201/misaka_danmu_server:v2.9.3@sha256:354d17ec7c49045a5a7578dd3eac6a5442fc5507c0d958c183a809eb190988ce
+    restart: unless-stopped
+    expose:
+      - 7768
+    environment:
+      TZ: ${TZ}
+      DANMUAPI_SERVER__PORT: "7768"
+      DANMUAPI_SERVER__IPV6: "false"
+      DANMUAPI_DATABASE__TYPE: postgresql
+      DANMUAPI_DATABASE__HOST: misaka-danmu-server-db
+      DANMUAPI_DATABASE__PORT: "5432"
+      DANMUAPI_DATABASE__NAME: ${DB_NAME}
+      DANMUAPI_DATABASE__USER: ${DB_USER}
+      DANMUAPI_DATABASE__PASSWORD: ${DB_PASSWORD}
+      DANMUAPI_JWT__SECRET_KEY: ${JWT_SECRET_KEY}
+      DANMUAPI_ADMIN__INITIAL_USER: admin
+      DANMUAPI_ADMIN__INITIAL_PASSWORD: ${ADMIN_INITIAL_PASSWORD}
+    volumes:
+      - misaka-config:/app/config
+    depends_on:
+      misaka-danmu-server-db:
+        condition: service_healthy
+
+  misaka-danmu-server-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - misaka-postgres:/var/lib/postgresql
+
+volumes:
+  misaka-config: {}
+  misaka-postgres: {}

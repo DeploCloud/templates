@@ -1,0 +1,50 @@
+services:
+  misaka-danmu-server:
+    image: l429609201/misaka_danmu_server:v2.9.3@sha256:354d17ec7c49045a5a7578dd3eac6a5442fc5507c0d958c183a809eb190988ce
+    restart: unless-stopped
+    expose:
+      - 7768
+    environment:
+      TZ: ${TZ}
+      DANMUAPI_SERVER__PORT: "7768"
+      DANMUAPI_SERVER__IPV6: "false"
+      DANMUAPI_DATABASE__TYPE: mysql
+      DANMUAPI_DATABASE__HOST: misaka-danmu-server-db
+      DANMUAPI_DATABASE__PORT: "3306"
+      DANMUAPI_DATABASE__NAME: ${DB_NAME}
+      DANMUAPI_DATABASE__USER: ${DB_USER}
+      DANMUAPI_DATABASE__PASSWORD: ${DB_PASSWORD}
+      DANMUAPI_JWT__SECRET_KEY: ${JWT_SECRET_KEY}
+      DANMUAPI_ADMIN__INITIAL_USER: admin
+      DANMUAPI_ADMIN__INITIAL_PASSWORD: ${ADMIN_INITIAL_PASSWORD}
+    volumes:
+      - misaka-config:/app/config
+    depends_on:
+      misaka-danmu-server-db:
+        condition: service_healthy
+
+  misaka-danmu-server-db:
+    image: mysql:8.4.13@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --binlog_expire_logs_seconds=259200
+    environment:
+      TZ: ${TZ}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -u"$${MYSQL_USER}" -p"$${MYSQL_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - misaka-mysql:/var/lib/mysql
+
+volumes:
+  misaka-config: {}
+  misaka-mysql: {}
