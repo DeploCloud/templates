@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Flat-file content management system and template engine with a block editor dashboard, served by Nginx and PHP in one container.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Marc Anton Dahmen",
+    "url": "https://github.com/marcantondahmen"
+  },
+  "links": {
+    "github": "https://github.com/marcantondahmen/automad",
+    "website": "https://automad.org",
+    "docs": [
+      "https://automad.org/getting-started",
+      "https://github.com/automadcms/automad-docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The dashboard account is created on first start and its username and password are printed in the container logs. Open /dashboard and sign in with them."
+    }
+  ]
+}

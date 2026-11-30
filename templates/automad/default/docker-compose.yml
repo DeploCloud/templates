@@ -1,0 +1,20 @@
+services:
+  automad:
+    image: automad/automad:2.0.0-beta.74@sha256:80f34613b1b38057d2df97fda3b05e1f0a7b186642adbe3d71b745a52ac5ed41
+    restart: unless-stopped
+    # The first-run user:create runs as root and leaves the private /tmp/automad-* dir unwritable for php-fpm.
+    command:
+      - sh
+      - -c
+      - |
+        [ -d /app/automad ] || composer create-project --no-install --prefer-dist automad/automad /app "$$AUTOMAD_VERSION" || exit 1
+        mkdir -p /tmp/automad
+        chown -R www-data:www-data /app /tmp/automad*
+        exec /usr/bin/supervisord -c /etc/supervisord.conf
+    expose:
+      - "80"
+    volumes:
+      - automad-app:/app
+
+volumes:
+  automad-app:
