@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Discord chatbot for requesting movies, TV shows and music through Sonarr, Radarr, Lidarr, Seerr or Ombi, managed from a web portal.",
+  "category": "media",
+  "developedBy": {
+    "label": "thomst08",
+    "url": "https://github.com/thomst08"
+  },
+  "links": {
+    "github": "https://github.com/thomst08/requestrr",
+    "website": "https://github.com/thomst08/requestrr",
+    "docs": [
+      "https://github.com/thomst08/requestrr/wiki",
+      "https://github.com/thomst08/requestrr#docker-set-up--start"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the web portal right after deploying to create the admin account; the first visitor sets it. A Discord bot token and at least one media service (Sonarr, Radarr, Lidarr, Seerr or Ombi) are needed before the bot works."
+    }
+  ]
+}
