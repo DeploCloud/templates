@@ -1,0 +1,13 @@
+[variables]
+session_secret = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "viniplay"
+port = 8_998
+host = "${domain}"
+
+[config.env]
+SESSION_SECRET = "${session_secret}"
