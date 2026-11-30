@@ -1,0 +1,51 @@
+services:
+  elkarbackup:
+    image: ghcr.io/elkarbackup/elkarbackup:2.3.9@sha256:68c4c0c217235b24ef55f3306388c195a17b14e658d260659a7adca4d79b04dc
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - elkarbackup-backups:/app/backups
+      - elkarbackup-uploads:/app/uploads
+      - elkarbackup-ssh:/app/.ssh
+    environment:
+      SYMFONY__DATABASE__HOST: elkarbackup-db
+      SYMFONY__DATABASE__NAME: ${SYMFONY__DATABASE__NAME}
+      SYMFONY__DATABASE__USER: ${SYMFONY__DATABASE__USER}
+      SYMFONY__DATABASE__PASSWORD: ${SYMFONY__DATABASE__PASSWORD}
+      SYMFONY__EB__SECRET: ${SYMFONY__EB__SECRET}
+      TZ: ${TZ}
+      EB_CRON: enabled
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+    depends_on:
+      elkarbackup-db:
+        condition: service_healthy
+
+  elkarbackup-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    volumes:
+      - elkarbackup-db:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${SYMFONY__DATABASE__NAME}
+      MARIADB_USER: ${SYMFONY__DATABASE__USER}
+      MARIADB_PASSWORD: ${SYMFONY__DATABASE__PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  elkarbackup-backups: {}
+  elkarbackup-uploads: {}
+  elkarbackup-ssh: {}
+  elkarbackup-db: {}
