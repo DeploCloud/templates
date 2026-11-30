@@ -1,0 +1,14 @@
+[variables]
+ui_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "notifiarr"
+port = 5_454
+host = "${domain}"
+
+[config.env]
+DN_UI_PASSWORD = "${ui_password}"
+TZ = "UTC"

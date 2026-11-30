@@ -1,0 +1,15 @@
+services:
+  notifiarr:
+    image: ghcr.io/notifiarr/notifiarr:0.10.0@sha256:f83a85c60eebb21a446975a32d6ca4bc2f03226966d9eb8e46befdafb015f81e
+    restart: unless-stopped
+    hostname: notifiarr
+    expose:
+      - 5454
+    environment:
+      DN_UI_PASSWORD: ${DN_UI_PASSWORD}
+      TZ: ${TZ}
+    volumes:
+      - notifiarr-config:/config
+
+volumes:
+  notifiarr-config: {}
