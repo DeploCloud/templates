@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted recipe manager that imports recipes from websites, organizes them into cookbooks, converts units and calculates nutrition facts.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "reaper47",
+    "url": "https://github.com/reaper47"
+  },
+  "links": {
+    "github": "https://github.com/reaper47/recipya",
+    "website": "https://old.recipya.ca",
+    "docs": [
+      "https://old.recipya.ca/docs/installation/docker/",
+      "https://old.recipya.ca/docs/installation/build/config-file/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Anyone can sign up until you set RECIPYA_SERVER_NO_SIGNUPS to true. Register your own account first; the first account becomes the administrator."
+    }
+  ]
+}
