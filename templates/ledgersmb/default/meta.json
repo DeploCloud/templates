@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Double-entry accounting and ERP for small and mid-size businesses, with the official LedgerSMB image and a PostgreSQL database.",
+  "category": "finance",
+  "developedBy": {
+    "label": "LedgerSMB",
+    "url": "https://github.com/ledgersmb"
+  },
+  "links": {
+    "github": "https://github.com/ledgersmb/LedgerSMB",
+    "website": "https://ledgersmb.org",
+    "docs": [
+      "https://github.com/ledgersmb/ledgersmb-docker#readme",
+      "https://ledgersmb.org/content/preparing-ledgersmb-113-first-use"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After deploying, open /setup.pl and log in as user postgres with the generated POSTGRES_PASSWORD to create your first company database and admin user, then sign in at /login.pl."
+    }
+  ]
+}
