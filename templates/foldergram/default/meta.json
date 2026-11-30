@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Folder-based photo and video gallery with an Instagram-style feed, backed by SQLite with generated thumbnails and previews.",
+  "category": "media",
+  "developedBy": {
+    "label": "Foldergram",
+    "url": "https://github.com/foldergram"
+  },
+  "links": {
+    "github": "https://github.com/foldergram/foldergram",
+    "website": "https://foldergram.app",
+    "docs": [
+      "https://docs.foldergram.app/installation",
+      "https://docs.foldergram.app/configuration",
+      "https://docs.foldergram.app/security"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The gallery is open to anyone with the URL until you set an admin password in Settings. Do this right after the first start.",
+      "link": "https://docs.foldergram.app/security"
+    },
+    {
+      "type": "warning",
+      "message": "There is no upload in the UI: place photos and videos under /app/data/gallery on the volume, or connect Immich, then run a scan.",
+      "link": "https://docs.foldergram.app/local-galleries"
+    }
+  ]
+}

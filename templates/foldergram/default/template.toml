@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "foldergram"
+port = 4_141
+host = "${domain}"
+
+[config.env]
+CSRF_TRUSTED_ORIGINS = "https://${domain}"
