@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "kapowarr"
+port = 5_656
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
