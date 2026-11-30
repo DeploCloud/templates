@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Rule-based cleanup for Plex, Jellyfin and Emby libraries that finds stale media and reclaims disk space, with Radarr and Sonarr integration.",
+  "category": "media",
+  "developedBy": {
+    "label": "jessielw",
+    "url": "https://github.com/jessielw"
+  },
+  "links": {
+    "github": "https://github.com/jessielw/Reclaimerr",
+    "website": "https://jessielw.github.io/Reclaimerr/",
+    "docs": [
+      "https://jessielw.github.io/Reclaimerr/deployment/docker/",
+      "https://jessielw.github.io/Reclaimerr/reference/environment-variables/",
+      "https://jessielw.github.io/Reclaimerr/getting-started/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first-run setup wizard creates the admin account, and anyone who reaches it first becomes admin."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "reclaimerr"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+COOKIE_SECURE = "true"
+PROXY_TRUSTED_HOSTS = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+JWT_SECRET = "${secret:64}"
+ENCRYPTION_KEY = "${secret:64}"
+TZ = "UTC"
