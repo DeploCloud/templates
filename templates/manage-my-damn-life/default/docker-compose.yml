@@ -1,0 +1,49 @@
+services:
+  manage-my-damn-life:
+    image: intriin/mmdl:v0.10.4@sha256:d7aee3498758abcdd5508a225ea3f82d723ceaf36a23d52d8272d8ad2e6361c3
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      HOSTNAME: "0.0.0.0"
+      NEXT_BASE_URL: ${NEXT_BASE_URL}
+      DB_HOST: manage-my-damn-life-db
+      DB_PORT: "3306"
+      DB_DIALECT: mysql
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      DB_CHARSET: utf8mb4
+      DB_COLLATE: utf8mb4_0900_ai_ci
+      AES_PASSWORD: ${AES_PASSWORD}
+      USE_NEXT_AUTH: "false"
+      NEXTAUTH_URL: ${NEXT_BASE_URL}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+      DISABLE_USER_REGISTRATION: ${DISABLE_USER_REGISTRATION}
+      DOCKER_INSTALL: "true"
+      NEXT_PUBLIC_DEBUG_MODE: "false"
+      NEXT_API_DEBUG_MODE: "false"
+      NEXT_PUBLIC_TEST_MODE: "false"
+    depends_on:
+      manage-my-damn-life-db:
+        condition: service_healthy
+
+  manage-my-damn-life-db:
+    image: mysql:8.4@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+    restart: unless-stopped
+    volumes:
+      - mmdl-db:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASS}
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  mmdl-db: {}

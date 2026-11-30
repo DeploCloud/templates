@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted web frontend for managing CalDAV tasks and calendars, with task lists, subtasks, Gantt and calendar views, backed by MySQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "intri.in",
+    "url": "https://github.com/intri-in"
+  },
+  "links": {
+    "github": "https://github.com/intri-in/manage-my-damn-life-nextjs",
+    "website": "https://intri.in/manage-my-damn-life/",
+    "docs": [
+      "https://manage-my-damn-life-nextjs.readthedocs.io/en/latest/install/Docker/",
+      "https://manage-my-damn-life-nextjs.readthedocs.io/en/latest/install/Configuration/DetailedConfiguration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /install after deployment to create the database tables, then register: the first account becomes the administrator. Disable user registration in the settings if nobody else should sign up.",
+      "link": "https://manage-my-damn-life-nextjs.readthedocs.io/en/latest/install/Docker/"
+    }
+  ]
+}
