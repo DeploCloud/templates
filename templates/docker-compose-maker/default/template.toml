@@ -1,0 +1,7 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "dcm"
+port = 7_576
+host = "${domain}"

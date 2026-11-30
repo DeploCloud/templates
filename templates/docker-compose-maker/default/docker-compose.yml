@@ -1,0 +1,11 @@
+services:
+  dcm:
+    image: ghcr.io/ajnart/dcm:sha-c8371ba@sha256:e826b2f9b555051dc205c6f3c2d0192f21669271d511dab076ea23af2b5252d8
+    restart: unless-stopped
+    expose:
+      - 7576
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:7576/compose/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
