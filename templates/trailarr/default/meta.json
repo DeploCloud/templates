@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Downloads and manages trailers for the movies and series in your Radarr and Sonarr libraries, with a web UI to browse media and trailer status.",
+  "category": "media",
+  "developedBy": {
+    "label": "nandyalu",
+    "url": "https://github.com/nandyalu"
+  },
+  "links": {
+    "github": "https://github.com/nandyalu/trailarr",
+    "website": "https://nandyalu.github.io/trailarr/",
+    "docs": [
+      "https://nandyalu.github.io/trailarr/getting-started/02-installation/docker-compose/",
+      "https://nandyalu.github.io/trailarr/getting-started/01-first-things/environment-variables/",
+      "https://nandyalu.github.io/trailarr/getting-started/03-setup/connections/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in as admin with the generated WEBUI_PASSWORD. Trailarr then needs the URLs and API keys of Radarr and Sonarr and access to the same media files they manage, mounted at /media/movies and /media/tv or matched with path mappings.",
+      "link": "https://nandyalu.github.io/trailarr/getting-started/03-setup/connections/"
+    }
+  ]
+}

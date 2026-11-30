@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "trailarr"
+port = 7889
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+PUID = "1000"
+PGID = "1000"
+WEBUI_PASSWORD = "${password:24}"
