@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mytube"
+port = 5_551
+host = "${domain}"
+
+[config.env]
+MYTUBE_ADMIN_TRUST_LEVEL = "container"
+MYTUBE_PUBLIC_URL = "https://${domain}"

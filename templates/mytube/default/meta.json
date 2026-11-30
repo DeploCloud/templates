@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted downloader and player for YouTube, Bilibili, Twitch and other yt-dlp sites, with channel subscriptions, collections and local media storage.",
+  "category": "media",
+  "developedBy": {
+    "label": "franklioxygen",
+    "url": "https://github.com/franklioxygen"
+  },
+  "links": {
+    "github": "https://github.com/franklioxygen/MyTube",
+    "website": "https://franklioxygen.github.io/mytube/",
+    "docs": [
+      "https://github.com/franklioxygen/MyTube/blob/master/documents/en/docker-guide.md",
+      "https://github.com/franklioxygen/MyTube/blob/master/documents/en/deployment-security-model.md",
+      "https://github.com/franklioxygen/MyTube/blob/master/documents/en/getting-started.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "A fresh install has login protection turned off, so anyone with the URL can use it. Right after deploying, open Settings, enable login and set your own admin password (enabling login without one seeds the default password 123).",
+      "link": "https://github.com/franklioxygen/MyTube/blob/master/documents/en/deployment-security-model.md"
+    }
+  ]
+}
