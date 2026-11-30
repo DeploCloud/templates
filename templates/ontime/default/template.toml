@@ -1,0 +1,14 @@
+[variables]
+session_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ontime"
+port = 4_001
+host = "${domain}"
+
+[config.env]
+SESSION_PASSWORD = "${session_password}"
+TZ = "UTC"

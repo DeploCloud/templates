@@ -1,0 +1,21 @@
+services:
+  ontime:
+    image: getontime/ontime:v4.16.0@sha256:3441df2bcb6628ef89c332d66a532828fc593f839543e636747cf30b3501557d
+    restart: unless-stopped
+    expose:
+      - 4001
+    environment:
+      PORT: "4001"
+      TZ: ${TZ}
+      SESSION_PASSWORD: ${SESSION_PASSWORD}
+    volumes:
+      - ontime-data:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4001/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  ontime-data: {}
