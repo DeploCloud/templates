@@ -1,0 +1,16 @@
+[variables]
+db_root_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "gaseous-server"
+port = 80
+host = "${domain}"
+
+[config.env]
+DB_ROOT_PASSWORD = "${db_root_password}"
+IGDB_CLIENT_ID = ""
+IGDB_CLIENT_SECRET = ""
+TZ = "UTC"
