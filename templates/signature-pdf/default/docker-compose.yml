@@ -1,0 +1,19 @@
+services:
+  signature-pdf:
+    image: xgaia/signaturepdf:1.11.0@sha256:e4e4179833848bd874b99a55720718a08bf857552a30623e734c92af41aeded2
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      SERVERNAME: ${SERVERNAME}
+      DEFAULT_LANGUAGE: ${DEFAULT_LANGUAGE}
+      UPLOAD_MAX_FILESIZE: ${UPLOAD_MAX_FILESIZE}
+      POST_MAX_SIZE: ${POST_MAX_SIZE}
+      MAX_FILE_UPLOADS: ${MAX_FILE_UPLOADS}
+      PDF_STORAGE_PATH: /data
+      PDF_STORAGE_ENCRYPTION: ${PDF_STORAGE_ENCRYPTION}
+    volumes:
+      - signature-pdf-data:/data
+
+volumes:
+  signature-pdf-data:

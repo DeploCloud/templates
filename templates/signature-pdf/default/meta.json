@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Web tool to sign PDFs alone or with others, organize pages, edit metadata and compress PDF files.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "24eme",
+    "url": "https://www.24eme.fr"
+  },
+  "links": {
+    "github": "https://github.com/24eme/signaturepdf",
+    "website": "https://pdf.24eme.fr",
+    "docs": [
+      "https://github.com/24eme/signaturepdf/blob/master/installation.md#deploy-with-docker",
+      "https://github.com/24eme/signaturepdf#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
