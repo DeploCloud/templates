@@ -1,0 +1,14 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "hound-media-server"
+port = 2323
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+HOUND_SECRET = "${base64:48}"
