@@ -1,0 +1,15 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "windshift"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}"
+SSO_SECRET = "${secret:64}"
+DB_PASSWORD = "${db_password}"

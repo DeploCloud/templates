@@ -1,0 +1,1 @@
+Deploys Windshift, a self-hosted work management platform for issues, boards, planning and time tracking, together with a PostgreSQL 17 database. Attachments and plugins persist in the windshift-data volume and the database in its own volume. After deployment, open the app and complete the setup wizard to create the administrator account.
