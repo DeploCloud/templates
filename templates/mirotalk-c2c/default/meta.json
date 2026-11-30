@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted one-to-one WebRTC video calls in the browser with screen sharing, chat and a REST API for meeting links.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Miroslav Pejic",
+    "url": "https://github.com/miroslavpejic85"
+  },
+  "links": {
+    "github": "https://github.com/miroslavpejic85/mirotalkc2c",
+    "website": "https://c2c.mirotalk.com",
+    "docs": [
+      "https://docs.mirotalk.com/mirotalk-c2c/self-hosting/",
+      "https://docs.mirotalk.com/coturn/stun-turn/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "destructive",
+      "message": "HTTPS is required; browsers block camera and microphone access on a plain HTTP URL."
+    },
+    {
+      "type": "warning",
+      "message": "Rooms are open to anyone with the URL. Set TURN_SERVER_* to your own TURN server so callers behind strict NATs can connect.",
+      "link": "https://docs.mirotalk.com/coturn/stun-turn/"
+    }
+  ]
+}

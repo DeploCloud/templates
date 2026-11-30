@@ -1,0 +1,21 @@
+[variables]
+api_key_secret = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mirotalk-c2c"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+HOST = "https://${domain}"
+API_KEY_SECRET = "${api_key_secret}"
+STUN_SERVER_URL = "stun:stun.l.google.com:19302"
+TURN_SERVER_ENABLED = "false"
+TURN_SERVER_URL = ""
+TURN_SERVER_USERNAME = ""
+TURN_SERVER_CREDENTIAL = ""
+SURVEY_URL = ""
+REDIRECT_URL = ""

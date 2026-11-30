@@ -1,0 +1,21 @@
+services:
+  mirotalk-c2c:
+    image: mirotalk/c2c:latest@sha256:c51088018a186555debe34b00f64e14afdffa850993402380d25bd6461f699fd
+    restart: unless-stopped
+    init: true
+    expose:
+      - 8080
+    environment:
+      NODE_ENV: production
+      PORT: "8080"
+      HOST: ${HOST}
+      TRUST_PROXY: "true"
+      API_KEY_SECRET: ${API_KEY_SECRET}
+      STUN_SERVER_ENABLED: "true"
+      STUN_SERVER_URL: ${STUN_SERVER_URL}
+      TURN_SERVER_ENABLED: ${TURN_SERVER_ENABLED}
+      TURN_SERVER_URL: ${TURN_SERVER_URL}
+      TURN_SERVER_USERNAME: ${TURN_SERVER_USERNAME}
+      TURN_SERVER_CREDENTIAL: ${TURN_SERVER_CREDENTIAL}
+      SURVEY_URL: ${SURVEY_URL}
+      REDIRECT_URL: ${REDIRECT_URL}
