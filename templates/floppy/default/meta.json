@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted tracker and diary for movies, TV, anime, books, comics, games, board games, music and podcasts, with SQLite storage and Redis for background jobs.",
+  "category": "media",
+  "developedBy": {
+    "label": "dannyvfilms",
+    "url": "https://github.com/dannyvfilms"
+  },
+  "links": {
+    "github": "https://github.com/dannyvfilms/Floppy",
+    "docs": [
+      "https://github.com/dannyvfilms/Floppy/blob/latest/docs/deployment.md",
+      "https://github.com/dannyvfilms/Floppy/wiki/6.-Admin-and-Operations"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Public sign-up is open by default. Create your account, then set REGISTRATION to False in the environment and redeploy so strangers cannot register.",
+      "link": "https://github.com/dannyvfilms/Floppy/blob/latest/docs/deployment.md#environment-variables"
+    }
+  ]
+}

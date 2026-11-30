@@ -1,0 +1,60 @@
+services:
+  floppy:
+    image: ghcr.io/dannyvfilms/floppy:26.11.26@sha256:656fa8b598efffbc153def00684f2519348d5e27848daced65664efe90ed6be8
+    restart: unless-stopped
+    stop_grace_period: 150s
+    expose:
+      - 8000
+    environment:
+      SECRET: ${SECRET}
+      URLS: ${URLS}
+      TZ: ${TZ}
+      REGISTRATION: ${REGISTRATION}
+      REDIS_URL: redis://floppy-redis:6379
+      USE_X_FORWARDED_PROTO: "True"
+      SESSION_COOKIE_SECURE: "True"
+      CSRF_COOKIE_SECURE: "True"
+      DEMO_ACCOUNT_ENABLED: "False"
+    volumes:
+      - floppy-db:/floppy/db
+      - floppy-backups:/floppy/backups
+    depends_on:
+      floppy-migrate:
+        condition: service_completed_successfully
+      floppy-redis:
+        condition: service_healthy
+
+  # A fresh database needs minutes of migrations; running them here keeps them out of the app's start window.
+  floppy-migrate:
+    image: ghcr.io/dannyvfilms/floppy:26.11.26@sha256:656fa8b598efffbc153def00684f2519348d5e27848daced65664efe90ed6be8
+    restart: "no"
+    command: ["sh", "-c", "[ -f /floppy/db/db.sqlite3 ] || DB_POOL_ENABLED=false python -m config.sqlite_startup_watchdog /floppy/db/db.sqlite3 python manage.py migrate --noinput"]
+    environment:
+      SECRET: ${SECRET}
+      URLS: ${URLS}
+      TZ: ${TZ}
+      REDIS_URL: redis://floppy-redis:6379
+    volumes:
+      - floppy-db:/floppy/db
+    healthcheck:
+      disable: true
+    depends_on:
+      floppy-redis:
+        condition: service_healthy
+
+  floppy-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--save", "", "--maxmemory", "256mb", "--maxmemory-policy", "volatile-lru"]
+    volumes:
+      - floppy-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  floppy-db: {}
+  floppy-backups: {}
+  floppy-redis: {}
