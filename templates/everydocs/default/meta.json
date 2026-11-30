@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Simple document management system for organizing, encrypting and full-text searching PDF documents, with a web UI and REST API backed by MariaDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Jonas Hellmann",
+    "url": "https://github.com/jonashellmann"
+  },
+  "links": {
+    "github": "https://github.com/jonashellmann/everydocs-core",
+    "docs": [
+      "https://github.com/jonashellmann/everydocs-core#readme",
+      "https://github.com/jonashellmann/everydocs-web#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Anyone who can reach the URL can create an account on the sign-up page. Create your own account right after deploying."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

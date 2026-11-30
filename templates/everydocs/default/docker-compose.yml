@@ -1,0 +1,59 @@
+services:
+  everydocs-web:
+    image: jonashellmann/everydocs-web:1.5.1@sha256:e56fcebe0a34d3452786dab145b3a186375a18207becf58a6b305a4b5aaf9de5
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./config.js:/usr/local/apache2/htdocs/config.js:ro
+      - ./httpd.conf:/usr/local/apache2/conf/httpd.conf:ro
+    depends_on:
+      everydocs:
+        condition: service_healthy
+
+  everydocs:
+    image: jonashellmann/everydocs:1.6.1@sha256:f32170e252e9261581df7ac4f7ea069ece4d4b819e5ed4fd1606e85f4a8ba546
+    restart: unless-stopped
+    expose:
+      - 5678
+    environment:
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      EVERYDOCS_DB_ADAPTER: mysql2
+      EVERYDOCS_DB_NAME: everydocs
+      EVERYDOCS_DB_USER: everydocs
+      EVERYDOCS_DB_PASSWORD: ${DB_PASSWORD}
+      EVERYDOCS_DB_HOST: everydocs-db
+      EVERYDOCS_DB_PORT: 3306
+      # the bundled schema.rb has FK type mismatches; a missing path makes db:migrate run the migrations
+      SCHEMA: /usr/src/app/db/no-schema.rb
+    volumes:
+      - everydocs-files:/var/everydocs-files
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:5678/version"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    depends_on:
+      everydocs-db:
+        condition: service_healthy
+
+  everydocs-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: everydocs
+      MARIADB_USER: everydocs
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - everydocs-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  everydocs-files: {}
+  everydocs-db: {}
