@@ -1,0 +1,32 @@
+services:
+  mytube:
+    image: ghcr.io/franklioxygen/mytube:v1.11.22@sha256:1fcec5ed026cfe24f441447fa341f088802559fa572beeadc637e81676b8c374
+    restart: unless-stopped
+    # upstream entrypoint skips the chown when /app/data is already 1000-owned, leaving its new .home root-owned
+    entrypoint:
+      - /bin/sh
+      - -c
+      - mkdir -p /app/data/.home && chown 1000:1000 /app/data/.home && exec /usr/local/bin/mytube-entrypoint.sh node dist/src/server.js
+    expose:
+      - 5551
+    environment:
+      PORT: "5551"
+      MYTUBE_ADMIN_TRUST_LEVEL: ${MYTUBE_ADMIN_TRUST_LEVEL}
+      MYTUBE_PUBLIC_URL: ${MYTUBE_PUBLIC_URL}
+    volumes:
+      - mytube-uploads:/app/uploads
+      - mytube-data:/app/data
+    # avoids Chromium stalls on hosts with half-enabled IPv6, as upstream ships it
+    sysctls:
+      - net.ipv6.conf.all.disable_ipv6=1
+      - net.ipv6.conf.default.disable_ipv6=1
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:5551/"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  mytube-uploads: {}
+  mytube-data: {}
