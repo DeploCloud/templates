@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Audiobook request manager and downloader that searches Prowlarr, sends releases to your download client and imports them into Plex or Audiobookshelf.",
+  "category": "media",
+  "developedBy": {
+    "label": "kikootwo",
+    "url": "https://github.com/kikootwo"
+  },
+  "links": {
+    "github": "https://github.com/kikootwo/ReadMeABook",
+    "docs": [
+      "https://github.com/kikootwo/ReadMeABook#setup",
+      "https://github.com/kikootwo/ReadMeABook/blob/main/documentation/deployment/unified.md",
+      "https://github.com/kikootwo/ReadMeABook/blob/main/documentation/backend/services/environment.md",
+      "https://github.com/kikootwo/ReadMeABook/blob/main/documentation/deployment/volume-mapping.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying and finish the setup wizard: it creates the admin account. It needs a Plex or Audiobookshelf server, Prowlarr and a torrent or Usenet client you already run, and that client must see finished downloads at the same /downloads path.",
+      "link": "https://github.com/kikootwo/ReadMeABook/blob/main/documentation/deployment/volume-mapping.md"
+    }
+  ]
+}
