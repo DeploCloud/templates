@@ -1,0 +1,23 @@
+[variables]
+db_password = "${password:32}"
+app_secret = "${hash:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "szurubooru"
+port = 80
+host = "${domain}"
+
+[config.env]
+POSTGRES_USER = "szuru"
+POSTGRES_PASSWORD = "${db_password}"
+POSTGRES_DB = "szuru"
+THREADS = "4"
+
+[[config.mounts]]
+filePath = "config.yaml"
+content = """name: szurubooru
+domain: "https://${domain}"
+secret: "${app_secret}"
+"""

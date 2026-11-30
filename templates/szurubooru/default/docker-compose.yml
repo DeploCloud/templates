@@ -1,0 +1,56 @@
+services:
+  szurubooru:
+    image: szurubooru/client:2.5@sha256:a23b55f9331ca441692b09f3f313cb80ab6baed65a5069de3d1138a1455935ef
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BACKEND_HOST: szurubooru-server
+      BASE_URL: /
+    volumes:
+      # nocopy stops this image's root-owned /data from resetting the server's volume ownership
+      - type: volume
+        source: szurubooru-data
+        target: /data
+        read_only: true
+        volume:
+          nocopy: true
+    depends_on:
+      - szurubooru-server
+
+  szurubooru-server:
+    image: szurubooru/server:2.5@sha256:303cd0476b76f712cfd795c4e72b2e09340f8855e491472cf0e21aef8df7d73a
+    restart: unless-stopped
+    expose:
+      - 6666
+    environment:
+      POSTGRES_HOST: szurubooru-db
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      THREADS: ${THREADS}
+    volumes:
+      - szurubooru-data:/data
+      - ./config.yaml:/opt/app/config.yaml:ro
+    depends_on:
+      szurubooru-db:
+        condition: service_healthy
+
+  szurubooru-db:
+    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - szurubooru-db:/var/lib/postgresql/data
+
+volumes:
+  szurubooru-data: {}
+  szurubooru-db: {}
