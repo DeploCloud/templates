@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based procedural material designer built in Rust and WebAssembly: node graphs with live 2D and 3D previews, SBS packages and PBR texture map export.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/materialcraft",
+    "website": "https://getartcraft.com/apps/materialcraft",
+    "docs": [
+      "https://github.com/storytold/materialcraft/blob/main/packaging/web/README.md",
+      "https://github.com/storytold/materialcraft/blob/main/docs/atomic-workflow.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Materials are not stored on the server: the editor runs in the browser. Save your packages and export your maps to your own device before closing the tab."
+    },
+    {
+      "type": "info",
+      "message": "The upstream project publishes no container image; this one is built by a community maintainer from the official releases."
+    }
+  ]
+}
