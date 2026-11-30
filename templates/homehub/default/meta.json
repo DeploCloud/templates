@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Family dashboard with shared notes, shopping list, chores, calendar, expense tracker, file sharing and a media downloader, stored in SQLite.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Suraj Verma",
+    "url": "https://github.com/surajverma"
+  },
+  "links": {
+    "github": "https://github.com/surajverma/homehub",
+    "docs": [
+      "https://github.com/surajverma/homehub#getting-started-is-easy",
+      "https://github.com/surajverma/homehub/blob/main/config-example.yml",
+      "https://github.com/surajverma/homehub/blob/main/docs/api.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "HomeHub has no user accounts and upstream builds it for trusted home networks, not the public internet. The whole site is protected by the generated password in HOMEHUB_SITE_PASSWORD, and anyone who knows it can pick the admin user until you run `flask set-admin-password` in the container terminal. Edit family members and features in the mounted config.yml, then redeploy.",
+      "link": "https://github.com/surajverma/homehub#admin-password-optional"
+    }
+  ]
+}

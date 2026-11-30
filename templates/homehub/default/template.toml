@@ -1,0 +1,39 @@
+[variables]
+site_password = "${password:24}"
+
+[[config.domains]]
+serviceName = "homehub"
+port = 5_000
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+HOMEHUB_SITE_PASSWORD = "${site_password}"
+
+[[config.mounts]]
+filePath = "config.yml"
+content = """instance_name: "My Home Hub"
+language: en
+admin_name: "Administrator"
+family_members:
+  - Mom
+  - Dad
+  - Kid
+feature_toggles:
+  notes: true
+  shared_cloud: true
+  shopping_list: true
+  calendar: true
+  chores: true
+  recipes: true
+  expiry_tracker: true
+  url_shortener: false
+  media_downloader: true
+  pdf_compressor: true
+  qr_generator: true
+  expense_tracker: true
+  who_is_home: true
+  personal_status: true
+password: "${site_password}"
+max_upload_mb: 1024
+"""
