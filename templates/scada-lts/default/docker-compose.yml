@@ -1,0 +1,46 @@
+services:
+  scada-lts:
+    image: scadalts/scadalts:v2.7.8.1@sha256:25b783f6efb9acded595045ceb254552beca1d7fa2a8584732e64318649935a3
+    restart: unless-stopped
+    command:
+      - /usr/bin/wait-for-it
+      - --host=scada-lts-db
+      - --port=3306
+      - --timeout=60
+      - --strict
+      - --
+      - /usr/local/tomcat/bin/catalina.sh
+      - run
+    expose:
+      - 8080
+    environment:
+      CATALINA_OPTS: ${CATALINA_OPTS}
+    volumes:
+      - scada-lts-static:/usr/local/tomcat/static
+      - ./context.xml:/usr/local/tomcat/webapps/Scada-LTS/META-INF/context.xml:ro
+      - ./index.html:/usr/local/tomcat/webapps/ROOT/index.html:ro
+    depends_on:
+      scada-lts-db:
+        condition: service_healthy
+
+  scada-lts-db:
+    image: mysql:8.0.46@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b
+    restart: unless-stopped
+    command: --log_bin_trust_function_creators=1
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: scadalts
+      MYSQL_USER: scadalts
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - scada-lts-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  scada-lts-static: {}
+  scada-lts-db: {}

@@ -1,0 +1,59 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "scada-lts"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+CATALINA_OPTS = "-Xms512m -Xmx2g"
+
+[[config.mounts]]
+filePath = "context.xml"
+content = """<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <WatchedResource>WEB-INF/web.xml</WatchedResource>
+    <Valve className="org.apache.catalina.valves.RemoteIpValve" protocolHeader="X-Forwarded-Proto" />
+    <Resource name="jdbc/scadalts"
+              auth="Container"
+              type="javax.sql.DataSource"
+              factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+              testWhileIdle="true"
+              testOnBorrow="true"
+              testOnReturn="false"
+              validationQuery="/* ping */ SELECT 1"
+              validationInterval="30000"
+              timeBetweenEvictionRunsMillis="30000"
+              maxActive="80"
+              minIdle="10"
+              maxWait="10000"
+              initialSize="10"
+              removeAbandonedTimeout="1000"
+              removeAbandoned="true"
+              abandonWhenPercentageFull="75"
+              logAbandoned="true"
+              minEvictableIdleTimeMillis="30000"
+              jmxEnabled="true"
+              jdbcInterceptors="org.apache.tomcat.jdbc.pool.interceptor.ConnectionState;org.apache.tomcat.jdbc.pool.interceptor.StatementFinalizer;org.apache.tomcat.jdbc.pool.interceptor.ResetAbandonedTimer;org.apache.tomcat.jdbc.pool.interceptor.SlowQueryReport(threshold=1500)"
+              username="scadalts"
+              password="${db_password}"
+              driverClassName="com.mysql.jdbc.Driver"
+              defaultTransactionIsolation="READ_COMMITTED"
+              connectionProperties="useSSL=false;allowPublicKeyRetrieval=true"
+              url="jdbc:mysql://scada-lts-db:3306/scadalts"
+    />
+</Context>
+"""
+
+[[config.mounts]]
+filePath = "index.html"
+content = """<!doctype html>
+<meta http-equiv="refresh" content="0; url=/Scada-LTS/">
+<a href="/Scada-LTS/">Scada-LTS</a>
+"""
