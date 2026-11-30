@@ -1,0 +1,25 @@
+[variables]
+s3_domain = "s3.${domain}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "alarik-console"
+port = 3_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "alarik"
+port = 8_080
+host = "${s3_domain}"
+
+[config.env]
+API_BASE_URL = "https://${s3_domain}"
+CONSOLE_BASE_URL = "https://${domain}"
+ADMIN_USERNAME = "alarik"
+ADMIN_PASSWORD = "${password:24}"
+JWT = "${base64:48}"
+ALLOW_ACCOUNT_CREATION = "false"
+ALARIK_REGION = "us-east-1"
