@@ -1,0 +1,11 @@
+services:
+  hauk:
+    image: bilde2910/hauk:v1.7.1@sha256:26831a65582ba434e1a19b304c34348ceac21d5a9be7cf3fe9cb3099c3819ded
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      HAUK_PASSWORD: ${HAUK_PASSWORD}
+      HAUK_PUBLIC_URL: ${HAUK_PUBLIC_URL}
+    volumes:
+      - ./config.php:/etc/hauk/config.php:ro
