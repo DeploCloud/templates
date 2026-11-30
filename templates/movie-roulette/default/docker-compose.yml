@@ -1,0 +1,16 @@
+services:
+  movie-roulette:
+    image: ghcr.io/sahara101/movie-roulette:v5.5.7@sha256:408f1a5a3f74093295f814ff67e1402b7ceacba579ec94a81ae8ce7042e72e69
+    restart: unless-stopped
+    expose:
+      - 4000
+    environment:
+      FLASK_SECRET_KEY: ${FLASK_SECRET_KEY}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS}
+      AUTH_ENABLED: ${AUTH_ENABLED}
+      TZ: ${TZ}
+    volumes:
+      - movie-roulette-data:/app/data
+
+volumes:
+  movie-roulette-data: {}
