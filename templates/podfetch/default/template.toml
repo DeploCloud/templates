@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "podfetch"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+USERNAME = "admin"
+PASSWORD = "${admin_password}"
+POLLING_INTERVAL = "60"
