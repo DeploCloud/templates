@@ -1,0 +1,16 @@
+{
+  "name": "Default",
+  "shortDescription": "Multiplayer drawing and guessing game played in the browser over WebSockets, with lobbies shared by link and no player accounts.",
+  "category": "other",
+  "developedBy": {
+    "label": "Scribble.rs",
+    "url": "https://github.com/scribble-rs"
+  },
+  "links": {
+    "github": "https://github.com/scribble-rs/scribble.rs",
+    "docs": [
+      "https://github.com/scribble-rs/scribble.rs#configuration",
+      "https://github.com/scribble-rs/scribble.rs/blob/master/internal/config/config.go"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  scribble-rs:
+    image: biosmarcel/scribble.rs:v0.9.14@sha256:9d1d651538de3a95e2d318f134ad9c1e9740945cb87835ac7c1cdfbd82a9c775
+    restart: unless-stopped
+    expose:
+      - "8080"
+    environment:
+      PORT: "8080"
+      ROOT_URL: ${ROOT_URL}
