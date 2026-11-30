@@ -1,0 +1,51 @@
+services:
+  mydia:
+    image: ghcr.io/getmydia/mydia:0.19.1-pg@sha256:91d6f2a9c82e8afdffa7df2035eedbce8e0baa995020eebc2f0210163bfaa062
+    restart: unless-stopped
+    expose:
+      - 4000
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "${TZ}"
+      SECRET_KEY_BASE: "${SECRET_KEY_BASE}"
+      GUARDIAN_SECRET_KEY: "${GUARDIAN_SECRET_KEY}"
+      PHX_HOST: "${PHX_HOST}"
+      PORT: "4000"
+      MYDIA_DATA_DIR: /config
+      DATABASE_TYPE: postgres
+      DATABASE_HOST: mydia-db
+      DATABASE_PORT: "5432"
+      DATABASE_NAME: mydia
+      DATABASE_USER: mydia
+      DATABASE_PASSWORD: "${DATABASE_PASSWORD}"
+      MOVIES_PATH: /media/library/movies
+      TV_PATH: /media/library/tv
+    volumes:
+      - mydia-config:/config
+      - mydia-data:/data
+      - mydia-media:/media
+    depends_on:
+      mydia-db:
+        condition: service_healthy
+  mydia-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mydia
+      POSTGRES_PASSWORD: "${DATABASE_PASSWORD}"
+      POSTGRES_DB: mydia
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U mydia -d mydia
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - mydia-postgres:/var/lib/postgresql
+volumes:
+  mydia-config: {}
+  mydia-data: {}
+  mydia-media: {}
+  mydia-postgres: {}

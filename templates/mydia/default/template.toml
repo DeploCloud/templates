@@ -1,0 +1,17 @@
+[variables]
+secret_key_base = "${password:64}"
+guardian_secret_key = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mydia"
+port = 4000
+host = "${domain}"
+
+[config.env]
+SECRET_KEY_BASE = "${secret_key_base}"
+GUARDIAN_SECRET_KEY = "${guardian_secret_key}"
+PHX_HOST = "${domain}"
+TZ = "UTC"
