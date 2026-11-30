@@ -1,0 +1,55 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+installation_token = "${password:24}"
+
+[config]
+[[config.mounts]]
+filePath = "nginx.conf"
+content = """
+server {
+  listen 80;
+  client_max_body_size 50m;
+
+  location /api/ {
+    resolver 127.0.0.11 valid=30s;
+    set $tracardi_api http://tracardi-api:80;
+    rewrite ^/api/(.*)$ /$1 break;
+    proxy_pass $tracardi_api;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_read_timeout 300s;
+  }
+
+  location / {
+    root /usr/share/nginx/html;
+    index index.html;
+    try_files $uri $uri/ /index.html;
+    expires -1;
+  }
+}
+"""
+
+[[config.domains]]
+serviceName = "tracardi"
+port = 80
+host = "${domain}"
+
+[config.env]
+ELASTIC_HOST = "http://tracardi-elasticsearch:9200"
+ELASTIC_INDEX_REPLICAS = "0"
+ES_JAVA_OPTS = "-Xms512m -Xmx512m"
+REDIS_HOST = "redis://tracardi-redis:6379"
+MYSQL_HOST = "tracardi-db"
+MYSQL_DATABASE = "tracardi"
+MYSQL_USERNAME = "tracardi"
+MYSQL_PASSWORD = "${db_password}"
+MYSQL_ROOT_PASSWORD = "${db_root_password}"
+INSTALLATION_TOKEN = "${installation_token}"
+LOGGING_LEVEL = "info"
+DEMO = "no"
+PRODUCTION = "no"
+SAVE_LOGS = "no"
