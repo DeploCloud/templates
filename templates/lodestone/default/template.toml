@@ -1,0 +1,33 @@
+[config]
+
+[[config.domains]]
+serviceName = "lodestone"
+port = 80
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "lodestone-core"
+port = 16_662
+host = "${domain}"
+path = "/api"
+
+[config.env]
+
+[[config.mounts]]
+filePath = "default.conf"
+content = """server {
+  listen 80;
+  server_name localhost;
+
+  root /usr/share/nginx/html;
+
+  location /_next/static/ {
+    try_files $uri =404;
+  }
+
+  location / {
+    try_files $uri $uri/ /index.html;
+  }
+}
+"""

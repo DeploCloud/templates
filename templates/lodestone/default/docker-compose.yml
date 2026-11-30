@@ -1,0 +1,22 @@
+services:
+  lodestone:
+    image: ghcr.io/lodestone-team/lodestone_dashboard:v0.5.1@sha256:6017a75672c77ff5c8bef4830841a69ef101def1404cb1f865de43999730f8bf
+    restart: unless-stopped
+    expose:
+      - "80"
+    volumes:
+      - ./default.conf:/etc/nginx/conf.d/default.conf:ro
+
+  lodestone-core:
+    image: ghcr.io/lodestone-team/lodestone_core:0.5.1@sha256:de5e85e9ec67fdb0561b98bd5ae9dcdd2de7fe9ef0ab9da1f4db23c5c10ade61
+    restart: unless-stopped
+    # 0.5.1 shuts down gracefully (game servers save their worlds) only on Ctrl+C, not SIGTERM
+    stop_signal: SIGINT
+    stop_grace_period: 1m
+    expose:
+      - "16662"
+    volumes:
+      - lodestone-data:/home/user/.lodestone
+
+volumes:
+  lodestone-data:
