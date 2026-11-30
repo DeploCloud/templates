@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source multi-factor authentication server with OTP token management, a web admin console and a PostgreSQL database.",
+  "category": "security",
+  "developedBy": {
+    "label": "netgo software",
+    "url": "https://github.com/LinOTP"
+  },
+  "links": {
+    "github": "https://github.com/LinOTP/LinOTP",
+    "website": "https://linotp.org",
+    "docs": [
+      "https://github.com/LinOTP/LinOTP#readme",
+      "https://linotp.org/doc/latest/part-management/index.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in at /manage with the user admin and the generated LINOTP_ADMIN_PASSWORD from the environment variables, then configure resolvers, realms and policies."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

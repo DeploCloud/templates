@@ -1,0 +1,15 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${hash:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "linotp"
+port = 5_000
+host = "${domain}"
+
+[config.env]
+LINOTP_ADMIN_PASSWORD = "${admin_password}"
+DB_PASSWORD = "${db_password}"

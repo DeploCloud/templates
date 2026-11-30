@@ -1,0 +1,41 @@
+services:
+  linotp:
+    image: linotp/linotp:3.4.4@sha256:16d8db29a448eaad7def1242d146505f57cfe7294859b7e3d156994ef044c4cf
+    restart: unless-stopped
+    command: --with-bootstrap
+    expose:
+      - 5000
+    environment:
+      LINOTP_ADMIN_USER: admin
+      LINOTP_ADMIN_PASSWORD: ${LINOTP_ADMIN_PASSWORD}
+      LINOTP_DATABASE_URI: postgresql://linotp:${DB_PASSWORD}@linotp-db:5432/linotp
+      LINOTP_SESSION_COOKIE_SECURE: "true"
+      LINOTP_SITE_ROOT_REDIRECT: /manage/
+      LINOTP_LOG_LEVEL: INFO
+    volumes:
+      - linotp-data:/data
+      - linotp-cache:/cache
+      - linotp-backups:/backups
+    depends_on:
+      linotp-db:
+        condition: service_healthy
+  linotp-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: linotp
+      POSTGRES_USER: linotp
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U linotp -d linotp"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - linotp-db-data:/var/lib/postgresql/data
+
+volumes:
+  linotp-data: {}
+  linotp-cache: {}
+  linotp-backups: {}
+  linotp-db-data: {}
