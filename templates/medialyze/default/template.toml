@@ -1,0 +1,15 @@
+[variables]
+owner_password = "${hash:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "medialyze"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+OWNER_USERNAME = "owner"
+OWNER_PASSWORD = "${owner_password}"

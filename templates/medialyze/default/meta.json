@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted analysis of video, music and audiobook libraries with ffprobe: technical metadata, quality scores, scan history charts and optional FFmpeg transcoding.",
+  "category": "media",
+  "developedBy": {
+    "label": "Frederik Emmer",
+    "url": "https://github.com/frederikemmer"
+  },
+  "links": {
+    "github": "https://github.com/frederikemmer/MediaLyze",
+    "website": "https://www.medialyze.app",
+    "docs": [
+      "https://github.com/frederikemmer/MediaLyze/blob/main/docs/environment.md",
+      "https://github.com/frederikemmer/MediaLyze/blob/main/docs/user-access.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with OWNER_USERNAME and the generated OWNER_PASSWORD from the environment variables. The media volume starts empty: copy your media files into it (mounted read-only at /media) before creating a library."
+    }
+  ]
+}
