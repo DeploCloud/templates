@@ -1,0 +1,21 @@
+services:
+  pingvin-share-x:
+    image: ghcr.io/smp46/pingvin-share-x:v2.2.0@sha256:2daf5bc4ea85e29d9480d5e3d25412d66d9e195a5002740b6f766f0aa46ccf5a
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      TRUST_PROXY: ${TRUST_PROXY}
+    volumes:
+      - pingvin-data:/opt/app/backend/data
+      - pingvin-images:/opt/app/frontend/public/img
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:3000/api/health || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 90s
+
+volumes:
+  pingvin-data: {}
+  pingvin-images: {}
