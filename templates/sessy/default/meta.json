@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source email observability for Amazon SES: deliveries, bounces, complaints, opens and clicks per recipient, received through signed SNS webhooks.",
+  "category": "email",
+  "developedBy": {
+    "label": "Marc Köhlbrugge",
+    "url": "https://github.com/marckohlbrugge"
+  },
+  "links": {
+    "github": "https://github.com/marckohlbrugge/sessy",
+    "website": "https://sessy.do",
+    "docs": [
+      "https://github.com/marckohlbrugge/sessy/blob/main/docs/docker-deployment.md",
+      "https://github.com/marckohlbrugge/sessy/blob/main/docs/aws-ses-setup.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The dashboard is protected by HTTP Basic auth: user admin, password in the HTTP_AUTH_PASSWORD environment variable. Events only arrive after you wire an SES configuration set to the source's webhook URL in your AWS account.",
+      "link": "https://github.com/marckohlbrugge/sessy/blob/main/docs/aws-ses-setup.md"
+    }
+  ]
+}
