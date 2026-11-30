@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Twitch VOD and live stream archiver with real-time chat playback, rendered chat videos and watched channels, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "Zibbp",
+    "url": "https://github.com/Zibbp"
+  },
+  "links": {
+    "github": "https://github.com/Zibbp/ganymede",
+    "docs": [
+      "https://github.com/Zibbp/ganymede#installation",
+      "https://github.com/Zibbp/ganymede#environment-variables",
+      "https://github.com/Zibbp/ganymede/wiki"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the default account admin / ganymede and change its password right away. Archiving needs a Twitch application: set TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET in the environment and redeploy.",
+      "link": "https://dev.twitch.tv/console/apps/create"
+    }
+  ]
+}
