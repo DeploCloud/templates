@@ -1,0 +1,14 @@
+[variables]
+panel_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "phantombot"
+port = 25_000
+host = "${domain}"
+
+[config.env]
+PANEL_USER = "panel"
+PANEL_PASSWORD = "${panel_password}"

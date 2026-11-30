@@ -1,0 +1,22 @@
+services:
+  phantombot:
+    image: ghcr.io/phantombot/phantombot:3.24.5.1@sha256:75330d66e4113a3172314b48527fc166489643a75cfa1456dfe471a8f101dcd6
+    restart: unless-stopped
+    expose:
+      - 25000
+    environment:
+      PHANTOMBOT_USEHTTPS: "false"
+      PHANTOMBOT_PROXYBYPASSHTTPS: "true"
+      PHANTOMBOT_PANELUSER: ${PANEL_USER}
+      PHANTOMBOT_PANELPASSWORD: ${PANEL_PASSWORD}
+    volumes:
+      - phantombot-data:/opt/PhantomBot_data
+    healthcheck:
+      test: ["CMD", "/opt/python3/venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:25000/presence')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 2m
+
+volumes:
+  phantombot-data: {}

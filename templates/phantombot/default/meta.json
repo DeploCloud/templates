@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Interactive Twitch chat bot with moderation, commands, games, alerts and Discord integration, managed from a web panel.",
+  "category": "communication",
+  "developedBy": {
+    "label": "PhantomBot",
+    "url": "https://github.com/PhantomBot"
+  },
+  "links": {
+    "github": "https://github.com/PhantomBot/PhantomBot",
+    "website": "https://phantombot.dev",
+    "docs": [
+      "https://phantombot.dev/guides/#guide=content/setupbot/docker",
+      "https://phantombot.dev/guides/#guide=content/setupbot/properties"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in to the panel with the PANEL_USER and PANEL_PASSWORD environment values. On the Bot Setup page set the Twitch channel, then on the OAuth page enter the Client ID and Secret of your own Twitch Developer App and authorize the broadcaster and bot accounts.",
+      "link": "https://phantombot.dev/guides/#guide=content/setupbot/docker"
+    }
+  ]
+}
