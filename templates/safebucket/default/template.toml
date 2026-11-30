@@ -1,0 +1,33 @@
+[variables]
+admin_password = "${password:20}"
+token_secret = "${secret:64}"
+mfa_encryption_key = "${password:32}"
+storage_access_key = "${password:20}"
+storage_secret_key = "${password:40}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "safebucket"
+port = 8_080
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "safebucket-storage"
+port = 9_000
+host = "${domain}"
+path = "/safebucket-objects"
+
+[config.env]
+PUBLIC_URL = "https://${domain}"
+ADMIN_EMAIL = "admin@${domain}"
+ADMIN_PASSWORD = "${admin_password}"
+TOKEN_SECRET = "${token_secret}"
+MFA_ENCRYPTION_KEY = "${mfa_encryption_key}"
+STORAGE_ACCESS_KEY = "${storage_access_key}"
+STORAGE_SECRET_KEY = "${storage_secret_key}"
+TRUSTED_PROXIES = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+TRASH_RETENTION_DAYS = "7"
+MAX_UPLOAD_SIZE = "53687091200"
