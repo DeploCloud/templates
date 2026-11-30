@@ -1,0 +1,48 @@
+services:
+  domainmod:
+    image: domainmod/domainmod:4.27.0@sha256:d88755ca3ba55cf19f8c8ea66db3b509b247d9d7fc6825b97feea866504dd7a0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      TZ: ${TZ}
+      DOMAINMOD_WEB_ROOT: ""
+      DOMAINMOD_DATABASE_HOST: domainmod-db
+      DOMAINMOD_DATABASE: ${DOMAINMOD_DATABASE}
+      DOMAINMOD_USER: ${DOMAINMOD_USER}
+      DOMAINMOD_PASSWORD: ${DOMAINMOD_PASSWORD}
+      DOMAINMOD_SECRET_KEY: ${DOMAINMOD_SECRET_KEY}
+    volumes:
+      - domainmod-app:/var/www/html
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "--noproxy", "*", "-o", "/dev/null", "http://localhost/manifest.php"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+    depends_on:
+      domainmod-db:
+        condition: service_healthy
+
+  domainmod-db:
+    image: mariadb:11.8.10@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      MARIADB_DATABASE: ${DOMAINMOD_DATABASE}
+      MARIADB_USER: ${DOMAINMOD_USER}
+      MARIADB_PASSWORD: ${DOMAINMOD_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD}
+      MARIADB_ROOT_HOST: localhost
+    volumes:
+      - domainmod-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+
+volumes:
+  domainmod-app: {}
+  domainmod-db: {}
