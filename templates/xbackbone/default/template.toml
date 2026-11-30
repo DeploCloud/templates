@@ -1,0 +1,17 @@
+[config]
+
+[[config.domains]]
+serviceName = "xbackbone"
+port = 80
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+
+[[config.mounts]]
+filePath = "uploads.ini"
+content = """upload_max_filesize = 2G
+post_max_size = 2G
+max_execution_time = 600
+max_input_time = 600
+"""
