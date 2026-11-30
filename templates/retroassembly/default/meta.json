@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based retro game library and emulator that stores your ROMs, saves and states in a persistent SQLite data directory.",
+  "category": "media",
+  "developedBy": {
+    "label": "arianrhodsandlot",
+    "url": "https://github.com/arianrhodsandlot"
+  },
+  "links": {
+    "github": "https://github.com/arianrhodsandlot/retroassembly",
+    "website": "https://retroassembly.com",
+    "docs": [
+      "https://hub.docker.com/r/arianrhodsandlot/retroassembly",
+      "https://github.com/arianrhodsandlot/retroassembly#getting-started"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered on the login page becomes the administrator. Open the app and create it right after deploying."
+    }
+  ]
+}
