@@ -1,0 +1,20 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+redis_password = "${password:32}"
+analytics_salt = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "castopod"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+CP_BASEURL = "https://${domain}"
+CP_ANALYTICS_SALT = "${analytics_salt}"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+REDIS_PASSWORD = "${redis_password}"

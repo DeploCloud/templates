@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Podcast hosting platform with ActivityPub federation, analytics and RSS feeds, backed by MariaDB and Redis.",
+  "category": "media",
+  "developedBy": {
+    "label": "Ad Aures",
+    "url": "https://adaures.com/"
+  },
+  "links": {
+    "github": "https://github.com/ad-aures/castopod",
+    "website": "https://castopod.org/",
+    "docs": [
+      "https://docs.castopod.org/main/en/getting-started/docker/",
+      "https://docs.castopod.org/main/en/getting-started/install/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After the first deploy, open https://<your-domain>/cp-install to create the super admin account."
+    }
+  ]
+}
