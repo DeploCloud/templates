@@ -1,0 +1,22 @@
+services:
+  dumbpad:
+    image: dumbwareio/dumbpad:1.0.5@sha256:495a109141c28d990fedb9ed06e2d68db08a898b493479cdb12132d90f99d708
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - dumbpad-data:/app/data
+    environment:
+      NODE_ENV: production
+      BASE_URL: ${BASE_URL}
+      SITE_TITLE: ${SITE_TITLE}
+      DUMBPAD_PIN: ${DUMBPAD_PIN}
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/api/pin-required || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  dumbpad-data: {}
