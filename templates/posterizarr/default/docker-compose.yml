@@ -1,0 +1,29 @@
+services:
+  posterizarr:
+    image: ghcr.io/fscorrupt/posterizarr:4.0.5@sha256:f2204cedc3381a277ec94c257cb77d97e1e1a50048c61c46b01d15ac6ce5af97
+    restart: unless-stopped
+    # named volumes are root-owned; the image only warns when run as root
+    user: "0:0"
+    expose:
+      - 8000
+    environment:
+      TZ: ${TZ}
+      TERM: xterm
+      RUN_TIME: ${RUN_TIME}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    volumes:
+      - posterizarr-config:/config
+      - posterizarr-assets:/assets
+      - posterizarr-assetsbackup:/assetsbackup
+      - posterizarr-manualassets:/manualassets
+
+volumes:
+  posterizarr-config: {}
+  posterizarr-assets: {}
+  posterizarr-assetsbackup: {}
+  posterizarr-manualassets: {}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Automated poster, background and title card maker for Plex, Jellyfin and Emby libraries, with a web UI for configuration, scheduling and asset review.",
+  "category": "media",
+  "developedBy": {
+    "label": "fscorrupt",
+    "url": "https://github.com/fscorrupt"
+  },
+  "links": {
+    "github": "https://github.com/fscorrupt/posterizarr",
+    "website": "https://fscorrupt.github.io/posterizarr/",
+    "docs": [
+      "https://fscorrupt.github.io/posterizarr/quickstart/",
+      "https://fscorrupt.github.io/posterizarr/configuration/",
+      "https://fscorrupt.github.io/posterizarr/requirements/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI has no login by default. Enable Basic Auth in the WebUI settings and change the default credentials right after the first start.",
+      "link": "https://fscorrupt.github.io/posterizarr/configuration/"
+    },
+    {
+      "type": "warning",
+      "message": "Posterizarr needs a reachable Plex, Jellyfin or Emby server and a TMDB Read Access Token or TVDB Project API key, entered in the first-run wizard. Fanart.tv is optional.",
+      "link": "https://fscorrupt.github.io/posterizarr/requirements/"
+    }
+  ]
+}
