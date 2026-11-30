@@ -1,0 +1,28 @@
+services:
+  filerise:
+    image: error311/filerise-docker:v3.48.0@sha256:0f9bdb71419ad9f8a1ed821ef8b3ef4504f85607f076f964b385adfdf2249d5c
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      TIMEZONE: ${TIMEZONE}
+      TOTAL_UPLOAD_SIZE: ${TOTAL_UPLOAD_SIZE}
+      SECURE: "true"
+      FR_PUBLISHED_URL: ${FR_PUBLISHED_URL}
+      SCAN_ON_START: "true"
+      CHOWN_ON_START: "true"
+    volumes:
+      - filerise-uploads:/var/www/uploads
+      - filerise-users:/var/www/users
+      - filerise-metadata:/var/www/metadata
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  filerise-uploads: {}
+  filerise-users: {}
+  filerise-metadata: {}
