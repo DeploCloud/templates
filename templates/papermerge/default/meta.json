@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Papermerge document management system for scanned documents and PDFs, with folders, tags, document types and a web viewer, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Papermerge",
+    "url": "https://github.com/papermerge"
+  },
+  "links": {
+    "github": "https://github.com/papermerge/papermerge-core",
+    "website": "https://docs.papermerge.io",
+    "docs": [
+      "https://docs.papermerge.io/latest/setup/docker-compose/",
+      "https://docs.papermerge.io/latest/settings/database/",
+      "https://docs.papermerge.io/latest/settings/auth/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated PAPERMERGE__AUTH__PASSWORD from the environment variables."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
