@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Push gateway that relays Signal notifications for the Molly Android client through UnifiedPush, without Google services.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Molly",
+    "url": "https://molly.im"
+  },
+  "links": {
+    "github": "https://github.com/mollyim/mollysocket",
+    "website": "https://molly.im",
+    "docs": [
+      "https://github.com/mollyim/mollysocket#configuration",
+      "https://github.com/mollyim/mollysocket#troubleshoot"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Any Signal account can register by default. To restrict it, set MOLLY_ALLOWED_UUIDS in the compose file to your account IDs; a self-hosted push server must be added to MOLLY_ALLOWED_ENDPOINTS.",
+      "link": "https://github.com/mollyim/mollysocket#allowed_uuids"
+    }
+  ]
+}
