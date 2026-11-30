@@ -1,0 +1,15 @@
+[variables]
+agent_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "kerberos-agent"
+port = 80
+host = "${domain}"
+
+[config.env]
+AGENT_USERNAME = "root"
+AGENT_PASSWORD = "${agent_password}"
+AGENT_AUTO_CLEAN_MAX_SIZE = "10240"

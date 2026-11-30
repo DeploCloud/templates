@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source video surveillance agent that connects to an RTSP IP camera, records motion or continuous video and serves a live view web interface.",
+  "category": "security",
+  "developedBy": {
+    "label": "Kerberos.io",
+    "url": "https://github.com/kerberos-io"
+  },
+  "links": {
+    "github": "https://github.com/kerberos-io/agent",
+    "website": "https://kerberos.io",
+    "docs": [
+      "https://doc.kerberos.io/agent/",
+      "https://github.com/kerberos-io/agent/tree/master/deployments/docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as root with the generated AGENT_PASSWORD from the environment, then add your camera's RTSP URL in Settings. The camera must be reachable from the server."
+    }
+  ]
+}
