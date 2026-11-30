@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "chief-onboarding"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+SECRET_KEY = "${secret:64}"
+DB_PASSWORD = "${db_password}"
+ALLOWED_HOSTS = "${domain}"
+BASE_URL = "https://${domain}"

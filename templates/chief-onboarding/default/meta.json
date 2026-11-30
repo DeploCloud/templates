@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Employee onboarding platform that guides new hires through to-dos, resources and sequences via a web portal or Slack, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ChiefOnboarding",
+    "url": "https://github.com/chiefonboarding"
+  },
+  "links": {
+    "github": "https://github.com/chiefonboarding/ChiefOnboarding",
+    "website": "https://chiefonboarding.com",
+    "docs": [
+      "https://docs.chiefonboarding.com/deployment/docker",
+      "https://docs.chiefonboarding.com/config/objectstorage",
+      "https://docs.chiefonboarding.com/config/email"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app after deployment to complete the setup form, which creates your organization and the first administrator account. File uploads need an S3-compatible bucket and emails need SMTP or a mail provider, both configured through environment variables."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
