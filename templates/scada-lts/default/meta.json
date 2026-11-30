@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source web-based SCADA system for collecting, visualizing and controlling industrial data points, backed by MySQL.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "SCADA-LTS",
+    "url": "https://github.com/SCADA-LTS"
+  },
+  "links": {
+    "github": "https://github.com/SCADA-LTS/Scada-LTS",
+    "website": "https://scada-lts.org",
+    "docs": [
+      "https://github.com/SCADA-LTS/Scada-LTS/wiki",
+      "https://github.com/SCADA-LTS/Scada-LTS/wiki/Scada-LTS-docker-compose-tutorial"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the default account admin / admin and change its password right away. The app lives under /Scada-LTS/; the domain root redirects there.",
+      "link": "https://github.com/SCADA-LTS/Scada-LTS/wiki"
+    }
+  ]
+}
