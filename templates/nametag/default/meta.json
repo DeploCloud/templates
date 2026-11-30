@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Personal relationship manager to track people, birthdays, relationships and reminders, with a network graph, journal and CardDAV sync, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Matias Godoy",
+    "url": "https://github.com/mattogodoy"
+  },
+  "links": {
+    "github": "https://github.com/mattogodoy/nametag",
+    "website": "https://nametag.one",
+    "docs": [
+      "https://docs.nametag.one/self-hosting/installation/",
+      "https://docs.nametag.one/self-hosting/configuration/",
+      "https://docs.nametag.one/self-hosting/cron-jobs/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Register your account right after deploying. Only the first account can sign up; further registrations are blocked by DISABLE_REGISTRATION=true.",
+      "link": "https://docs.nametag.one/self-hosting/authentication/"
+    },
+    {
+      "type": "warning",
+      "message": "Password resets and reminder emails need SMTP or Resend settings added to the environment; without them no email is sent.",
+      "link": "https://docs.nametag.one/self-hosting/email/"
+    }
+  ]
+}

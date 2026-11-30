@@ -1,0 +1,61 @@
+services:
+  nametag:
+    image: ghcr.io/mattogodoy/nametag:0.68.0@sha256:4e0bb5e6c692ab219bbd9df17176b653084b64a773d165bf97e21c674f852ec0
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DB_HOST: nametag-db
+      DB_PORT: "5432"
+      DB_NAME: nametag
+      DB_USER: nametag
+      DB_PASSWORD: ${DB_PASSWORD}
+      NEXTAUTH_URL: ${NEXTAUTH_URL}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+      CRON_SECRET: ${CRON_SECRET}
+      DISABLE_REGISTRATION: ${DISABLE_REGISTRATION}
+    volumes:
+      - nametag-photos:/app/data/photos
+    depends_on:
+      nametag-db:
+        condition: service_healthy
+
+  nametag-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nametag
+      POSTGRES_USER: nametag
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nametag -d nametag"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - nametag-db:/var/lib/postgresql/data
+
+  nametag-cron:
+    image: alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+    restart: unless-stopped
+    environment:
+      CRON_SECRET: ${CRON_SECRET}
+    command:
+      - sh
+      - -c
+      - |
+        auth="Authorization: Bearer $$CRON_SECRET"
+        url=http://nametag:3000/api/cron
+        cat > /etc/crontabs/root <<CRONTAB
+        0 8 * * * wget -q -O - --header="$$auth" $$url/send-reminders > /proc/1/fd/1 2>&1
+        0 3 * * * wget -q -O - --header="$$auth" $$url/purge-deleted > /proc/1/fd/1 2>&1
+        0 2,10,18 * * * wget -q -O - --header="$$auth" $$url/carddav-sync > /proc/1/fd/1 2>&1
+        */5 * * * * wget -q -O - --header="$$auth" $$url/geocode > /proc/1/fd/1 2>&1
+        CRONTAB
+        exec crond -f -l 2
+    depends_on:
+      - nametag
+
+volumes:
+  nametag-photos: {}
+  nametag-db: {}

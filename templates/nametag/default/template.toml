@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+nextauth_secret = "${password:48}"
+cron_secret = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "nametag"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+NEXTAUTH_URL = "https://${domain}"
+NEXTAUTH_SECRET = "${nextauth_secret}"
+CRON_SECRET = "${cron_secret}"
+DISABLE_REGISTRATION = "true"
