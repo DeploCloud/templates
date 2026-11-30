@@ -1,0 +1,92 @@
+services:
+  domain-watchdog:
+    image: maelgangloff/domain-watchdog:v1.4.7@sha256:14f630a69830860774a95bca5993469cd9e363cccfc6b0dea21574c344884097
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      APP_ENV: prod
+      APP_SECRET: ${APP_SECRET}
+      SERVER_NAME: ":80"
+      DATABASE_URL: postgresql://domainwatchdog:${DB_PASSWORD}@domain-watchdog-db:5432/domainwatchdog?serverVersion=16&charset=utf8
+      MESSENGER_ASYNC_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages
+      MESSENGER_RDAP_LOW_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages-rdap-low
+      MESSENGER_RDAP_HIGH_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages-rdap-high
+      LOCK_DSN: redis://domain-watchdog-valkey:6379
+      JWT_PASSPHRASE: ${JWT_PASSPHRASE}
+      HTTP_SECURE_COOKIE: "true"
+      REGISTRATION_ENABLED: ${REGISTRATION_ENABLED}
+      MAILER_DSN: ${MAILER_DSN}
+      MAILER_SENDER_EMAIL: ${MAILER_SENDER_EMAIL}
+    volumes:
+      - jwt-keys:/app/config/jwt
+      - content:/app/public/content
+      - epp-certificates:/app/var/epp-certificates
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      domain-watchdog-db:
+        condition: service_healthy
+      domain-watchdog-valkey:
+        condition: service_healthy
+
+  domain-watchdog-worker:
+    image: maelgangloff/domain-watchdog:v1.4.7@sha256:14f630a69830860774a95bca5993469cd9e363cccfc6b0dea21574c344884097
+    restart: unless-stopped
+    command: php /app/bin/console messenger:consume --all --time-limit=3600 -vv
+    environment:
+      APP_ENV: prod
+      APP_SECRET: ${APP_SECRET}
+      DATABASE_URL: postgresql://domainwatchdog:${DB_PASSWORD}@domain-watchdog-db:5432/domainwatchdog?serverVersion=16&charset=utf8
+      MESSENGER_ASYNC_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages
+      MESSENGER_RDAP_LOW_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages-rdap-low
+      MESSENGER_RDAP_HIGH_TRANSPORT_DSN: redis://domain-watchdog-valkey:6379/messages-rdap-high
+      LOCK_DSN: redis://domain-watchdog-valkey:6379
+      MESSENGER_CONSUMER_NAME: worker
+      JWT_PASSPHRASE: ${JWT_PASSPHRASE}
+      REGISTRATION_ENABLED: ${REGISTRATION_ENABLED}
+      MAILER_DSN: ${MAILER_DSN}
+      MAILER_SENDER_EMAIL: ${MAILER_SENDER_EMAIL}
+    volumes:
+      - epp-certificates:/app/var/epp-certificates
+    healthcheck:
+      disable: true
+    # wait for the app so database migrations do not run twice in parallel
+    depends_on:
+      domain-watchdog:
+        condition: service_healthy
+
+  domain-watchdog-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: domainwatchdog
+      POSTGRES_USER: domainwatchdog
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U domainwatchdog -d domainwatchdog"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  domain-watchdog-valkey:
+    image: valkey/valkey:9.2.1-alpine3.24@sha256:3ad5a213cb1bc2fd4a113c89b6248a88655a6bf1dda69519d04e03cd3e3d2742
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - valkey-data:/data
+
+volumes:
+  jwt-keys:
+  content:
+  epp-certificates:
+  caddy-data:
+  caddy-config:
+  db-data:
+  valkey-data:
