@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Clutter-free project management with boards, lists, time tracking and a focus space, backed by SQLite.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Eigenfocus",
+    "url": "https://eigenfocus.com"
+  },
+  "links": {
+    "github": "https://github.com/Eigenfocus/eigenfocus",
+    "website": "https://eigenfocus.com",
+    "docs": [
+      "https://github.com/Eigenfocus/eigenfocus#installation",
+      "https://github.com/Eigenfocus/eigenfocus#environment-configurations"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The free edition has no built-in login. Access is protected by HTTP basic auth: user admin, password in the HTTP_AUTH_PASSWORD environment variable."
+    }
+  ]
+}

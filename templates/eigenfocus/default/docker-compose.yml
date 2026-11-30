@@ -1,0 +1,21 @@
+services:
+  eigenfocus:
+    image: eigenfocus/eigenfocus:1.6.0-free@sha256:6381bbccc5b07819f49bfecc654dc1e782928693e4496b7f8d082dea911f2c62
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DEFAULT_HOST_URL: ${DEFAULT_HOST_URL}
+      HTTP_AUTH_USER: ${HTTP_AUTH_USER}
+      HTTP_AUTH_PASSWORD: ${HTTP_AUTH_PASSWORD}
+    volumes:
+      - eigenfocus-data:/eigenfocus-app/app-data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs -u \"$${HTTP_AUTH_USER}:$${HTTP_AUTH_PASSWORD}\" http://localhost:3000/up"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  eigenfocus-data: {}
