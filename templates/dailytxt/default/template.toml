@@ -1,0 +1,16 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "dailytxt"
+port = 80
+host = "${domain}"
+
+[config.env]
+SECRET_TOKEN = "${base64:32}"
+ADMIN_PASSWORD = "${admin_password}"
+ALLOW_REGISTRATION = "true"
+LOGOUT_AFTER_DAYS = "40"
