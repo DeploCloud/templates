@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Web interface for managing Postfix virtual domains, mailboxes, aliases and vacation replies, backed by a bundled MariaDB database.",
+  "category": "email",
+  "developedBy": {
+    "label": "PostfixAdmin",
+    "url": "https://github.com/postfixadmin"
+  },
+  "links": {
+    "github": "https://github.com/postfixadmin/postfixadmin",
+    "website": "https://postfixadmin.github.io/postfixadmin/",
+    "docs": [
+      "https://github.com/postfixadmin/docker",
+      "https://github.com/postfixadmin/postfixadmin/tree/HEAD/DOCUMENTS",
+      "https://github.com/postfixadmin/postfixadmin/blob/HEAD/DOCUMENTS/HASHING.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After the first deploy, open /setup.php, log in with the generated SETUP_PASSWORD from the environment variables and create the first superadmin account, then sign in at /login.php."
+    },
+    {
+      "type": "warning",
+      "message": "PostfixAdmin only manages the mail database. Your own Postfix and Dovecot must query it (host postfixadmin-db, port 3306, database and user postfixadmin, password DB_PASSWORD), which they can do from an app in the same environment. PASSWORD_SCHEME must match their password scheme, and SMTP_SERVER and SMTP_PORT must point to a reachable mail server for welcome and notification emails.",
+      "link": "https://github.com/postfixadmin/postfixadmin/tree/HEAD/DOCUMENTS"
+    }
+  ]
+}

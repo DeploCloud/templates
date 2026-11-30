@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+setup_password = "${password:24}"
+
+[config]
+
+[[config.domains]]
+serviceName = "postfixadmin"
+port = 80
+host = "${domain}"
+
+[config.env]
+SETUP_PASSWORD = "${setup_password}"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+SMTP_SERVER = "localhost"
+SMTP_PORT = "25"
+PASSWORD_SCHEME = "php_crypt"
+
+[[config.mounts]]
+filePath = "forwarded-proto.conf"
+content = """SetEnvIf X-Forwarded-Proto "^https$" HTTPS=on
+"""
