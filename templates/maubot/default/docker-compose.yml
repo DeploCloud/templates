@@ -1,0 +1,30 @@
+services:
+  maubot:
+    image: dock.mau.dev/maubot/maubot:v0.6.1@sha256:a0d77af42a4ccafc369e7ba086caa871acaa5909fdcff88a65b4c9f9e90ebacd
+    restart: unless-stopped
+    expose:
+      - 29316
+    environment:
+      MAUBOT_PUBLIC_URL: ${MAUBOT_PUBLIC_URL}
+      MAUBOT_ADMIN_PASSWORD: ${MAUBOT_ADMIN_PASSWORD}
+    # The image exits on first start without a config, so seed one before handing over to run.sh
+    command:
+      - sh
+      - -c
+      - |
+        if [ ! -f /data/config.yaml ]; then
+          cp /opt/maubot/example-config.yaml /data/config.yaml
+          yq e -i '.server.public_url = strenv(MAUBOT_PUBLIC_URL) | .admins.admin = strenv(MAUBOT_ADMIN_PASSWORD)' /data/config.yaml
+        fi
+        exec /opt/maubot/docker/run.sh
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:29316/_matrix/maubot/v1/features')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    volumes:
+      - maubot-data:/data
+
+volumes:
+  maubot-data: {}

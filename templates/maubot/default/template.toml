@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "maubot"
+port = 29_316
+host = "${domain}"
+
+[config.env]
+MAUBOT_PUBLIC_URL = "https://${domain}"
+MAUBOT_ADMIN_PASSWORD = "${admin_password}"

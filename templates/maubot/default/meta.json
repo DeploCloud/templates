@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Plugin-based Matrix bot system with a web management UI for uploading plugins, adding bot clients and running plugin instances.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Tulir Asokan",
+    "url": "https://github.com/tulir"
+  },
+  "links": {
+    "github": "https://github.com/maubot/maubot",
+    "website": "https://mau.bot",
+    "docs": [
+      "https://docs.mau.fi/maubot/usage/setup/docker.html",
+      "https://docs.mau.fi/maubot/usage/basic.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The management UI is at https://<your-domain>/_matrix/maubot (the root path returns 404). Log in as admin with the MAUBOT_ADMIN_PASSWORD value from the environment. Bots need an account on an existing Matrix homeserver."
+    }
+  ]
+}
