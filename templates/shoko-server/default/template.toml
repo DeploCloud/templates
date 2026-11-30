@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "shoko-server"
+port = 8111
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "100"
+TZ = "Etc/UTC"
