@@ -1,0 +1,17 @@
+services:
+  urbackup:
+    image: uroni/urbackup-server:2.5.x@sha256:fd218c45192fad0d7df7989da2c991264eec0a37a85e33499db419b203e9745f
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+    expose:
+      - "55414"
+    volumes:
+      - urbackup-db:/var/urbackup
+      - urbackup-backups:/backups
+      - urbackup-logs:/var/log
+
+volumes:
+  urbackup-db:
+  urbackup-backups:
+  urbackup-logs:
