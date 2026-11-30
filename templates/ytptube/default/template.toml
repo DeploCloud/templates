@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ytptube"
+port = 8_081
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"

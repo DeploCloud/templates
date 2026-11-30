@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted web UI and automation layer for yt-dlp: queue downloads, schedule channel and playlist tasks, reuse presets and browse or play the downloaded files.",
+  "category": "media",
+  "developedBy": {
+    "label": "arabcoders",
+    "url": "https://github.com/arabcoders"
+  },
+  "links": {
+    "github": "https://github.com/arabcoders/ytptube",
+    "docs": [
+      "https://github.com/arabcoders/ytptube/blob/dev/docs/README.md",
+      "https://github.com/arabcoders/ytptube/blob/dev/FAQ.md#environment-variables",
+      "https://github.com/arabcoders/ytptube/blob/dev/docs/authentication.md",
+      "https://github.com/arabcoders/ytptube/blob/dev/API.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit YTPTube asks you to create the local account. Open the URL right after deployment and create it, since anyone who reaches the page first can claim the instance.",
+      "link": "https://github.com/arabcoders/ytptube/blob/dev/docs/authentication.md"
+    }
+  ]
+}
