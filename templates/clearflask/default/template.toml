@@ -1,0 +1,18 @@
+[variables]
+db_root_password = "${password:32}"
+connect_token = "${hash:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "clearflask-connect"
+port = 9_080
+host = "${domain}"
+
+[config.env]
+CLEARFLASK_DOMAIN = "${domain}"
+CLEARFLASK_CONNECT_TOKEN = "${connect_token}"
+CLEARFLASK_SUPER_ADMIN_EMAIL = "admin@${domain}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+JAVA_TOOL_OPTIONS = "-Xmx512m -XX:MaxMetaspaceSize=256m -XX:+ExitOnOutOfMemoryError"
