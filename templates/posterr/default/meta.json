@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Digital poster display for Plex that shows now playing, on-demand and coming soon titles from Sonarr, Radarr and Readarr.",
+  "category": "media",
+  "developedBy": {
+    "label": "Matt Petersen",
+    "url": "https://github.com/petersem"
+  },
+  "links": {
+    "github": "https://github.com/petersem/posterr",
+    "docs": [
+      "https://github.com/petersem/posterr/wiki/Posterr-Configuration",
+      "https://github.com/petersem/posterr/wiki/Troubleshooting"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The settings page uses the default password raidisnotabackup. Change it on first login, then connect your Plex server."
+    }
+  ]
+}
