@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Modern responsive web player for Navidrome, Gonic, Airsonic-Advanced and other Subsonic compatible music servers.",
+  "category": "media",
+  "developedBy": {
+    "label": "tamland",
+    "url": "https://github.com/tamland"
+  },
+  "links": {
+    "github": "https://github.com/tamland/airsonic-refix",
+    "docs": [
+      "https://github.com/tamland/airsonic-refix#install"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "This is only a web client: you need an existing Subsonic compatible music server reachable over HTTPS to log in."
+    }
+  ]
+}

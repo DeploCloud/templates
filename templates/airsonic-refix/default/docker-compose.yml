@@ -1,0 +1,8 @@
+services:
+  airsonic-refix:
+    image: tamland/airsonic-refix:sha-f5a14e3@sha256:b043224ae001c3dae162e5d0ad80d7ff0724525bf44e66f3f3be8c541688e1da
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      SERVER_URL: ${SERVER_URL}
