@@ -1,0 +1,21 @@
+services:
+  ytptube:
+    image: ghcr.io/arabcoders/ytptube:v2.8.3@sha256:2bdeaad02106ae249161b55b2a00fc30d515080e4d0648f6fb0c8e0a3c1b2db2
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - ytptube-config:/config
+      - ytptube-downloads:/downloads
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/healthcheck"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  ytptube-config: {}
+  ytptube-downloads: {}
