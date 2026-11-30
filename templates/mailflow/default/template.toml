@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mailflow"
+port = 80
+host = "${domain}"
+
+[config.env]
+APP_URL = "https://${domain}"
+SESSION_SECRET = "${hash:64}"
+ENCRYPTION_KEY = "${hash:64}"
+DB_PASSWORD = "${db_password}"

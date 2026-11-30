@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted unified webmail client that brings several IMAP, Gmail and Microsoft mailboxes into one inbox, backed by PostgreSQL.",
+  "category": "email",
+  "developedBy": {
+    "label": "maathimself",
+    "url": "https://github.com/maathimself"
+  },
+  "links": {
+    "github": "https://github.com/maathimself/mailflow",
+    "website": "https://mailflow.sh",
+    "docs": [
+      "https://mailflow.sh/docs",
+      "https://github.com/maathimself/mailflow#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered becomes the admin. Open the app right after deploying and create it before anyone else can."
+    }
+  ]
+}
