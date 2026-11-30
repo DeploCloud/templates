@@ -1,0 +1,7 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "jelu"
+port = 11_111
+host = "${domain}"
