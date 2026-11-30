@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Radio broadcast automation and scheduling platform with a web interface, a media library, Liquidsoap playout and a bundled Icecast streaming server.",
+  "category": "media",
+  "developedBy": {
+    "label": "LibreTime",
+    "url": "https://libretime.org/"
+  },
+  "links": {
+    "github": "https://github.com/libretime/libretime",
+    "website": "https://libretime.org/",
+    "docs": [
+      "https://libretime.org/docs/admin-manual/install/install-using-docker/",
+      "https://libretime.org/docs/admin-manual/configuration/",
+      "https://libretime.org/docs/user-manual/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the default user admin and password admin, then change the password right away under the user settings."
+    },
+    {
+      "type": "warning",
+      "message": "Listeners reach the stream at https://stream.<your domain>/main, so that subdomain must resolve to this server. The live input harbors (ports 8001 and 8002) are not exposed, so live DJ broadcasting is not available."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

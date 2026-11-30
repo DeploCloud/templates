@@ -1,0 +1,130 @@
+[variables]
+stream_domain = "stream.${domain}"
+db_password = "${password:32}"
+rabbitmq_password = "${password:32}"
+icecast_source_password = "${password:32}"
+icecast_admin_password = "${password:32}"
+icecast_relay_password = "${password:32}"
+api_key = "${password:48}"
+secret_key = "${base64:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "libretime-nginx"
+port = 8_080
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "libretime-icecast"
+port = 8_000
+host = "${stream_domain}"
+
+[config.env]
+STREAM_DOMAIN = "${stream_domain}"
+POSTGRES_PASSWORD = "${db_password}"
+RABBITMQ_PASSWORD = "${rabbitmq_password}"
+ICECAST_SOURCE_PASSWORD = "${icecast_source_password}"
+ICECAST_ADMIN_PASSWORD = "${icecast_admin_password}"
+ICECAST_RELAY_PASSWORD = "${icecast_relay_password}"
+
+[[config.mounts]]
+filePath = "config.yml"
+content = """
+general:
+  public_url: https://${domain}
+  api_key: "${api_key}"
+  secret_key: "${secret_key}"
+  timezone: UTC
+
+storage:
+  path: /srv/libretime
+
+database:
+  host: libretime-db
+  port: 5432
+  name: libretime
+  user: libretime
+  password: "${db_password}"
+
+rabbitmq:
+  host: libretime-rabbitmq
+  port: 5672
+  vhost: /libretime
+  user: libretime
+  password: "${rabbitmq_password}"
+
+playout:
+  liquidsoap_host: libretime-liquidsoap
+  liquidsoap_port: 1234
+
+liquidsoap:
+  server_listen_address: 0.0.0.0
+  server_listen_port: 1234
+  harbor_listen_address: ["0.0.0.0"]
+
+stream:
+  outputs:
+    icecast:
+      - enabled: true
+        public_url: https://${stream_domain}/main
+        host: libretime-icecast
+        port: 8000
+        mount: main
+        source_password: "${icecast_source_password}"
+        admin_password: "${icecast_admin_password}"
+        name: LibreTime
+        description: LibreTime Radio
+        website: https://${domain}
+        genre: various
+        audio:
+          format: ogg
+          bitrate: 256
+"""
+
+[[config.mounts]]
+filePath = "nginx.conf"
+content = """
+server {
+  listen 8080;
+  listen [::]:8080;
+
+  root /var/www/html/public;
+  index index.php index.html index.htm;
+
+  client_max_body_size 512M;
+  client_body_timeout 300s;
+
+  location ~ \\.php$ {
+    fastcgi_buffers 64 4K;
+    fastcgi_split_path_info ^(.+\\.php)(/.+)$;
+    try_files $fastcgi_script_name =404;
+    include fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    set $path_info $fastcgi_path_info;
+    fastcgi_param PATH_INFO $path_info;
+    fastcgi_index index.php;
+    fastcgi_pass libretime-legacy:9000;
+  }
+
+  location / {
+    try_files $uri $uri/ /index.php$is_args$args;
+  }
+
+  location ~ ^/api/(v2|browser) {
+    proxy_set_header Host $http_host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $http_x_forwarded_proto;
+    proxy_redirect off;
+    proxy_pass http://libretime-api:9001;
+  }
+
+  # Internal path used by the API to serve media files, must match storage.path.
+  location /api/_media {
+    internal;
+    alias /srv/libretime;
+  }
+}
+"""
