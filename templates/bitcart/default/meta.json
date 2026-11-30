@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted cryptocurrency payment processor with a merchant admin panel, invoices, a REST API and a Bitcoin Electrum light-wallet daemon, backed by PostgreSQL and Redis.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Bitcart",
+    "url": "https://github.com/bitcart"
+  },
+  "links": {
+    "github": "https://github.com/bitcart/bitcart",
+    "website": "https://bitcart.ai",
+    "docs": [
+      "https://docs.bitcart.ai/deployment",
+      "https://docs.bitcart.ai/guides/one-domain-mode",
+      "https://github.com/bitcart/bitcart-docker#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Register right after deployment: the first account created becomes the server administrator. Bitcoin is the only enabled currency; other coins need their own wallet daemon services.",
+      "link": "https://docs.bitcart.ai/deployment"
+    }
+  ]
+}

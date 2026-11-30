@@ -1,0 +1,27 @@
+[variables]
+db_password = "${password:32}"
+btc_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "bitcart-admin"
+port = 4_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "bitcart"
+port = 8_000
+host = "${domain}"
+path = "/api"
+
+[config.env]
+BITCART_HOST = "${domain}"
+DB_USER = "bitcart"
+DB_PASSWORD = "${db_password}"
+DB_DATABASE = "bitcart"
+BTC_PASSWORD = "${btc_password}"
+BTC_NETWORK = "mainnet"
+BITCART_API_WORKERS = "2"
