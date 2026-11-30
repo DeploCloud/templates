@@ -1,0 +1,30 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "openreader"
+port = 3_003
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "openreader"
+port = 8_081
+host = "${domain}"
+path = "/v1"
+
+[[config.domains]]
+serviceName = "openreader"
+port = 8_081
+host = "${domain}"
+path = "/health"
+
+[config.env]
+BASE_URL = "https://${domain}"
+COMPUTE_WORKER_PUBLIC_URL = "https://${domain}"
+AUTH_SECRET = "${base64:32}"
+BOOTSTRAP_ADMIN_EMAIL = "admin@${domain}"
+BOOTSTRAP_ADMIN_PASSWORD = "${admin_password}"
