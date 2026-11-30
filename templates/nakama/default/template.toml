@@ -1,0 +1,14 @@
+[variables]
+secrets_key_hex = "${hash:42}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "nakama"
+port = 4_310
+host = "${domain}"
+
+[config.env]
+NAKAMA_SECRETS_KEY = "${secrets_key_hex}A="
+NAKAMA_WEB_PUBLIC_URL = "https://${domain}"

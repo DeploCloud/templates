@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted AI workspace where teams share agents, skills and automations, with a web dashboard, orgs, roles and SQLite storage.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Ahmad Rosid",
+    "url": "https://github.com/ahmadrosid"
+  },
+  "links": {
+    "github": "https://github.com/ahmadrosid/nakama",
+    "website": "https://ahmadrosid.github.io/nakama",
+    "docs": [
+      "https://ahmadrosid.github.io/nakama/docker",
+      "https://ahmadrosid.github.io/nakama/first-time-setup",
+      "https://ahmadrosid.github.io/nakama/providers"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: whoever completes the setup wizard first becomes the platform admin. An LLM provider API key is needed before agents can answer.",
+      "link": "https://ahmadrosid.github.io/nakama/first-time-setup"
+    },
+    {
+      "type": "warning",
+      "message": "Back up the generated NAKAMA_SECRETS_KEY value: saved provider keys cannot be decrypted without it, and backups do not include it."
+    }
+  ]
+}
