@@ -1,0 +1,40 @@
+services:
+  bunkerm:
+    image: bunkeriot/bunkerm:v2.1.0@sha256:3f355e5704ede142af8a6e5aea9b0143d77ef0941a42bd36356a9febdda769f0
+    restart: unless-stopped
+    # set the generated broker admin password and the websocket listener, then run the upstream start
+    command:
+      - /bin/sh
+      - -c
+      - python3 /bunkerm-init.py && /docker-entrypoint.d/config-env.sh && exec /start.sh
+    expose:
+      - 2000
+      - 9002
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+      MOSQUITTO_ADMIN_USERNAME: ${MQTT_USERNAME}
+      MOSQUITTO_ADMIN_PASSWORD: ${MQTT_PASSWORD}
+      API_KEY: ${API_KEY}
+      JWT_SECRET: ${JWT_SECRET}
+      AUTH_SECRET: ${AUTH_SECRET}
+      FRONTEND_URL: ${FRONTEND_URL}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:2000/api/auth/setup-status"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    volumes:
+      - bunkerm-data:/nextjs/data
+      - bunkerm-mosquitto-data:/var/lib/mosquitto
+      - bunkerm-mosquitto-conf:/etc/mosquitto
+      - bunkerm-monitor-data:/app/monitor/data
+      - ./bunkerm-init.py:/bunkerm-init.py:ro
+      - ./mqtt-ws.conf:/etc/nginx/conf.d/mqtt-ws.conf:ro
+
+volumes:
+  bunkerm-data: {}
+  bunkerm-mosquitto-data: {}
+  bunkerm-mosquitto-conf: {}
+  bunkerm-monitor-data: {}

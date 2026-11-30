@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Eclipse Mosquitto MQTT broker bundled with a web dashboard for clients, roles and ACLs, live monitoring, a topic explorer and automation agents, with MQTT over WebSocket on the app domain.",
+  "category": "networking",
+  "developedBy": {
+    "label": "BunkerIoT",
+    "url": "https://github.com/bunkeriot"
+  },
+  "links": {
+    "github": "https://github.com/bunkeriot/BunkerM",
+    "website": "https://www.bunkerai.dev/bunkerm",
+    "docs": [
+      "https://github.com/bunkeriot/BunkerM/blob/main/docs/getting-started/first-login.md",
+      "https://github.com/bunkeriot/BunkerM/blob/main/docs/getting-started/persistent-storage.md",
+      "https://github.com/bunkeriot/BunkerM/blob/main/docs/advanced/dynamic-security.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first account created in the setup wizard becomes the admin. The register page stays open afterwards, so review accounts under Admin > Users."
+    },
+    {
+      "type": "info",
+      "message": "Only MQTT over WebSocket is routed, at wss://<your domain>/mqtt. The plain MQTT port 1900 is a TCP protocol and stays internal. Create MQTT clients under ACL > Clients before connecting devices."
+    },
+    {
+      "type": "info",
+      "message": "The broker admin client bunker uses the generated MQTT_PASSWORD, re-applied on every start. Restart the app after importing or resetting the ACL configuration, or after saving the broker configuration page, which drops the WebSocket listener."
+    }
+  ]
+}
