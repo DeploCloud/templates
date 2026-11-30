@@ -1,0 +1,12 @@
+services:
+  materialcraft:
+    image: ghcr.io/mikapst/materialcraft-web:v0.4.1@sha256:4ba387cc6e998bb56744c159252e2bc78ebc57049ba627bf8a53ffc2eabdefff
+    restart: unless-stopped
+    expose:
+      - 8080
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
