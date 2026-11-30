@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Lodestone Core with its web dashboard, for creating, running and managing Minecraft servers from the browser, with console, files, users and playit.gg tunnels.",
+  "category": "other",
+  "developedBy": {
+    "label": "Lodestone Team",
+    "url": "https://github.com/Lodestone-Team"
+  },
+  "links": {
+    "github": "https://github.com/Lodestone-Team/lodestone",
+    "website": "https://www.lodestone.cc/",
+    "docs": [
+      "https://github.com/Lodestone-Team/lodestone/wiki/Docker-Support",
+      "https://github.com/Lodestone-Team/lodestone/wiki/Getting-Started",
+      "https://github.com/Lodestone-Team/lodestone/wiki/Playit.gg-Integration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first start the core prints a setup key to its logs. Open the dashboard, connect to a core with your domain as the address, port 443 and protocol https, then enter that setup key to create the owner account.",
+      "link": "https://github.com/Lodestone-Team/lodestone/wiki/Docker-Support"
+    },
+    {
+      "type": "warning",
+      "message": "Only the dashboard and API are routed over HTTPS; game ports such as 25565 are not published. Let players join through the built-in playit.gg integration (enable it in the settings, needs a free playit.gg account).",
+      "link": "https://github.com/Lodestone-Team/lodestone/wiki/Playit.gg-Integration"
+    }
+  ]
+}
