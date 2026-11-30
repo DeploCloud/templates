@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Web interface for HandBrakeCLI with a job queue, preset management and folder watchers, dispatching video transcodes to a bundled worker.",
+  "category": "media",
+  "developedBy": {
+    "label": "TheNickOfTime",
+    "url": "https://github.com/TheNickOfTime"
+  },
+  "links": {
+    "github": "https://github.com/TheNickOfTime/handbrake-web",
+    "docs": [
+      "https://github.com/TheNickOfTime/handbrake-web/wiki/Setup-Guide",
+      "https://github.com/TheNickOfTime/handbrake-web/wiki/About-Volume-Mapping",
+      "https://github.com/TheNickOfTime/handbrake-web/wiki/Presets"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "HandBrake Web has no login: anyone who knows the domain can use the interface. It also cannot upload videos, so copy source files into the shared /video volume before creating jobs.",
+      "link": "https://github.com/TheNickOfTime/handbrake-web/wiki/About-Volume-Mapping"
+    }
+  ]
+}
