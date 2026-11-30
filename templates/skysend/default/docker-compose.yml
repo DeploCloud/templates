@@ -1,0 +1,22 @@
+services:
+  skysend:
+    image: skyfay/skysend:v3.3.1@sha256:4859b30f003a8b7322a782da6cf726290b925d1988f33a3de3837c113d647c79
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      BASE_URL: ${BASE_URL}
+      TRUST_PROXY: "true"
+    volumes:
+      - skysend-data:/data
+      - skysend-uploads:/uploads
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  skysend-data:
+  skysend-uploads:
