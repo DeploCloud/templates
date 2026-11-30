@@ -1,0 +1,23 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Mobile-first Firefly III companion web app for quick transaction entry, backed by PostgreSQL for its icons, sub-tags and templates.",
+  "category": "finance",
+  "developedBy": {
+    "label": "cioraneanu",
+    "url": "https://github.com/cioraneanu"
+  },
+  "links": {
+    "github": "https://github.com/cioraneanu/firefly-pico",
+    "website": "https://cioraneanu.github.io/firefly-pico-docs",
+    "docs": [
+      "https://cioraneanu.github.io/firefly-pico-docs/installation/docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Firefly Pico needs an existing Firefly III instance. Set FIREFLY_URL to its base URL (reachable from this server) before use, then create a Personal Access Token in Firefly III under Options > Profile > OAuth and paste it in Pico under Settings > Setup.",
+      "link": "https://cioraneanu.github.io/firefly-pico-docs/installation/docker"
+    }
+  ]
+}

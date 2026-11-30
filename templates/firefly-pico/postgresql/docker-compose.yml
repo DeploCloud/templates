@@ -1,0 +1,42 @@
+services:
+  firefly-pico:
+    image: cioraneanu/firefly-pico:1.12.1@sha256:c0fc04728c5122fa241335bb8156a517dbad80030347ceb1fd0ada0f95ed2ed6
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      FIREFLY_URL: ${FIREFLY_URL}
+      APP_KEY: ${APP_KEY}
+      APP_DEBUG: "false"
+      NGINX_PORT: "8080"
+      DB_CONNECTION: pgsql
+      DB_HOST: firefly-pico-db
+      DB_PORT: "5432"
+      DB_DATABASE: firefly-pico
+      DB_USERNAME: firefly-pico
+      DB_PASSWORD: ${DB_PASSWORD}
+      TZ: ${TZ}
+    volumes:
+      - firefly-pico-storage:/var/www/html/storage/app
+    depends_on:
+      firefly-pico-db:
+        condition: service_healthy
+
+  firefly-pico-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: firefly-pico
+      POSTGRES_USER: firefly-pico
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U firefly-pico -d firefly-pico"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - firefly-pico-db:/var/lib/postgresql
+
+volumes:
+  firefly-pico-storage: {}
+  firefly-pico-db: {}
