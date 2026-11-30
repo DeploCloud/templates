@@ -1,0 +1,41 @@
+services:
+  dailynotes:
+    image: xhenxhe/dailynotes:2026.10.29-00@sha256:d7edf179cec4b3aadc53ba14a4c626dc0f9562abcb6f30ab9cfe96aadbd4319b
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      API_SECRET_KEY: "${API_SECRET_KEY}"
+      DB_ENCRYPTION_KEY: "${DB_ENCRYPTION_KEY}"
+      DATABASE_URI: "postgresql://notes:${DB_PASSWORD}@dailynotes-db:5432/dailynotes"
+      APP_URL: "${APP_URL}"
+      PREVENT_SIGNUPS: "${PREVENT_SIGNUPS}"
+    volumes:
+      - dailynotes-config:/app/config
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      dailynotes-db:
+        condition: service_healthy
+  dailynotes-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: notes
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      POSTGRES_DB: dailynotes
+    volumes:
+      - dailynotes-postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U notes -d dailynotes"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+volumes:
+  dailynotes-config: {}
+  dailynotes-postgres: {}

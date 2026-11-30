@@ -1,0 +1,19 @@
+[variables]
+api_secret_key = "${password:48}"
+db_encryption_key = "${password:32}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "dailynotes"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+API_SECRET_KEY = "${api_secret_key}"
+DB_ENCRYPTION_KEY = "${db_encryption_key}"
+DB_PASSWORD = "${db_password}"
+APP_URL = "https://${domain}"
+PREVENT_SIGNUPS = ""

@@ -1,0 +1,21 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Daily Markdown planner with tasks, tags, kanban board and calendar feed, backed by a PostgreSQL database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "djedi",
+    "url": "https://github.com/djedi"
+  },
+  "links": {
+    "github": "https://github.com/djedi/DailyNotes",
+    "docs": [
+      "https://github.com/djedi/DailyNotes#environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Signups are open to anyone. Create your account, then set PREVENT_SIGNUPS to true in the environment and redeploy to close registration."
+    }
+  ]
+}
