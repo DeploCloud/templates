@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "OpenAI-compatible text-to-speech API serving the lightweight Phonon models on the CPU, with the downloaded model and voices cached on a volume.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Gradium",
+    "url": "https://gradium.ai/"
+  },
+  "links": {
+    "github": "https://github.com/gradium-ai/xn-ptts",
+    "website": "https://gradium.ai/phonon",
+    "docs": [
+      "https://github.com/gradium-ai/xn-ptts/blob/main/ptts-openai-server/README.md",
+      "https://github.com/gradium-ai/xn-ptts/blob/main/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The server has no authentication, so anyone with the URL can generate speech. Restrict access in front of it if the domain is public.",
+      "link": "https://github.com/gradium-ai/xn-ptts/blob/main/ptts-openai-server/README.md"
+    },
+    {
+      "type": "info",
+      "message": "The domain root answers Not Found. Use /v1/audio/speech for speech and /health to check the server; the first start downloads the model before it answers."
+    }
+  ]
+}

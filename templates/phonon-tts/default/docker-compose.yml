@@ -1,0 +1,16 @@
+services:
+  phonon-tts:
+    image: ghcr.io/gradium-ai/ptts-openai-server:0.8.0@sha256:0656fcbdc3e47e567a09e98fe9b1971cd86c2d686aadc17230c649c359c88629
+    restart: unless-stopped
+    expose:
+      - 8880
+    environment:
+      PTTS_LANG: ${PTTS_LANG}
+      PTTS_QUANT: ${PTTS_QUANT}
+      PTTS_MAX_CONCURRENT_REQUESTS: ${PTTS_MAX_CONCURRENT_REQUESTS}
+      HF_HOME: /home/phonon/.cache/huggingface
+    volumes:
+      - phonon-tts-cache:/home/phonon/.cache/huggingface
+
+volumes:
+  phonon-tts-cache: {}

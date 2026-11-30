@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "phonon-tts"
+port = 8_880
+host = "${domain}"
+
+[config.env]
+PTTS_LANG = "en"
+PTTS_QUANT = "q8"
+PTTS_MAX_CONCURRENT_REQUESTS = "1"
