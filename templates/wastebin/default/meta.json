@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Minimal pastebin with syntax highlighting, Markdown rendering, expiring and burn-after-reading pastes, and optional encryption.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Matthias Vogelgesang",
+    "url": "https://github.com/matze"
+  },
+  "links": {
+    "github": "https://github.com/matze/wastebin",
+    "website": "https://bin.bloerg.net",
+    "docs": [
+      "https://github.com/matze/wastebin#configuration",
+      "https://github.com/matze/wastebin#api-endpoints"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Wastebin has no authentication or rate limiting: anyone who can reach the URL can create pastes."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
