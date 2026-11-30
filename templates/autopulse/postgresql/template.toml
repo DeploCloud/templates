@@ -1,0 +1,40 @@
+[variables]
+admin_password = "${password:24}"
+db_password = "${password:32}"
+
+[config]
+[[config.mounts]]
+filePath = "config.toml"
+content = """
+# Database, port and login are set through AUTOPULSE__ environment variables.
+# Settings: https://autopulse.dancodes.online/autopulse_service/settings/index.html
+
+[opts]
+check_path = false
+
+# [triggers.sonarr]
+# type = "sonarr"
+# Point Sonarr's webhook at https://${domain}/triggers/sonarr (POST, basic auth)
+
+# [targets.plex]
+# type = "plex"
+# url = "http://plex:32400"
+# token = "your-plex-token"
+
+# [targets.jellyfin]
+# type = "jellyfin"
+# url = "http://jellyfin:8096"
+# token = "your-jellyfin-token"
+"""
+
+[[config.domains]]
+serviceName = "autopulse"
+port = 2_875
+host = "${domain}"
+
+[config.env]
+AUTOPULSE_DATABASE_URL = "postgres://pulse:${db_password}@autopulse-db:5432/autopulse"
+AUTOPULSE_USERNAME = "admin"
+AUTOPULSE_PASSWORD = "${admin_password}"
+DB_PASSWORD = "${db_password}"
+TZ = "UTC"

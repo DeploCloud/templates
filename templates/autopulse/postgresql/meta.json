@@ -1,0 +1,24 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Webhook service that tells Plex, Jellyfin and Emby to rescan only the files Sonarr, Radarr and Lidarr just imported, backed by a PostgreSQL database.",
+  "category": "media",
+  "developedBy": {
+    "label": "dan-online",
+    "url": "https://github.com/dan-online"
+  },
+  "links": {
+    "github": "https://github.com/dan-online/autopulse",
+    "website": "https://autopulse.dancodes.online/",
+    "docs": [
+      "https://autopulse.dancodes.online/autopulse_service/settings/index.html",
+      "https://autopulse.dancodes.online/autopulse_service/settings/triggers/index.html",
+      "https://autopulse.dancodes.online/autopulse_service/settings/targets/index.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Triggers (Sonarr, Radarr) and targets (Plex, Jellyfin, Emby) must be added to config.toml after deploy. Sign in at /ui with the generated admin password."
+    }
+  ]
+}
