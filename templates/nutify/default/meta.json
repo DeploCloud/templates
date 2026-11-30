@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based UPS monitoring built on Network UPS Tools, with real-time charts, alerts, energy reports and a guided setup wizard.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "DartSteven",
+    "url": "https://github.com/DartSteven"
+  },
+  "links": {
+    "github": "https://github.com/DartSteven/Nutify",
+    "docs": [
+      "https://github.com/DartSteven/Nutify#web-based-configuration",
+      "https://github.com/DartSteven/Nutify/wiki/Docker-Compose-Guide"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying and finish the setup wizard, which creates the admin account. This template has no USB access, so pick a network client or remote NUT topology and point it at an existing NUT server reachable on port 3493.",
+      "link": "https://github.com/DartSteven/Nutify#web-based-configuration"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
