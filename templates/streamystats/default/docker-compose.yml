@@ -1,0 +1,74 @@
+services:
+  streamystats:
+    image: ghcr.io/fredrikburmester/streamystats-nextjs:v2.22.3@sha256:251d4ad094946d9711922b38878aacad0721c1f0db43c042df172f98a4294732
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      POSTGRES_HOST: streamystats-db
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      JOB_SERVER_URL: http://streamystats-jobs:3005
+      SESSION_SECRET: ${SESSION_SECRET}
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+      NEXT_SERVER_ACTIONS_ENCRYPTION_KEY: ${NEXT_SERVER_ACTIONS_ENCRYPTION_KEY}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://127.0.0.1:3000/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    depends_on:
+      streamystats-db:
+        condition: service_healthy
+      streamystats-jobs:
+        condition: service_healthy
+
+  streamystats-jobs:
+    image: ghcr.io/fredrikburmester/streamystats-job-server:v2.22.3@sha256:9bce17604d1a853044871edf53f8edcecf4e4139c46589c9f43521df37508b13
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3005
+      HOST: 0.0.0.0
+      POSTGRES_HOST: streamystats-db
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      NEXTJS_URL: http://streamystats:3000
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://127.0.0.1:3005/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    depends_on:
+      streamystats-db:
+        condition: service_healthy
+
+  streamystats-db:
+    image: tensorchord/vchord-postgres:pg17-v1.1.1@sha256:22fb63e5a505601bf80975c858591558ca1b48952c1cbb3e9124c51b68f8aa8d
+    restart: unless-stopped
+    stop_signal: SIGINT
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - streamystats-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  streamystats-db:

@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "streamystats"
+port = 3000
+host = "${domain}"
+
+[config.env]
+POSTGRES_USER = "postgres"
+POSTGRES_PASSWORD = "${db_password}"
+POSTGRES_DB = "streamystats"
+SESSION_SECRET = "${secret:64}"
+INTERNAL_API_KEY = "${secret:64}"
+NEXT_SERVER_ACTIONS_ENCRYPTION_KEY = "${hash:43}="
