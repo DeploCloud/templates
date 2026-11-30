@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Music discovery tool that recommends artists similar to the ones in your Lidarr library using Last.fm and adds your picks to Lidarr.",
+  "category": "media",
+  "developedBy": {
+    "label": "TheWicklowWolf",
+    "url": "https://github.com/TheWicklowWolf"
+  },
+  "links": {
+    "github": "https://github.com/TheWicklowWolf/Lidify",
+    "website": "https://github.com/TheWicklowWolf/Lidify",
+    "docs": [
+      "https://github.com/TheWicklowWolf/Lidify#configuration-via-environment-variables",
+      "https://www.last.fm/api/account/create"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "A Last.fm API key and secret are required: set LAST_FM_API_KEY and LAST_FM_API_SECRET before deploying. Lidify also needs a reachable Lidarr instance and its API key.",
+      "link": "https://www.last.fm/api/account/create"
+    },
+    {
+      "type": "warning",
+      "message": "Lidify has no login. Anyone who can open the URL can see your Lidarr settings and add artists to Lidarr, so keep the address private or protect it in front of the app."
+    }
+  ]
+}

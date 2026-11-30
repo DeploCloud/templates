@@ -1,0 +1,18 @@
+services:
+  lidify:
+    image: thewicklowwolf/lidify:0.2.11@sha256:3e99fa32bd5f4462e61d07ac949ca3443931f4a62a3cfcf443ec804814a2cd76
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      mode: ${LIDIFY_MODE}
+      last_fm_api_key: ${LAST_FM_API_KEY}
+      last_fm_api_secret: ${LAST_FM_API_SECRET}
+      lidarr_address: ${LIDARR_ADDRESS}
+      lidarr_api_key: ${LIDARR_API_KEY}
+      root_folder_path: ${ROOT_FOLDER_PATH}
+    volumes:
+      - lidify-config:/lidify/config
+
+volumes:
+  lidify-config: {}
