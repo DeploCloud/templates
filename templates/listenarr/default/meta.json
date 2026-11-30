@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Audiobook collection manager that searches indexers, sends downloads to your client and organizes the library with Audible metadata.",
+  "category": "media",
+  "developedBy": {
+    "label": "Listenarrs",
+    "url": "https://github.com/Listenarrs"
+  },
+  "links": {
+    "github": "https://github.com/Listenarrs/Listenarr",
+    "website": "https://getlistenarr.com",
+    "docs": [
+      "https://getlistenarr.com/docs/getting-started/installation/",
+      "https://getlistenarr.com/docs/getting-started/first-run/",
+      "https://getlistenarr.com/docs/configuration/root-folders/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Authentication is disabled on first start. Open Settings right after deploying, enable authentication and set an admin username and password."
+    },
+    {
+      "type": "info",
+      "message": "Upstream only publishes canary (pre-release) builds; this template pins a specific canary version."
+    }
+  ]
+}

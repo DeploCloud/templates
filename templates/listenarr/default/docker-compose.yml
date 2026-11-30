@@ -1,0 +1,16 @@
+services:
+  listenarr:
+    image: ghcr.io/listenarrs/listenarr:canary-1.10.13@sha256:d8178f9a9325adec75960facb79eb7b603796f40d3a03b109486de01ad9ad475
+    restart: unless-stopped
+    expose:
+      - 4545
+    environment:
+      LISTENARR_LOG_LEVEL: ${LISTENARR_LOG_LEVEL}
+      LISTENARR_PUBLIC_URL: ${LISTENARR_PUBLIC_URL}
+    volumes:
+      - listenarr-config:/app/config
+      - listenarr-audiobooks:/audiobooks
+
+volumes:
+  listenarr-config: {}
+  listenarr-audiobooks: {}
