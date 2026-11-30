@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "End-to-end encrypted file and note sharing with expiring, download-limited links and a zero-knowledge server.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Skyfay",
+    "url": "https://github.com/Skyfay"
+  },
+  "links": {
+    "github": "https://github.com/Skyfay/SkySend",
+    "website": "https://skysend.app",
+    "docs": [
+      "https://docs.skysend.app/user-guide/installation",
+      "https://docs.skysend.app/user-guide/configuration/environment-variables",
+      "https://docs.skysend.app/user-guide/configuration/oidc"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "There is no login by default: anyone who can reach the domain can upload files and create notes. To restrict uploads, set the OIDC variables from the upstream docs, or set FILE_UPLOAD_QUOTA_BYTES to cap usage."
+    }
+  ]
+}
