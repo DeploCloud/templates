@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "RESTful WhatsApp API server built on whatsmeow, with multiple linked numbers, webhooks, a web dashboard and SQLite storage.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Nicolas Gudiño",
+    "url": "https://github.com/asternic"
+  },
+  "links": {
+    "github": "https://github.com/asternic/wuzapi",
+    "docs": [
+      "https://github.com/asternic/wuzapi/blob/main/README.md",
+      "https://github.com/asternic/wuzapi/blob/main/API.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in to /dashboard with the generated WUZAPI_ADMIN_TOKEN from the environment, create an instance, then scan its QR code with WhatsApp to link a number."
+    },
+    {
+      "type": "warning",
+      "message": "WuzAPI is an unofficial WhatsApp client. Using it against the WhatsApp Terms of Service can get the linked number banned.",
+      "link": "https://github.com/asternic/wuzapi/blob/main/README.md"
+    }
+  ]
+}

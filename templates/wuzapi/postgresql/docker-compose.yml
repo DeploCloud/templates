@@ -1,0 +1,49 @@
+services:
+  wuzapi:
+    image: asternic/wuzapi:1.1.1@sha256:5cc11e5bf30c09fb27034fad75ad5419bf355e787974f16deb680eceb8627473
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      WUZAPI_ADMIN_TOKEN: ${WUZAPI_ADMIN_TOKEN}
+      WUZAPI_GLOBAL_ENCRYPTION_KEY: ${WUZAPI_GLOBAL_ENCRYPTION_KEY}
+      WUZAPI_GLOBAL_HMAC_KEY: ${WUZAPI_GLOBAL_HMAC_KEY}
+      SESSION_DEVICE_NAME: ${SESSION_DEVICE_NAME}
+      WEBHOOK_FORMAT: ${WEBHOOK_FORMAT}
+      TZ: ${TZ}
+      DB_HOST: wuzapi-db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_SSLMODE: "false"
+    volumes:
+      - wuzapi-files:/app/files
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    depends_on:
+      wuzapi-db:
+        condition: service_healthy
+
+  wuzapi-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - wuzapi-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  wuzapi-files: {}
+  wuzapi-db: {}
