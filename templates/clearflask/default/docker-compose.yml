@@ -1,0 +1,72 @@
+services:
+  clearflask-connect:
+    image: ghcr.io/clearflask/clearflask-connect:2.7.4@sha256:265f9562c83cab9be023abdf1bd3dcccbc21e2597b08c9e15335eb4353ff46a1
+    restart: unless-stopped
+    expose:
+      - 9080
+    environment:
+      NODE_ENV: production
+      ENV: platform
+      CLEARFLASK_CREATE_CONNECT_CONFIG_IF_MISSING: "1"
+      CLEARFLASK_CONNECT_TOKEN: ${CLEARFLASK_CONNECT_TOKEN}
+      CLEARFLASK_API_BASE_PATH: http://clearflask-server:8080
+      CLEARFLASK_DOMAIN: ${CLEARFLASK_DOMAIN}
+      # TLS ends at the proxy; "true" also makes rendered asset URLs https
+      CLEARFLASK_FORCE_REDIRECT_HTTPS: "true"
+      CLEARFLASK_DISABLE_AUTO_FETCH_CERTIFICATE: "true"
+    volumes:
+      - clearflask-connect:/opt/clearflask
+    depends_on:
+      clearflask-server:
+        condition: service_healthy
+  clearflask-server:
+    image: ghcr.io/clearflask/clearflask-server:2.7.4@sha256:e4acbe135b2e4de36566f39a543495ff823b987c8b4a74e5cfdda4caf4cc7e95
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      CLEARFLASK_ENVIRONMENT: PRODUCTION_PLATFORM
+      CLEARFLASK_CREATE_SERVER_CONFIG_IF_MISSING: "1"
+      CLEARFLASK_CONNECT_TOKEN: ${CLEARFLASK_CONNECT_TOKEN}
+      CLEARFLASK_DOMAIN: ${CLEARFLASK_DOMAIN}
+      CLEARFLASK_SUPER_ADMIN_EMAIL: ${CLEARFLASK_SUPER_ADMIN_EMAIL}
+      CLEARFLASK_AUTH_COOKIE_SECURE: "true"
+      CLEARFLASK_TRUSTED_PROXY_COUNT: "2"
+      CLEARFLASK_MYSQL_HOST: clearflask-db
+      CLEARFLASK_MYSQL_USER: root
+      CLEARFLASK_MYSQL_PASSWORD: ${DB_ROOT_PASSWORD}
+      JAVA_TOOL_OPTIONS: ${JAVA_TOOL_OPTIONS}
+    # config, embedded DynamoDB (dynamo/) and uploads (content/) all live here
+    volumes:
+      - clearflask-server:/opt/clearflask
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/health"]
+      interval: 10s
+      timeout: 15s
+      retries: 30
+      start_period: 60s
+    depends_on:
+      clearflask-db:
+        condition: service_healthy
+  clearflask-db:
+    image: mariadb:10.11.20@sha256:aed943ea1f5904cc600bc1459fb25fe09b1a4cf76b6c1ef9a65af57a8b9f1738
+    restart: unless-stopped
+    command:
+      - mysqld
+      - --port=3306
+      - --sql-mode=IGNORE_SPACE
+      - --explicit-defaults-for-timestamp
+      - --secure-file-priv=/tmp
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - clearflask-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  clearflask-connect: {}
+  clearflask-server: {}
+  clearflask-db: {}

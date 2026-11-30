@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source feedback management with voting boards, roadmaps and changelogs, deployed as a single-tenant stack with MariaDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ClearFlask",
+    "url": "https://clearflask.com"
+  },
+  "links": {
+    "github": "https://github.com/clearflask/clearflask",
+    "website": "https://clearflask.com",
+    "docs": [
+      "https://github.com/clearflask/clearflask#self-hosting"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Only the email set in CLEARFLASK_SUPER_ADMIN_EMAIL (default admin@<your domain>) can sign up as the admin. Change it to your own address before the first sign-up. Outgoing email needs CLEARFLASK_SMTP_* variables added to the server service."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
