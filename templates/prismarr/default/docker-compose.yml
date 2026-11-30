@@ -1,0 +1,20 @@
+services:
+  prismarr:
+    image: shoshuo/prismarr:1.3.0@sha256:c66312d7e66124574825a9707f1761f24d7b47bb295548f2ae94832155315952
+    restart: unless-stopped
+    stop_grace_period: 30s
+    expose:
+      - 7070
+    environment:
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:7070/api/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    volumes:
+      - prismarr-data:/var/www/html/var/data
+
+volumes:
+  prismarr-data: {}

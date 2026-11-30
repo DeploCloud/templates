@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted media dashboard that unifies Radarr, Sonarr, Prowlarr, Seerr, download clients and TMDb in one interface with shared search and calendar.",
+  "category": "media",
+  "developedBy": {
+    "label": "Shoshuo",
+    "url": "https://github.com/Shoshuo"
+  },
+  "links": {
+    "github": "https://github.com/Shoshuo/Prismarr",
+    "website": "https://github.com/Shoshuo/Prismarr",
+    "docs": [
+      "https://github.com/Shoshuo/Prismarr#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploy: the setup wizard creates the admin account for whoever reaches it first. Radarr, Sonarr, TMDb and other service API keys are added afterwards in the admin settings."
+    }
+  ]
+}
