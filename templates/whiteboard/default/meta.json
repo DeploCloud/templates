@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight real-time collaborative whiteboard where everyone who opens the same board ID draws together in the browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "cracker0dks",
+    "url": "https://github.com/cracker0dks"
+  },
+  "links": {
+    "github": "https://github.com/cracker0dks/whiteboard",
+    "docs": [
+      "https://github.com/cracker0dks/whiteboard#readme",
+      "https://github.com/cracker0dks/whiteboard/blob/master/config.default.yml"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The whiteboard has no accounts: anyone with the URL can open boards and upload images. Set backend.accessToken in config.run.yml to restrict access.",
+      "link": "https://github.com/cracker0dks/whiteboard#security---accesstoken-optional"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+services:
+  whiteboard:
+    image: rofl256/whiteboard:latest@sha256:726c0b3395a67935617fa78ab8a9258b1534025d929911bdae7a19c14324f3b4
+    restart: unless-stopped
+    command: --config=/config.run.yml
+    expose:
+      - 8080
+    volumes:
+      - ./config.run.yml:/config.run.yml:ro
+      - whiteboard-uploads:/opt/app/public/uploads
+      - whiteboard-boards:/opt/app/savedBoards
+
+volumes:
+  whiteboard-uploads: {}
+  whiteboard-boards: {}
