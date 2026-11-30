@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted movie watch history tracker for logging, rating and exploring films, storing everything in SQLite.",
+  "category": "media",
+  "developedBy": {
+    "label": "Lee Peuker",
+    "url": "https://github.com/leepeuker"
+  },
+  "links": {
+    "github": "https://github.com/leepeuker/movary",
+    "website": "https://docs.movary.org",
+    "docs": [
+      "https://docs.movary.org/install/docker/",
+      "https://docs.movary.org/configuration/",
+      "https://docs.movary.org/getting-started/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app after the first start to create the administrator account on the setup page. Movary needs a free TMDB API key for movie metadata: add it under Settings - Server - General.",
+      "link": "https://docs.movary.org/getting-started/"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+services:
+  movary:
+    image: leepeuker/movary:0.84.1@sha256:0e989be19d8e1bc49baa8a9f801a919ab666450e401cb3c7d3dbba62e42b35a2
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APPLICATION_SECRET: ${APPLICATION_SECRET}
+      APPLICATION_URL: ${APPLICATION_URL}
+      TIMEZONE: ${TIMEZONE}
+      TMDB_ENABLE_IMAGE_CACHING: ${TMDB_ENABLE_IMAGE_CACHING}
+      DATABASE_MODE: mysql
+      DATABASE_MYSQL_HOST: movary-db
+      DATABASE_MYSQL_PORT: "3306"
+      DATABASE_MYSQL_NAME: ${DB_NAME}
+      DATABASE_MYSQL_USER: ${DB_USER}
+      DATABASE_MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - movary-storage:/app/storage
+    healthcheck:
+      test: ["CMD-SHELL", "curl --silent --fail http://127.0.0.1:8080/fpm-ping || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      movary-db:
+        condition: service_healthy
+
+  movary-db:
+    image: mysql:8.4.13@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - movary-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  movary-storage: {}
+  movary-db: {}

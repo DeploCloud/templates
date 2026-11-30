@@ -1,0 +1,23 @@
+services:
+  movary:
+    image: leepeuker/movary:0.84.1@sha256:0e989be19d8e1bc49baa8a9f801a919ab666450e401cb3c7d3dbba62e42b35a2
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APPLICATION_SECRET: ${APPLICATION_SECRET}
+      APPLICATION_URL: ${APPLICATION_URL}
+      TIMEZONE: ${TIMEZONE}
+      DATABASE_MODE: ${DATABASE_MODE}
+      TMDB_ENABLE_IMAGE_CACHING: ${TMDB_ENABLE_IMAGE_CACHING}
+    volumes:
+      - movary-storage:/app/storage
+    healthcheck:
+      test: ["CMD-SHELL", "curl --silent --fail http://127.0.0.1:8080/fpm-ping || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  movary-storage: {}
