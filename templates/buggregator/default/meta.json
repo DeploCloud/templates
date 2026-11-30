@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Debugging server that collects Sentry errors, Ray and VarDumper dumps, XHProf profiles, HTTP dumps and test emails in one web UI.",
+  "category": "development",
+  "developedBy": {
+    "label": "Buggregator",
+    "url": "https://github.com/buggregator"
+  },
+  "links": {
+    "github": "https://github.com/buggregator/server",
+    "website": "https://buggregator.dev",
+    "docs": [
+      "https://docs.buggregator.dev/getting-started.html",
+      "https://docs.buggregator.dev/config/database.html",
+      "https://docs.buggregator.dev/config/sso.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The web UI has no login by default: anyone with the URL can read captured events. To restrict it, set AUTH_ENABLED=true with the AUTH_* provider variables, AUTH_JWT_SECRET and AUTH_CALLBACK_URL=https://<your-domain>/auth/sso/callback.",
+      "link": "https://docs.buggregator.dev/config/sso.html"
+    },
+    {
+      "type": "info",
+      "message": "Only the HTTP port 8000 is routed. The SMTP (1025), VarDumper (9912) and Monolog (9913) TCP listeners are reachable only from services in the same stack network."
+    }
+  ]
+}
