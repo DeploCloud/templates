@@ -1,0 +1,20 @@
+services:
+  trailarr:
+    image: nandyalu/trailarr:0.14.2@sha256:743414042dff1496a73808fc8f86c00bfb2d4ba88245b8d69e6d2ee9c0476094
+    restart: unless-stopped
+    expose:
+      - 7889
+    environment:
+      TZ: ${TZ}
+      PUID: ${PUID}
+      PGID: ${PGID}
+      WEBUI_PASSWORD: ${WEBUI_PASSWORD}
+    volumes:
+      - trailarr-config:/config
+      - trailarr-movies:/media/movies
+      - trailarr-tv:/media/tv
+
+volumes:
+  trailarr-config: {}
+  trailarr-movies: {}
+  trailarr-tv: {}
