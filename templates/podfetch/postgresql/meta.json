@@ -1,0 +1,24 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted podcast manager that subscribes to feeds, downloads new episodes and plays them in a web UI, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "SamTV12345",
+    "url": "https://github.com/SamTV12345"
+  },
+  "links": {
+    "github": "https://github.com/SamTV12345/PodFetch",
+    "website": "https://podfetch-docs.samtv.fyi/",
+    "docs": [
+      "https://podfetch-docs.samtv.fyi/Installation.html",
+      "https://podfetch-docs.samtv.fyi/AUTH.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Basic auth is enabled. Sign in as the USERNAME with the generated PASSWORD from the environment variables.",
+      "link": "https://podfetch-docs.samtv.fyi/AUTH.html"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Deploys PodFetch with a PostgreSQL 18 database instead of SQLite. PodFetch polls your subscribed feeds every 60 minutes, downloads new episodes and serves them through its web player. Episodes are kept in the podcasts volume and all metadata in the PostgreSQL volume. Basic auth is on: sign in with the USERNAME and the generated PASSWORD shown in the environment variables.

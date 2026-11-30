@@ -1,0 +1,19 @@
+services:
+  podfetch:
+    image: samuel19982/podfetch:v5.3.2@sha256:0605926992b3a321b75ef4fdd0308f20e10239be4e073d7990bfbf05ea326fb0
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_URL: sqlite:///app/db/podcast.db
+      POLLING_INTERVAL: ${POLLING_INTERVAL}
+      BASIC_AUTH: "true"
+      USERNAME: ${USERNAME}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - podfetch-podcasts:/app/podcasts
+      - podfetch-db:/app/db
+
+volumes:
+  podfetch-podcasts: {}
+  podfetch-db: {}

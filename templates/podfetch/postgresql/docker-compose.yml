@@ -1,0 +1,35 @@
+services:
+  podfetch:
+    image: samuel19982/podfetch:v5.3.2@sha256:0605926992b3a321b75ef4fdd0308f20e10239be4e073d7990bfbf05ea326fb0
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_URL: postgres://pods:${DB_PASSWORD}@podfetch-db:5432/pods
+      POLLING_INTERVAL: ${POLLING_INTERVAL}
+      BASIC_AUTH: "true"
+      USERNAME: ${USERNAME}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - podfetch-podcasts:/app/podcasts
+    depends_on:
+      podfetch-db:
+        condition: service_healthy
+  podfetch-db:
+    image: postgres:18-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pods
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: pods
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pods -d pods"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - podfetch-postgres:/var/lib/postgresql
+
+volumes:
+  podfetch-podcasts: {}
+  podfetch-postgres: {}
