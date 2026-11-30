@@ -1,0 +1,19 @@
+services:
+  libre-closet:
+    image: ghcr.io/lazztech/libre-closet:0.6.0@sha256:65d1e30cab596ad2b1c4a163a7c8bde61cc7e39d724e302730f8dfdf3ef955ae
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATA_PATH: /app/data
+      DATABASE_TYPE: sqlite
+      AUTH_ENABLED: "${AUTH_ENABLED}"
+      DISABLE_REGISTRATION: "${DISABLE_REGISTRATION}"
+      PWA_ENABLED: "true"
+      ACCESS_TOKEN_SECRET: "${ACCESS_TOKEN_SECRET}"
+      SITE_URL: "${SITE_URL}"
+    volumes:
+      - libre-closet-data:/app/data
+
+volumes:
+  libre-closet-data: {}

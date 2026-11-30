@@ -1,0 +1,16 @@
+[variables]
+access_token_secret = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "libre-closet"
+port = 3000
+host = "${domain}"
+
+[config.env]
+AUTH_ENABLED = "true"
+DISABLE_REGISTRATION = "false"
+ACCESS_TOKEN_SECRET = "${access_token_secret}"
+SITE_URL = "https://${domain}"

@@ -1,0 +1,23 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted wardrobe organizer to catalog clothes, build and schedule outfits, backed by a PostgreSQL database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Lazztech",
+    "url": "https://lazz.tech"
+  },
+  "links": {
+    "github": "https://github.com/Lazztech/Libre-Closet",
+    "website": "https://librecloset.lazz.tech",
+    "docs": [
+      "https://github.com/Lazztech/Libre-Closet#configuration",
+      "https://github.com/Lazztech/Libre-Closet#self-hosting"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Accounts are enabled and registration is open. Register your account first, then set DISABLE_REGISTRATION to true and redeploy to keep strangers out."
+    }
+  ]
+}
