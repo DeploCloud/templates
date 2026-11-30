@@ -1,0 +1,29 @@
+services:
+  dpaste:
+    image: darrenofficial/dpaste:latest@sha256:769606e72403fa3ec4c9141fa30c4aa777caa086d1cbd26663df29098b223318
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      PORT: 8000
+      DATABASE_URL: sqlite:////db/dpaste.sqlite
+      SECRET_KEY: ${SECRET_KEY}
+      DPASTE_BASE_URL: ${DPASTE_BASE_URL}
+      DPASTE_ABUSE_CONTACT: ${DPASTE_ABUSE_CONTACT}
+    volumes:
+      - dpaste-db:/db
+
+  dpaste-cleanup:
+    image: darrenofficial/dpaste:latest@sha256:769606e72403fa3ec4c9141fa30c4aa777caa086d1cbd26663df29098b223318
+    restart: unless-stopped
+    command: ["/bin/sh", "-c", "while true; do sleep 900; ./manage.py cleanup_snippets; done"]
+    environment:
+      DATABASE_URL: sqlite:////db/dpaste.sqlite
+      SECRET_KEY: ${SECRET_KEY}
+    volumes:
+      - dpaste-db:/db
+    depends_on:
+      - dpaste
+
+volumes:
+  dpaste-db: {}

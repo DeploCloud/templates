@@ -1,0 +1,15 @@
+[variables]
+secret_key = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "dpaste"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+SECRET_KEY = "${secret_key}"
+DPASTE_BASE_URL = "https://${domain}"
+DPASTE_ABUSE_CONTACT = ""

@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Django pastebin with syntax highlighting, expiring and one-time snippets, an HTTP API and a SQLite database.",
+  "category": "development",
+  "developedBy": {
+    "label": "Darren Nathanael",
+    "url": "https://github.com/DarrenOfficial"
+  },
+  "links": {
+    "github": "https://github.com/DarrenOfficial/dpaste",
+    "website": "https://dpaste.org",
+    "docs": [
+      "https://docs.dpaste.org/installation/",
+      "https://docs.dpaste.org/settings/",
+      "https://docs.dpaste.org/api/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "destructive",
+      "message": "HTTPS is required: the CSRF cookie is marked secure, so creating snippets from the web form fails over plain HTTP."
+    }
+  ]
+}
