@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "whisparr"
+port = 6969
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+UMASK = "002"
+TZ = "Etc/UTC"
