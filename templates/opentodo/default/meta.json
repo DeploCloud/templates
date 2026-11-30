@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source, local-first task manager with projects, recurring tasks, CalDAV and passkeys, running as a single container with SQLite.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpenTodo",
+    "url": "https://github.com/OpenTodoApp"
+  },
+  "links": {
+    "github": "https://github.com/OpenTodoApp/OpenTodo",
+    "website": "https://open-todo.app",
+    "docs": [
+      "https://github.com/OpenTodoApp/OpenTodo/blob/main/docs/self-hosting/docker.md",
+      "https://github.com/OpenTodoApp/OpenTodo/blob/main/docs/self-hosting/configuration.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first person to open the site becomes the owner. Create your account right after deploying."
+    }
+  ]
+}
