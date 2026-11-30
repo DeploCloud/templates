@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Client for Notifiarr.com that sends notifications, health checks and media dashboards for your Plex and starr apps.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Notifiarr",
+    "url": "https://github.com/Notifiarr"
+  },
+  "links": {
+    "github": "https://github.com/Notifiarr/notifiarr",
+    "website": "https://notifiarr.com",
+    "docs": [
+      "https://notifiarr.wiki/pages/client/install/",
+      "https://notifiarr.wiki/pages/client/afterInstall/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Needs a notifiarr.com account: open the Web UI, paste the API key from your notifiarr.com profile, then log in as admin with the generated DN_UI_PASSWORD.",
+      "link": "https://notifiarr.wiki/pages/client/afterInstall/"
+    }
+  ]
+}
