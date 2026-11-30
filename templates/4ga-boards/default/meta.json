@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Realtime kanban boards with projects, collapsible task lists, attachments and dark mode, backed by PostgreSQL and Redis.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "RARgames",
+    "url": "https://github.com/RARgames"
+  },
+  "links": {
+    "github": "https://github.com/RARgames/4gaBoards",
+    "website": "https://4gaboards.com",
+    "docs": [
+      "https://docs.4gaboards.com/docs/dev/install/docker/",
+      "https://docs.4gaboards.com/docs/dev/install/docker-vars/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the username admin and the generated DEFAULT_ADMIN_PASSWORD from the environment, then change it. Public registration is enabled by default; turn it off in the instance settings if you do not need it."
+    }
+  ]
+}

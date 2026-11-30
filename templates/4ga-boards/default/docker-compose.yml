@@ -1,0 +1,69 @@
+services:
+  4ga-boards:
+    image: ghcr.io/rargames/4gaboards:3.3.16@sha256:3638be98c24c8c30c6185c1c8990a8a62b6bd13c0bfcc299a18dc133226b80d7
+    restart: unless-stopped
+    expose:
+      - 1337
+    environment:
+      NODE_ENV: production
+      BASE_URL: ${BASE_URL}
+      SECRET_KEY: ${SECRET_KEY}
+      DATABASE_URL: postgresql://postgres:${DB_PASSWORD}@4ga-boards-db/4gaBoards
+      TRUST_PROXY: ${TRUST_PROXY}
+      UPLOAD_RATE_LIMIT_STORE: redis
+      UPLOAD_RATE_LIMIT_REDIS_URL: redis://:${REDIS_PASSWORD}@4ga-boards-redis:6379/0
+      DEFAULT_ADMIN_USERNAME: ${DEFAULT_ADMIN_USERNAME}
+      DEFAULT_ADMIN_EMAIL: ${DEFAULT_ADMIN_EMAIL}
+      DEFAULT_ADMIN_NAME: ${DEFAULT_ADMIN_NAME}
+      DEFAULT_ADMIN_PASSWORD: ${DEFAULT_ADMIN_PASSWORD}
+    volumes:
+      - user-avatars:/app/public/user-avatars
+      - project-background-images:/app/public/project-background-images
+      - attachments:/app/private/attachments
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:1337 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      start_period: 30s
+      retries: 10
+    depends_on:
+      4ga-boards-db:
+        condition: service_healthy
+      4ga-boards-redis:
+        condition: service_healthy
+
+  4ga-boards-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: 4gaBoards
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_INITDB_ARGS: "-A scram-sha-256"
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d 4gaBoards"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  4ga-boards-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$${REDIS_PASSWORD}\" --no-auth-warning ping | grep PONG"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  user-avatars:
+  project-background-images:
+  attachments:
+  db-data:
+  redis-data:
