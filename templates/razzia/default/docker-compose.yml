@@ -1,0 +1,14 @@
+services:
+  razzia:
+    image: ralex91/razzia:4.1.1@sha256:cb00ddad694222e72d97bddfba3e165e405c75213710117f775120c8a4fb6c0c
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - razzia-config:/app/config
+    environment:
+      MANAGER_PASSWORD: ${MANAGER_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+
+volumes:
+  razzia-config: {}

@@ -1,0 +1,15 @@
+[variables]
+manager_password = "${password:24}"
+jwt_secret = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "razzia"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+MANAGER_PASSWORD = "${manager_password}"
+JWT_SECRET = "${jwt_secret}"

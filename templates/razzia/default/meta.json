@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source live quiz platform for small events: players join a room from their phones while a manager hosts the game.",
+  "category": "other",
+  "developedBy": {
+    "label": "Ralex91",
+    "url": "https://github.com/Ralex91"
+  },
+  "links": {
+    "github": "https://github.com/Ralex91/Razzia",
+    "website": "https://razzia.app",
+    "docs": [
+      "https://github.com/Ralex91/Razzia/blob/main/docs/configuration.md",
+      "https://github.com/Ralex91/Razzia/blob/main/docs/quiz.md",
+      "https://github.com/Ralex91/Razzia/blob/main/docs/reverse-proxy.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /manager and sign in with the generated MANAGER_PASSWORD from the environment variables to create quizzes and host games. Running games live in memory and end on a restart."
+    }
+  ]
+}
