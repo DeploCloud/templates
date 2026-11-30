@@ -1,0 +1,73 @@
+[variables]
+mqtt_password = "${hash:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "bunkerm"
+port = 2_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "bunkerm"
+port = 9_002
+host = "${domain}"
+path = "/mqtt"
+
+[config.env]
+MQTT_USERNAME = "bunker"
+MQTT_PASSWORD = "${mqtt_password}"
+API_KEY = "${hash:64}"
+JWT_SECRET = "${hash:64}"
+AUTH_SECRET = "${hash:64}"
+FRONTEND_URL = "https://${domain}"
+
+[[config.mounts]]
+filePath = "bunkerm-init.py"
+content = """import base64, hashlib, json, os
+
+# Replace the image's default broker admin password with MQTT_PASSWORD
+user, pw = os.environ["MQTT_USERNAME"], os.environ["MQTT_PASSWORD"].encode()
+dynsec = "/var/lib/mosquitto/dynamic-security.json"
+if os.path.exists(dynsec):
+    with open(dynsec) as f:
+        data = json.load(f)
+    for c in data.get("clients", []):
+        if c.get("username") == user and c.get("salt"):
+            h = base64.b64encode(hashlib.pbkdf2_hmac("sha512", pw, base64.b64decode(c["salt"]), c.get("iterations", 101))).decode()
+            if c.get("password") != h:
+                c["password"] = h
+                with open(dynsec, "w") as f:
+                    json.dump(data, f, indent="\\t")
+
+# MQTT over WebSocket on 9001, behind the bundled nginx on 9002
+conf = "/etc/mosquitto/mosquitto.conf"
+if os.path.exists(conf):
+    with open(conf) as f:
+        lines = [l for l in f.read().splitlines() if l.strip() not in ("listener 9001", "protocol websockets")]
+    while lines and not lines[-1].strip():
+        lines.pop()
+    with open(conf, "w") as f:
+        f.write("\\n".join(lines + ["", "listener 9001", "protocol websockets", ""]))
+"""
+
+[[config.mounts]]
+filePath = "mqtt-ws.conf"
+content = """# Mosquitto drops plain HTTP requests, so nginx answers them and passes WebSocket upgrades on
+server {
+  listen 9002;
+
+  location / {
+    if ($http_upgrade !~* websocket) {
+      return 426;
+    }
+    proxy_pass http://127.0.0.1:9001;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_read_timeout 1h;
+    proxy_send_timeout 1h;
+  }
+}
+"""
