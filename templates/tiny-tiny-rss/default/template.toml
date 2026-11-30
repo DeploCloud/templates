@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:20}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "tiny-tiny-rss"
+port = 80
+host = "${domain}"
+
+[config.env]
+TTRSS_DB_NAME = "ttrss"
+TTRSS_DB_USER = "ttrss"
+TTRSS_DB_PASS = "${db_password}"
+TTRSS_SELF_URL_PATH = "https://${domain}"
+ADMIN_USER_PASS = "${admin_password}"

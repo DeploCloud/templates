@@ -1,0 +1,66 @@
+services:
+  tiny-tiny-rss:
+    image: ghcr.io/tt-rss/tt-rss-web-nginx:sha-7240fb5@sha256:49125bb58645fd2bae042f42ea113c944507fa6912ce3d928f94e13e8c18aaea
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      APP_UPSTREAM: tiny-tiny-rss-app
+      APP_WEB_ROOT: /var/www/html/tt-rss
+      APP_BASE: ""
+    volumes:
+      - tt-rss-app:/var/www/html:ro
+    depends_on:
+      - tiny-tiny-rss-app
+
+  tiny-tiny-rss-app:
+    image: ghcr.io/tt-rss/tt-rss:sha-7240fb5@sha256:d53e1f4f7bb93f7d468d1cfb0d4a409895db2416f61d0cf034bc5da96aa082ee
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment:
+      TTRSS_DB_HOST: tiny-tiny-rss-db
+      TTRSS_DB_NAME: ${TTRSS_DB_NAME}
+      TTRSS_DB_USER: ${TTRSS_DB_USER}
+      TTRSS_DB_PASS: ${TTRSS_DB_PASS}
+      TTRSS_SELF_URL_PATH: ${TTRSS_SELF_URL_PATH}
+      ADMIN_USER_PASS: ${ADMIN_USER_PASS}
+    volumes:
+      - tt-rss-app:/var/www/html
+    depends_on:
+      tiny-tiny-rss-db:
+        condition: service_healthy
+
+  tiny-tiny-rss-updater:
+    image: ghcr.io/tt-rss/tt-rss:sha-7240fb5@sha256:d53e1f4f7bb93f7d468d1cfb0d4a409895db2416f61d0cf034bc5da96aa082ee
+    restart: unless-stopped
+    command: /opt/tt-rss/updater.sh
+    environment:
+      TTRSS_DB_HOST: tiny-tiny-rss-db
+      TTRSS_DB_NAME: ${TTRSS_DB_NAME}
+      TTRSS_DB_USER: ${TTRSS_DB_USER}
+      TTRSS_DB_PASS: ${TTRSS_DB_PASS}
+      TTRSS_SELF_URL_PATH: ${TTRSS_SELF_URL_PATH}
+    volumes:
+      - tt-rss-app:/var/www/html
+    depends_on:
+      - tiny-tiny-rss-app
+
+  tiny-tiny-rss-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${TTRSS_DB_NAME}
+      POSTGRES_USER: ${TTRSS_DB_USER}
+      POSTGRES_PASSWORD: ${TTRSS_DB_PASS}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - tt-rss-db:/var/lib/postgresql/data
+
+volumes:
+  tt-rss-app: {}
+  tt-rss-db: {}

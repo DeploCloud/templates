@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based RSS and Atom feed reader and aggregator with a background feed updater and a PostgreSQL database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "tt-rss",
+    "url": "https://github.com/tt-rss"
+  },
+  "links": {
+    "github": "https://github.com/tt-rss/tt-rss",
+    "website": "https://tt-rss.org",
+    "docs": [
+      "https://tt-rss.org/docs/Installation-Guide.html",
+      "https://tt-rss.org/docs/Global-Config.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in as user admin with the password from the ADMIN_USER_PASS environment variable. It is re-applied on every start, so change it there rather than in the app."
+    }
+  ]
+}
