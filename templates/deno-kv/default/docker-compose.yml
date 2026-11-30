@@ -1,0 +1,16 @@
+services:
+  deno-kv:
+    image: ghcr.io/denoland/denokv:0.14.0@sha256:27ffd3fd85da69e05cfa653415fbb46cdddc04f452095b3530a8474b7b9221cc
+    restart: unless-stopped
+    init: true
+    command: ["serve"]
+    environment:
+      DENO_KV_SQLITE_PATH: /data/denokv.sqlite
+      DENO_KV_ACCESS_TOKEN: ${DENO_KV_ACCESS_TOKEN}
+    expose:
+      - "4512"
+    volumes:
+      - deno-kv-data:/data
+
+volumes:
+  deno-kv-data:
