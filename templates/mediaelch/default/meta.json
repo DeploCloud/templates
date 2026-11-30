@@ -1,0 +1,36 @@
+{
+  "name": "Default",
+  "shortDescription": "MediaElch media manager for Kodi streamed to the browser behind a password, scraping movie, TV show, concert and music metadata into nfo files on a persistent volume.",
+  "category": "media",
+  "developedBy": {
+    "label": "MediaElch",
+    "url": "https://mediaelch.github.io/mediaelch-doc/about.html"
+  },
+  "links": {
+    "github": "https://github.com/Komet/MediaElch",
+    "website": "https://mediaelch.github.io/mediaelch-doc/about.html",
+    "docs": [
+      "https://mediaelch.github.io/mediaelch-doc/quick-start.html",
+      "https://mediaelch.github.io/mediaelch-doc/settings.html",
+      "https://mediaelch.github.io/mediaelch-doc/kodi.html",
+      "https://docs.linuxserver.io/images/docker-mediaelch/",
+      "https://docs.linuxserver.io/selkies/user-guide/security/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the CUSTOM_USER and PASSWORD values from the environment. This basic auth is the only protection, and anyone who signs in gets passwordless sudo inside the container. Keep your media library under /config so MediaElch can manage it and the files persist.",
+      "link": "https://docs.linuxserver.io/selkies/user-guide/security/"
+    },
+    {
+      "type": "destructive",
+      "message": "HTTPS is required; the browser desktop does not work over plain HTTP.",
+      "link": "https://docs.linuxserver.io/images/docker-mediaelch/"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
