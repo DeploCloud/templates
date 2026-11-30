@@ -1,0 +1,34 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted location timeline that records GPS data from OwnTracks, Overland and other trackers, detects stays and trips, and shows maps and travel statistics.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "tess1o",
+    "url": "https://github.com/tess1o"
+  },
+  "links": {
+    "github": "https://github.com/tess1o/geopulse",
+    "website": "https://geopulse.cc",
+    "docs": [
+      "https://geopulse.cc/docs/getting-started/deployment/docker-compose",
+      "https://geopulse.cc/docs/getting-started/deployment/environment-variables",
+      "https://geopulse.cc/docs/system-administration/initial-setup"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered in the web UI becomes the administrator. Register it right after deployment, or set GEOPULSE_ADMIN_EMAIL to the address that should get the admin role.",
+      "link": "https://geopulse.cc/docs/system-administration/configuration/admin-panel"
+    },
+    {
+      "type": "info",
+      "message": "The backend image needs a CPU with AVX2 (x86-64-v3). On older CPUs, change the backend image tag to 2.4.0-native-compat.",
+      "link": "https://geopulse.cc/docs/getting-started/deployment/docker-compose#cpu-compatibility-mode"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

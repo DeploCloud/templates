@@ -1,0 +1,15 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "geopulse"
+port = 80
+host = "${domain}"
+
+[config.env]
+GEOPULSE_POSTGRES_PASSWORD = "${db_password}"
+GEOPULSE_PUBLIC_BASE_URL = "https://${domain}"
+GEOPULSE_ADMIN_EMAIL = ""
