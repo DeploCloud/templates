@@ -1,0 +1,207 @@
+[variables]
+db_password = "${password:32}"
+mqtt_chirpstack_password = "${hash:32}"
+mqtt_gateway_password = "${hash:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "chirpstack"
+port = 8080
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "chirpstack-mqtt-ws"
+port = 9001
+host = "${domain}"
+path = "/mqtt"
+
+[config.env]
+CHIRPSTACK_DB_PASSWORD = "${db_password}"
+CHIRPSTACK_API_SECRET = "${base64:32}"
+CHIRPSTACK_MQTT_PASSWORD = "${mqtt_chirpstack_password}"
+MQTT_GATEWAY_PASSWORD = "${mqtt_gateway_password}"
+
+[[config.mounts]]
+filePath = "chirpstack.toml"
+content = """[logging]
+  level="info"
+
+[postgresql]
+  dsn="postgres://chirpstack:$CHIRPSTACK_DB_PASSWORD@chirpstack-db/chirpstack?sslmode=disable"
+  max_open_connections=10
+
+[redis]
+  servers=["redis://chirpstack-redis/"]
+
+[network]
+  net_id="000000"
+  enabled_regions=["eu868", "us915_1", "au915_1", "as923", "in865"]
+
+[api]
+  bind="0.0.0.0:8080"
+  secret="$CHIRPSTACK_API_SECRET"
+
+[integration]
+  enabled=["mqtt"]
+
+  [integration.mqtt]
+    server="tcp://chirpstack-mosquitto:1883/"
+    username="chirpstack"
+    password="$CHIRPSTACK_MQTT_PASSWORD"
+    json=true
+
+[[regions]]
+  id="eu868"
+  description="EU868"
+  common_name="EU868"
+  [regions.gateway.backend]
+    enabled="mqtt"
+    [regions.gateway.backend.mqtt]
+      topic_prefix="eu868"
+      server="tcp://chirpstack-mosquitto:1883/"
+      username="chirpstack"
+      password="$CHIRPSTACK_MQTT_PASSWORD"
+  [regions.network]
+    rx2_dr=0
+    rx2_frequency=869525000
+    max_dr=5
+    [regions.network.class_b]
+      ping_slot_dr=3
+    [[regions.network.extra_channels]]
+      frequency=867100000
+      data_rates=[0, 1, 2, 3, 4, 5]
+    [[regions.network.extra_channels]]
+      frequency=867300000
+      data_rates=[0, 1, 2, 3, 4, 5]
+    [[regions.network.extra_channels]]
+      frequency=867500000
+      data_rates=[0, 1, 2, 3, 4, 5]
+    [[regions.network.extra_channels]]
+      frequency=867700000
+      data_rates=[0, 1, 2, 3, 4, 5]
+    [[regions.network.extra_channels]]
+      frequency=867900000
+      data_rates=[0, 1, 2, 3, 4, 5]
+
+[[regions]]
+  id="us915_1"
+  description="US915 (channels 8-15 + 65)"
+  common_name="US915"
+  [regions.gateway.backend]
+    enabled="mqtt"
+    [regions.gateway.backend.mqtt]
+      topic_prefix="us915_1"
+      server="tcp://chirpstack-mosquitto:1883/"
+      username="chirpstack"
+      password="$CHIRPSTACK_MQTT_PASSWORD"
+  [regions.network]
+    rx2_dr=8
+    rx2_frequency=923300000
+    max_dr=3
+    enabled_uplink_channels=[8, 9, 10, 11, 12, 13, 14, 15, 65]
+    [regions.network.class_b]
+      ping_slot_dr=8
+
+[[regions]]
+  id="au915_1"
+  description="AU915 (channels 8-15 + 65)"
+  common_name="AU915"
+  [regions.gateway.backend]
+    enabled="mqtt"
+    [regions.gateway.backend.mqtt]
+      topic_prefix="au915_1"
+      server="tcp://chirpstack-mosquitto:1883/"
+      username="chirpstack"
+      password="$CHIRPSTACK_MQTT_PASSWORD"
+  [regions.network]
+    rx2_dr=8
+    rx2_frequency=923300000
+    max_dr=5
+    enabled_uplink_channels=[8, 9, 10, 11, 12, 13, 14, 15, 65]
+    [regions.network.class_b]
+      ping_slot_dr=8
+
+[[regions]]
+  id="as923"
+  description="AS923"
+  common_name="AS923"
+  [regions.gateway.backend]
+    enabled="mqtt"
+    [regions.gateway.backend.mqtt]
+      topic_prefix="as923"
+      server="tcp://chirpstack-mosquitto:1883/"
+      username="chirpstack"
+      password="$CHIRPSTACK_MQTT_PASSWORD"
+  [regions.network]
+    rx2_dr=2
+    rx2_frequency=923200000
+    max_dr=5
+    [regions.network.class_b]
+      ping_slot_dr=3
+
+[[regions]]
+  id="in865"
+  description="IN865"
+  common_name="IN865"
+  [regions.gateway.backend]
+    enabled="mqtt"
+    [regions.gateway.backend.mqtt]
+      topic_prefix="in865"
+      server="tcp://chirpstack-mosquitto:1883/"
+      username="chirpstack"
+      password="$CHIRPSTACK_MQTT_PASSWORD"
+  [regions.network]
+    rx2_dr=2
+    rx2_frequency=866550000
+    max_dr=5
+    [regions.network.class_b]
+      ping_slot_dr=4
+"""
+
+[[config.mounts]]
+filePath = "mosquitto.conf"
+content = """allow_anonymous false
+password_file /mosquitto/data/passwd
+acl_file /mosquitto/config/acl
+
+listener 1883
+
+listener 9001
+protocol websockets
+"""
+
+[[config.mounts]]
+filePath = "mqtt-ws.conf"
+content = """server {
+  listen 9001;
+
+  location / {
+    if ($http_upgrade !~* websocket) {
+      return 426;
+    }
+    proxy_pass http://chirpstack-mosquitto:9001;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+    proxy_read_timeout 1h;
+    proxy_send_timeout 1h;
+  }
+}
+"""
+
+[[config.mounts]]
+filePath = "mosquitto-acl"
+content = """user chirpstack
+topic readwrite #
+
+user gateway
+topic readwrite +/gateway/#
+"""
+
+[[config.mounts]]
+filePath = "chirpstack-db-init.sql"
+content = """create extension if not exists pg_trgm;
+create extension if not exists hstore;
+"""
