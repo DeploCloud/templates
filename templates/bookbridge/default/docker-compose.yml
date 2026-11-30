@@ -1,0 +1,23 @@
+services:
+  bookbridge:
+    image: ghcr.io/cporcellijr/bookbridge:7.14.0@sha256:ebb72f97ead8f6c0d88e0553728d07a0e8ef1b54f82c85134f109c2404c65e2c
+    restart: unless-stopped
+    expose:
+      - 5757
+    environment:
+      TZ: ${TZ}
+      LOG_LEVEL: INFO
+      SESSION_COOKIE_SECURE: "true"
+    volumes:
+      - bookbridge-data:/data
+      - bookbridge-books:/books
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5757/"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+
+volumes:
+  bookbridge-data: {}
+  bookbridge-books: {}
