@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fedimintd"
+port = 8_175
+host = "${domain}"
+
+[config.env]
+FM_PASSWORD_UI = "${password:32}"
+FM_BITCOIN_NETWORK = "bitcoin"
+FM_ESPLORA_URL = "https://mempool.space/api"
