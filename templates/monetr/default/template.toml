@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "monetr"
+port = 4_000
+host = "${domain}"
+
+[config.env]
+MONETR_SERVER_EXTERNAL_URL = "https://${domain}"
+MONETR_SERVER_TRUSTED_PROXIES = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+MONETR_ALLOW_SIGN_UP = "true"
+DB_PASSWORD = "${db_password}"

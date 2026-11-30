@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Budgeting app for planning recurring expenses and goals, with manual accounts and a PostgreSQL database.",
+  "category": "finance",
+  "developedBy": {
+    "label": "monetr",
+    "url": "https://github.com/monetr"
+  },
+  "links": {
+    "github": "https://github.com/monetr/monetr",
+    "website": "https://monetr.app",
+    "docs": [
+      "https://monetr.app/documentation/install/docker",
+      "https://monetr.app/documentation/configure/server"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign ups are open so you can create your account. Set MONETR_ALLOW_SIGN_UP to false afterwards so strangers cannot register on your instance."
+    }
+  ]
+}
