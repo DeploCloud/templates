@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "MunkiReport reporting server for macOS fleets managed with Munki, collecting inventory, software and security data from clients, with an SQLite database.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "MunkiReport",
+    "url": "https://github.com/munkireport"
+  },
+  "links": {
+    "github": "https://github.com/munkireport/munkireport-php",
+    "docs": [
+      "https://github.com/munkireport/munkireport-php/wiki/Docker",
+      "https://github.com/munkireport/munkireport-php/wiki/Client-setup",
+      "https://github.com/munkireport/munkireport-php/wiki/Local-Authentication"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in as admin with the generated ADMIN_PASSWORD. Each Mac then needs Mac Admins Python 3 and the MunkiReport client, installed from https://<your-domain>/index.php?/install."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

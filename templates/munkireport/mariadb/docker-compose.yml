@@ -1,0 +1,46 @@
+services:
+  munkireport:
+    image: ghcr.io/munkireport/munkireport-php:v5.8.2@sha256:1f8d8fc99fb223d0341f43cbbf30140df9d0c33e32e56b7723a2f7a63ce87a6f
+    restart: unless-stopped
+    entrypoint: ["sh", "/usr/local/bin/munkireport-init.sh"]
+    expose:
+      - "80"
+    depends_on:
+      munkireport-db:
+        condition: service_healthy
+    environment:
+      SITENAME: MunkiReport
+      AUTH_METHODS: LOCAL
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      WEBHOST: ${WEBHOST}
+      MODULES: ${MODULES}
+      CONNECTION_DRIVER: mysql
+      CONNECTION_HOST: munkireport-db
+      CONNECTION_PORT: "3306"
+      CONNECTION_DATABASE: munkireport
+      CONNECTION_USERNAME: munkireport
+      CONNECTION_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - ./munkireport-init.sh:/usr/local/bin/munkireport-init.sh:ro
+      - munkireport-local:/var/munkireport/local
+
+  munkireport-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: munkireport
+      MARIADB_USER: munkireport
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - munkireport-db-data:/var/lib/mysql
+
+volumes:
+  munkireport-local:
+  munkireport-db-data:

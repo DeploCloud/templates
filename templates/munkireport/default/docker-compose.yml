@@ -1,0 +1,21 @@
+services:
+  munkireport:
+    image: ghcr.io/munkireport/munkireport-php:v5.8.2@sha256:1f8d8fc99fb223d0341f43cbbf30140df9d0c33e32e56b7723a2f7a63ce87a6f
+    restart: unless-stopped
+    entrypoint: ["sh", "/usr/local/bin/munkireport-init.sh"]
+    expose:
+      - "80"
+    environment:
+      SITENAME: MunkiReport
+      AUTH_METHODS: LOCAL
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      WEBHOST: ${WEBHOST}
+      MODULES: ${MODULES}
+    volumes:
+      - ./munkireport-init.sh:/usr/local/bin/munkireport-init.sh:ro
+      - munkireport-db:/var/munkireport/app/db
+      - munkireport-local:/var/munkireport/local
+
+volumes:
+  munkireport-db:
+  munkireport-local:
