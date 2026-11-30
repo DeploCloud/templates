@@ -1,0 +1,38 @@
+services:
+  alarik:
+    image: ghcr.io/achtungsoftware/alarik:1.0.0-beta-17@sha256:4a1fe05f4526c178e37bb2eb3cff0a18555f65bc202cc2d13c7bc0542e46845a
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      API_BASE_URL: ${API_BASE_URL}
+      CONSOLE_BASE_URL: ${CONSOLE_BASE_URL}
+      ADMIN_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      JWT: ${JWT}
+      ALLOW_ACCOUNT_CREATION: ${ALLOW_ACCOUNT_CREATION}
+      ALARIK_REGION: ${ALARIK_REGION}
+    volumes:
+      - alarik-storage:/app/Storage
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/livez"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  alarik-console:
+    image: ghcr.io/achtungsoftware/alarik-console:1.0.0-beta-17@sha256:f7abd3efb08099dbd0a585bf5b93c67817b8e6b33a85abcd414578b9c8bf97c5
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      NUXT_PUBLIC_API_BASE_URL: ${API_BASE_URL}
+      NUXT_PUBLIC_CONSOLE_BASE_URL: ${CONSOLE_BASE_URL}
+      NUXT_PUBLIC_ALLOW_ACCOUNT_CREATION: ${ALLOW_ACCOUNT_CREATION}
+    depends_on:
+      alarik:
+        condition: service_healthy
+
+volumes:
+  alarik-storage: {}

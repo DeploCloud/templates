@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "S3-compatible object storage written in Swift, with a web console for buckets, users, access keys, versioning, webhooks and replication.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Achtung Software",
+    "url": "https://github.com/achtungsoftware"
+  },
+  "links": {
+    "github": "https://github.com/achtungsoftware/alarik",
+    "website": "https://alarik.io",
+    "docs": [
+      "https://alarik.io/docs/installation",
+      "https://alarik.io/docs/replication",
+      "https://alarik.io/docs/webhooks"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in to the console with ADMIN_USERNAME and the generated ADMIN_PASSWORD from the environment variables, then create S3 access keys for your applications. The S3 endpoint is the s3. subdomain, which must resolve to this server."
+    },
+    {
+      "type": "info",
+      "message": "Alarik is in beta: this template pins the latest pre-release image, since no stable release exists yet."
+    }
+  ]
+}
