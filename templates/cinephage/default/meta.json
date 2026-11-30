@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "All-in-one media manager for movies and TV that searches indexers, sends releases to download clients, organizes the library and fetches subtitles.",
+  "category": "media",
+  "developedBy": {
+    "label": "Cinephage",
+    "url": "https://github.com/Cinephage"
+  },
+  "links": {
+    "github": "https://github.com/Cinephage/Cinephage",
+    "website": "https://docs.cinephage.net/",
+    "docs": [
+      "https://docs.cinephage.net/getting-started/installation/docker",
+      "https://docs.cinephage.net/getting-started/initial-setup",
+      "https://docs.cinephage.net/reference/configuration/environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created in the setup wizard becomes the administrator, so open the app right after deploying. The wizard also asks for a free TMDB API key, and root folders should point under /media (for example /media/movies and /media/tv).",
+      "link": "https://docs.cinephage.net/getting-started/initial-setup"
+    }
+  ]
+}
