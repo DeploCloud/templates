@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted music downloader and library manager that fetches from Soulseek via slskd, tags with beets and builds Navidrome discovery playlists, bundled with Navidrome and slskd.",
+  "category": "media",
+  "developedBy": {
+    "label": "terry90",
+    "url": "https://github.com/terry90"
+  },
+  "links": {
+    "github": "https://github.com/terry90/soulbeet",
+    "docs": [
+      "https://github.com/terry90/soulbeet/tree/v0.10.0#initial-setup",
+      "https://github.com/terry90/soulbeet/blob/v0.10.0/docs/configuration.md",
+      "https://github.com/terry90/soulbeet/blob/v0.10.0/docs/beets.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Soulbeet starts with the account admin / admin. Sign in right after deploying and choose a new password; until then the account can do nothing else."
+    },
+    {
+      "type": "warning",
+      "message": "Soulbeet is not wired to slskd automatically: in Settings > Config enter the URL http://soulbeet-slskd:5030 and the SLSKD_API_KEY value from this template, then add /music as a folder in Settings > Library."
+    },
+    {
+      "type": "warning",
+      "message": "slskd only joins Soulseek once SLSKD_SLSK_USERNAME and SLSKD_SLSK_PASSWORD are set to your Soulseek account."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "soulbeet"
+port = 9765
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "soulbeet-navidrome"
+port = 4533
+
+[config.env]
+PUBLIC_URL = "https://${domain}"
+SLSKD_API_KEY = "${hash:48}"
+SLSKD_PASSWORD = "${password:32}"
+SLSKD_SLSK_USERNAME = ""
+SLSKD_SLSK_PASSWORD = ""
