@@ -1,0 +1,15 @@
+[variables]
+embedding_api_key = "${secret:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "localrecall"
+port = 8080
+host = "${domain}"
+
+[config.env]
+EMBEDDING_MODEL = "granite-embedding-107m-multilingual"
+EMBEDDING_API_KEY = "${embedding_api_key}"
+API_KEYS = ""

@@ -1,0 +1,27 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "LocalRecall backed by PostgreSQL with pgvector, pgvectorscale and BM25 for hybrid keyword and vector search, with CPU embeddings from a bundled LocalAI.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Ettore Di Giacinto",
+    "url": "https://github.com/mudler"
+  },
+  "links": {
+    "github": "https://github.com/mudler/LocalRecall",
+    "docs": [
+      "https://github.com/mudler/LocalRecall/blob/main/README.md",
+      "https://github.com/mudler/LocalRecall/blob/main/docs/raw-vector-api.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "LocalRecall has no login: anyone who knows the URL can read, upload and delete knowledge base content. Setting API_KEYS (comma-separated) protects the REST API, but the web UI cannot send a key and stops working.",
+      "link": "https://github.com/mudler/LocalRecall/blob/main/README.md"
+    },
+    {
+      "type": "info",
+      "message": "On first start LocalAI downloads its CPU backend and the embedding model, which takes a few minutes. Collections and uploads fail until it is ready."
+    }
+  ]
+}

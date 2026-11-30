@@ -1,0 +1,66 @@
+services:
+  localrecall:
+    image: quay.io/mudler/localrecall:v0.6.6@sha256:87bbe080dc142492e3a24c2761b2e6ae3d162ab661a6d43004cd7a55da147e05
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      COLLECTION_DB_PATH: /db
+      FILE_ASSETS: /assets
+      VECTOR_ENGINE: postgres
+      DATABASE_URL: postgresql://localrecall:${DB_PASSWORD}@localrecall-db:5432/localrecall?sslmode=disable
+      HYBRID_SEARCH_BM25_WEIGHT: ${HYBRID_SEARCH_BM25_WEIGHT}
+      HYBRID_SEARCH_VECTOR_WEIGHT: ${HYBRID_SEARCH_VECTOR_WEIGHT}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL}
+      OPENAI_BASE_URL: http://localrecall-localai:8080
+      OPENAI_API_KEY: ${EMBEDDING_API_KEY}
+      API_KEYS: ${API_KEYS}
+    volumes:
+      - localrecall-db:/db
+      - localrecall-assets:/assets
+    depends_on:
+      localrecall-db:
+        condition: service_healthy
+      localrecall-localai:
+        condition: service_started
+
+  localrecall-db:
+    image: quay.io/mudler/localrecall:v0.6.6-postgresql@sha256:3ec207438a350b30186462904527a3489a9b1e6a9e419a1d67da099c814723cd
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: localrecall
+      POSTGRES_USER: localrecall
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      # the init phase listens on localhost only, so probe the service address
+      test: ["CMD-SHELL", "pg_isready -h localrecall-db -U localrecall -d localrecall"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - localrecall-postgres:/var/lib/postgresql/data
+
+  localrecall-localai:
+    image: localai/localai:v5.1.0@sha256:cf1069ab42ac1b8ba24401ad1eb5f67d7072cda1757cb674419a3ffeae016616
+    restart: unless-stopped
+    expose:
+      - 8080
+    command:
+      - ${EMBEDDING_MODEL}
+    environment:
+      LOCALAI_API_KEY: ${EMBEDDING_API_KEY}
+    volumes:
+      - localrecall-models:/models
+      - localrecall-backends:/backends
+      - localrecall-localai-config:/configuration
+      - localrecall-localai-data:/data
+
+volumes:
+  localrecall-db: {}
+  localrecall-assets: {}
+  localrecall-postgres: {}
+  localrecall-models: {}
+  localrecall-backends: {}
+  localrecall-localai-config: {}
+  localrecall-localai-data: {}

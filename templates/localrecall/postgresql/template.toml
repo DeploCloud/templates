@@ -1,0 +1,19 @@
+[variables]
+embedding_api_key = "${secret:48}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "localrecall"
+port = 8080
+host = "${domain}"
+
+[config.env]
+EMBEDDING_MODEL = "granite-embedding-107m-multilingual"
+EMBEDDING_API_KEY = "${embedding_api_key}"
+DB_PASSWORD = "${db_password}"
+HYBRID_SEARCH_BM25_WEIGHT = "0.5"
+HYBRID_SEARCH_VECTOR_WEIGHT = "0.5"
+API_KEYS = ""
