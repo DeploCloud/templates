@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted Deno KV backend: an ACID key-value database backed by SQLite that Deno programs reach over the KV Connect HTTP protocol.",
+  "category": "database",
+  "developedBy": {
+    "label": "Deno",
+    "url": "https://deno.com"
+  },
+  "links": {
+    "github": "https://github.com/denoland/denokv",
+    "website": "https://deno.com/kv",
+    "docs": [
+      "https://github.com/denoland/denokv#readme",
+      "https://docs.deno.com/deploy/kv/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "There is no web interface. Clients connect with Deno.openKv(\"https://<your-domain>\") and must set DENO_KV_ACCESS_TOKEN to the access token generated in this template's environment."
+    }
+  ]
+}

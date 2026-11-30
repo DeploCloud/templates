@@ -1,0 +1,13 @@
+[variables]
+access_token = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "deno-kv"
+port = 4_512
+host = "${domain}"
+
+[config.env]
+DENO_KV_ACCESS_TOKEN = "${access_token}"
