@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "filerise"
+port = 80
+host = "${domain}"
+
+[config.env]
+TIMEZONE = "UTC"
+TOTAL_UPLOAD_SIZE = "5G"
+FR_PUBLISHED_URL = "https://${domain}"

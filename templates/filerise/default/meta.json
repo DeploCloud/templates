@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted web file manager with resumable uploads, folder ACLs, share links and WebDAV, storing files on a persistent volume without a database.",
+  "category": "storage",
+  "developedBy": {
+    "label": "error311",
+    "url": "https://github.com/error311"
+  },
+  "links": {
+    "github": "https://github.com/error311/FileRise",
+    "website": "https://filerise.net",
+    "docs": [
+      "https://github.com/error311/FileRise/wiki/install-setup",
+      "https://github.com/error311/FileRise/wiki/Environment-Variables-Full-Reference",
+      "https://github.com/error311/FileRise/wiki/Reverse-Proxy-and-Subpath"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the first visitor is asked to create the initial admin account."
+    }
+  ]
+}
