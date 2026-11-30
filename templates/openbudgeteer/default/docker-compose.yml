@@ -1,0 +1,58 @@
+services:
+  openbudgeteer:
+    image: axelander/openbudgeteer:1.11.3@sha256:1c00c72dc3d080d93938a115caee275925bb797e0b269ae37bb407048b37e12b
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      CONNECTION_PROVIDER: mariadb
+      CONNECTION_SERVER: openbudgeteer-db
+      CONNECTION_PORT: "3306"
+      CONNECTION_DATABASE: openbudgeteer
+      CONNECTION_USER: openbudgeteer
+      CONNECTION_PASSWORD: ${DB_PASSWORD}
+      CONNECTION_REDIS_SERVER: openbudgeteer-redis
+      CONNECTION_REDIS_PORT: "6379"
+      CONNECTION_REDIS_PASSWORD: ${REDIS_PASSWORD}
+      APPSETTINGS_CULTURE: ${APPSETTINGS_CULTURE}
+      APPSETTINGS_AUTH_ENABLED: "true"
+      APPSETTINGS_AUTH_USERNAME: ${APPSETTINGS_AUTH_USERNAME}
+      APPSETTINGS_AUTH_PASSWORD: ${APPSETTINGS_AUTH_PASSWORD}
+    depends_on:
+      openbudgeteer-db:
+        condition: service_healthy
+      openbudgeteer-redis:
+        condition: service_healthy
+
+  openbudgeteer-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: openbudgeteer
+      MARIADB_USER: openbudgeteer
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - openbudgeteer-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  openbudgeteer-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: redis-server --save 60 1 --requirepass ${REDIS_PASSWORD}
+    volumes:
+      - openbudgeteer-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "--no-auth-warning", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  openbudgeteer-db: {}
+  openbudgeteer-redis: {}

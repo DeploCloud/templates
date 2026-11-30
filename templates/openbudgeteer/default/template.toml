@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+redis_password = "${password:32}"
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "openbudgeteer"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+REDIS_PASSWORD = "${redis_password}"
+APPSETTINGS_CULTURE = "en-US"
+APPSETTINGS_AUTH_USERNAME = "admin"
+APPSETTINGS_AUTH_PASSWORD = "${admin_password}"
