@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Metadata and cover fetcher for Komga and Kavita libraries, with a web UI to configure providers and identify or match series.",
+  "category": "media",
+  "developedBy": {
+    "label": "Snd-R",
+    "url": "https://github.com/Snd-R"
+  },
+  "links": {
+    "github": "https://github.com/Snd-R/komf",
+    "docs": [
+      "https://github.com/Snd-R/komf#running-with-docker-compose",
+      "https://github.com/Snd-R/komf#example-applicationyml-config"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Komf needs a running Komga or Kavita server: set its URL and credentials (Komga user and password, or Kavita API key) in the environment variables or in the web UI after deployment.",
+      "link": "https://github.com/Snd-R/komf#example-applicationyml-config"
+    },
+    {
+      "type": "warning",
+      "message": "Komf has no built-in authentication: anyone who can reach the domain can change its settings and edit library metadata. Restrict access to the domain if it is public."
+    }
+  ]
+}
