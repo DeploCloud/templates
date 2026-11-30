@@ -1,0 +1,37 @@
+[variables]
+superadmin_password = "${password:24}"
+postgres_password = "${password:32}"
+internal_auth_password = "${password:32}"
+auth_token_key = "${base64:32}"
+auth_cookie_key = "${base64:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "openslides"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+SUPERADMIN_PASSWORD = "${superadmin_password}"
+TIMEZONE = "UTC"
+
+[[config.mounts]]
+filePath = "superadmin"
+content = """${superadmin_password}"""
+
+[[config.mounts]]
+filePath = "postgres_password"
+content = """${postgres_password}"""
+
+[[config.mounts]]
+filePath = "internal_auth_password"
+content = """${internal_auth_password}"""
+
+[[config.mounts]]
+filePath = "auth_token_key"
+content = """${auth_token_key}"""
+
+[[config.mounts]]
+filePath = "auth_cookie_key"
+content = """${auth_cookie_key}"""

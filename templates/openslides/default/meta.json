@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Digital motion and assembly system for agendas, motions, elections, votes and live projection, with all data and media stored in PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpenSlides",
+    "url": "https://openslides.com"
+  },
+  "links": {
+    "github": "https://github.com/OpenSlides/OpenSlides",
+    "website": "https://openslides.com",
+    "docs": [
+      "https://github.com/OpenSlides/OpenSlides/blob/main/INSTALL.md",
+      "https://github.com/OpenSlides/OpenSlides/blob/main/UPDATE_TO_4.3.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the username superadmin and the generated SUPERADMIN_PASSWORD from the environment, then change it. The password is only applied when the database is first created, so changing SUPERADMIN_PASSWORD later does not change the account."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

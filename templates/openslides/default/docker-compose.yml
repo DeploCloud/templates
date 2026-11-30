@@ -1,0 +1,268 @@
+x-openslides-env: &openslides-env
+  ACTION_HOST: openslides-backend-action
+  ACTION_PORT: "9002"
+  PRESENTER_HOST: openslides-backend-presenter
+  PRESENTER_PORT: "9003"
+  AUTOUPDATE_HOST: openslides-autoupdate
+  AUTOUPDATE_PORT: "9012"
+  AUTH_HOST: openslides-auth
+  AUTH_PORT: "9004"
+  PROJECTOR_HOST: openslides-projector
+  PROJECTOR_PORT: "9051"
+  SEARCH_HOST: openslides-search
+  SEARCH_PORT: "9050"
+  RESTRICTER_URL: http://openslides-autoupdate:9012/internal/autoupdate
+  VOTE_HOST: openslides-vote
+  VOTE_PORT: "9013"
+  MEDIA_HOST: openslides-media
+  MEDIA_PORT: "9006"
+  ICC_HOST: openslides-icc
+  ICC_PORT: "9007"
+  CLIENT_HOST: openslides-client
+  CLIENT_PORT: "9001"
+  CACHE_HOST: openslides-redis
+  CACHE_PORT: "6379"
+  MESSAGE_BUS_HOST: openslides-redis
+  MESSAGE_BUS_PORT: "6379"
+  DATABASE_HOST: openslides-db
+  DATABASE_PORT: "5432"
+  DATABASE_NAME: openslides
+  DATABASE_USER: openslides
+  DATABASE_PASSWORD_FILE: /run/secrets/postgres_password
+  MEDIA_DATABASE_HOST: openslides-db
+  MEDIA_DATABASE_PORT: "5432"
+  MEDIA_DATABASE_NAME: openslides
+  MEDIA_DATABASE_USER: openslides
+  MEDIA_DATABASE_PASSWORD_FILE: /run/secrets/postgres_password
+  VOTE_DATABASE_HOST: openslides-db
+  VOTE_DATABASE_PORT: "5432"
+  VOTE_DATABASE_NAME: openslides
+  VOTE_DATABASE_USER: openslides
+  VOTE_DATABASE_PASSWORD_FILE: /run/secrets/postgres_password
+  INTERNAL_AUTH_PASSWORD_FILE: /run/secrets/internal_auth_password
+  AUTH_TOKEN_KEY_FILE: /run/secrets/auth_token_key
+  AUTH_COOKIE_KEY_FILE: /run/secrets/auth_cookie_key
+  SUPERADMIN_PASSWORD_FILE: /run/secrets/superadmin
+  OPENSLIDES_LOGLEVEL: info
+  OPENSLIDES_DEVELOPMENT: "false"
+
+services:
+  openslides:
+    image: ghcr.io/openslides/openslides/openslides-proxy:4.3.8@sha256:6bff65012bec7bff37ae0f5703d99444d421138adb2774a0db2684c8d47f8157
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      <<: *openslides-env
+    depends_on:
+      - openslides-client
+      - openslides-backend-action
+      - openslides-backend-presenter
+      - openslides-autoupdate
+      - openslides-search
+      - openslides-projector
+      - openslides-auth
+      - openslides-media
+      - openslides-icc
+      - openslides-vote
+
+  openslides-client:
+    image: ghcr.io/openslides/openslides/openslides-client:4.3.8@sha256:4d27ed9a339736873808edc9d63483bac5e9d040fdeff73251a2949ba5ce0041
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+
+  openslides-backend-action:
+    image: ghcr.io/openslides/openslides/openslides-backend:4.3.8@sha256:1b1545f1dd1d8aac9b44a1a60da43178b66af9545d86a548c32cea4feebecab7
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+      OPENSLIDES_BACKEND_COMPONENT: action
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./internal_auth_password:/run/secrets/internal_auth_password:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-auth:
+        condition: service_started
+      openslides-media:
+        condition: service_started
+      openslides-vote:
+        condition: service_started
+
+  openslides-backend-presenter:
+    image: ghcr.io/openslides/openslides/openslides-backend:4.3.8@sha256:1b1545f1dd1d8aac9b44a1a60da43178b66af9545d86a548c32cea4feebecab7
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+      OPENSLIDES_BACKEND_COMPONENT: presenter
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-auth:
+        condition: service_started
+
+  openslides-backend-manage:
+    image: ghcr.io/openslides/openslides/openslides-backend:4.3.8@sha256:1b1545f1dd1d8aac9b44a1a60da43178b66af9545d86a548c32cea4feebecab7
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+      OPENSLIDES_BACKEND_COMPONENT: action
+      OPENSLIDES_BACKEND_CREATE_INITIAL_DATA: "1"
+      MIG0100_I_READ_DOCS: "1"
+      MIG0100_TIMEZONE: ${TIMEZONE}
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./internal_auth_password:/run/secrets/internal_auth_password:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+      - ./superadmin:/run/secrets/superadmin:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+
+  openslides-db:
+    image: postgres:17.10@sha256:7958605b474b3d264a969cb3a123d6aa00ad1e1fe9da8a69984dabb704d93317
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: openslides
+      POSTGRES_USER: openslides
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+    volumes:
+      - openslides-db-data:/var/lib/postgresql/data
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U openslides -d openslides"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  openslides-autoupdate:
+    image: ghcr.io/openslides/openslides/openslides-autoupdate:4.3.8@sha256:754e5c46faf1e46cfc002b40fc494de648e70ae0ff6d25232649f9ee7f48770d
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-redis:
+        condition: service_healthy
+
+  openslides-search:
+    image: ghcr.io/openslides/openslides/openslides-search:4.3.8@sha256:88a195c3a20b3f61728b7f8f6ef6e0ef72acb85ed291629c27879135d0b5434a
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-autoupdate:
+        condition: service_started
+
+  openslides-projector:
+    image: ghcr.io/openslides/openslides/openslides-projector:4.3.8@sha256:2423f4bfe05c4ae4c0572df1d9f6839780b857bc32cbdee3b39ab8c428390f4c
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-autoupdate:
+        condition: service_started
+      openslides-backend-action:
+        condition: service_started
+
+  openslides-auth:
+    image: ghcr.io/openslides/openslides/openslides-auth:4.3.8@sha256:f00602cca281a1309c30e3b2f8dbf2fa38d68ef2d932e4f59dd125dbe341b067
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./internal_auth_password:/run/secrets/internal_auth_password:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-redis:
+        condition: service_healthy
+
+  openslides-vote:
+    image: ghcr.io/openslides/openslides/openslides-vote:4.3.8@sha256:f083a9a4235923d04a0a0c6d36ce67fab07eb3b9a8c53767b7bfce783445ae3b
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-redis:
+        condition: service_healthy
+      openslides-auth:
+        condition: service_started
+      openslides-autoupdate:
+        condition: service_started
+
+  openslides-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: redis-server --save ""
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  openslides-media:
+    image: ghcr.io/openslides/openslides/openslides-media:4.3.8@sha256:a3a8ba971ee73b1ebc21c8a951ab906001eece9e8bf4b10ec9ba287aa2bb4f05
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+
+  openslides-icc:
+    image: ghcr.io/openslides/openslides/openslides-icc:4.3.8@sha256:992f67eeb04042e64574e847daf8dfd1d1aebe0b346cef36528418f466ef2b89
+    restart: unless-stopped
+    environment:
+      <<: *openslides-env
+    volumes:
+      - ./auth_token_key:/run/secrets/auth_token_key:ro
+      - ./auth_cookie_key:/run/secrets/auth_cookie_key:ro
+      - ./postgres_password:/run/secrets/postgres_password:ro
+    depends_on:
+      openslides-db:
+        condition: service_healthy
+      openslides-redis:
+        condition: service_healthy
+
+volumes:
+  openslides-db-data: {}
