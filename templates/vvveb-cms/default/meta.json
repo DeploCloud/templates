@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Vvveb CMS with drag and drop page builder, blog and ecommerce, backed by a bundled MariaDB database.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Ziadin Givan",
+    "url": "https://github.com/givanz"
+  },
+  "links": {
+    "github": "https://github.com/givanz/Vvveb",
+    "website": "https://www.vvveb.com",
+    "docs": [
+      "https://docs.vvveb.com/installation",
+      "https://docs.vvveb.com/docker-install"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the site right after deploying to finish the web installer: the database fields are pre-filled, then you create the admin account. Until the installer is done, anyone who reaches the URL can run it. The installer also sets a random admin login path (vadmin- followed by random characters) and signs you in there: bookmark it, because /admin stops working after the install.",
+      "link": "https://docs.vvveb.com/installation"
+    }
+  ]
+}

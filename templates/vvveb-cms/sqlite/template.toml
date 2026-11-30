@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "vvveb"
+port = 80
+host = "${domain}"
+
+[config.env]
+DB_ENGINE = "sqlite"

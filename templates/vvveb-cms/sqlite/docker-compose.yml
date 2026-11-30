@@ -1,0 +1,13 @@
+services:
+  vvveb:
+    image: vvveb/vvvebcms:php8.5-fpm-alpine@sha256:d75341129bc934a3043e8245d5e9958b72a7f3f14db652a21bf9553fcf60d1e8
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      DB_ENGINE: ${DB_ENGINE}
+    volumes:
+      - vvveb-html:/var/www/html
+
+volumes:
+  vvveb-html: {}
