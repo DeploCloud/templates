@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Model Context Protocol server that lets AI assistants read and edit Nextcloud notes, calendars, contacts, Deck boards, tables and files over streamable HTTP.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Chris Coutinho",
+    "url": "https://github.com/cbcoutinho"
+  },
+  "links": {
+    "github": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+    "docs": [
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/blob/master/docs/configuration.md",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/blob/master/docs/authentication.md",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/blob/master/docs/running.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Set NEXTCLOUD_HOST to the URL of your Nextcloud instance and redeploy. Until then every tool call fails.",
+      "link": "https://github.com/cbcoutinho/nextcloud-mcp-server/blob/master/docs/configuration.md"
+    },
+    {
+      "type": "warning",
+      "message": "Point your MCP client at https://<your-domain>/mcp and send an Authorization: Basic header with your Nextcloud username and an app password created in Nextcloud under Settings > Security > Devices & sessions."
+    }
+  ]
+}

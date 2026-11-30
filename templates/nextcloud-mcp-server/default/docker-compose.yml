@@ -1,0 +1,22 @@
+services:
+  nextcloud-mcp-server:
+    image: ghcr.io/cbcoutinho/nextcloud-mcp-server:0.228.0@sha256:b403c5f13c8bc83c559ffe4d5907e8a6dafe4c73e55d9a04698f5909a0393d99
+    restart: unless-stopped
+    command: ["--transport", "streamable-http"]
+    expose:
+      - 8000
+    environment:
+      NEXTCLOUD_HOST: ${NEXTCLOUD_HOST}
+      MCP_DEPLOYMENT_MODE: ${MCP_DEPLOYMENT_MODE}
+      TOKEN_STORAGE_DB: ${TOKEN_STORAGE_DB}
+    volumes:
+      - nextcloud-mcp-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health/live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  nextcloud-mcp-data:
