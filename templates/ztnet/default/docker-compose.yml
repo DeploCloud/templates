@@ -1,0 +1,60 @@
+services:
+  ztnet:
+    image: sinamics/ztnet:0.8.7@sha256:6588073237827a7a5068d4867b56b520c30bf8a6f11199bf9d85c947e63f5bc5
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      POSTGRES_HOST: ztnet-db
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: ztnet
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ztnet
+      NEXTAUTH_URL: ${NEXTAUTH_URL}
+      NEXTAUTH_URL_INTERNAL: http://ztnet:3000
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+      ZT_ADDR: http://ztnet-zerotier:9993
+    volumes:
+      - ztnet-zerotier:/var/lib/zerotier-one
+      - ztnet-backups:/app/tmp/backups
+    depends_on:
+      ztnet-db:
+        condition: service_healthy
+      ztnet-zerotier:
+        condition: service_healthy
+
+  ztnet-zerotier:
+    # ZTNet supports ZeroTier 1.14.2 only; 1.16 controllers break it upstream
+    image: zyclonite/zerotier:1.14.2@sha256:ef844aacf01a5aae253110e217fa91e35720a156053345a8c762cba4b31792be
+    restart: unless-stopped
+    environment:
+      ZT_OVERRIDE_LOCAL_CONF: "true"
+      # the controller API is reached over the stack network with the auth token
+      ZT_ALLOW_MANAGEMENT_FROM: 10.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+    volumes:
+      - ztnet-zerotier:/var/lib/zerotier-one
+    healthcheck:
+      test: ["CMD-SHELL", "test -s /var/lib/zerotier-one/authtoken.secret"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  ztnet-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ztnet
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ztnet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ztnet -d ztnet"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - ztnet-db-data:/var/lib/postgresql/data
+
+volumes:
+  ztnet-zerotier: {}
+  ztnet-backups: {}
+  ztnet-db-data: {}
