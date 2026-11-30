@@ -1,0 +1,42 @@
+services:
+  haven:
+    image: ghcr.io/havenweb/haven:latest@sha256:91e2e38fdec13108ba3c9e0753548d25e313e95bb238d7e738e6b5825f91d80c
+    restart: unless-stopped
+    depends_on:
+      haven-db:
+        condition: service_healthy
+    expose:
+      - "3000"
+    tmpfs:
+      - /tmp/pids
+    environment:
+      PIDFILE: /tmp/pids/server.pid
+      RAILS_ENV: production
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      HAVEN_DB_HOST: haven-db
+      HAVEN_DB_NAME: haven
+      HAVEN_DB_ROLE: haven
+      HAVEN_DB_PASSWORD: ${DB_PASSWORD}
+      HAVEN_USER_EMAIL: ${HAVEN_USER_EMAIL}
+      HAVEN_USER_PASS: ${HAVEN_USER_PASS}
+    volumes:
+      - haven-storage:/app/storage
+
+  haven-db:
+    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: haven
+      POSTGRES_USER: haven
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U haven -d haven"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - haven-db-data:/var/lib/postgresql/data
+
+volumes:
+  haven-storage:
+  haven-db-data:

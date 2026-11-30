@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Private, self-hosted blog for friends and family with RSS reader, image uploads and per-user access control.",
+  "category": "cms",
+  "developedBy": {
+    "label": "havenweb",
+    "url": "https://github.com/havenweb"
+  },
+  "links": {
+    "github": "https://github.com/havenweb/haven",
+    "website": "https://havenweb.org",
+    "docs": [
+      "https://github.com/havenweb/haven#docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The admin account is created on first start from HAVEN_USER_EMAIL and HAVEN_USER_PASS. Set your own email before deploying, sign in with the generated password, then change it in the account settings."
+    }
+  ]
+}
