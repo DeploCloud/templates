@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "suggestarr"
+port = 5_000
+host = "${domain}"
+
+[config.env]
+SUGGESTARR_PORT = "5000"
+SUGGESTARR_ALLOWED_ORIGINS = "https://${domain}"
+LOG_LEVEL = "info"
+TZ = "UTC"
