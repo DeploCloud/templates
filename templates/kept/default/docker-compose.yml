@@ -1,0 +1,22 @@
+services:
+  kept:
+    image: ghcr.io/ericerkz/kept:1.9.8@sha256:eb405f090bc3a5d04ee747f058ea2c9d6dcb6510ecb247a1ef8b3b0a33abb4a8
+    restart: unless-stopped
+    expose:
+      - 6767
+    environment:
+      NODE_ENV: production
+      PORT: 6767
+      SQLITE_PATH: /app/data/kept.sqlite
+      BASE_URL: ${BASE_URL}
+    volumes:
+      - kept-data:/app/data
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:6767/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  kept-data: {}
