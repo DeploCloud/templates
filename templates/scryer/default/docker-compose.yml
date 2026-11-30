@@ -1,0 +1,26 @@
+services:
+  scryer:
+    image: ghcr.io/scryer-media/scryer:0.23.1@sha256:fbb07992431246b9ff431cf08dd3617c185060f82d2d734e19aa16aad8dad391
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SCRYER_PUBLIC_URL: ${SCRYER_PUBLIC_URL}
+      SCRYER_AUTH_ENABLED: ${SCRYER_AUTH_ENABLED}
+      SCRYER_ADMIN_PASSWORD: ${SCRYER_ADMIN_PASSWORD}
+    volumes:
+      - scryer-config:/config
+      - scryer-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  scryer-config: {}
+  scryer-data: {}

@@ -1,0 +1,48 @@
+services:
+  scryer:
+    image: ghcr.io/scryer-media/scryer:0.23.1@sha256:fbb07992431246b9ff431cf08dd3617c185060f82d2d734e19aa16aad8dad391
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SCRYER_PUBLIC_URL: ${SCRYER_PUBLIC_URL}
+      SCRYER_AUTH_ENABLED: ${SCRYER_AUTH_ENABLED}
+      SCRYER_ADMIN_PASSWORD: ${SCRYER_ADMIN_PASSWORD}
+      SCRYER_DB_URL: ${SCRYER_DB_URL}
+      SCRYER_DB_USER: ${SCRYER_DB_USER}
+      SCRYER_DB_PASSWORD: ${SCRYER_DB_PASSWORD}
+    volumes:
+      - scryer-config:/config
+      - scryer-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      scryer-db:
+        condition: service_healthy
+
+  scryer-db:
+    image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${SCRYER_DB_USER}
+      POSTGRES_PASSWORD: ${SCRYER_DB_PASSWORD}
+      POSTGRES_DB: scryer
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scryer -d scryer"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - scryer-postgres:/var/lib/postgresql
+
+volumes:
+  scryer-config: {}
+  scryer-data: {}
+  scryer-postgres: {}
