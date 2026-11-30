@@ -1,0 +1,1 @@
+Deploys Double Take, a web UI and API that sends camera snapshots to face detectors, shows the matches and lets you train faces. Configuration, secrets, matches and training images persist in the storage volume. Password protection is switched on at first start and the first visitor chooses the password. Detectors, MQTT and Frigate are configured afterwards on the Config page.

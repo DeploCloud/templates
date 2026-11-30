@@ -1,0 +1,11 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "double-take"
+port = 3_000
+host = "${domain}"
+
+[config.env]

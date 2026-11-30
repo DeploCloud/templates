@@ -1,0 +1,17 @@
+services:
+  double-take:
+    image: ghcr.io/skrashevich/double-take:1.13.11.8@sha256:9bf473338fc2fc01effbe7d5fdc12fdbd7184bb19795f5d5d7c529c6818fc412
+    restart: unless-stopped
+    # Seed auth: true on first start only; later edits from the UI config page are kept.
+    entrypoint:
+      - /bin/bash
+      - -c
+      - >-
+        mkdir -p /.storage/config && { [ -f /.storage/config/config.yml ] || printf 'auth: true\n' > /.storage/config/config.yml; } && exec /bin/bash ./entrypoint.sh
+    expose:
+      - "3000"
+    volumes:
+      - double-take-storage:/.storage
+
+volumes:
+  double-take-storage:
