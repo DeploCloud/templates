@@ -1,0 +1,76 @@
+[variables]
+app_key = "${password:32}"
+db_password = "${password:32}"
+redis_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "relaticle"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+APP_TIMEZONE = "UTC"
+DB_PASSWORD = "${db_password}"
+REDIS_PASSWORD = "${redis_password}"
+REQUIRE_EMAIL_VERIFICATION = "true"
+ANTHROPIC_API_KEY = ""
+OPENAI_API_KEY = ""
+MAIL_MAILER = "log"
+MAIL_HOST = ""
+MAIL_PORT = "587"
+MAIL_USERNAME = ""
+MAIL_PASSWORD = ""
+MAIL_ENCRYPTION = "tls"
+MAIL_FROM_ADDRESS = "crm@${domain}"
+
+[[config.mounts]]
+filePath = "reverb.conf"
+content = """location /reverb/app/ {
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    set $reverb http://relaticle-reverb:8080;
+    rewrite ^/reverb(/.*)$ $1 break;
+    proxy_pass $reverb;
+    proxy_http_version 1.1;
+    proxy_set_header Host $http_host;
+    proxy_set_header Scheme $scheme;
+    proxy_set_header SERVER_PORT $server_port;
+    proxy_set_header REMOTE_ADDR $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "Upgrade";
+}
+"""
+
+[[config.mounts]]
+filePath = "horizon-environments.php"
+content = """<?php
+
+// Replaces the production worker plan, which starts about 47 workers at boot.
+return [
+    'production' => [
+        'supervisor-1' => ['minProcesses' => (int) env('HORIZON_DEFAULT_MIN', 1), 'maxProcesses' => (int) env('HORIZON_DEFAULT_MAX', 2)],
+        'supervisor-2' => ['maxProcesses' => 0],
+        'supervisor-3' => ['maxProcesses' => 0],
+        'supervisor-imports' => ['minProcesses' => (int) env('HORIZON_IMPORTS_MIN', 1), 'maxProcesses' => (int) env('HORIZON_IMPORTS_MAX', 2)],
+        'supervisor-emails-priority' => ['minProcesses' => 1, 'maxProcesses' => 2],
+        'supervisor-emails-bulk' => ['minProcesses' => 1, 'maxProcesses' => 1],
+        'supervisor-emails-sync' => ['minProcesses' => (int) env('HORIZON_EMAILS_SYNC_MIN', 1), 'maxProcesses' => (int) env('HORIZON_EMAILS_SYNC_MAX', 2)],
+        'supervisor-emails-import' => ['minProcesses' => (int) env('HORIZON_EMAILS_IMPORT_MIN', 1), 'maxProcesses' => (int) env('HORIZON_EMAILS_IMPORT_MAX', 1)],
+        'chat-supervisor' => [
+            'connection' => 'redis-chat',
+            'queue' => ['chat'],
+            'balance' => 'auto',
+            'autoScalingStrategy' => 'time',
+            'minProcesses' => (int) env('HORIZON_CHAT_MIN', 1),
+            'maxProcesses' => (int) env('HORIZON_CHAT_MAX', 2),
+            'memory' => 256,
+            'tries' => 1,
+            'timeout' => 130,
+        ],
+    ],
+];
+"""
