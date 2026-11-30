@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Plex watchlist monitor that sends requested movies and shows to Sonarr and Radarr, with content routing and notifications.",
+  "category": "media",
+  "developedBy": {
+    "label": "jamcalli",
+    "url": "https://github.com/jamcalli"
+  },
+  "links": {
+    "github": "https://github.com/jamcalli/Pulsarr",
+    "website": "https://jamcalli.github.io/Pulsarr/",
+    "docs": [
+      "https://jamcalli.github.io/Pulsarr/installation/quick-start",
+      "https://jamcalli.github.io/Pulsarr/installation/environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor creates the admin account. Linking a Plex account and Sonarr/Radarr API keys is required during setup.",
+      "link": "https://jamcalli.github.io/Pulsarr/installation/quick-start"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Pulsarr Plex watchlist automation for Sonarr and Radarr, backed by a bundled PostgreSQL database instead of SQLite.",
+  "category": "media",
+  "developedBy": {
+    "label": "jamcalli",
+    "url": "https://github.com/jamcalli"
+  },
+  "links": {
+    "github": "https://github.com/jamcalli/Pulsarr",
+    "website": "https://jamcalli.github.io/Pulsarr/",
+    "docs": [
+      "https://jamcalli.github.io/Pulsarr/installation/quick-start",
+      "https://jamcalli.github.io/Pulsarr/installation/environment-variables",
+      "https://jamcalli.github.io/Pulsarr/installation/postgresql"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor creates the admin account. Linking a Plex account and Sonarr/Radarr API keys is required during setup.",
+      "link": "https://jamcalli.github.io/Pulsarr/installation/quick-start"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "pulsarr"
+port = 3_003
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+PULSARR_BASE_URL = "https://${domain}"
+PULSARR_PORT = "443"
+COOKIE_SECURED = "true"
