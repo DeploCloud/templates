@@ -1,0 +1,56 @@
+services:
+  idrac6-init:
+    image: domistyle/idrac6:v1.0@sha256:93287ea08e0c843782829d8efc41668bc453c3df448b056849d0958da5789937
+    restart: "no"
+    user: "0:0"
+    # named volumes start root-owned; the console runs as uid 1000
+    entrypoint: ["chown", "1000:1000", "/app", "/vmedia", "/screenshots"]
+    volumes:
+      - idrac6-app:/app
+      - idrac6-vmedia:/vmedia
+      - idrac6-screenshots:/screenshots
+
+  idrac6:
+    image: domistyle/idrac6:v1.0@sha256:93287ea08e0c843782829d8efc41668bc453c3df448b056849d0958da5789937
+    restart: unless-stopped
+    expose:
+      - 5800
+    environment:
+      IDRAC_HOST: ${IDRAC_HOST}
+      IDRAC_PORT: ${IDRAC_PORT}
+      IDRAC_USER: ${IDRAC_USER}
+      IDRAC_PASSWORD: ${IDRAC_PASSWORD}
+      TZ: ${TZ}
+      KEEP_APP_RUNNING: ${KEEP_APP_RUNNING}
+      WEB_FILE_MANAGER: ${WEB_FILE_MANAGER}
+    volumes:
+      - idrac6-config:/config
+      - idrac6-app:/app
+      - idrac6-vmedia:/vmedia
+      - idrac6-screenshots:/screenshots
+    depends_on:
+      idrac6-init:
+        condition: service_completed_successfully
+
+  # the image's own web login needs in-container HTTPS, so the public route goes through this basic auth gate
+  idrac6-gateway:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      IDRAC6_USERNAME: ${IDRAC6_USERNAME}
+      IDRAC6_PASSWORD: ${IDRAC6_PASSWORD}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - export IDRAC6_PASSWORD_HASH="$$(caddy hash-password --plaintext "$$IDRAC6_PASSWORD")" && exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - idrac6
+
+volumes:
+  idrac6-config: {}
+  idrac6-app: {}
+  idrac6-vmedia: {}
+  idrac6-screenshots: {}
