@@ -1,0 +1,49 @@
+services:
+  priceghost:
+    image: ghcr.io/clucraft/priceghost-frontend:latest@sha256:1bffc3b60eacf767c5bba77ca12a463b4b472e11bbffdf4914454023a86fc836
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      priceghost-backend:
+        condition: service_healthy
+
+  priceghost-backend:
+    image: ghcr.io/clucraft/priceghost-backend:latest@sha256:18980a529a4478657dca0425b0a7696292bcd360fccd4965055856c41a50810a
+    restart: unless-stopped
+    expose:
+      - 3001
+    environment:
+      DATABASE_URL: postgresql://priceghost:${DB_PASSWORD}@priceghost-db:5432/priceghost
+      JWT_SECRET: ${JWT_SECRET}
+      PORT: 3001
+      NODE_ENV: production
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3001/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    depends_on:
+      priceghost-db:
+        condition: service_healthy
+
+  priceghost-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: priceghost
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: priceghost
+    volumes:
+      - priceghost-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U priceghost -d priceghost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  priceghost-db: {}
