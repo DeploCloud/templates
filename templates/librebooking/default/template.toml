@@ -1,0 +1,23 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+install_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "librebooking"
+port = 8080
+host = "${domain}"
+
+[config.env]
+LB_DATABASE_NAME = "librebooking"
+LB_DATABASE_USER = "librebooking"
+LB_DATABASE_PASSWORD = "${db_password}"
+LB_DATABASE_ROOT_PASSWORD = "${db_root_password}"
+LB_INSTALL_PASSWORD = "${install_password}"
+LB_DEFAULT_TIMEZONE = "UTC"
+LB_SCRIPT_URL = "https://${domain}/Web"
+LB_ADMIN_EMAIL = "admin@${domain}"
+LB_LOGGING_LEVEL = "none"

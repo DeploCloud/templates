@@ -1,0 +1,61 @@
+services:
+  librebooking:
+    image: librebooking/librebooking:7.2.0@sha256:4824c2aef61795723ad980c22c4ac3d00a57121c4d20d2be562e0b8f98de49c1
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment: &lb-env
+      LB_DATABASE_HOSTSPEC: librebooking-db
+      LB_DATABASE_NAME: ${LB_DATABASE_NAME}
+      LB_DATABASE_USER: ${LB_DATABASE_USER}
+      LB_DATABASE_PASSWORD: ${LB_DATABASE_PASSWORD}
+      LB_INSTALL_PASSWORD: ${LB_INSTALL_PASSWORD}
+      LB_DEFAULT_TIMEZONE: ${LB_DEFAULT_TIMEZONE}
+      LB_SCRIPT_URL: ${LB_SCRIPT_URL}
+      LB_ADMIN_EMAIL: ${LB_ADMIN_EMAIL}
+      LB_LOGGING_LEVEL: ${LB_LOGGING_LEVEL}
+      TZ: ${LB_DEFAULT_TIMEZONE}
+    volumes:
+      - librebooking-config:/config
+      - librebooking-images:/var/www/html/Web/uploads/images
+      - librebooking-reservations:/var/www/html/Web/uploads/reservation
+      - librebooking-tos:/var/www/html/Web/uploads/tos
+    depends_on:
+      librebooking-db:
+        condition: service_healthy
+
+  librebooking-cron:
+    image: librebooking/librebooking:7.2.0@sha256:4824c2aef61795723ad980c22c4ac3d00a57121c4d20d2be562e0b8f98de49c1
+    restart: unless-stopped
+    command: ["supercronic", "/config/lb-jobs-cron"]
+    environment: *lb-env
+    volumes:
+      - librebooking-config:/config
+      - librebooking-images:/var/www/html/Web/uploads/images
+      - librebooking-reservations:/var/www/html/Web/uploads/reservation
+    depends_on:
+      - librebooking
+
+  librebooking-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${LB_DATABASE_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${LB_DATABASE_NAME}
+      MARIADB_USER: ${LB_DATABASE_USER}
+      MARIADB_PASSWORD: ${LB_DATABASE_PASSWORD}
+    volumes:
+      - librebooking-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  librebooking-config: {}
+  librebooking-images: {}
+  librebooking-reservations: {}
+  librebooking-tos: {}
+  librebooking-db: {}
