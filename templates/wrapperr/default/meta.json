@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Spotify Wrapped-style yearly recap of Plex viewing statistics, pulled from one or more Tautulli servers and shown as an interactive web page.",
+  "category": "media",
+  "developedBy": {
+    "label": "aunefyren",
+    "url": "https://github.com/aunefyren"
+  },
+  "links": {
+    "github": "https://github.com/aunefyren/wrapperr",
+    "docs": [
+      "https://github.com/aunefyren/wrapperr#readme",
+      "https://github.com/aunefyren/wrapperr/wiki/Docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /admin right after deploying: the first visitor creates the admin account. Wrapperr needs an existing Tautulli server, configured from the admin page, before it can show any statistics."
+    }
+  ]
+}

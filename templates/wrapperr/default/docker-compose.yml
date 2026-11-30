@@ -1,0 +1,19 @@
+services:
+  wrapperr:
+    image: aunefyren/wrapperr:v3.3.1@sha256:2b2021392ae9b1a6c54a98330bdfe62ec0348d4dcba21a71ddf6b46b8b525653
+    restart: unless-stopped
+    expose:
+      - 8282
+    environment:
+      APPLICATION_URL: ${APPLICATION_URL}
+    volumes:
+      - wrapperr-config:/app/config
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:8282/robots.txt"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  wrapperr-config: {}
