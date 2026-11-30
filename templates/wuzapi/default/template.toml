@@ -1,0 +1,20 @@
+[variables]
+admin_token = "${password:32}"
+encryption_key = "${hash:32}"
+hmac_key = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "wuzapi"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+WUZAPI_ADMIN_TOKEN = "${admin_token}"
+WUZAPI_GLOBAL_ENCRYPTION_KEY = "${encryption_key}"
+WUZAPI_GLOBAL_HMAC_KEY = "${hmac_key}"
+SESSION_DEVICE_NAME = "WuzAPI"
+WEBHOOK_FORMAT = "json"
+TZ = "UTC"

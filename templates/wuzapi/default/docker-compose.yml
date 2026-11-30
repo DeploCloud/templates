@@ -1,0 +1,26 @@
+services:
+  wuzapi:
+    image: asternic/wuzapi:1.1.1@sha256:5cc11e5bf30c09fb27034fad75ad5419bf355e787974f16deb680eceb8627473
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      WUZAPI_ADMIN_TOKEN: ${WUZAPI_ADMIN_TOKEN}
+      WUZAPI_GLOBAL_ENCRYPTION_KEY: ${WUZAPI_GLOBAL_ENCRYPTION_KEY}
+      WUZAPI_GLOBAL_HMAC_KEY: ${WUZAPI_GLOBAL_HMAC_KEY}
+      SESSION_DEVICE_NAME: ${SESSION_DEVICE_NAME}
+      WEBHOOK_FORMAT: ${WEBHOOK_FORMAT}
+      TZ: ${TZ}
+    volumes:
+      - wuzapi-dbdata:/app/dbdata
+      - wuzapi-files:/app/files
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  wuzapi-dbdata: {}
+  wuzapi-files: {}
