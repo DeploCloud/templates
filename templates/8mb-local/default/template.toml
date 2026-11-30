@@ -1,0 +1,18 @@
+[variables]
+auth_pass = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "8mb-local"
+port = 8_001
+host = "${domain}"
+
+[config.env]
+AUTH_ENABLED = "true"
+AUTH_USER = "admin"
+AUTH_PASS = "${auth_pass}"
+FILE_RETENTION_HOURS = "1"
+MEDIA_STORAGE = "disk"
+WORKER_CONCURRENCY = "2"

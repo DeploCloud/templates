@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted web UI that compresses videos to a target file size with AV1, HEVC or H.264, running CPU encoding in a single container.",
+  "category": "media",
+  "developedBy": {
+    "label": "JMS1717",
+    "url": "https://github.com/JMS1717"
+  },
+  "links": {
+    "github": "https://github.com/JMS1717/8mb.local",
+    "docs": [
+      "https://github.com/JMS1717/8mb.local#installation",
+      "https://github.com/JMS1717/8mb.local#reverse-proxy-configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The UI is protected by HTTP basic auth: user admin, password from the generated AUTH_PASS environment variable. Change them through the environment variables, not the in-app settings."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

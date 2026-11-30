@@ -1,0 +1,35 @@
+services:
+  8mb-local:
+    image: jms1717/8mblocal:latest@sha256:a034dbaa79610461b15e3acc14f02b5cfc51d27bf3af5a245db21d5742090d04
+    restart: unless-stopped
+    expose:
+      - 8001
+    environment:
+      AUTH_ENABLED: ${AUTH_ENABLED}
+      AUTH_USER: ${AUTH_USER}
+      AUTH_PASS: ${AUTH_PASS}
+      FILE_RETENTION_HOURS: ${FILE_RETENTION_HOURS}
+      MEDIA_STORAGE: ${MEDIA_STORAGE}
+      WORKER_CONCURRENCY: ${WORKER_CONCURRENCY}
+      REDIS_URL: redis://127.0.0.1:6379/0
+      ENV_FILE: /app/state/.env
+      SETTINGS_FILE: /app/state/settings.json
+      HISTORY_FILE: /app/state/history.json
+      TMPDIR: /app/uploads/.tmp
+    volumes:
+      - uploads:/app/uploads
+      - outputs:/app/outputs
+      - state:/app/state
+      - redis-data:/var/lib/redis
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/healthz', timeout=3).read()"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  uploads: {}
+  outputs: {}
+  state: {}
+  redis-data: {}
