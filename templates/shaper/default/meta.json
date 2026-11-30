@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "SQL-first dashboards, reports and embedded analytics powered by DuckDB, with PDF, PNG, CSV and Excel exports and scheduled alerts.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Taleshape",
+    "url": "https://taleshape.com"
+  },
+  "links": {
+    "github": "https://github.com/taleshape-com/shaper",
+    "website": "https://taleshape.com",
+    "docs": [
+      "https://taleshape.com/shaper/docs/getting-started/",
+      "https://taleshape.com/shaper/docs/deploy-to-production/",
+      "https://taleshape.com/shaper/docs/configuration-options/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with SHAPER_ADMIN_EMAIL (admin@<your domain>) and the generated SHAPER_ADMIN_PASSWORD from the environment settings. The admin is only created on the first start while no user exists, so change the password in the UI afterwards.",
+      "link": "https://taleshape.com/shaper/docs/deploy-to-production/"
+    }
+  ]
+}

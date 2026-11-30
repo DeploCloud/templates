@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "shaper"
+port = 5_454
+host = "${domain}"
+
+[config.env]
+SHAPER_ADMIN_EMAIL = "admin@${domain}"
+SHAPER_ADMIN_PASSWORD = "${admin_password}"
+SHAPER_DUCKDB_SECRET_DIR = "/data/duckdb_secrets"
