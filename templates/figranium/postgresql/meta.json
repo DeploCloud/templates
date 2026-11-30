@@ -1,0 +1,25 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Visual browser automation platform: stack blocks into headless or headful browser workflows and run them as API endpoints, backed by PostgreSQL.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Figranium",
+    "url": "https://github.com/figranium"
+  },
+  "links": {
+    "github": "https://github.com/figranium/figranium",
+    "website": "https://figranium.dev",
+    "docs": [
+      "https://figranium.dev/docs/docker-compose",
+      "https://figranium.dev/docs/configuration",
+      "https://figranium.dev/docs/database-support",
+      "https://figranium.dev/docs/host-specs"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor creates the admin account. Open the app right after deployment to claim it."
+    }
+  ]
+}
