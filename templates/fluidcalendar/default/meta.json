@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source task scheduler and calendar that places tasks into free time slots, with Google, Outlook and CalDAV sync, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "dotnetfactory",
+    "url": "https://github.com/dotnetfactory"
+  },
+  "links": {
+    "github": "https://github.com/dotnetfactory/fluid-calendar",
+    "website": "https://fluidcalendar.com",
+    "docs": [
+      "https://github.com/dotnetfactory/fluid-calendar#readme",
+      "https://github.com/dotnetfactory/fluid-calendar/blob/main/docs/self-hosting-setup-checklist.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the site right after deployment and complete the setup page: the first account created becomes the admin."
+    },
+    {
+      "type": "warning",
+      "message": "Google and Outlook calendar sync need your own OAuth credentials, entered under Settings > System, with redirect URIs on this domain.",
+      "link": "https://github.com/dotnetfactory/fluid-calendar#google-cloud-setup"
+    }
+  ]
+}

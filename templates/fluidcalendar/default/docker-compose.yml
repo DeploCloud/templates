@@ -1,0 +1,36 @@
+services:
+  fluidcalendar:
+    image: eibrahim/fluid-calendar:1.5.0@sha256:16d194078ab76e6760d8b908df7ea39441b8ebc76ebdd2c78332baaecdae9d83
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      NEXTAUTH_URL: ${NEXTAUTH_URL}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+      NEXT_PUBLIC_APP_URL: ${NEXTAUTH_URL}
+      NEXT_PUBLIC_SITE_URL: ${NEXTAUTH_URL}
+      NEXT_PUBLIC_ENABLE_SAAS_FEATURES: "false"
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+    depends_on:
+      fluidcalendar-db:
+        condition: service_healthy
+
+  fluidcalendar-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fluid
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: fluid_calendar
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fluid -d fluid_calendar"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - fluidcalendar-db-data:/var/lib/postgresql/data
+
+volumes:
+  fluidcalendar-db-data: {}
