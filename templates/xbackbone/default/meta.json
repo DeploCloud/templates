@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight self-hosted file, image and paste sharing with ShareX support, a web UI, multi-user management and SQLite storage.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Sergio Brighenti",
+    "url": "https://github.com/sergix44"
+  },
+  "links": {
+    "github": "https://github.com/sergix44/xbackbone",
+    "website": "https://xbackbone.app/",
+    "docs": [
+      "https://xbackbone.app/v3/installation.html",
+      "https://xbackbone.app/v3/configuration.html",
+      "https://xbackbone.app/v3/common_issues.html",
+      "https://docs.linuxserver.io/images/docker-xbackbone/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app after deployment to run the web installer and create the admin account. Change the prefilled Base URL to https://<your domain> before submitting, otherwise share links are generated with http://.",
+      "link": "https://xbackbone.app/v3/installation.html"
+    }
+  ]
+}

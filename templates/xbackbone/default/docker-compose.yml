@@ -1,0 +1,14 @@
+services:
+  xbackbone:
+    image: lscr.io/linuxserver/xbackbone:3.8.2-ls252@sha256:f8bf6631564cb1e3f3584c1c22f4f3e3ba96e52350f9238adf46ce20d32c8e59
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - xbackbone-config:/config
+      - ./uploads.ini:/config/php/uploads.ini
+
+volumes:
+  xbackbone-config: {}
