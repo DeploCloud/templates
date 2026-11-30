@@ -1,0 +1,21 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+app_secret = "${secret:40}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "elkarbackup"
+port = 80
+host = "${domain}"
+
+[config.env]
+SYMFONY__DATABASE__NAME = "elkarbackup"
+SYMFONY__DATABASE__USER = "elkarbackup"
+SYMFONY__DATABASE__PASSWORD = "${db_password}"
+MARIADB_ROOT_PASSWORD = "${db_root_password}"
+SYMFONY__EB__SECRET = "${app_secret}"
+TZ = "UTC"
+TRUSTED_PROXIES = "127.0.0.1,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"

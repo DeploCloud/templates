@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based backup server built on rsnapshot that pulls scheduled, incremental backups from your machines over SSH, with a MariaDB database.",
+  "category": "storage",
+  "developedBy": {
+    "label": "ElkarBackup Project",
+    "url": "https://github.com/elkarbackup"
+  },
+  "links": {
+    "github": "https://github.com/elkarbackup/elkarbackup",
+    "website": "https://www.elkarbackup.org",
+    "docs": [
+      "https://github.com/elkarbackup/elkarbackup/blob/master/docker/README.md",
+      "https://github.com/elkarbackup/elkarbackup/wiki"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The initial administrator is user root with password root. Sign in and change the password right after deployment."
+    },
+    {
+      "type": "warning",
+      "message": "Backups are pulled over SSH: download the generated public key from the configuration menu and add it to authorized_keys on every client machine."
+    }
+  ]
+}
