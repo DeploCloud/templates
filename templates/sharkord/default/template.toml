@@ -1,0 +1,7 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "sharkord"
+port = 4_991
+host = "${domain}"

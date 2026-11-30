@@ -1,0 +1,35 @@
+{
+  "name": "Default",
+  "shortDescription": "Lightweight self-hosted chat server with text channels, threads, direct messages, roles, invites, custom emoji and file uploads, served as a web app.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Sharkord",
+    "url": "https://github.com/Sharkord"
+  },
+  "links": {
+    "github": "https://github.com/Sharkord/sharkord",
+    "website": "https://sharkord.com",
+    "docs": [
+      "https://sharkord.com/docs/introduction/installation/docker-compose",
+      "https://sharkord.com/docs/introduction/owner-permissions",
+      "https://sharkord.com/docs/configuration",
+      "https://sharkord.com/docs/https/behind-a-proxy"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first start Sharkord prints a one-time owner access token in the container logs. Save it, sign up with your account, then run useToken(\"<token>\") in the browser console to claim the owner role. The token cannot be shown again or rotated.",
+      "link": "https://sharkord.com/docs/introduction/owner-permissions"
+    },
+    {
+      "type": "warning",
+      "message": "Voice, video and screen sharing will not connect: they need port 40000 over TCP and UDP reachable directly on the server, which an HTTP route cannot carry. Text chat, direct messages and uploads work normally.",
+      "link": "https://sharkord.com/docs/https/behind-a-proxy"
+    },
+    {
+      "type": "info",
+      "message": "Registration is open by default, so anyone who reaches the site can create an account. Turn off new users in the server settings and use invites once your owner account is set up."
+    }
+  ]
+}
