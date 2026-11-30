@@ -1,0 +1,17 @@
+services:
+  wishlist:
+    image: ghcr.io/cmintey/wishlist:v0.69.0@sha256:a3c0482c5d55155a3aa96c4cbb63d2aa379f02ae3bbeb76909ffed2b15980f36
+    restart: unless-stopped
+    expose:
+      - 3280
+    environment:
+      ORIGIN: ${ORIGIN}
+      TOKEN_TIME: ${TOKEN_TIME}
+      DEFAULT_CURRENCY: ${DEFAULT_CURRENCY}
+    volumes:
+      - wishlist-uploads:/usr/src/app/uploads
+      - wishlist-data:/usr/src/app/data
+
+volumes:
+  wishlist-uploads: {}
+  wishlist-data: {}

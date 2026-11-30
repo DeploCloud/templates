@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted wishlist app to share gift lists with friends and family, where others can claim items without spoiling the surprise.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "cmintey",
+    "url": "https://github.com/cmintey"
+  },
+  "links": {
+    "github": "https://github.com/cmintey/wishlist",
+    "docs": [
+      "https://github.com/cmintey/wishlist#getting-started",
+      "https://github.com/cmintey/wishlist#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the setup wizard creates the first account, which becomes the administrator."
+    }
+  ]
+}
