@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Web manager for LND and litd Lightning nodes with multi-user login and encrypted node credentials stored in SQLite.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Anthony Potdevin",
+    "url": "https://github.com/apotdevin"
+  },
+  "links": {
+    "github": "https://github.com/apotdevin/thunderhub",
+    "website": "https://www.thunderhub.io/",
+    "docs": [
+      "https://docs.thunderhub.io/get-started/docker",
+      "https://docs.thunderhub.io/accounts/database-users",
+      "https://docs.thunderhub.io/reference/env-vars"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor creates the owner account on the setup screen, so complete it right after deploying. You need an existing LND or litd node reachable over gRPC, with its admin macaroon and TLS certificate."
+    }
+  ]
+}

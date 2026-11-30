@@ -1,0 +1,18 @@
+services:
+  thunderhub:
+    image: apotdevin/thunderhub:0.19.1@sha256:df01a100d41a1f98738dd9e1150fe9e8a5226fd80afc02341ffed5a7e445a13d
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      PORT: "3000"
+      USE_HTTPS: "true"
+      DB_TYPE: sqlite
+      DB_SQLITE_PATH: /home/node/thunderhub.db
+      DB_ENCRYPTION_KEY: ${DB_ENCRYPTION_KEY}
+    volumes:
+      # /home/node is owned by the image's non-root user, unlike a fresh /data
+      - thunderhub-data:/home/node
+
+volumes:
+  thunderhub-data: {}
