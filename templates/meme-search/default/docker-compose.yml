@@ -1,0 +1,85 @@
+services:
+  meme-search-init:
+    image: ghcr.io/neonwatty/meme_search:v2.3.2@sha256:e303174bbdcd8cdefb6a9f22d82f14acafa91cbf0719ebae20f33a82a3ecb136
+    restart: "no"
+    user: "0:0"
+    command: ["sh", "-c", "mkdir -p /rails/public/memes/direct-uploads && chown -R 1000:1000 /rails/public/memes"]
+    volumes:
+      - meme-search-memes:/rails/public/memes
+
+  meme-search:
+    image: ghcr.io/neonwatty/meme_search:v2.3.2@sha256:e303174bbdcd8cdefb6a9f22d82f14acafa91cbf0719ebae20f33a82a3ecb136
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATABASE_URL: postgres://meme_search:${DB_PASSWORD}@meme-search-db:5432/meme_search
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      IMAGE_DESCRIPTION_PROVIDER: ${IMAGE_DESCRIPTION_PROVIDER}
+      MEME_SEARCH_ALLOWED_HOSTS: ${MEME_SEARCH_ALLOWED_HOSTS}
+    volumes:
+      - meme-search-memes:/rails/public/memes
+    depends_on:
+      meme-search-init:
+        condition: service_completed_successfully
+      meme-search-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3000/up"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+
+  meme-search-jobs:
+    image: ghcr.io/neonwatty/meme_search:v2.3.2@sha256:e303174bbdcd8cdefb6a9f22d82f14acafa91cbf0719ebae20f33a82a3ecb136
+    restart: unless-stopped
+    command: ["./bin/jobs"]
+    environment:
+      DATABASE_URL: postgres://meme_search:${DB_PASSWORD}@meme-search-db:5432/meme_search
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      IMAGE_DESCRIPTION_PROVIDER: ${IMAGE_DESCRIPTION_PROVIDER}
+    volumes:
+      - meme-search-memes:/rails/public/memes
+    depends_on:
+      meme-search-init:
+        condition: service_completed_successfully
+      meme-search-db:
+        condition: service_healthy
+
+  # Rails calls the generator by this hardcoded hostname.
+  image_to_text_generator:
+    image: ghcr.io/neonwatty/image_to_text_generator:v2.3.2@sha256:ea1b4d1fa0d37aa2f23d10de32d0538e33b7fd7703dd7b8682ea7c1425884296
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      GEN_URL: http://meme-search:3000
+    volumes:
+      - meme-search-memes:/app/public/memes
+      - meme-search-generator-db:/app/db
+      - meme-search-models:/root/.cache/huggingface
+    depends_on:
+      meme-search-init:
+        condition: service_completed_successfully
+
+  meme-search-db:
+    image: pgvector/pgvector:0.8.7-pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: meme_search
+      POSTGRES_USER: meme_search
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - meme-search-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meme_search -d meme_search"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  meme-search-memes:
+  meme-search-generator-db:
+  meme-search-models:
+  meme-search-db:
