@@ -1,0 +1,35 @@
+services:
+  compose-craft:
+    image: composecraft/composecraft:1.1.3@sha256:8f321d5775c2d65d59364cf0f95e3c60c6e5c8f6671cd7291d37ebfdfd759c16
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      URL: ${URL}
+      SECRET_KEY: ${SECRET_KEY}
+      MONGODB_URI: mongodb://${MONGO_USER}:${MONGO_PASSWORD}@compose-craft-db:27017/?authSource=admin
+      CORE_ONLY: ${CORE_ONLY}
+      DISABLE_TELEMETRY: ${DISABLE_TELEMETRY}
+      BREVO_DISABLED: ${BREVO_DISABLED}
+      DISABLE_SIGNUP: ${DISABLE_SIGNUP}
+    depends_on:
+      compose-craft-db:
+        condition: service_healthy
+
+  compose-craft-db:
+    image: mongo:8.0.38@sha256:479e85ced54ffb8a40dade1dcde2da2a9ae858515b9415e9cc54bfb8f0575d01
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    volumes:
+      - compose-craft-db:/data/db
+
+volumes:
+  compose-craft-db: {}
