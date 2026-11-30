@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Visual editor to create, edit, import and share docker compose files as interactive diagrams, backed by MongoDB.",
+  "category": "development",
+  "developedBy": {
+    "label": "Compose Craft",
+    "url": "https://github.com/composecraft"
+  },
+  "links": {
+    "github": "https://github.com/composecraft/composecraft",
+    "website": "https://composecraft.com",
+    "docs": [
+      "https://github.com/composecraft/composecraft#readme",
+      "https://composecraft.com/docs/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open to anyone who can reach the instance. Create your account at /signin, then set DISABLE_SIGNUP to true and redeploy. Password reset links are written to the app logs since no email service is configured."
+    }
+  ]
+}

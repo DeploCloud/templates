@@ -1,0 +1,21 @@
+[variables]
+mongo_password = "${password:32}"
+secret_key = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "compose-craft"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+URL = "https://${domain}"
+SECRET_KEY = "${secret_key}"
+MONGO_USER = "composecraft"
+MONGO_PASSWORD = "${mongo_password}"
+CORE_ONLY = "true"
+DISABLE_TELEMETRY = "true"
+BREVO_DISABLED = "true"
+DISABLE_SIGNUP = ""
