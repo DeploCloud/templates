@@ -1,0 +1,50 @@
+services:
+  booklogr-api:
+    image: mozzo/booklogr:v1.12.0@sha256:f442678f8a8084488ffdb519d3ff9e33446bb16072735b5d4f6fde30369b6df1
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      DATABASE_URL: "postgresql://booklogr:${POSTGRES_PASSWORD}@booklogr-db:5432/booklogr"
+      AUTH_SECRET_KEY: "${AUTH_SECRET_KEY}"
+      AUTH_ALLOW_REGISTRATION: "${AUTH_ALLOW_REGISTRATION}"
+      AUTH_REQUIRE_VERIFICATION: "False"
+      SINGLE_USER_MODE: "False"
+    volumes:
+      - booklogr-exports:/app/export_data
+      - booklogr-profile-pictures:/app/profile_pictures
+    depends_on:
+      booklogr-db:
+        condition: service_healthy
+  booklogr-web:
+    image: mozzo/booklogr-web:v1.12.0@sha256:e795ff9ddfc0d1900bb9f15e5c82f6a6f8f84c922faa4575d3f6df2e536664b3
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BL_API_ENDPOINT: "${BL_API_ENDPOINT}"
+      BL_GOOGLE_ID: ""
+      BL_DEMO_MODE: "false"
+      BL_SINGLE_USER_MODE: "false"
+      BL_ALLOW_REGISTRATION: "${BL_ALLOW_REGISTRATION}"
+    depends_on:
+      - booklogr-api
+  booklogr-db:
+    image: postgres:18-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: booklogr
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}"
+      POSTGRES_DB: booklogr
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U booklogr -d booklogr"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - booklogr-db:/var/lib/postgresql
+
+volumes:
+  booklogr-exports: {}
+  booklogr-profile-pictures: {}
+  booklogr-db: {}

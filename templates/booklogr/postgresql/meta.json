@@ -1,0 +1,23 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted personal library tracker for logging books you read, want to read and are reading, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Mozzo1000",
+    "url": "https://github.com/Mozzo1000"
+  },
+  "links": {
+    "github": "https://github.com/Mozzo1000/booklogr",
+    "website": "https://booklogr.app",
+    "docs": [
+      "https://booklogr.app/docs/Install/Docker/",
+      "https://booklogr.app/docs/Configuration/Environment-variables/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open on first start: create your account, then set AUTH_ALLOW_REGISTRATION to False and BL_ALLOW_REGISTRATION to false and redeploy to stop public sign-ups."
+    }
+  ]
+}

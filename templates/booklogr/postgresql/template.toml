@@ -1,0 +1,25 @@
+[variables]
+auth_secret = "${hash:64}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "booklogr-web"
+port = 80
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "booklogr-api"
+port = 5_000
+host = "${domain}"
+path = "/v1"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+AUTH_SECRET_KEY = "${auth_secret}"
+AUTH_ALLOW_REGISTRATION = "True"
+BL_ALLOW_REGISTRATION = "true"
+BL_API_ENDPOINT = "https://${domain}/"
