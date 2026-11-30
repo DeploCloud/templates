@@ -1,0 +1,133 @@
+services:
+  bitcart:
+    image: bitcart/bitcart:0.11.1.0@sha256:ede01700c559959a6d0a6f159f5097cd794072be74b9332199a70c7b1db9e1e0
+    restart: unless-stopped
+    command: just prod-api-up
+    expose:
+      - 8000
+    environment: &bitcart-env
+      BITCART_ENV: production
+      LOG_FILE: bitcart.log
+      BITCART_DATADIR: /datadir
+      BITCART_BACKUPS_DIR: /backups
+      BITCART_VOLUMES: /datadir /backups /plugins
+      BITCART_BACKEND_PLUGINS_DIR: /plugins/backend
+      BITCART_ADMIN_PLUGINS_DIR: /plugins/admin
+      BITCART_STORE_PLUGINS_DIR: /plugins/store
+      BITCART_DOCKER_PLUGINS_DIR: /plugins/docker
+      DB_HOST: bitcart-db
+      DB_PORT: "5432"
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_DATABASE: ${DB_DATABASE}
+      REDIS_HOST: bitcart-redis
+      BTC_HOST: bitcart-btc
+      BTC_LOGIN: electrum
+      BTC_PASSWORD: ${BTC_PASSWORD}
+      BITCART_CRYPTOS: btc
+      BTC_NETWORK: ${BTC_NETWORK}
+      BTC_LIGHTNING: "false"
+      BITCART_HOST: ${BITCART_HOST}
+      BITCART_BACKEND_ROOTPATH: /api
+      BITCART_ADMIN_HOST: ${BITCART_HOST}
+      BITCART_ADMIN_ROOTPATH: /
+      BITCART_API_WORKERS: ${BITCART_API_WORKERS}
+      FORWARDED_ALLOW_IPS: "*"
+      RENDERER_SOCKET: /run/renderer/renderer.sock
+    volumes:
+      - bitcart-datadir:/datadir
+      - bitcart-backups:/backups
+      - bitcart-plugins:/plugins
+      - bitcart-renderer:/run/renderer:ro
+    depends_on:
+      bitcart-db:
+        condition: service_healthy
+      bitcart-redis:
+        condition: service_healthy
+      bitcart-btc:
+        condition: service_started
+      bitcart-renderer:
+        condition: service_started
+
+  # the API ships its logs to the hardcoded host "worker"
+  worker:
+    image: bitcart/bitcart:0.11.1.0@sha256:ede01700c559959a6d0a6f159f5097cd794072be74b9332199a70c7b1db9e1e0
+    restart: unless-stopped
+    command: just worker
+    environment: *bitcart-env
+    volumes:
+      - bitcart-datadir:/datadir
+      - bitcart-backups:/backups
+      - bitcart-plugins:/plugins
+      - bitcart-renderer:/run/renderer:ro
+    depends_on:
+      - bitcart
+
+  bitcart-admin:
+    image: bitcart/bitcart-admin:0.11.1.0@sha256:ddea72e629f5ab8ac292ad035981faaf55ef3023a741e415bdafb19fb1cbae99
+    restart: unless-stopped
+    command: yarn start
+    expose:
+      - 4000
+    environment:
+      BITCART_ADMIN_API_URL: https://${BITCART_HOST}/api
+      BITCART_ADMIN_SERVER_API_URL: http://bitcart:8000
+      BITCART_ADMIN_ROOTPATH: /
+      BITCART_ADMIN_LOG_FILE: bitcart.log
+    depends_on:
+      - bitcart
+
+  bitcart-btc:
+    image: bitcart/bitcart-btc:0.11.1.0@sha256:af3964e92cc349705a6b05b108f1376690fb96a9cae84576bda44367c813b8c7
+    restart: unless-stopped
+    environment:
+      BTC_NETWORK: ${BTC_NETWORK}
+      BTC_LIGHTNING: "false"
+      BTC_LOGIN: electrum
+      BTC_PASSWORD: ${BTC_PASSWORD}
+    volumes:
+      - bitcart-btc:/data
+
+  bitcart-renderer:
+    image: bitcart/bitcart-renderer:0.11.1.0@sha256:7b30e979fcac145a5b4f7c5ad9a57df51b4a00ae59bef30a2549261e0754efb6
+    restart: unless-stopped
+    read_only: true
+    pids_limit: 64
+    mem_limit: 64m
+    volumes:
+      - bitcart-renderer:/run/renderer
+
+  bitcart-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_DATABASE}
+    volumes:
+      - bitcart-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  bitcart-redis:
+    image: redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    restart: unless-stopped
+    volumes:
+      - bitcart-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  bitcart-datadir: {}
+  bitcart-backups: {}
+  bitcart-plugins: {}
+  bitcart-renderer: {}
+  bitcart-btc: {}
+  bitcart-db: {}
+  bitcart-redis: {}
