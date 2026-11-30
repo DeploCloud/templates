@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Minimalist fitness app to plan workouts, track personal records and import smartwatch data, with a SQLite database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "itskovacs",
+    "url": "https://github.com/itskovacs"
+  },
+  "links": {
+    "github": "https://github.com/itskovacs/wingfit",
+    "website": "https://wingfit.fr",
+    "docs": [
+      "https://github.com/itskovacs/wingfit#readme",
+      "https://github.com/itskovacs/wingfit/blob/main/docs/config.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Registration is open by default and the first account created becomes the administrator. Register right after deployment."
+    }
+  ]
+}
