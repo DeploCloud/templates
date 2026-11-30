@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Google Keep-style notes with checklists, drawings, attachments, reminders, sharing and offline-first sync for the web and mobile apps.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ericerkz",
+    "url": "https://github.com/ericerkz"
+  },
+  "links": {
+    "github": "https://github.com/ericerkz/kept",
+    "website": "https://www.keepitkept.xyz/",
+    "docs": [
+      "https://github.com/ericerkz/kept#self-hosting",
+      "https://github.com/ericerkz/kept/blob/master/docs/oidc.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created in the web UI becomes the administrator. Open the app right after deploying to claim it."
+    }
+  ]
+}
