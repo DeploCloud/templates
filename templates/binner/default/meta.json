@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Parts inventory system for electronics makers and engineers, with barcode scanning, label printing and supplier part lookups.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Binner",
+    "url": "https://github.com/replaysMike"
+  },
+  "links": {
+    "github": "https://github.com/replaysMike/Binner",
+    "website": "https://binner.io",
+    "docs": [
+      "https://github.com/replaysMike/Binner/wiki/Docker",
+      "https://github.com/replaysMike/Binner/wiki"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the default account admin / admin and change the password right after the first login."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

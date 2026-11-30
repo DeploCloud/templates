@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "binner"
+port = 8_090
+host = "${domain}"
+
+[config.env]
+BINNER_USEHTTPS = "false"
+BINNER_PUBLICURL = "https://${domain}"
