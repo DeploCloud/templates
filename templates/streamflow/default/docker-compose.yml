@@ -1,0 +1,23 @@
+services:
+  streamflow:
+    image: ghcr.io/bangtutorial/streamflow:main@sha256:09646675a07d7c6df07f73fd4d9656c689c85e264ff142b5ea5e2ff7933f337a
+    restart: unless-stopped
+    # db/ also holds the app's database.js, so only the SQLite files are linked to the volume
+    command: ["sh", "-c", "touch /app/data/streamflow.db /app/data/sessions.db && ln -sf /app/data/streamflow.db /app/db/streamflow.db && ln -sf /app/data/sessions.db /app/db/sessions.db && exec npm start"]
+    expose:
+      - 7575
+    environment:
+      NODE_ENV: production
+      PORT: 7575
+      SESSION_SECRET: ${SESSION_SECRET}
+      BASE_URL: ${BASE_URL}
+      TZ: ${TZ}
+    volumes:
+      - streamflow-data:/app/data
+      - streamflow-logs:/app/logs
+      - streamflow-uploads:/app/public/uploads
+
+volumes:
+  streamflow-data: {}
+  streamflow-logs: {}
+  streamflow-uploads: {}
