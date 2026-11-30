@@ -1,0 +1,28 @@
+services:
+  headscale-admin:
+    image: goodieshq/headscale-admin:0.28.0@sha256:02f6d5c658b1ea276c74d58bfc23d6d4763b68ff0e1d9b7f2ba72f1b1e233126
+    restart: unless-stopped
+    expose:
+      - 80
+    depends_on:
+      headscale-admin-headscale:
+        condition: service_healthy
+
+  headscale-admin-headscale:
+    image: headscale/headscale:0.28.0@sha256:51b1b9182bb6219e97374fa89af6b9320d6f87ecc739e328d5357ea4fa7a5ce3
+    restart: unless-stopped
+    command: serve
+    expose:
+      - 8080
+    volumes:
+      - headscale-admin-data:/var/lib/headscale
+      - ./config.yaml:/etc/headscale/config.yaml:ro
+    healthcheck:
+      test: ["CMD", "headscale", "health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  headscale-admin-data: {}

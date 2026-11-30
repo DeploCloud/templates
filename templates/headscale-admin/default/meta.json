@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Web admin interface for Headscale, deployed together with a Headscale 0.28 server on the same domain to manage users, nodes, routes, pre-auth keys and ACLs.",
+  "category": "networking",
+  "developedBy": {
+    "label": "GoodiesHQ",
+    "url": "https://github.com/GoodiesHQ"
+  },
+  "links": {
+    "github": "https://github.com/GoodiesHQ/headscale-admin",
+    "docs": [
+      "https://github.com/GoodiesHQ/headscale-admin#readme",
+      "https://headscale.net/stable/ref/api/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Create an API key by running `headscale apikey create` in the headscale-admin-headscale container, then open https://<your domain>/admin and paste it on the Settings page. The key is stored only in your browser."
+    },
+    {
+      "type": "info",
+      "message": "MagicDNS is disabled; enabling it requires a separate FQDN for base_domain."
+    }
+  ]
+}
