@@ -1,0 +1,36 @@
+services:
+  scrob:
+    image: bellamy/scrob:2.40.0@sha256:1e1a05aaaa5b896993f25e29c6d19f00f70bafedfbc6781a23a1a9e17d88dcfc
+    restart: unless-stopped
+    depends_on:
+      scrob-db:
+        condition: service_healthy
+    expose:
+      - "7330"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://scrob:${DB_PASSWORD}@scrob-db:5432/scrob
+      SECRET_KEY: ${SECRET_KEY}
+      SERVER_URL: ${SERVER_URL}
+      ENABLE_REGISTRATIONS: ${ENABLE_REGISTRATIONS}
+      TZ: ${TZ}
+    volumes:
+      - scrob-data:/app/backend/data
+
+  scrob-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: scrob
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: scrob
+    volumes:
+      - scrob-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scrob -d scrob"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  scrob-data:
+  scrob-db-data:

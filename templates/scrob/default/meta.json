@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted media tracker that syncs Jellyfin, Plex and Emby libraries, watch history, ratings and lists, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "ellite",
+    "url": "https://github.com/ellite"
+  },
+  "links": {
+    "github": "https://github.com/ellite/scrob",
+    "website": "https://scrob.app",
+    "docs": [
+      "https://github.com/ellite/scrob#first-setup",
+      "https://github.com/ellite/scrob#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered becomes the admin, and further sign-ups are disabled. Add a free TMDB Read Access Token under Settings - General before syncing."
+    }
+  ]
+}
