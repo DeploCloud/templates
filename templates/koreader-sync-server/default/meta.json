@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted progress sync server for KOReader e-readers that keeps the reading position of each book in sync across devices.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "KOReader",
+    "url": "https://github.com/koreader"
+  },
+  "links": {
+    "github": "https://github.com/koreader/koreader-sync-server",
+    "website": "https://koreader.rocks",
+    "docs": [
+      "https://github.com/koreader/koreader-sync-server#readme",
+      "https://github.com/koreader/koreader/wiki/Progress-sync"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "There is no web interface and registration is open by default. In KOReader set the custom sync server to https://<your domain>, register your accounts, then set ENABLE_USER_REGISTRATION to false and redeploy."
+    }
+  ]
+}

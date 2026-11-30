@@ -1,0 +1,21 @@
+services:
+  koreader-sync-server:
+    image: koreader/kosync:v2.1.1@sha256:bb3f13615365703315a43b9059f65e71e876440f867e23a42bf27f2fa18264e1
+    restart: unless-stopped
+    expose:
+      - 17200
+    environment:
+      ENABLE_USER_REGISTRATION: ${ENABLE_USER_REGISTRATION}
+    volumes:
+      - kosync-redis:/var/lib/redis
+      - kosync-logs:/app/koreader-sync-server/logs
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf -H 'Accept: application/vnd.koreader.v1+json' http://127.0.0.1:17200/healthcheck | grep -q OK"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  kosync-redis: {}
+  kosync-logs: {}
