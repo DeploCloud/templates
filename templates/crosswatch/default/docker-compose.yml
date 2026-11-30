@@ -1,0 +1,13 @@
+services:
+  crosswatch:
+    image: ghcr.io/cenodude/crosswatch:0.15.0@sha256:15c04b9d8d0ade335bd9233441a00fd31a483128179cc07e0074fffcbeffe63f
+    restart: unless-stopped
+    expose:
+      - 8787
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - crosswatch-config:/config
+
+volumes:
+  crosswatch-config: {}

@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync watchlists, ratings, history and playback progress between Plex, Jellyfin, Emby and trackers such as Trakt, SIMKL and AniList.",
+  "category": "media",
+  "developedBy": {
+    "label": "cenodude",
+    "url": "https://github.com/cenodude"
+  },
+  "links": {
+    "github": "https://github.com/cenodude/CrossWatch",
+    "website": "https://www.crosswatch.app/",
+    "docs": [
+      "https://wiki.crosswatch.app/getting-started/installation/docker-setup",
+      "https://wiki.crosswatch.app/getting-started/first-time-setup"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Until an admin username and password are set, the first visitor to the web UI completes the setup. Open the app right after deployment and create the admin account.",
+      "link": "https://wiki.crosswatch.app/getting-started/first-time-setup"
+    }
+  ]
+}
