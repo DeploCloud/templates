@@ -1,0 +1,1 @@
+Deploys Readur, an OCR document management server, with a PostgreSQL database for metadata and full-text search. Uploaded documents and the watch folder persist in named volumes, and the database persists in its own volume. The initial admin account is created on first start with the username admin and the generated password stored in ADMIN_PASSWORD.

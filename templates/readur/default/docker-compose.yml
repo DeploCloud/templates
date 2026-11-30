@@ -1,0 +1,51 @@
+services:
+  readur:
+    image: ghcr.io/readur/readur:3.1.5@sha256:ce386e959a1ab424761e7a30f75117d13dec74b14b4c05b022b6857d67118fa6
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_URL: postgresql://readur:${DB_PASSWORD}@readur-db:5432/readur
+      SERVER_HOST: 0.0.0.0
+      SERVER_PORT: 8000
+      PUBLIC_URL: ${PUBLIC_URL}
+      JWT_SECRET: ${JWT_SECRET}
+      ADMIN_USERNAME: admin
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      UPLOAD_PATH: /app/uploads
+      WATCH_FOLDER: /app/watch
+      OCR_LANGUAGE: ${OCR_LANGUAGE}
+      CONCURRENT_OCR_JOBS: ${CONCURRENT_OCR_JOBS}
+      MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
+    volumes:
+      - readur-uploads:/app/uploads
+      - readur-watch:/app/watch
+    depends_on:
+      readur-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+  readur-db:
+    image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: readur
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: readur
+      PGDATA: /var/lib/postgresql/data
+    volumes:
+      - readur-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U readur -d readur"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  readur-uploads:
+  readur-watch:
+  readur-db:
