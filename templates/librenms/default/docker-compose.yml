@@ -1,0 +1,90 @@
+services:
+  librenms:
+    image: librenms/librenms:26.11.0@sha256:5c630444fb305d3f45a7855d33c5eb73a61449aed4b6bc6c2dcd99651f727515
+    restart: unless-stopped
+    hostname: librenms
+    expose:
+      - 8000
+    volumes:
+      - librenms-data:/data
+    environment:
+      TZ: ${TZ}
+      DB_HOST: librenms-db
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_TIMEOUT: "60"
+      REDIS_HOST: librenms-redis
+      CACHE_DRIVER: redis
+      SESSION_DRIVER: redis
+      LIBRENMS_BASE_URL: ${LIBRENMS_BASE_URL}
+      APP_TRUSTED_PROXIES: ${APP_TRUSTED_PROXIES}
+    depends_on:
+      librenms-db:
+        condition: service_healthy
+      librenms-redis:
+        condition: service_healthy
+
+  librenms-dispatcher:
+    image: librenms/librenms:26.11.0@sha256:5c630444fb305d3f45a7855d33c5eb73a61449aed4b6bc6c2dcd99651f727515
+    restart: unless-stopped
+    hostname: librenms-dispatcher
+    volumes:
+      - librenms-data:/data
+    environment:
+      TZ: ${TZ}
+      DB_HOST: librenms-db
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_TIMEOUT: "300"
+      REDIS_HOST: librenms-redis
+      CACHE_DRIVER: redis
+      SESSION_DRIVER: redis
+      DISPATCHER_NODE_ID: dispatcher1
+      SIDECAR_DISPATCHER: "1"
+    depends_on:
+      librenms:
+        condition: service_started
+      librenms-redis:
+        condition: service_healthy
+
+  librenms-db:
+    image: mariadb:12.3.4@sha256:7a6c5d2070f93bb2b233ca818e46dc5ae2f25dd655f794e5216e36dba2d114a3
+    restart: unless-stopped
+    command:
+      - mariadbd
+      - --innodb-file-per-table=1
+      - --lower-case-table-names=0
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - librenms-db:/var/lib/mysql
+    environment:
+      TZ: ${TZ}
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  librenms-redis:
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    volumes:
+      - librenms-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  librenms-data: {}
+  librenms-db: {}
+  librenms-redis: {}
