@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Web UI that downloads tracks, albums and playlists from Deezer as tagged MP3 or FLAC files into a persistent music volume.",
+  "category": "media",
+  "developedBy": {
+    "label": "bambanah",
+    "url": "https://github.com/bambanah"
+  },
+  "links": {
+    "github": "https://github.com/bambanah/deemix",
+    "docs": [
+      "https://github.com/bambanah/deemix#docker-image"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Deemix has no login: anyone who knows the URL can open it and change its settings. Downloading needs a Deezer account; sign in with its ARL cookie. Keep DEEMIX_SINGLE_USER at false, since true stores the ARL on the server and hands it to every visitor.",
+      "link": "https://github.com/bambanah/deemix#parameters"
+    }
+  ]
+}
