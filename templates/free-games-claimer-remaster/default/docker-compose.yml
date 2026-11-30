@@ -1,0 +1,35 @@
+services:
+  free-games-claimer-remaster:
+    image: ghcr.io/p-adamiec/free-games-claimer-remaster:v1.18@sha256:ca3a9d62fb894c4f4b03a05b0467d50144f6a084cf3a9844e4ee327fb8d604e6
+    restart: unless-stopped
+    # Chrome crashes on large pages with the default 64 MB /dev/shm
+    shm_size: 1gb
+    expose:
+      - 7080
+    # Passes optional keys you add, such as EG_EMAIL, PG_OTP_KEY or STEAM_USERNAME.
+    env_file:
+      - .env
+    environment:
+      VNC_PASSWORD: ${VNC_PASSWORD}
+      VNC_URL: ${VNC_URL}
+      VNC_LOGIN_TIMEOUT: ${VNC_LOGIN_TIMEOUT}
+      WIDTH: ${WIDTH}
+      HEIGHT: ${HEIGHT}
+      SCHEDULER_HOURS: ${SCHEDULER_HOURS}
+      SCHEDULER_TIMEZONE: ${SCHEDULER_TIMEZONE}
+      STORES: ${STORES}
+      EMAIL: ${EMAIL}
+      PASSWORD: ${PASSWORD}
+      DISCORD_WEBHOOK: ${DISCORD_WEBHOOK}
+      NOTIFY: ${NOTIFY}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:7080/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    volumes:
+      - fgc-data:/fgc/data
+
+volumes:
+  fgc-data: {}

@@ -1,0 +1,24 @@
+[variables]
+vnc_password = "${password:8}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "free-games-claimer-remaster"
+port = 7_080
+host = "${domain}"
+
+[config.env]
+VNC_PASSWORD = "${vnc_password}"
+VNC_URL = "https://${domain}"
+VNC_LOGIN_TIMEOUT = "600"
+WIDTH = "1280"
+HEIGHT = "720"
+SCHEDULER_HOURS = "12"
+SCHEDULER_TIMEZONE = "UTC"
+STORES = ""
+EMAIL = ""
+PASSWORD = ""
+DISCORD_WEBHOOK = ""
+NOTIFY = ""
