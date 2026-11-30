@@ -1,0 +1,1 @@
+Deploys the VoceChat server, which serves its web client and API on a single HTTPS address. Messages, uploaded files, the SQLite database and the downloaded web client live in a persistent data volume. On first visit a setup wizard creates the administrator account and lets you configure the server name, sign-up rules and optional SMTP.
