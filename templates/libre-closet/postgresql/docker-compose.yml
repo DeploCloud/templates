@@ -1,0 +1,44 @@
+services:
+  libre-closet:
+    image: ghcr.io/lazztech/libre-closet:0.6.0@sha256:65d1e30cab596ad2b1c4a163a7c8bde61cc7e39d724e302730f8dfdf3ef955ae
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATA_PATH: /app/data
+      DATABASE_TYPE: postgres
+      DATABASE_HOST: libre-closet-db
+      DATABASE_PORT: "5432"
+      DATABASE_USER: libre-closet
+      DATABASE_PASS: "${DATABASE_PASS}"
+      DATABASE_SCHEMA: libre-closet
+      DATABASE_SSL: "false"
+      AUTH_ENABLED: "${AUTH_ENABLED}"
+      DISABLE_REGISTRATION: "${DISABLE_REGISTRATION}"
+      PWA_ENABLED: "true"
+      ACCESS_TOKEN_SECRET: "${ACCESS_TOKEN_SECRET}"
+      SITE_URL: "${SITE_URL}"
+    volumes:
+      - libre-closet-data:/app/data
+    depends_on:
+      libre-closet-db:
+        condition: service_healthy
+
+  libre-closet-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: libre-closet
+      POSTGRES_PASSWORD: "${DATABASE_PASS}"
+      POSTGRES_DB: libre-closet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U libre-closet -d libre-closet"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - libre-closet-postgres:/var/lib/postgresql
+
+volumes:
+  libre-closet-data: {}
+  libre-closet-postgres: {}

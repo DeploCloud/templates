@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted wardrobe organizer to catalog clothes, build and schedule outfits, with SQLite and local photo storage.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Lazztech",
+    "url": "https://lazz.tech"
+  },
+  "links": {
+    "github": "https://github.com/Lazztech/Libre-Closet",
+    "website": "https://librecloset.lazz.tech",
+    "docs": [
+      "https://github.com/Lazztech/Libre-Closet#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Accounts are enabled and registration is open. Register your account first, then set DISABLE_REGISTRATION to true and redeploy to keep strangers out."
+    }
+  ]
+}
