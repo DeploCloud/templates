@@ -1,0 +1,58 @@
+services:
+  lightning-terminal:
+    image: lightninglabs/lightning-terminal:v0.17.12@sha256:3e376af62de88532e9d9c54759cf16dc9235a7f4e81404dba49c6e7a576bb931
+    restart: unless-stopped
+    command:
+      - --configfile=/etc/lit/lit.conf
+    expose:
+      - 8000
+    environment:
+      UI_PASSWORD: ${UI_PASSWORD}
+    volumes:
+      - lit-data:/root/.lit
+      - lnd-data:/root/.lnd
+      - loop-data:/root/.loop
+      - pool-data:/root/.pool
+      - faraday-data:/root/.faraday
+      - tapd-data:/root/.tapd
+      - ./lit.conf:/etc/lit/lit.conf:ro
+      - ./wallet-password:/etc/lnd/wallet-password:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - wget -qO /dev/null http://127.0.0.1:8000/
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+    depends_on:
+      lightning-terminal-init:
+        condition: service_completed_successfully
+
+  lightning-terminal-init:
+    image: lightninglabs/lndinit:v0.1.38-beta-lnd-v0.21.8-beta@sha256:72ca766e4aaa4678ce0beed8b9ccca30c4e5ef4d1f41416dae15c1780eb29b39
+    restart: "no"
+    entrypoint:
+      - /bin/sh
+      - -c
+    # Creates the lnd wallet offline on first start so litd can auto-unlock it.
+    command:
+      - |
+        set -e
+        [ -f /root/.lnd/data/chain/bitcoin/mainnet/wallet.db ] && exit 0
+        if [ ! -s /root/.lnd/seed.txt ]; then
+          lndinit gen-seed > /root/.lnd/seed.tmp
+          mv /root/.lnd/seed.tmp /root/.lnd/seed.txt
+        fi
+        lndinit -v init-wallet --file.seed=/root/.lnd/seed.txt --file.wallet-password=/etc/lnd/wallet-password --init-file.output-wallet-dir=/root/.lnd/data/chain/bitcoin/mainnet
+    volumes:
+      - lnd-data:/root/.lnd
+      - ./wallet-password:/etc/lnd/wallet-password:ro
+
+volumes:
+  lit-data: {}
+  lnd-data: {}
+  loop-data: {}
+  pool-data: {}
+  faraday-data: {}
+  tapd-data: {}
