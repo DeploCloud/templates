@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "budget-board-client"
+port = 6_253
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+CLIENT_ADDRESS = "https://${domain}"
+DISABLE_NEW_USERS = "false"
+TZ = "UTC"

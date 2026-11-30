@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted budgeting app for tracking spending, accounts, assets and goals, with a web client, API server and PostgreSQL.",
+  "category": "finance",
+  "developedBy": {
+    "label": "teelur",
+    "url": "https://github.com/teelur"
+  },
+  "links": {
+    "github": "https://github.com/teelur/budget-board",
+    "website": "https://budgetboard.net",
+    "docs": [
+      "https://budgetboard.net/docs/deploy",
+      "https://budgetboard.net/docs/deploy/configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account registered becomes the superuser. Register right after deploying, then set DISABLE_NEW_USERS to true if sign-up should be closed."
+    }
+  ]
+}

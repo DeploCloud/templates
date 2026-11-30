@@ -1,0 +1,64 @@
+services:
+  budget-board-client:
+    image: ghcr.io/teelur/budget-board/client:v3.9.2@sha256:b9f541a8eadf7091e6f0a8a7c7292deb3e0c8470ab517b0867afe367308431b4
+    restart: unless-stopped
+    expose:
+      - 6253
+    environment:
+      PORT: 6253
+      VITE_SERVER_ADDRESS: budget-board-server
+      VITE_OIDC_ENABLED: "false"
+      VITE_DISABLE_NEW_USERS: ${DISABLE_NEW_USERS}
+      VITE_DISABLE_LOCAL_AUTH: "false"
+    depends_on:
+      budget-board-server:
+        condition: service_healthy
+
+  budget-board-server:
+    image: ghcr.io/teelur/budget-board/server:v3.9.2@sha256:115954b0425088012878491edf4d335af5309d86f695d8f9c88c68361e9f1c03
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ASPNETCORE_HTTP_PORTS: 8080
+      CLIENT_ADDRESS: ${CLIENT_ADDRESS}
+      POSTGRES_HOST: budget-board-db
+      POSTGRES_PORT: 5432
+      POSTGRES_DATABASE: budgetboard
+      POSTGRES_USER: budgetboard
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      OIDC_ENABLED: "false"
+      DISABLE_NEW_USERS: ${DISABLE_NEW_USERS}
+      DISABLE_LOCAL_AUTH: "false"
+      AUTO_UPDATE_DB: "true"
+      TZ: ${TZ}
+    volumes:
+      - budget-board-keys:/root/.aspnet/DataProtection-Keys
+    depends_on:
+      budget-board-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  budget-board-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: budgetboard
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: budgetboard
+    volumes:
+      - budget-board-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U budgetboard -d budgetboard"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  budget-board-db: {}
+  budget-board-keys: {}
