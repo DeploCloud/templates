@@ -1,0 +1,18 @@
+[variables]
+secret_key = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "vouchervault"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+DOMAIN = "${domain}"
+SECURE_COOKIES = "True"
+SECRET_KEY = "${secret_key}"
+REDIS_URL = "redis://vouchervault-redis:6379/0"
+EXPIRY_THRESHOLD_DAYS = "90"
+TZ = "Europe/Berlin"
