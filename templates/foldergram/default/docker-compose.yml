@@ -1,0 +1,22 @@
+services:
+  foldergram:
+    image: ghcr.io/foldergram/foldergram:1.4.1@sha256:3b861ca933f18337e889788a48dcc1b1b9466f8c2d20a0efab0924f69da1e406
+    restart: unless-stopped
+    expose:
+      - 4141
+    environment:
+      CSRF_TRUSTED_ORIGINS: ${CSRF_TRUSTED_ORIGINS}
+      IMAGE_DETAIL_SOURCE: preview
+      DERIVATIVE_MODE: eager
+      VIDEO_DELIVERY_MODE: streaming
+    volumes:
+      - foldergram-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4141/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  foldergram-data: {}
