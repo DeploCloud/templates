@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Enterprise search server that crawls websites, file shares and data stores into an OpenSearch index, with a search UI, admin console and REST API.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "CodeLibs",
+    "url": "https://www.codelibs.org/"
+  },
+  "links": {
+    "github": "https://github.com/codelibs/fess",
+    "website": "https://fess.codelibs.org/",
+    "docs": [
+      "https://fess.codelibs.org/15.9/install/install-docker.html",
+      "https://fess.codelibs.org/15.9/admin/index.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in at /login with the user admin and the generated password in FESS_ADMIN_PASSWORD from the environment settings. It only applies on the first start; change the password later from the admin console.",
+      "link": "https://fess.codelibs.org/15.9/install/install-docker.html"
+    }
+  ]
+}
