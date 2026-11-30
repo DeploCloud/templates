@@ -1,0 +1,51 @@
+services:
+  monetr:
+    image: ghcr.io/monetr/monetr:1.22.2@sha256:1fa52987204233385ff6227710514474075bf94358f57563979a3c0d0f9addb3
+    restart: unless-stopped
+    command:
+      - serve
+      - --migrate
+      - --generate-certificates
+    expose:
+      - 4000
+    healthcheck:
+      test: ["CMD", "/usr/bin/monetr", "status"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 10s
+    depends_on:
+      monetr-db:
+        condition: service_healthy
+    volumes:
+      - monetr-data:/etc/monetr
+    environment:
+      MONETR_SERVER_EXTERNAL_URL: ${MONETR_SERVER_EXTERNAL_URL}
+      MONETR_SERVER_TRUSTED_PROXIES: ${MONETR_SERVER_TRUSTED_PROXIES}
+      MONETR_ALLOW_SIGN_UP: ${MONETR_ALLOW_SIGN_UP}
+      MONETR_PG_ADDRESS: monetr-db
+      MONETR_PG_USERNAME: monetr
+      MONETR_PG_PASSWORD: ${DB_PASSWORD}
+      MONETR_PG_DATABASE: monetr
+      MONETR_CACHE_KIND: memory
+      MONETR_STORAGE_ENABLED: "true"
+      MONETR_STORAGE_PROVIDER: filesystem
+
+  monetr-db:
+    image: postgres:17.10@sha256:7958605b474b3d264a969cb3a123d6aa00ad1e1fe9da8a69984dabb704d93317
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: monetr
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: monetr
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U monetr -d monetr"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - monetr-db-data:/var/lib/postgresql/data
+
+volumes:
+  monetr-data: {}
+  monetr-db-data: {}
