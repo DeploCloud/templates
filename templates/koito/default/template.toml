@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "koito"
+port = 4_110
+host = "${domain}"
+
+[config.env]
+KOITO_DEFAULT_USERNAME = "admin"
+KOITO_DEFAULT_PASSWORD = "${admin_password}"
