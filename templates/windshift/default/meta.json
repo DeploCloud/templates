@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted work management platform with issue tracking, boards, test management and time tracking, using an embedded SQLite database.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Windshift",
+    "url": "https://github.com/Windshiftapp"
+  },
+  "links": {
+    "github": "https://github.com/Windshiftapp/core",
+    "website": "https://windshift.sh",
+    "docs": [
+      "https://windshift.sh/self-hosting/01-getting-started/02-quick-start",
+      "https://windshift.sh/self-hosting/02-deployment/01-docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment and finish the setup wizard: the first visitor creates the administrator account."
+    }
+  ]
+}

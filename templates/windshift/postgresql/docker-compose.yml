@@ -1,0 +1,59 @@
+services:
+  windshift:
+    image: ghcr.io/windshiftapp/windshift:v0.9.6@sha256:23fda10d3763c4c0cabc47411e543b658a901f26e940786ba3b85ae28e7970f8
+    restart: unless-stopped
+    expose:
+      - "8080"
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    tmpfs:
+      - /tmp:exec,size=64M
+    environment:
+      BASE_URL: ${BASE_URL}
+      PORT: "8080"
+      USE_PROXY: "true"
+      PROXY_TRUST_MODE: legacy
+      SSO_SECRET: ${SSO_SECRET}
+      DB_TYPE: postgres
+      POSTGRES_HOST: windshift-db
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: windshift
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: windshift
+      POSTGRES_SSLMODE: disable
+      ATTACHMENT_PATH: /data/attachments
+      PLUGIN_DIR: /data/plugins
+      TMPDIR: /tmp
+      LOG_FORMAT: json
+    volumes:
+      - windshift-data:/data
+    depends_on:
+      windshift-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "/windshift", "healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  windshift-db:
+    image: postgres:17.10-alpine@sha256:742f40ea20b9ff2ff31db5458d127452988a2164df9e17441e191f3b72252193
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: windshift
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: windshift
+    volumes:
+      - windshift-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U windshift -d windshift"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  windshift-data:
+  windshift-db-data:

@@ -1,0 +1,36 @@
+services:
+  windshift:
+    image: ghcr.io/windshiftapp/windshift:v0.9.6@sha256:23fda10d3763c4c0cabc47411e543b658a901f26e940786ba3b85ae28e7970f8
+    restart: unless-stopped
+    expose:
+      - "8080"
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    # scratch image has no /tmp; SQLite needs it for temp files
+    tmpfs:
+      - /tmp:exec,size=64M
+    environment:
+      BASE_URL: ${BASE_URL}
+      PORT: "8080"
+      USE_PROXY: "true"
+      PROXY_TRUST_MODE: legacy
+      SSO_SECRET: ${SSO_SECRET}
+      DB_PATH: /data/windshift.db
+      ATTACHMENT_PATH: /data/attachments
+      PLUGIN_DIR: /data/plugins
+      TMPDIR: /tmp
+      SQLITE_TMPDIR: /tmp
+      LOG_FORMAT: json
+    volumes:
+      - windshift-data:/data
+    healthcheck:
+      test: ["CMD", "/windshift", "healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  windshift-data:

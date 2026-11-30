@@ -1,0 +1,1 @@
+Deploys Windshift, a self-hosted work management platform for issues, boards, planning and time tracking, as a single container with an embedded SQLite database. The database, attachments and plugins persist in the windshift-data volume. After deployment, open the app and complete the setup wizard to create the administrator account.
