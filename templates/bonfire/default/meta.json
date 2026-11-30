@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Federated social network (Bonfire Social flavour) that connects to the fediverse over ActivityPub, with PostGIS storage and Sonic full-text search.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Bonfire Networks",
+    "url": "https://bonfirenetworks.org"
+  },
+  "links": {
+    "github": "https://github.com/bonfire-networks/bonfire-app",
+    "website": "https://bonfirenetworks.org",
+    "docs": [
+      "https://docs.bonfirenetworks.org/deploy.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The instance is invite-only: the first account to sign up at /signup bypasses the invite and becomes the instance admin. Sign up right after deploying."
+    },
+    {
+      "type": "warning",
+      "message": "Email is disabled (MAIL_BACKEND=none). Set MAIL_BACKEND and the MAIL_* keys (e.g. SMTP or Mailgun) to send confirmation, invite and password reset emails.",
+      "link": "https://docs.bonfirenetworks.org/deploy.html"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

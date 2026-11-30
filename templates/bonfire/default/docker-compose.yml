@@ -1,0 +1,61 @@
+services:
+  bonfire:
+    image: bonfirenetworks/bonfire:1.1.0-social@sha256:f617410ab2ed2dca516cfcc33940d3acccf0dc7e928675e59cff4a972c1be51a
+    restart: unless-stopped
+    stop_grace_period: 42s
+    expose:
+      - "4000"
+    depends_on:
+      bonfire-db:
+        condition: service_healthy
+      bonfire-sonic:
+        condition: service_started
+    environment:
+      HOSTNAME: ${HOSTNAME}
+      SERVER_PORT: "4000"
+      PUBLIC_PORT: "443"
+      PUBLIC_SCHEME: https
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      SIGNING_SALT: ${SIGNING_SALT}
+      ENCRYPTION_SALT: ${ENCRYPTION_SALT}
+      RELEASE_COOKIE: ${RELEASE_COOKIE}
+      POSTGRES_HOST: bonfire-db
+      POSTGRES_USER: postgres
+      POSTGRES_DB: bonfire_db
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      DB_MIGRATE_INDEXES_CONCURRENTLY: "false"
+      SEARCH_ADAPTER: sonic
+      SONIC_HOST: bonfire-sonic
+      SONIC_PORT: "1491"
+      SONIC_PASSWORD: ${SONIC_PASSWORD}
+      MAIL_BACKEND: ${MAIL_BACKEND}
+    volumes:
+      - bonfire-uploads:/opt/app/data/uploads
+
+  bonfire-db:
+    image: postgis/postgis:17-3.5-alpine@sha256:894f570c0cf0664ed5576a8fd5d5bfb8fb1b19d592885b686c3a88c8bd90c41f
+    restart: unless-stopped
+    shm_size: 1gb
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d bonfire_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: bonfire_db
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - bonfire-db-data:/var/lib/postgresql/data
+
+  bonfire-sonic:
+    image: valeriansaliou/sonic:v1.8.1@sha256:1a7292aa6f5fec7f2eee7fd9e00a0ef1ba0bee3b3a4bb59276b471ff994b0a86
+    restart: unless-stopped
+    volumes:
+      - ./sonic.cfg:/etc/sonic.cfg:ro
+      - bonfire-sonic-data:/var/lib/sonic/store
+
+volumes:
+  bonfire-uploads:
+  bonfire-db-data:
+  bonfire-sonic-data:
