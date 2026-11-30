@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Homelab and lab infrastructure inventory: racks, devices, ports, cables, IPAM, VLANs, monitoring and topology, stored in SQLite.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Kobii-git",
+    "url": "https://github.com/Kobii-git"
+  },
+  "links": {
+    "github": "https://github.com/Kobii-git/rackpad",
+    "website": "https://rackpad.net",
+    "docs": [
+      "https://github.com/Kobii-git/rackpad/blob/main/INSTALL.md",
+      "https://github.com/Kobii-git/rackpad/blob/main/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account created in the browser becomes the administrator. Open the app right after deploying to claim it."
+    }
+  ]
+}

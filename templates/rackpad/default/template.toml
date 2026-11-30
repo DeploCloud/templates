@@ -1,0 +1,14 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "rackpad"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+APP_URL = "https://${domain}"
+TRUSTED_HOSTS = "${domain}"
+TRUSTED_ORIGINS = "https://${domain}"
+TRUST_PROXY = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"
+RACKPAD_SECRET_KEY = "${hash:64}"
