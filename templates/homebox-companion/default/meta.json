@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "AI companion for Homebox: snap photos to auto-identify and catalog items, and manage your inventory through an AI chat.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Duelion",
+    "url": "https://github.com/Duelion"
+  },
+  "links": {
+    "github": "https://github.com/Duelion/homebox-companion",
+    "docs": [
+      "https://github.com/Duelion/homebox-companion#readme",
+      "https://github.com/Duelion/homebox-companion/blob/main/docs/deployment.md",
+      "https://github.com/Duelion/homebox-companion/blob/main/.env.example"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Requires an existing Homebox instance and an LLM API key: set HBC_HOMEBOX_URL and HBC_LLM_API_KEY, then redeploy."
+    },
+    {
+      "type": "warning",
+      "message": "If HBC_HOMEBOX_API_KEY is set, everyone who can reach this app acts as that key's Homebox user without logging in."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "homebox-companion"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+HBC_HOMEBOX_URL = "https://homebox.example.com"
+HBC_HOMEBOX_API_KEY = ""
+HBC_LLM_API_KEY = ""
+HBC_LLM_MODEL = "gpt-5.6-luna"
