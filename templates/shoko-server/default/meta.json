@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Anime metadata server that hashes your files, matches them against AniDB and serves organized collections to Jellyfin, Plex and other media players.",
+  "category": "media",
+  "developedBy": {
+    "label": "Shoko",
+    "url": "https://shokoanime.com/"
+  },
+  "links": {
+    "github": "https://github.com/ShokoAnime/ShokoServer",
+    "website": "https://shokoanime.com/",
+    "docs": [
+      "https://docs.shokoanime.com/",
+      "https://docs.shokoanime.com/getting-started/installing-shoko-server",
+      "https://docs.shokoanime.com/getting-started/running-shoko-server"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Complete the first-run wizard right after deploying: whoever opens the web UI first creates the admin account. It also needs an AniDB account to identify files. Put your anime into the media volume and add /mnt/media as a managed folder.",
+      "link": "https://docs.shokoanime.com/getting-started/running-shoko-server"
+    }
+  ]
+}
