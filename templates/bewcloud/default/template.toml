@@ -1,0 +1,51 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "bewcloud"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+POSTGRESQL_PASSWORD = "${db_password}"
+JWT_SECRET = "${secret:64}"
+PASSWORD_SALT = "${secret:32}"
+MFA_KEY = "${secret:64}"
+MFA_SALT = "${secret:32}"
+BEWCLOUD_BASE_URL = "https://${domain}"
+
+[[config.mounts]]
+filePath = "bewcloud.config.ts"
+content = """// All options: https://github.com/bewcloud/bewcloud/blob/main/bewcloud.config.sample.ts
+export default {
+  auth: {
+    baseUrl: Deno.env.get('BEWCLOUD_BASE_URL') || 'http://localhost:8000',
+    allowSignups: false,
+    enableEmailVerification: false,
+    enableForeverSignup: true,
+    enableMultiFactor: false,
+  },
+  contacts: {
+    enableCardDavServer: true,
+    cardDavUrl: 'http://bewcloud-radicale:5232',
+  },
+  calendar: {
+    enableCalDavServer: true,
+    calDavUrl: 'http://bewcloud-radicale:5232',
+  },
+};
+"""
+
+[[config.mounts]]
+filePath = "radicale.conf"
+content = """[server]
+hosts = 0.0.0.0:5232
+
+[auth]
+type = http_x_remote_user
+
+[storage]
+filesystem_folder = /data/collections
+"""
