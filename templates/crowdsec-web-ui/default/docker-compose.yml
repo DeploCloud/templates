@@ -1,0 +1,42 @@
+services:
+  crowdsec-web-ui:
+    image: ghcr.io/theduffman85/crowdsec-web-ui:2026.11.13@sha256:cc12b832fa42f34b686dec29b73ba5d4796eb9a5ef5ee199c6ebd47e5f7691c8
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      CONFIG_INSTANCE_LAPI_URL: ${CONFIG_INSTANCE_LAPI_URL}
+      CONFIG_INSTANCE_LAPI_AUTH_USERNAME: ${CONFIG_INSTANCE_LAPI_AUTH_USERNAME}
+      CONFIG_INSTANCE_LAPI_AUTH_PASSWORD: ${CONFIG_INSTANCE_LAPI_AUTH_PASSWORD}
+      CONFIG_INSTANCE_METRICS_URL: ${CONFIG_INSTANCE_METRICS_URL}
+      CONFIG_SERVER_HOSTNAME: ${CONFIG_SERVER_HOSTNAME}
+    volumes:
+      - crowdsec-web-ui-data:/app/data
+    depends_on:
+      crowdsec-web-ui-lapi:
+        condition: service_healthy
+
+  crowdsec-web-ui-lapi:
+    image: crowdsecurity/crowdsec:v1.8.2-slim@sha256:aa9f6343424bd76f042e9c347fc13b37c2db86dcc763465c2e47744b2442a4c7
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DISABLE_AGENT: "true"
+      AGENT_USERNAME: ${CONFIG_INSTANCE_LAPI_AUTH_USERNAME}
+      AGENT_PASSWORD: ${CONFIG_INSTANCE_LAPI_AUTH_PASSWORD}
+    volumes:
+      - crowdsec-web-ui-lapi-config:/etc/crowdsec
+      - crowdsec-web-ui-lapi-data:/var/lib/crowdsec/data
+      - ./config.yaml.local:/etc/crowdsec/config.yaml.local:ro
+    healthcheck:
+      test: ["CMD", "cscli", "lapi", "status"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  crowdsec-web-ui-data: {}
+  crowdsec-web-ui-lapi-config: {}
+  crowdsec-web-ui-lapi-data: {}

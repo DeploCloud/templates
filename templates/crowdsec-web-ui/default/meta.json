@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Dashboard for CrowdSec alerts, decisions, metrics and notifications, bundled with a CrowdSec Local API it is already registered with.",
+  "category": "security",
+  "developedBy": {
+    "label": "TheDuffman85",
+    "url": "https://github.com/TheDuffman85"
+  },
+  "links": {
+    "github": "https://github.com/TheDuffman85/crowdsec-web-ui",
+    "docs": [
+      "https://github.com/TheDuffman85/crowdsec-web-ui#quick-start",
+      "https://github.com/TheDuffman85/crowdsec-web-ui#configuration",
+      "https://docs.crowdsec.net/docs/local_api/intro/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying and create the initial administrator account: the first visitor to the setup page becomes the admin."
+    }
+  ]
+}

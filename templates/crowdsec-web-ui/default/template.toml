@@ -1,0 +1,28 @@
+[variables]
+lapi_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "crowdsec-web-ui"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+CONFIG_INSTANCE_LAPI_URL = "http://crowdsec-web-ui-lapi:8080"
+CONFIG_INSTANCE_LAPI_AUTH_USERNAME = "crowdsec-web-ui"
+CONFIG_INSTANCE_LAPI_AUTH_PASSWORD = "${lapi_password}"
+CONFIG_INSTANCE_METRICS_URL = "http://crowdsec-web-ui-lapi:6060/metrics"
+CONFIG_SERVER_HOSTNAME = "${domain}"
+
+[[config.mounts]]
+filePath = "config.yaml.local"
+content = """api:
+  server:
+    trusted_ips:
+      - 127.0.0.1
+      - ::1
+      - 10.0.0.0/8
+      - 172.16.0.0/12
+      - 192.168.0.0/16
+"""
