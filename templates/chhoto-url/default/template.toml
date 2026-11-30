@@ -1,0 +1,20 @@
+[variables]
+password = "${password:32}"
+api_key = "${base64:88}"
+session_key = "${base64:88}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "chhoto-url"
+port = 4567
+host = "${domain}"
+
+[config.env]
+CHHOTO_SITE_URL = "https://${domain}"
+CHHOTO_PASSWORD = "${password}"
+CHHOTO_API_KEY = "${api_key}"
+CHHOTO_SESSION_MASTER_KEY = "${session_key}"
+CHHOTO_REDIRECT_METHOD = "TEMPORARY"
+CHHOTO_SLUG_STYLE = "Pair"
