@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Database monitoring and Query Analytics for MySQL, PostgreSQL and MongoDB, with bundled Grafana, VictoriaMetrics and ClickHouse in one container.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Percona",
+    "url": "https://www.percona.com/"
+  },
+  "links": {
+    "github": "https://github.com/percona/pmm",
+    "website": "https://www.percona.com/software/database-tools/percona-monitoring-and-management",
+    "docs": [
+      "https://docs.percona.com/percona-monitoring-and-management/3/install-pmm/install-pmm-server/deployment-options/docker/run_with_vol.html",
+      "https://docs.percona.com/percona-monitoring-and-management/3/install-pmm/install-pmm-server/deployment-options/docker/env_var.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated GF_SECURITY_ADMIN_PASSWORD from the environment. The password only applies on the first start; change it later from the UI."
+    },
+    {
+      "type": "warning",
+      "message": "Add databases as remote instances from the web UI. External pmm-client agents talk to the server over gRPC, which needs end-to-end HTTP/2 and may not pass through the HTTP route.",
+      "link": "https://docs.percona.com/percona-monitoring-and-management/3/install-pmm/install-pmm-client/index.html"
+    }
+  ]
+}

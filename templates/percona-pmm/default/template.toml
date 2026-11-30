@@ -1,0 +1,16 @@
+[variables]
+admin_password = "Pm1-${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "pmm-server"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+GF_SECURITY_ADMIN_PASSWORD = "${admin_password}"
+PMM_PUBLIC_ADDRESS = "${domain}"
+PMM_CLICKHOUSE_CONFIG = "low-memory"
+PMM_DATA_RETENTION = "720h"
