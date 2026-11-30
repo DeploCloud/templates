@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Spatial home information hub: manuals, maintenance records, devices and cameras placed on a floor plan, with Home Assistant and NVR integrations.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Cassandra",
+    "url": "https://github.com/cassandra"
+  },
+  "links": {
+    "github": "https://github.com/cassandra/home-information",
+    "docs": [
+      "https://github.com/cassandra/home-information/blob/master/docs/Installation.md",
+      "https://github.com/cassandra/home-information/blob/master/docs/Deployment.md",
+      "https://github.com/cassandra/home-information/blob/master/docs/GettingStarted.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign-in is enabled. Log in at /admin/ with DJANGO_SUPERUSER_EMAIL (admin@example.com) and the generated DJANGO_SUPERUSER_PASSWORD, then open the app at /. Other users sign in with emailed codes, so fill in the HI_EMAIL_* SMTP settings before adding them.",
+      "link": "https://github.com/cassandra/home-information/blob/master/docs/Deployment.md#user-management"
+    }
+  ]
+}

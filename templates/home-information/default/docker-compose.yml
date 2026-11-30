@@ -1,0 +1,30 @@
+services:
+  home-information:
+    image: ghcr.io/cassandra/home-information:v1.2.3@sha256:66e99f6d3990e995bc33dd482657b82677ac3ef39d7f9861b6df729bdb6a034c
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DJANGO_SETTINGS_MODULE: hi.settings.proxy_settings
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      DJANGO_SUPERUSER_EMAIL: ${DJANGO_SUPERUSER_EMAIL}
+      DJANGO_SUPERUSER_PASSWORD: ${DJANGO_SUPERUSER_PASSWORD}
+      HI_DB_PATH: /data/database
+      HI_MEDIA_PATH: /data/media
+      HI_EXTRA_HOST_URLS: ${HI_EXTRA_HOST_URLS}
+      HI_SUPPRESS_AUTHENTICATION: ${HI_SUPPRESS_AUTHENTICATION}
+      HI_EMAIL_HOST: ${HI_EMAIL_HOST}
+      HI_EMAIL_PORT: ${HI_EMAIL_PORT}
+      HI_EMAIL_HOST_USER: ${HI_EMAIL_HOST_USER}
+      HI_EMAIL_HOST_PASSWORD: ${HI_EMAIL_HOST_PASSWORD}
+      HI_EMAIL_USE_TLS: ${HI_EMAIL_USE_TLS}
+      HI_DEFAULT_FROM_EMAIL: ${HI_DEFAULT_FROM_EMAIL}
+      HI_SERVER_EMAIL: ${HI_SERVER_EMAIL}
+    volumes:
+      - home-information-database:/data/database
+      - home-information-media:/data/media
+      - ./proxy_settings.py:/src/hi/settings/proxy_settings.py:ro
+
+volumes:
+  home-information-database: {}
+  home-information-media: {}

@@ -1,0 +1,32 @@
+[variables]
+secret_key = "${password:64}"
+admin_password = "${password:24}"
+
+[config]
+
+[[config.mounts]]
+filePath = "proxy_settings.py"
+content = """from .local import *  # noqa: F401,F403
+
+# TLS ends at the reverse proxy, so Django sees http and must trust the public origin.
+CSRF_TRUSTED_ORIGINS = list(CORS_ALLOWED_ORIGINS)
+"""
+
+[[config.domains]]
+serviceName = "home-information"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+DJANGO_SECRET_KEY = "${secret_key}"
+DJANGO_SUPERUSER_EMAIL = "admin@example.com"
+DJANGO_SUPERUSER_PASSWORD = "${admin_password}"
+HI_EXTRA_HOST_URLS = "https://${domain}"
+HI_SUPPRESS_AUTHENTICATION = "false"
+HI_EMAIL_HOST = ""
+HI_EMAIL_PORT = "587"
+HI_EMAIL_HOST_USER = ""
+HI_EMAIL_HOST_PASSWORD = ""
+HI_EMAIL_USE_TLS = "true"
+HI_DEFAULT_FROM_EMAIL = ""
+HI_SERVER_EMAIL = ""
