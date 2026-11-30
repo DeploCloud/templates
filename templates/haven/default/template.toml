@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "haven"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+SECRET_KEY_BASE = "${secret:128}"
+DB_PASSWORD = "${db_password}"
+HAVEN_USER_EMAIL = "admin@example.com"
+HAVEN_USER_PASS = "${password:20}"
