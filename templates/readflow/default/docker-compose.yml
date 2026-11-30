@@ -1,0 +1,47 @@
+services:
+  readflow:
+    image: ncarlier/readflow:1.2.0@sha256:8cd2d00e28ff485263a1018eef7f5675c79b89a86631f96ddac995c84c173598
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      READFLOW_DATABASE_URI: postgres://readflow:${POSTGRES_PASSWORD}@readflow-db:5432/readflow?sslmode=disable
+      READFLOW_HTTP_PUBLIC_URL: ${PUBLIC_URL}
+      READFLOW_UI_PUBLIC_URL: ${PUBLIC_URL}
+      READFLOW_AUTHN_METHOD: proxy
+      READFLOW_AUTHN_PROXY_HEADERS: X-WEBAUTH-USER
+      READFLOW_AUTHN_ADMINS: ${ADMIN_USER}
+      READFLOW_HASH_SECRET_KEY: ${HASH_SECRET_KEY}
+      READFLOW_HASH_SECRET_SALT: ${HASH_SECRET_SALT}
+    depends_on:
+      readflow-db:
+        condition: service_healthy
+
+  readflow-proxy:
+    image: nginx:1.30.7-alpine@sha256:caf4e1e032a20f9c3c5e28fc7f25ffd768ad8677b4975c54193075997b3a97e3
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./readflow-proxy.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./readflow.htpasswd:/etc/nginx/readflow.htpasswd:ro
+    depends_on:
+      - readflow
+
+  readflow-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: readflow
+      POSTGRES_USER: readflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U readflow -d readflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - readflow-db-data:/var/lib/postgresql/data
+
+volumes:
+  readflow-db-data: {}

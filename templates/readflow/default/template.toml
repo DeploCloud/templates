@@ -1,0 +1,52 @@
+[variables]
+admin_user = "admin"
+admin_password = "${password:24}"
+db_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "readflow-proxy"
+port = 80
+host = "${domain}"
+
+[config.env]
+PUBLIC_URL = "https://${domain}"
+ADMIN_USER = "${admin_user}"
+POSTGRES_PASSWORD = "${db_password}"
+HASH_SECRET_KEY = "${hash:64}"
+HASH_SECRET_SALT = "${hash:64}"
+
+[[config.mounts]]
+filePath = "readflow.htpasswd"
+content = """${admin_user}:{PLAIN}${admin_password}
+"""
+
+[[config.mounts]]
+filePath = "readflow-proxy.conf"
+content = """server {
+  listen 80;
+  client_max_body_size 20m;
+
+  # re-resolve so a recreated readflow container is picked up
+  resolver 127.0.0.11 valid=10s ipv6=off;
+  set $readflow http://readflow:8080;
+
+  # incoming webhooks authenticate with their own API token
+  location = /articles {
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-WEBAUTH-USER "";
+    proxy_pass $readflow;
+  }
+
+  location / {
+    auth_basic "readflow";
+    auth_basic_user_file /etc/nginx/readflow.htpasswd;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-WEBAUTH-USER $remote_user;
+    proxy_pass $readflow;
+  }
+}
+"""
