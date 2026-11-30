@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted multi-user podcast server and web player with PostgreSQL, Valkey, episode downloads and a built-in gpodder sync server.",
+  "category": "media",
+  "developedBy": {
+    "label": "Gooseberry Development",
+    "url": "https://github.com/madeofpendletonwool"
+  },
+  "links": {
+    "github": "https://github.com/madeofpendletonwool/PinePods",
+    "website": "https://www.pinepods.online",
+    "docs": [
+      "https://www.pinepods.online/docs/intro",
+      "https://www.pinepods.online/docs/tutorial-basics/sign-in-homescreen",
+      "https://www.pinepods.online/docs/API/search_api"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment and create the first account: it becomes the administrator.",
+      "link": "https://www.pinepods.online/docs/tutorial-basics/sign-in-homescreen"
+    }
+  ]
+}

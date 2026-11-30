@@ -1,0 +1,17 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "pinepods"
+port = 8_040
+host = "${domain}"
+
+[config.env]
+PINEPODS_URL = "https://${domain}"
+DB_PASSWORD = "${db_password}"
+TZ = "UTC"
+SEARCH_API_URL = "https://search.pinepods.online/api/search"
+PEOPLE_API_URL = "https://people.pinepods.online"
