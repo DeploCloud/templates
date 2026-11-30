@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Official Meshtastic web client for managing LoRa mesh radios from the browser over HTTP, Web Serial or Web Bluetooth.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Meshtastic",
+    "url": "https://meshtastic.org"
+  },
+  "links": {
+    "github": "https://github.com/meshtastic/web",
+    "website": "https://meshtastic.org",
+    "docs": [
+      "https://meshtastic.org/docs/software/web-client/",
+      "https://github.com/meshtastic/web/blob/main/apps/web/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "The browser connects to the radio, not the server. Web Serial and Web Bluetooth need a Chromium-based browser. Because this page is served over HTTPS, a plain HTTP connection to a node works only in Chrome or Edge 142 and later; other browsers must reach the node over HTTPS."
+    }
+  ]
+}
