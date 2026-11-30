@@ -1,0 +1,14 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "nextcloud-mcp-server"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+NEXTCLOUD_HOST = "https://cloud.example.com"
+MCP_DEPLOYMENT_MODE = "multi_user_basic"
+TOKEN_STORAGE_DB = "/app/data/tokens.db"
