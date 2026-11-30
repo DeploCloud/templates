@@ -1,0 +1,15 @@
+[variables]
+app_key = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "servas"
+port = 80
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+SERVAS_ENABLE_REGISTRATION = "true"

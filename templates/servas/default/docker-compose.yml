@@ -1,0 +1,22 @@
+services:
+  servas:
+    image: beromir/servas:1.2.0@sha256:662b0d8f37e67addc0448eb0fecb87c9a1314e2ef51dd8eb3ba222e8a2b726e3
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - servas-db-sqlite:/app/database/sqlite
+    environment:
+      APP_NAME: Servas
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      SERVAS_ENABLE_REGISTRATION: ${SERVAS_ENABLE_REGISTRATION}
+      SERVAS_SHOW_APP_VERSION: "true"
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /app/database/sqlite/database.sqlite
+      DB_FOREIGN_KEYS: "true"
+
+volumes:
+  servas-db-sqlite: {}
