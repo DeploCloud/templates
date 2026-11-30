@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+jwt_secret = "${base64:32}"
+jwt_refresh_secret = "${base64:32}"
+config_encryption_key = "${base64:32}"
+plex_client_id = "${uuid}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "readmeabook"
+port = 3_030
+host = "${domain}"
+
+[config.env]
+DB_NAME = "readmeabook"
+DB_USER = "readmeabook"
+DB_PASSWORD = "${db_password}"
+JWT_SECRET = "${jwt_secret}"
+JWT_REFRESH_SECRET = "${jwt_refresh_secret}"
+CONFIG_ENCRYPTION_KEY = "${config_encryption_key}"
+PLEX_CLIENT_IDENTIFIER = "readmeabook-${plex_client_id}"
+PUBLIC_URL = "https://${domain}"
