@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "wishlist"
+port = 3_280
+host = "${domain}"
+
+[config.env]
+ORIGIN = "https://${domain}"
+TOKEN_TIME = "72"
+DEFAULT_CURRENCY = "USD"
