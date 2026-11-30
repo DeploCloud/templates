@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "reaparr"
+port = 7_000
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
