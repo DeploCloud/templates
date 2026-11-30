@@ -1,0 +1,26 @@
+{
+  "name": "Default",
+  "shortDescription": "Offline AI audio transcription with speaker diarization, summaries and chat over transcripts, running models on the CPU.",
+  "category": "ai",
+  "developedBy": {
+    "label": "rishikanthc",
+    "url": "https://github.com/rishikanthc"
+  },
+  "links": {
+    "github": "https://github.com/rishikanthc/Scriberr",
+    "website": "https://scriberr.app",
+    "docs": [
+      "https://github.com/rishikanthc/Scriberr#docker-deployment"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first deploy runs a setup step that installs the Python environments and downloads the transcription models (several GB) before the app starts, so it can take 10 minutes or more."
+    },
+    {
+      "type": "warning",
+      "message": "Open the app right after it is ready and register: the first account becomes the admin and registration closes after it."
+    }
+  ]
+}
