@@ -1,0 +1,23 @@
+services:
+  nevu:
+    image: ipmake/nevu:1.4.3@sha256:bf57212636e30a60934fcf96b0a855fddebe05cf918178932edf41d2db344140
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      PLEX_SERVER: ${PLEX_SERVER}
+      DISABLE_TLS_VERIFY: ${DISABLE_TLS_VERIFY}
+      DISABLE_NEVU_SYNC: ${DISABLE_NEVU_SYNC}
+      DISABLE_GLOBAL_REVIEWS: ${DISABLE_GLOBAL_REVIEWS}
+      DISABLE_REQUEST_LOGGING: ${DISABLE_REQUEST_LOGGING}
+    volumes:
+      - nevu-data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3000/status || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  nevu-data: {}
