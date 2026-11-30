@@ -1,0 +1,21 @@
+services:
+  homehub:
+    image: ghcr.io/surajverma/homehub:0.7.0@sha256:c16dc026f72509dfa8ceb7c754c7963dde9cea9ee2c11bc0058ebd9647a3af01
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      TZ: ${TZ}
+      FORWARDED_ALLOW_IPS: "*"
+    volumes:
+      - homehub-data:/app/data
+      - homehub-uploads:/app/uploads
+      - homehub-media:/app/media
+      - homehub-pdfs:/app/pdfs
+      - ./config.yml:/app/config.yml:ro
+
+volumes:
+  homehub-data: {}
+  homehub-uploads: {}
+  homehub-media: {}
+  homehub-pdfs: {}
