@@ -1,0 +1,17 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "claper"
+port = 4_000
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}"
+DB_PASSWORD = "${db_password}"
+DATABASE_URL = "postgres://claper:${db_password}@claper-db:5432/claper"
+SECRET_KEY_BASE = "${password:64}"
+ENABLE_ACCOUNT_CREATION = "true"
