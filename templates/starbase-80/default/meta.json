@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Fast static homepage that shows your self-hosted services and links as a grid of icons, configured from a single JSON file.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Jordan Roher",
+    "url": "https://github.com/notclickable-jordan"
+  },
+  "links": {
+    "github": "https://github.com/notclickable-jordan/starbase-80",
+    "website": "https://www.starbase80.dev/",
+    "docs": [
+      "https://github.com/notclickable-jordan/starbase-80#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The page has no login: anyone with the URL can see your links. Edit config.json in the template mounts to list your services, then restart the app to rebuild the page."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+services:
+  starbase-80:
+    image: jordanroher/starbase-80:1.6.7@sha256:119fc5cf3e9c924d3b43169b6168173432ddbd36ad1aed50847d7daee6edf6e4
+    restart: unless-stopped
+    expose:
+      - 4173
+    environment:
+      TITLE: ${TITLE}
+      LOGO: ${LOGO}
+      THEME: ${THEME}
+      NEWWINDOW: ${NEWWINDOW}
+    volumes:
+      - ./config.json:/app/src/config/config.json
+      - starbase-80-icons:/app/public/icons
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:4173/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  starbase-80-icons:
