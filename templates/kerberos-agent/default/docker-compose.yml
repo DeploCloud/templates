@@ -1,0 +1,23 @@
+services:
+  kerberos-agent:
+    image: kerberos/agent:v3.14.9@sha256:7940dd0a3df6fad31441785d0afd9b3d178e2358f9239fc1e8ba8c99db1d08d9
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      AGENT_USERNAME: ${AGENT_USERNAME}
+      AGENT_PASSWORD: ${AGENT_PASSWORD}
+      AGENT_AUTO_CLEAN_MAX_SIZE: ${AGENT_AUTO_CLEAN_MAX_SIZE}
+    volumes:
+      - kerberos-agent-config:/home/agent/data/config
+      - kerberos-agent-recordings:/home/agent/data/recordings
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:80/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  kerberos-agent-config: {}
+  kerberos-agent-recordings: {}
