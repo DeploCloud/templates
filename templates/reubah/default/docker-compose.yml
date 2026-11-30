@@ -1,0 +1,14 @@
+services:
+  reubah:
+    image: ghcr.io/dendianugerah/reubah:latest@sha256:2db201bb197110681012b9721a6b92a502f3fc46f79e3f1d5cad1b6367dfcda1
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      PORT: ${PORT}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8081/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

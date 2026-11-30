@@ -1,0 +1,15 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based file converter and image processor for converting images and documents, merging PDFs and optimizing images, powered by LibreOffice.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Dendi Anugerah",
+    "url": "https://github.com/dendianugerah"
+  },
+  "links": {
+    "github": "https://github.com/dendianugerah/reubah",
+    "docs": [
+      "https://github.com/dendianugerah/reubah#readme"
+    ]
+  }
+}
