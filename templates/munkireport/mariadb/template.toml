@@ -1,0 +1,30 @@
+[variables]
+admin_password = "${password:24}"
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "munkireport"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "munkireport-init.sh"
+content = """#!/bin/sh
+set -e
+cd /var/munkireport
+mkdir -p local/users
+php -r 'require "vendor/autoload.php"; $c = implode(chr(92), ["Hautelook", "Phpass", "PasswordHash"]); $h = new $c(8, true); echo "password_hash: " . $h->HashPassword(getenv("ADMIN_PASSWORD")) . PHP_EOL;' > local/users/admin.yml
+php please migrate
+chown -R www-data:www-data app/db storage
+exec docker-php-entrypoint apache2-foreground
+"""
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"
+WEBHOST = "https://${domain}"
+MODULES = "applications, ard, bluetooth, directory_service, disk_report, displays_info, extensions, filevault_status, homebrew, homebrew_info, ibridge, installhistory, inventory, managedinstalls, mdm_status, munkiinfo, munkireport, munkireportinfo, network, power, printer, profile, security, softwareupdate, supported_os, timemachine, usage_stats, user_sessions, warranty, wifi"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
