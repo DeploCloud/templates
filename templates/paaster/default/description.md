@@ -1,0 +1,1 @@
+Deploys Paaster, a pastebin that encrypts every paste in the browser before upload, together with a MongoDB database for paste metadata and accounts. Encrypted paste chunks persist in a volume on the filesystem backend and the database persists in its own volume. The maximum upload size defaults to 10 MB and can be changed with MAX_UPLOAD_SIZE.

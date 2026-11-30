@@ -1,0 +1,41 @@
+services:
+  paaster:
+    image: wardpearce/paaster:3.6.3@sha256:430a207a9883d2fac0eef6a42c7ed7c0c57ccbdf70b2dd7e0bbf2c0e1550cecc
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+      ORIGIN: ${ORIGIN}
+      ADDRESS_HEADER: X-Forwarded-For
+      XFF_DEPTH: 1
+      BODY_SIZE_LIMIT: 2M
+      STORAGE_BACKEND: filesystem
+      FS_STORAGE_PATH: /data/paaster
+      MONGO_URL: mongodb://${MONGO_USER}:${MONGO_PASSWORD}@paaster-db:27017/?authSource=admin
+      MONGO_DB: paasterv3
+      MAX_UPLOAD_SIZE: ${MAX_UPLOAD_SIZE}
+    volumes:
+      - paaster-data:/data/paaster
+    depends_on:
+      paaster-db:
+        condition: service_healthy
+
+  paaster-db:
+    image: mongo:8.0.38@sha256:479e85ced54ffb8a40dade1dcde2da2a9ae858515b9415e9cc54bfb8f0575d01
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    volumes:
+      - paaster-db:/data/db
+
+volumes:
+  paaster-data: {}
+  paaster-db: {}
