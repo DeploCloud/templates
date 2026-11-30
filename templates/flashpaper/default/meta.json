@@ -1,0 +1,17 @@
+{
+  "name": "Default",
+  "shortDescription": "One-time secret sharing: paste a password or message, it is stored AES-256 encrypted, and you get a URL that works for a single view before the secret is deleted.",
+  "category": "security",
+  "developedBy": {
+    "label": "Andrew Paglusch",
+    "url": "https://github.com/AndrewPaglusch"
+  },
+  "links": {
+    "github": "https://github.com/AndrewPaglusch/FlashPaper",
+    "website": "https://github.com/AndrewPaglusch/FlashPaper",
+    "docs": [
+      "https://github.com/AndrewPaglusch/FlashPaper#settings",
+      "https://github.com/AndrewPaglusch/FlashPaper#submitting-secrets-via-the-api-with-curl"
+    ]
+  }
+}

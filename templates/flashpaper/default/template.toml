@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "flashpaper"
+port = 80
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}"
+MAX_SECRET_LENGTH = "3000"
+PRUNE_MIN_DAYS = "365"
+PRUNE_MAX_DAYS = "730"
