@@ -1,0 +1,48 @@
+services:
+  admidio:
+    image: admidio/admidio:5.0.19@sha256:5023782e40a0c0cb1112af40001fcb1363116bcf24d74bf6dd8673bf76b7ff70
+    restart: unless-stopped
+    expose:
+      - 8080
+    volumes:
+      - admidio-files:/opt/app-root/src/adm_my_files
+      - admidio-plugins:/opt/app-root/src/plugins
+      - admidio-themes:/opt/app-root/src/themes
+    environment:
+      ADMIDIO_DB_TYPE: mysql
+      ADMIDIO_DB_HOST: admidio-db:3306
+      ADMIDIO_DB_NAME: ${DB_NAME}
+      ADMIDIO_DB_USER: ${DB_USER}
+      ADMIDIO_DB_PASSWORD: ${DB_PASSWORD}
+      ADMIDIO_DB_TABLE_PRAEFIX: adm
+      ADMIDIO_LOGIN_FOR_UPDATE: "1"
+      ADMIDIO_PASSWORD_HASH_ALGORITHM: DEFAULT
+      ADMIDIO_ROOT_PATH: ${ADMIDIO_ROOT_PATH}
+      ADMIDIO_MAIL_RELAYHOST: ${ADMIDIO_MAIL_RELAYHOST}
+      TZ: ${TZ}
+    depends_on:
+      admidio-db:
+        condition: service_healthy
+
+  admidio-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    volumes:
+      - admidio-db:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  admidio-files: {}
+  admidio-plugins: {}
+  admidio-themes: {}
+  admidio-db: {}
