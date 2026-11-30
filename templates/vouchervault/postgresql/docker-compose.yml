@@ -1,0 +1,57 @@
+services:
+  vouchervault:
+    image: l4rm4nd/vouchervault:1.32.0@sha256:debd1128fca14545be4321a30e7ce1436a45005f1e343ae441cd3605c01f6c51
+    restart: unless-stopped
+    depends_on:
+      vouchervault-db:
+        condition: service_healthy
+      vouchervault-redis:
+        condition: service_healthy
+    environment:
+      DOMAIN: ${DOMAIN}
+      SECURE_COOKIES: ${SECURE_COOKIES}
+      SECRET_KEY: ${SECRET_KEY}
+      REDIS_URL: ${REDIS_URL}
+      EXPIRY_THRESHOLD_DAYS: ${EXPIRY_THRESHOLD_DAYS}
+      TZ: ${TZ}
+      DB_ENGINE: postgres
+      POSTGRES_HOST: vouchervault-db
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    expose:
+      - 8000
+    volumes:
+      - vouchervault-data:/opt/app/database
+
+  vouchervault-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - vouchervault-db-data:/var/lib/postgresql/data
+
+  vouchervault-redis:
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - vouchervault-redis-data:/data
+
+volumes:
+  vouchervault-data: {}
+  vouchervault-db-data: {}
+  vouchervault-redis-data: {}

@@ -1,0 +1,25 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Django app to store vouchers, coupons, gift and loyalty cards with expiry notifications, using PostgreSQL and Redis.",
+  "category": "finance",
+  "developedBy": {
+    "label": "l4rm4nd",
+    "url": "https://github.com/l4rm4nd"
+  },
+  "links": {
+    "github": "https://github.com/l4rm4nd/VoucherVault",
+    "website": "https://github.com/l4rm4nd/VoucherVault/wiki",
+    "docs": [
+      "https://github.com/l4rm4nd/VoucherVault/wiki/01-%E2%80%90-Installation",
+      "https://github.com/l4rm4nd/VoucherVault/wiki/03-%E2%80%90-Notifications",
+      "https://github.com/l4rm4nd/VoucherVault/wiki/99-%E2%80%90-Backups"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first start an admin account is created with a random password that is printed once in the container logs (username admin).",
+      "link": "https://github.com/l4rm4nd/VoucherVault/wiki/01-%E2%80%90-Installation"
+    }
+  ]
+}
