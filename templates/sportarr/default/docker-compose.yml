@@ -1,0 +1,30 @@
+services:
+  sportarr-init:
+    image: sportarr/sportarr:4.1.12.1122@sha256:8d6d301576b24be1b1ba889ec40c9e09fd3e5cba5c4a9729989c343918701dc8
+    restart: "no"
+    user: "0:0"
+    # the image only chowns /config, so the library volume starts root-owned
+    entrypoint: ["sh", "-c", "chown ${PUID}:${PGID} /data"]
+    volumes:
+      - sportarr-data:/data
+
+  sportarr:
+    image: sportarr/sportarr:4.1.12.1122@sha256:8d6d301576b24be1b1ba889ec40c9e09fd3e5cba5c4a9729989c343918701dc8
+    restart: unless-stopped
+    depends_on:
+      sportarr-init:
+        condition: service_completed_successfully
+    expose:
+      - 1867
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      UMASK: "022"
+      TZ: ${TZ}
+    volumes:
+      - sportarr-config:/config
+      - sportarr-data:/data
+
+volumes:
+  sportarr-config: {}
+  sportarr-data: {}

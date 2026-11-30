@@ -1,0 +1,54 @@
+services:
+  sportarr-init:
+    image: sportarr/sportarr:4.1.12.1122@sha256:8d6d301576b24be1b1ba889ec40c9e09fd3e5cba5c4a9729989c343918701dc8
+    restart: "no"
+    user: "0:0"
+    # the image only chowns /config, so the library volume starts root-owned
+    entrypoint: ["sh", "-c", "chown ${PUID}:${PGID} /data"]
+    volumes:
+      - sportarr-data:/data
+
+  sportarr-db:
+    image: postgres:16.16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - sportarr-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  sportarr:
+    image: sportarr/sportarr:4.1.12.1122@sha256:8d6d301576b24be1b1ba889ec40c9e09fd3e5cba5c4a9729989c343918701dc8
+    restart: unless-stopped
+    depends_on:
+      sportarr-init:
+        condition: service_completed_successfully
+      sportarr-db:
+        condition: service_healthy
+    expose:
+      - 1867
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      UMASK: "022"
+      TZ: ${TZ}
+      Sportarr__Database__Provider: postgres
+      Sportarr__Database__Host: sportarr-db
+      Sportarr__Database__Port: "5432"
+      Sportarr__Database__Name: ${DB_NAME}
+      Sportarr__Database__Username: ${DB_USER}
+      Sportarr__Database__Password: ${DB_PASSWORD}
+    volumes:
+      - sportarr-config:/config
+      - sportarr-data:/data
+
+volumes:
+  sportarr-config: {}
+  sportarr-data: {}
+  sportarr-db: {}
