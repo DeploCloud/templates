@@ -1,0 +1,24 @@
+services:
+  cinephage:
+    image: ghcr.io/cinephage/cinephage:0.18.2@sha256:a47cb17b82a3a3bc80f5902b8fedeb001865b0de4be458524c63164134c33e5c
+    restart: unless-stopped
+    init: true
+    shm_size: 256m
+    expose:
+      - 3000
+    environment:
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      BETTER_AUTH_URL: ${BETTER_AUTH_URL}
+      ORIGIN: ${ORIGIN}
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+    volumes:
+      - cinephage-config:/config
+      - cinephage-media:/media
+      - cinephage-downloads:/downloads
+
+volumes:
+  cinephage-config: {}
+  cinephage-media: {}
+  cinephage-downloads: {}

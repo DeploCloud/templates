@@ -1,0 +1,15 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "cinephage"
+port = 3000
+host = "${domain}"
+
+[config.env]
+BETTER_AUTH_SECRET = "${base64:32}"
+BETTER_AUTH_URL = "https://${domain}"
+ORIGIN = "https://${domain}"
+PUID = "1000"
+PGID = "1000"
+TZ = "Etc/UTC"
