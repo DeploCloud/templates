@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Document management platform that runs OCR on uploaded PDFs, images and Office files and makes them searchable with PostgreSQL full-text search.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Readur",
+    "url": "https://github.com/readur"
+  },
+  "links": {
+    "github": "https://github.com/readur/readur",
+    "docs": [
+      "https://github.com/readur/readur/blob/main/docs/installation.md",
+      "https://github.com/readur/readur/blob/main/docs/configuration-reference.md",
+      "https://github.com/readur/readur/blob/main/docs/user-management-guide.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the password in the ADMIN_PASSWORD environment variable, then change it in the user settings."
+    }
+  ]
+}

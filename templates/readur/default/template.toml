@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "readur"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+DB_PASSWORD = "${db_password}"
+JWT_SECRET = "${hash:64}"
+ADMIN_PASSWORD = "${password:24}"
+PUBLIC_URL = "https://${domain}"
+OCR_LANGUAGE = "eng"
+CONCURRENT_OCR_JOBS = "2"
+MAX_FILE_SIZE_MB = "50"
