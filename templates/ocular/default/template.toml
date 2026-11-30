@@ -1,0 +1,17 @@
+[variables]
+jwt_secret = "${base64:48}"
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ocular"
+port = 80
+host = "${domain}"
+
+[config.env]
+GENESIS_JWT_SECRET = "${jwt_secret}"
+GENESIS_JWT_TOKEN_EXPIRATION = "60"
+ADMIN_PASSWORD = "${admin_password}"
+GENESIS_CREATE_USERS = "admin!:${admin_password}"
