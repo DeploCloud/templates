@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Fedimint guardian daemon (fedimintd) with its web setup and admin UI, using a public Esplora backend for Bitcoin and Iroh relays for peer connectivity.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Fedimint",
+    "url": "https://fedimint.org/"
+  },
+  "links": {
+    "github": "https://github.com/fedimint/fedimint",
+    "website": "https://fedimint.org/",
+    "docs": [
+      "https://fedimint.org/guardians/Setup/docker",
+      "https://fedimint.org/guardians/founding",
+      "https://github.com/fedimint/fedimint/blob/master/docs/networking.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The guardian UI is protected by the generated FM_PASSWORD_UI value; copy it from the environment variables to log in. A federation needs one guardian per operator: every guardian deploys its own instance and exchanges setup codes in the UI before the key generation runs."
+    },
+    {
+      "type": "warning",
+      "message": "This guardian runs on Bitcoin mainnet with mempool.space as its chain backend. Set FM_BITCOIN_NETWORK before the federation setup: the network is fixed once the federation is created."
+    }
+  ]
+}
