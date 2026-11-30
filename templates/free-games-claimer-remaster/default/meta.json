@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Python bot that claims free games on Steam, Epic Games, Prime Gaming, GOG, Microsoft Store, Ubisoft and more on a schedule, with a noVNC web view of its Chrome browser for signing in.",
+  "category": "automation",
+  "developedBy": {
+    "label": "P-Adamiec",
+    "url": "https://github.com/P-Adamiec"
+  },
+  "links": {
+    "github": "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster",
+    "docs": [
+      "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#quick-start",
+      "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#configuration",
+      "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#notifications",
+      "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#troubleshooting"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On the first run, open the app URL, connect with the VNC_PASSWORD value from the environment and sign in to each store in the remote browser within VNC_LOGIN_TIMEOUT seconds. A missed store is retried on the next scheduled run.",
+      "link": "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#3-login-first-run"
+    },
+    {
+      "type": "warning",
+      "message": "Chrome needs about 2 GB of memory; with less the browser dies and the bot looks like it never starts.",
+      "link": "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster#troubleshooting"
+    }
+  ]
+}
