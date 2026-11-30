@@ -1,0 +1,25 @@
+services:
+  mydia:
+    image: ghcr.io/getmydia/mydia:0.19.1@sha256:03494e3dab0205086301ee21d462efbf8dae4b253e54435d3e103d1b16368d60
+    restart: unless-stopped
+    expose:
+      - 4000
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "${TZ}"
+      SECRET_KEY_BASE: "${SECRET_KEY_BASE}"
+      GUARDIAN_SECRET_KEY: "${GUARDIAN_SECRET_KEY}"
+      PHX_HOST: "${PHX_HOST}"
+      PORT: "4000"
+      MYDIA_DATA_DIR: /config
+      MOVIES_PATH: /media/library/movies
+      TV_PATH: /media/library/tv
+    volumes:
+      - mydia-config:/config
+      - mydia-data:/data
+      - mydia-media:/media
+volumes:
+  mydia-config: {}
+  mydia-data: {}
+  mydia-media: {}

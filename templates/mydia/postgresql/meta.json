@@ -1,0 +1,24 @@
+{
+  "name": "PostgreSQL",
+  "shortDescription": "Self-hosted media manager for movies and TV with indexer search, download clients and built-in streaming, backed by PostgreSQL.",
+  "category": "media",
+  "developedBy": {
+    "label": "Mydia",
+    "url": "https://github.com/getmydia"
+  },
+  "links": {
+    "github": "https://github.com/getmydia/mydia",
+    "website": "https://www.mydia.dev/",
+    "docs": [
+      "https://docs.mydia.dev/latest/using/how-to/install-docker-compose/",
+      "https://docs.mydia.dev/latest/using/reference/environment-variables/",
+      "https://docs.mydia.dev/latest/using/how-to/postgresql/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deployment: the first visitor creates the initial admin account."
+    }
+  ]
+}
