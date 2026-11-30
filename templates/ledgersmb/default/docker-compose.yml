@@ -1,0 +1,35 @@
+services:
+  ledgersmb:
+    image: ghcr.io/ledgersmb/ledgersmb:1.13.9@sha256:bdafc0e2879c65661452e5bc0b2f1284b0239480e249749d5e179f34e639475f
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      POSTGRES_HOST: ledgersmb-db
+      POSTGRES_PORT: 5432
+      LSMB_WORKERS: ${LSMB_WORKERS}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost/login.pl"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      ledgersmb-db:
+        condition: service_healthy
+  ledgersmb-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - ledgersmb-pgdata:/var/lib/postgresql/data
+
+volumes:
+  ledgersmb-pgdata: {}
