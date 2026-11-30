@@ -1,0 +1,33 @@
+services:
+  orangehrm:
+    image: orangehrm/orangehrm:5.9.1@sha256:45a0f734673169ada3aba23463ed4213dddd9bd843bb45e0e9c1f7dc18e357b4
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - orangehrm-app:/var/www/html
+      - ./forwarded-https.conf:/etc/apache2/conf-enabled/forwarded-https.conf:ro
+    depends_on:
+      orangehrm-db:
+        condition: service_healthy
+
+  orangehrm-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: orangehrm
+      MARIADB_USER: orangehrm
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - orangehrm-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  orangehrm-app: {}
+  orangehrm-db: {}

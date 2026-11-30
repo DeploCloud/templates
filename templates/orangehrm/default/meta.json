@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source HR management for employee records, leave, time tracking, recruitment and performance reviews, backed by MariaDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OrangeHRM Inc.",
+    "url": "https://www.orangehrm.com/"
+  },
+  "links": {
+    "github": "https://github.com/orangehrm/orangehrm",
+    "website": "https://www.orangehrm.com/en/open-source",
+    "docs": [
+      "https://starterhelp.orangehrm.com/hc/en-us/articles/5295915003666-OrangeHRM-Starter-Installation-Guide",
+      "https://hub.docker.com/r/orangehrm/orangehrm"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visit opens the web installer. Choose Fresh Installation, then Existing Empty Database, and enter host orangehrm-db, port 3306, database and user orangehrm, and the DB_PASSWORD environment variable as the password. A later step creates the admin account.",
+      "link": "https://starterhelp.orangehrm.com/hc/en-us/articles/5295915003666-OrangeHRM-Starter-Installation-Guide"
+    },
+    {
+      "type": "warning",
+      "message": "The application code lives on the persistent volume, so changing the image tag alone does not upgrade OrangeHRM. Back up the database and follow the upstream 5.x upgrade guide before moving to a new version.",
+      "link": "https://starterhelp.orangehrm.com/hc/en-us/articles/6937346912402-OrangeHRM-Starter-Upgrade-Guide-For-5x-versions"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
