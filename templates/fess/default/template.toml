@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fess"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+FESS_ADMIN_PASSWORD = "${admin_password}"
+FESS_HEAP_SIZE = "1g"
+OPENSEARCH_JAVA_OPTS = "-Xms1g -Xmx1g"
