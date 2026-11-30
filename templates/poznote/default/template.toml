@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "poznote"
+port = 80
+host = "${domain}"
+
+[config.env]
+POZNOTE_APP_URL = "https://${domain}"

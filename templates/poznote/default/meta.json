@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted note-taking and documentation app with workspaces, tasks, attachments, sharing and a REST API, storing everything in SQLite.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Timothé Poznanski",
+    "url": "https://github.com/timothepoznanski"
+  },
+  "links": {
+    "github": "https://github.com/timothepoznanski/Poznote",
+    "website": "https://poznote.com",
+    "docs": [
+      "https://github.com/timothepoznanski/poznote/blob/main/README.md",
+      "https://github.com/timothepoznanski/poznote/blob/main/docs/TROUBLESHOOTING.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Poznote starts with a default administrator account (username admin_change_me, password admin). Sign in right after deployment, then rename it and change the password.",
+      "link": "https://github.com/timothepoznanski/poznote/blob/main/README.md#access"
+    }
+  ]
+}
