@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Member and user management for clubs and organizations with roles, profiles, events, lists, documents and photo albums, backed by MariaDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Admidio",
+    "url": "https://github.com/Admidio"
+  },
+  "links": {
+    "github": "https://github.com/Admidio/admidio",
+    "website": "https://www.admidio.org",
+    "docs": [
+      "https://github.com/Admidio/admidio/blob/master/README-Docker.md",
+      "https://www.admidio.org/dokuwiki/doku.php?id=en:2.0:installation",
+      "https://www.admidio.org/dokuwiki/doku.php?id=en:2.0:konfigurationsdatei_config.php"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit Admidio opens its installation wizard, where you name your organization and create the administrator account. Complete it right after deploying, since anyone who reaches the URL first can do it.",
+      "link": "https://www.admidio.org/dokuwiki/doku.php?id=en:2.0:installation"
+    },
+    {
+      "type": "warning",
+      "message": "Outgoing email needs an SMTP relay: set ADMIDIO_MAIL_RELAYHOST (host:port) or configure SMTP in the Admidio system settings."
+    }
+  ]
+}
