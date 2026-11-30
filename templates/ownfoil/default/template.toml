@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ownfoil"
+port = 8_465
+host = "${domain}"
+
+[config.env]
+USER_ADMIN_NAME = "admin"
+USER_ADMIN_PASSWORD = "${admin_password}"

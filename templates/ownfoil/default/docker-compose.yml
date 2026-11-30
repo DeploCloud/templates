@@ -1,0 +1,20 @@
+services:
+  ownfoil:
+    image: a1ex4/ownfoil:2.5.0@sha256:123130aad6a260b1eeacf3968b6b56fbf510662034faab2f4cd2da08d967f3f7
+    restart: unless-stopped
+    expose:
+      - 8465
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      USER_ADMIN_NAME: ${USER_ADMIN_NAME}
+      USER_ADMIN_PASSWORD: ${USER_ADMIN_PASSWORD}
+    volumes:
+      - ownfoil-config:/app/config
+      - ownfoil-data:/app/data
+      - ownfoil-games:/games
+
+volumes:
+  ownfoil-config: {}
+  ownfoil-data: {}
+  ownfoil-games: {}
