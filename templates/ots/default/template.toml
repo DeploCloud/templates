@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "ots"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+REDIS_PASSWORD = "${password:32}"
+SECRET_EXPIRY = "604800"

@@ -1,0 +1,17 @@
+{
+  "name": "Default",
+  "shortDescription": "One-time secret sharing: secrets are AES-256 encrypted in the browser, the server never sees the key, and each secret is deleted on first read.",
+  "category": "security",
+  "developedBy": {
+    "label": "Knut Ahlers",
+    "url": "https://github.com/Luzifer"
+  },
+  "links": {
+    "github": "https://github.com/Luzifer/ots",
+    "website": "https://ots.fyi",
+    "docs": [
+      "https://github.com/Luzifer/ots#setup",
+      "https://github.com/Luzifer/ots/wiki/Customization"
+    ]
+  }
+}
