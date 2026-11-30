@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source LoRaWAN Network Server with a web UI, PostgreSQL, Redis and an MQTT broker that gateways reach over secure WebSockets.",
+  "category": "networking",
+  "developedBy": {
+    "label": "ChirpStack",
+    "url": "https://github.com/chirpstack"
+  },
+  "links": {
+    "github": "https://github.com/chirpstack/chirpstack",
+    "website": "https://www.chirpstack.io/",
+    "docs": [
+      "https://www.chirpstack.io/docs/getting-started/docker.html",
+      "https://www.chirpstack.io/docs/chirpstack/configuration.html",
+      "https://www.chirpstack.io/docs/chirpstack-mqtt-forwarder/configuration.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with admin / admin on first start and change the password right away."
+    },
+    {
+      "type": "warning",
+      "message": "UDP Packet Forwarder and Basics Station gateways cannot connect directly. Run the ChirpStack MQTT Forwarder or Gateway Bridge on the gateway with server wss://<your domain>:443/mqtt, username gateway, the MQTT_GATEWAY_PASSWORD value as password and the region topic prefix (eu868, us915_1, au915_1, as923 or in865).",
+      "link": "https://www.chirpstack.io/docs/chirpstack-mqtt-forwarder/configuration.html"
+    }
+  ]
+}
