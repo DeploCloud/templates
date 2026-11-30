@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted webmail client that syncs IMAP, Gmail and Outlook accounts into PostgreSQL, with threaded conversations, search, filters and a synced calendar.",
+  "category": "email",
+  "developedBy": {
+    "label": "karatektus",
+    "url": "https://github.com/karatektus"
+  },
+  "links": {
+    "github": "https://github.com/karatektus/pl_mail",
+    "website": "https://karatektus.github.io/pl_mail/",
+    "docs": [
+      "https://karatektus.github.io/pl_mail/docs/install/docker.html",
+      "https://karatektus.github.io/pl_mail/docs/install/configuration.html",
+      "https://karatektus.github.io/pl_mail/docs/install/reverse-proxy.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Until the first user exists, the /install page is open to anyone: open the app right after deploying and create your administrator account."
+    }
+  ]
+}
