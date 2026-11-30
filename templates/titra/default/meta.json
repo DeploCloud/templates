@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source project time tracking for freelancers and small teams, with reporting and exports, backed by MongoDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "titra",
+    "url": "https://github.com/titraio"
+  },
+  "links": {
+    "github": "https://github.com/titraio/titra",
+    "website": "https://titra.io",
+    "docs": [
+      "https://wiki.titra.io/books/deployment/page/docker-guide",
+      "https://wiki.titra.io/books/deployment/page/environment-variables",
+      "https://wiki.titra.io/books/administration/page/claiming-admin-rights"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "No administrator exists on a new instance. Register your account right after deployment, then open /claim/admin to claim admin rights: the first registered user to do so becomes the administrator.",
+      "link": "https://wiki.titra.io/books/administration/page/claiming-admin-rights"
+    }
+  ]
+}
