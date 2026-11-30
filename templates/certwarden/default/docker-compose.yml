@@ -1,0 +1,17 @@
+services:
+  certwarden:
+    image: ghcr.io/gregtwallace/certwarden:v0.31.0@sha256:0db81a87e9679430c2e7fe4600b205371f0c17c42c040cca4f293b492254ec36
+    restart: unless-stopped
+    expose:
+      - 4050
+    volumes:
+      - certwarden-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--output", "/dev/null", "--fail", "http://localhost:4050/certwarden/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  certwarden-data: {}
