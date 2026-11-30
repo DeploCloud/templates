@@ -1,0 +1,34 @@
+{
+  "name": "Default",
+  "shortDescription": "Customer feedback board where users post ideas and vote, with a Vue frontend, Node.js API, PostgreSQL and Valkey.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "LogChimp",
+    "url": "https://github.com/logchimp"
+  },
+  "links": {
+    "github": "https://github.com/logchimp/logchimp",
+    "website": "https://logchimp.app",
+    "docs": [
+      "https://docs.logchimp.app/self-hosting/docker",
+      "https://docs.logchimp.app/self-hosting/environment-variables",
+      "https://docs.logchimp.app/platform/setup"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor completes the setup page and becomes the site owner. Open the app right after deployment to claim it.",
+      "link": "https://docs.logchimp.app/platform/setup"
+    },
+    {
+      "type": "warning",
+      "message": "Account verification and password reset emails need SMTP. Fill in the LOGCHIMP_MAIL_* variables to enable them.",
+      "link": "https://docs.logchimp.app/self-hosting/environment-variables"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
