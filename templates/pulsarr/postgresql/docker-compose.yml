@@ -1,0 +1,40 @@
+services:
+  pulsarr:
+    image: lakker/pulsarr:1.1.2@sha256:c1c1b52a973ddfa84627341662ac341fffda7f4f37670f902d3515ff6284f653
+    restart: unless-stopped
+    expose:
+      - 3003
+    environment:
+      TZ: ${TZ}
+      baseUrl: ${PULSARR_BASE_URL}
+      port: ${PULSARR_PORT}
+      cookieSecured: ${COOKIE_SECURED}
+      dbType: postgres
+      dbHost: pulsarr-db
+      dbPort: 5432
+      dbName: pulsarr
+      dbUser: pulsarr
+      dbPassword: ${DB_PASSWORD}
+    volumes:
+      - pulsarr-data:/app/data
+    depends_on:
+      pulsarr-db:
+        condition: service_healthy
+  pulsarr-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pulsarr
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: pulsarr
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pulsarr -d pulsarr"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - pulsarr-db-data:/var/lib/postgresql
+
+volumes:
+  pulsarr-data: {}
+  pulsarr-db-data: {}

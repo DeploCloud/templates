@@ -1,0 +1,16 @@
+services:
+  pulsarr:
+    image: lakker/pulsarr:1.1.2@sha256:c1c1b52a973ddfa84627341662ac341fffda7f4f37670f902d3515ff6284f653
+    restart: unless-stopped
+    expose:
+      - 3003
+    environment:
+      TZ: ${TZ}
+      baseUrl: ${PULSARR_BASE_URL}
+      port: ${PULSARR_PORT}
+      cookieSecured: ${COOKIE_SECURED}
+    volumes:
+      - pulsarr-data:/app/data
+
+volumes:
+  pulsarr-data: {}
