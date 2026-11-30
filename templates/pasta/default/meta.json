@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Plex audio and subtitle track manager with batch updates across shows and libraries and background track automation for every user.",
+  "category": "media",
+  "developedBy": {
+    "label": "cglatot",
+    "url": "https://github.com/cglatot"
+  },
+  "links": {
+    "github": "https://github.com/cglatot/pasta",
+    "website": "https://www.pastatool.com",
+    "docs": [
+      "https://github.com/cglatot/pasta#installation",
+      "https://github.com/cglatot/pasta#features--user-guide"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the Plex account that owns your server to unlock Admin Settings. A Plex Media Server reachable from this container is required."
+    }
+  ]
+}
