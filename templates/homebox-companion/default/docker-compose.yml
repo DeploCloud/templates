@@ -1,0 +1,23 @@
+services:
+  homebox-companion:
+    image: ghcr.io/duelion/homebox-companion:3.2.2@sha256:5bc324f5db2bc96f8b516b10ee5b1477044e8e721e39f6c2627911e31f09827a
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      HBC_HOMEBOX_URL: "${HBC_HOMEBOX_URL}"
+      HBC_HOMEBOX_API_KEY: "${HBC_HOMEBOX_API_KEY}"
+      HBC_LLM_API_KEY: "${HBC_LLM_API_KEY}"
+      HBC_LLM_MODEL: "${HBC_LLM_MODEL}"
+      HBC_LOG_LEVEL: INFO
+    volumes:
+      - homebox-companion-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  homebox-companion-data: {}
