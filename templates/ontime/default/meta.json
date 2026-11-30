@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Browser-based rundown and stage timer for live events, with editor, cuesheet and presenter views served over HTTP and websockets.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Carlos Valente",
+    "url": "https://github.com/cpvalente"
+  },
+  "links": {
+    "github": "https://github.com/cpvalente/ontime",
+    "website": "https://www.getontime.no",
+    "docs": [
+      "https://docs.getontime.no/quick-tips/headless-ontime/",
+      "https://docs.getontime.no/quick-tips/render-elsewhere/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Every page and the API are protected by the generated SESSION_PASSWORD environment variable. Read it from the app's environment and use it on the login screen; use Editor > Settings > Sharing and reporting > Share link to create pre-authenticated links for displays."
+    }
+  ]
+}
