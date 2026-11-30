@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source team chat with topic-based threading, running the official Zulip server image with PostgreSQL, RabbitMQ, Redis and Memcached.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Kandra Labs",
+    "url": "https://github.com/zulip"
+  },
+  "links": {
+    "github": "https://github.com/zulip/docker-zulip",
+    "website": "https://zulip.com/",
+    "docs": [
+      "https://zulip.readthedocs.io/projects/docker/en/latest/how-to/compose-getting-started.html",
+      "https://zulip.readthedocs.io/projects/docker/en/latest/reference/environment-vars.html",
+      "https://zulip.readthedocs.io/en/stable/production/email.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "No organization exists after deployment. Open a terminal in the zulip container, run su zulip -c '/home/zulip/deployments/current/manage.py generate_realm_creation_link' and open the printed link to create the organization and its owner account.",
+      "link": "https://zulip.readthedocs.io/projects/docker/en/latest/how-to/compose-getting-started.html"
+    },
+    {
+      "type": "warning",
+      "message": "Outgoing email is not configured. Set SETTING_EMAIL_HOST, SETTING_EMAIL_HOST_USER, SETTING_EMAIL_PORT, SETTING_EMAIL_USE_TLS and SECRETS_email_password on the zulip service so invitations and password resets are delivered.",
+      "link": "https://zulip.readthedocs.io/en/stable/production/email.html"
+    }
+  ]
+}

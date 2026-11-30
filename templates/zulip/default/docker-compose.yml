@@ -1,0 +1,107 @@
+services:
+  zulip:
+    image: ghcr.io/zulip/zulip-server:13.3-0@sha256:c5b31897ce603a3b61ab577657d28c3f6e40f5b80dd1de7495f9a668ebb6ca20
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      SETTING_EXTERNAL_HOST: ${ZULIP_EXTERNAL_HOST}
+      SETTING_ZULIP_ADMINISTRATOR: ${ZULIP_ADMINISTRATOR}
+      SETTING_REMOTE_POSTGRES_HOST: zulip-db
+      SETTING_MEMCACHED_LOCATION: zulip-memcached:11211
+      SETTING_RABBITMQ_HOST: zulip-rabbitmq
+      SETTING_REDIS_HOST: zulip-redis
+      SECRETS_postgres_password: ${ZULIP_POSTGRES_PASSWORD}
+      SECRETS_memcached_password: ${ZULIP_MEMCACHED_PASSWORD}
+      SECRETS_rabbitmq_password: ${ZULIP_RABBITMQ_PASSWORD}
+      SECRETS_redis_password: ${ZULIP_REDIS_PASSWORD}
+      SECRETS_secret_key: ${ZULIP_SECRET_KEY}
+      LOADBALANCER_IPS: ${ZULIP_LOADBALANCER_IPS}
+      CONFIG_application_server__queue_workers_multiprocess: ${ZULIP_QUEUE_WORKERS_MULTIPROCESS}
+    volumes:
+      - zulip-data:/data
+    ulimits:
+      nofile:
+        soft: 1000000
+        hard: 1048576
+    depends_on:
+      zulip-db:
+        condition: service_healthy
+      zulip-rabbitmq:
+        condition: service_healthy
+      zulip-redis:
+        condition: service_healthy
+      zulip-memcached:
+        condition: service_started
+
+  zulip-db:
+    image: zulip/zulip-postgresql:14@sha256:e71ba8616fa42cdc1b248f51263d9290c29681cb8c1992eb9b498af0bb656b29
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: zulip
+      POSTGRES_USER: zulip
+      POSTGRES_PASSWORD: ${ZULIP_POSTGRES_PASSWORD}
+    volumes:
+      - zulip-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zulip -d zulip"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  zulip-memcached:
+    image: memcached:1.6.45-alpine@sha256:084fb554292d1447bc2c68b80c2331b98834514f56c866bc21a61be3c2ee376d
+    restart: unless-stopped
+    command:
+      - sh
+      - -euc
+      - |
+        echo 'mech_list: plain' > "$$SASL_CONF_PATH"
+        echo "zulip@$$HOSTNAME:$$MEMCACHED_PASSWORD" > "$$MEMCACHED_SASL_PWDB"
+        echo "zulip@localhost:$$MEMCACHED_PASSWORD" >> "$$MEMCACHED_SASL_PWDB"
+        exec memcached -S
+    environment:
+      SASL_CONF_PATH: /home/memcache/memcached.conf
+      MEMCACHED_SASL_PWDB: /home/memcache/memcached-sasl-db
+      MEMCACHED_PASSWORD: ${ZULIP_MEMCACHED_PASSWORD}
+
+  zulip-rabbitmq:
+    image: rabbitmq:4.2.9@sha256:f782decd7b63b941c033201dd6aa6c63bc72cabcfc255c7007e98edc9e0f4628
+    restart: unless-stopped
+    command:
+      - sh
+      - -euc
+      - |
+        echo 'default_user = $$(RABBITMQ_DEFAULT_USER)' >> /etc/rabbitmq/rabbitmq.conf
+        echo 'default_pass = $$(RABBITMQ_DEFAULT_PASS)' >> /etc/rabbitmq/rabbitmq.conf
+        exec docker-entrypoint.sh rabbitmq-server
+    environment:
+      RABBITMQ_DEFAULT_USER: zulip
+      RABBITMQ_DEFAULT_PASS: ${ZULIP_RABBITMQ_PASSWORD}
+    volumes:
+      - zulip-rabbitmq:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+
+  zulip-redis:
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    restart: unless-stopped
+    command: ["sh", "-euc", "exec docker-entrypoint.sh redis-server --requirepass \"$$REDIS_PASSWORD\""]
+    environment:
+      REDIS_PASSWORD: ${ZULIP_REDIS_PASSWORD}
+    volumes:
+      - zulip-redis:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" --no-auth-warning ping | grep PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  zulip-data:
+  zulip-db:
+  zulip-rabbitmq:
+  zulip-redis:
