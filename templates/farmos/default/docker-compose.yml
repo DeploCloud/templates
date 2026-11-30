@@ -1,0 +1,59 @@
+services:
+  farmos:
+    image: farmos/farmos:4.0.12@sha256:f2b585512ca7292945bf023695cd1286f53a3713e0be40a6962deae0ea71db14
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - farmos-sites:/opt/drupal/web/sites
+      - farmos-keys:/opt/drupal/keys
+      - ./reverse-proxy.conf:/etc/apache2/conf-enabled/reverse-proxy.conf:ro
+    depends_on:
+      farmos-init:
+        condition: service_completed_successfully
+      farmos-db:
+        condition: service_healthy
+
+  # keys is not in the image, so its volume starts root-owned; Apache runs as www-data (33).
+  # Seeds settings.php with the private file path before the installer appends the database.
+  farmos-init:
+    image: farmos/farmos:4.0.12@sha256:f2b585512ca7292945bf023695cd1286f53a3713e0be40a6962deae0ea71db14
+    restart: "no"
+    user: "0:0"
+    entrypoint:
+      - sh
+      - -ec
+      - |
+        d=/opt/drupal/web/sites/default
+        mkdir -p $$d/private/files
+        chown 33:33 /opt/drupal/keys $$d/private $$d/private/files
+        chmod 770 $$d/private $$d/private/files
+        if [ ! -e $$d/settings.php ]; then
+          cp $$d/default.settings.php $$d/settings.php
+          printf '%s\n' "\$$settings['file_private_path'] = '$$d/private/files';" >> $$d/settings.php
+          chown 33:33 $$d/settings.php
+          chmod 644 $$d/settings.php
+        fi
+    volumes:
+      - farmos-sites:/opt/drupal/web/sites
+      - farmos-keys:/opt/drupal/keys
+
+  farmos-db:
+    image: postgres:17.12@sha256:223efeb196329b55b3b9a13db144956411dbc18e727e59f681c3e0aede6475cf
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: farm
+      POSTGRES_PASSWORD: ${FARMOS_DB_PASSWORD}
+      POSTGRES_DB: farm
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U farm -d farm"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - farmos-db:/var/lib/postgresql/data
+
+volumes:
+  farmos-sites: {}
+  farmos-keys: {}
+  farmos-db: {}

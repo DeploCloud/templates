@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "farmos"
+port = 80
+host = "${domain}"
+
+[config.env]
+FARMOS_DB_PASSWORD = "${db_password}"
+
+[[config.mounts]]
+filePath = "reverse-proxy.conf"
+content = """# TLS ends at the reverse proxy; tell PHP the original request was HTTPS.
+SetEnvIf X-Forwarded-Proto "^https$" HTTPS=on
+"""
