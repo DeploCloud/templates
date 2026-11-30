@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Companion web tool that imports CSV and CAMT files and bank data providers such as GoCardless and SimpleFIN into an existing Firefly III instance.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Firefly III",
+    "url": "https://firefly-iii.org/"
+  },
+  "links": {
+    "github": "https://github.com/firefly-iii/data-importer",
+    "website": "https://firefly-iii.org/",
+    "docs": [
+      "https://github.com/firefly-iii/docs/blob/main/docs/docs/how-to/data-importer/installation/docker.md",
+      "https://docs.firefly-iii.org/explanation/data-importer/introduction/",
+      "https://docs.firefly-iii.org/references/faq/data-importer/general/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Requires a running Firefly III instance. In Firefly III, create a non-confidential OAuth client with the callback URL https://<importer domain>/callback, then enter your Firefly III URL and the client ID on the importer start page.",
+      "link": "https://github.com/firefly-iii/docs/blob/main/docs/docs/how-to/data-importer/installation/docker.md"
+    }
+  ]
+}
