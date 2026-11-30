@@ -1,0 +1,35 @@
+{
+  "name": "Default",
+  "shortDescription": "Centralized ACME client that issues and renews certificates and serves keys and certs to your servers through an API key protected API.",
+  "category": "security",
+  "developedBy": {
+    "label": "Greg T. Wallace",
+    "url": "https://github.com/gregtwallace"
+  },
+  "links": {
+    "github": "https://github.com/gregtwallace/certwarden",
+    "website": "https://www.certwarden.com/",
+    "docs": [
+      "https://certwarden.com/docs/getting_started/installing/",
+      "https://certwarden.com/docs/getting_started/initial_login/",
+      "https://certwarden.com/docs/getting_started/configuration_file/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The initial login is admin / password. Change it in Settings immediately after the first login.",
+      "link": "https://certwarden.com/docs/getting_started/initial_login/"
+    },
+    {
+      "type": "warning",
+      "message": "The http-01 challenge server is not reachable from the internet. Add a dns-01 challenge provider on the Challenges page to issue certificates.",
+      "link": "https://certwarden.com/docs/getting_started/acme_configuration/"
+    },
+    {
+      "type": "destructive",
+      "message": "Do not give Cert Warden its own server certificate (certificate_name in config.yaml). It would switch to HTTPS on port 4055 and redirect the HTTP port, which breaks access through the domain.",
+      "link": "https://certwarden.com/docs/getting_started/configuration_file/"
+    }
+  ]
+}
