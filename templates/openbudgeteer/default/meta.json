@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Bucket-based personal budgeting web app with a MariaDB database and a Redis store for settings and login sessions.",
+  "category": "finance",
+  "developedBy": {
+    "label": "TheAxelander",
+    "url": "https://github.com/TheAxelander"
+  },
+  "links": {
+    "github": "https://github.com/TheAxelander/OpenBudgeteer",
+    "website": "https://axelander.dev/",
+    "docs": [
+      "https://axelander.dev/latest/install/",
+      "https://axelander.dev/latest/config/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated APPSETTINGS_AUTH_PASSWORD from the environment variables. APPSETTINGS_CULTURE (default en-US) sets the currency, date and number format.",
+      "link": "https://axelander.dev/latest/config/"
+    }
+  ]
+}
