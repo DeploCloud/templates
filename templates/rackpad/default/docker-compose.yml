@@ -1,0 +1,28 @@
+services:
+  rackpad:
+    image: ghcr.io/kobii-git/rackpad:1.9.0@sha256:16abdf6e147a80e5b4abc882f9653562c73503cef9bc6a8a29fe61f002df0e49
+    restart: unless-stopped
+    init: true
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      DATABASE_PATH: /data/rackpad.db
+      APP_URL: ${APP_URL}
+      TRUST_PROXY: ${TRUST_PROXY}
+      TRUSTED_HOSTS: ${TRUSTED_HOSTS}
+      TRUSTED_ORIGINS: ${TRUSTED_ORIGINS}
+      RACKPAD_SECRET_KEY: ${RACKPAD_SECRET_KEY}
+    volumes:
+      - rackpad-data:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  rackpad-data: {}
