@@ -1,0 +1,1 @@
+Rachoon is a self-hosted invoicing app for invoices, offers, clients and payment tracking. This template runs the Rachoon web app and API, a Gotenberg service that renders PDFs, and a PostgreSQL database whose volume holds all invoices, clients, templates, logos and settings. After deployment, open `/signup` to create your organization and admin account.

@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+app_key = "${password:48}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "rachoon"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${app_key}"
+APP_NAME = "Rachoon"
+PG_USER = "rachoon"
+PG_PASSWORD = "${db_password}"
+PG_DB_NAME = "rachoon"

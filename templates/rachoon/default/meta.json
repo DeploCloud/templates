@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted invoicing for freelancers and small businesses: invoices, offers, clients, payment tracking and PDF export.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Adis Durakovic",
+    "url": "https://github.com/ad-on-is"
+  },
+  "links": {
+    "github": "https://github.com/ad-on-is/rachoon",
+    "docs": [
+      "https://github.com/ad-on-is/rachoon#installation",
+      "https://github.com/ad-on-is/rachoon#first-steps"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /signup to create your organization and admin account. Sign-up stays open afterwards, so anyone who can reach the URL can register another organization.",
+      "link": "https://github.com/ad-on-is/rachoon#first-steps"
+    }
+  ]
+}
