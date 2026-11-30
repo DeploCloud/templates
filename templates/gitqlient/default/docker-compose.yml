@@ -1,0 +1,18 @@
+services:
+  gitqlient:
+    image: lscr.io/linuxserver/gitqlient:v1.6.3-ls158@sha256:3d18fb3c23f005dc471654a5467daffda067e3a19323aecc86cc9e441a832f63
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - gitqlient-config:/config
+
+volumes:
+  gitqlient-config: {}
