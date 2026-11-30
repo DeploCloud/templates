@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted file sharing platform to upload files and share them via links with expiry, passwords and reverse shares.",
+  "category": "storage",
+  "developedBy": {
+    "label": "smp46",
+    "url": "https://github.com/smp46"
+  },
+  "links": {
+    "github": "https://github.com/smp46/pingvin-share-x",
+    "website": "https://smp46.github.io/pingvin-share-x/",
+    "docs": [
+      "https://smp46.github.io/pingvin-share-x/setup/installation",
+      "https://smp46.github.io/pingvin-share-x/setup/configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first account you register becomes the admin. Afterwards set the App URL to your HTTPS domain under Administration > Configuration > General so share links are correct."
+    }
+  ]
+}
