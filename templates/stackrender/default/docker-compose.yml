@@ -1,0 +1,12 @@
+services:
+  stackrender:
+    image: karimtamani/stackrender:v1.4.0@sha256:83e64eac4563bce89414586e62292a3286d678b30b85679299d8ce08d4dd353e
+    restart: unless-stopped
+    expose:
+      - "80"
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:80/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
