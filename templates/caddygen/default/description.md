@@ -1,0 +1,1 @@
+Deploys CaddyGen, a static web app served by nginx that builds Caddyfile configurations through a visual editor. It covers reverse proxies, file servers, SSL, compression, CORS and security headers, with presets for common applications. Nothing persists on the server: hosts are saved in the browser's local storage, so export the generated Caddyfile to keep it.

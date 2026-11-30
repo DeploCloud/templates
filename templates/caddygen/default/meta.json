@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Web interface for building Caddy server configurations, with reverse proxy and file server presets, SSL, security headers and Caddyfile import/export.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Dean Ward",
+    "url": "https://github.com/DeanWard"
+  },
+  "links": {
+    "github": "https://github.com/DeanWard/CaddyGen",
+    "docs": [
+      "https://github.com/DeanWard/CaddyGen#readme"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "Saved hosts live in each visitor's browser local storage, not on the server. Export your Caddyfile to keep a copy."
+    }
+  ]
+}
