@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Scrobbler that collects plays from sources like Spotify, Jellyfin, Plex and Subsonic and forwards them to Last.fm, ListenBrainz, Maloja and other clients.",
+  "category": "media",
+  "developedBy": {
+    "label": "FoxxMD",
+    "url": "https://github.com/FoxxMD"
+  },
+  "links": {
+    "github": "https://github.com/FoxxMD/multi-scrobbler",
+    "website": "https://docs.multi-scrobbler.app",
+    "docs": [
+      "https://docs.multi-scrobbler.app/installation/",
+      "https://docs.multi-scrobbler.app/configuration/",
+      "https://docs.multi-scrobbler.app/security/authentication/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated ADMIN_SETUP_PW from the environment variables; it is only applied on first start, so change the password later under Settings -> Account. Sources and clients are not set up yet: add their environment variables (for example JELLYFIN_URL, JELLYFIN_APIKEY, MALOJA_URL, MALOJA_API_KEY) and redeploy.",
+      "link": "https://docs.multi-scrobbler.app/configuration/"
+    }
+  ]
+}

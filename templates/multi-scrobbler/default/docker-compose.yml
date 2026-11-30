@@ -1,0 +1,17 @@
+services:
+  multi-scrobbler:
+    image: foxxmd/multi-scrobbler:0.21.1@sha256:9e3740476f09a14428eaa97703c7c0e5134469ff1fd5183a10079a192135107f
+    restart: unless-stopped
+    expose:
+      - 9078
+    environment:
+      TZ: ${TZ}
+      BASE_URL: ${BASE_URL}
+      TRUST_PROXY: ${TRUST_PROXY}
+      ADMIN_SETUP_USER: ${ADMIN_SETUP_USER}
+      ADMIN_SETUP_PW: ${ADMIN_SETUP_PW}
+    volumes:
+      - multi-scrobbler-config:/config
+
+volumes:
+  multi-scrobbler-config: {}

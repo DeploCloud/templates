@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "multi-scrobbler"
+port = 9_078
+host = "${domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+BASE_URL = "https://${domain}"
+TRUST_PROXY = "true"
+ADMIN_SETUP_USER = "admin"
+ADMIN_SETUP_PW = "${admin_password}"
