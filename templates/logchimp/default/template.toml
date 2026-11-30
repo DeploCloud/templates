@@ -1,0 +1,32 @@
+[variables]
+db_password = "${password:32}"
+secret_key = "${hash:64}"
+machine_signature = "${uuid}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "logchimp"
+port = 3_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "logchimp-api"
+port = 8_000
+host = "${domain}"
+path = "/api"
+
+[config.env]
+DB_NAME = "logchimp"
+DB_USER = "logchimp"
+DB_PASSWORD = "${db_password}"
+LOGCHIMP_SECRET_KEY = "${secret_key}"
+LOGCHIMP_MACHINE_SIGNATURE = "${machine_signature}"
+LOGCHIMP_WEB_URL = "https://${domain}"
+LOGCHIMP_API_URL = "https://${domain}"
+LOGCHIMP_MAIL_HOST = ""
+LOGCHIMP_MAIL_PORT = "587"
+LOGCHIMP_MAIL_USER = ""
+LOGCHIMP_MAIL_PASSWORD = ""

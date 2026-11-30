@@ -1,0 +1,89 @@
+x-logchimp-db-env: &db-env
+  NODE_ENV: production
+  LOGCHIMP_DB_HOST: logchimp-db
+  LOGCHIMP_DB_PORT: 5432
+  LOGCHIMP_DB_DATABASE: ${DB_NAME}
+  LOGCHIMP_DB_USER: ${DB_USER}
+  LOGCHIMP_DB_PASSWORD: ${DB_PASSWORD}
+  LOGCHIMP_DB_SSL: "false"
+
+services:
+  logchimp:
+    image: ghcr.io/logchimp/logchimp/theme:0.9.4@sha256:2436bec664f4293474a5a491405af2bb56e15984bddcd5eefb19f83f044cf8cf
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      VITE_WEBAPP_URL: ${LOGCHIMP_WEB_URL}
+      VITE_API_URL: ${LOGCHIMP_API_URL}
+      VITE_IS_SELF_HOSTED: "true"
+    depends_on:
+      - logchimp-api
+
+  logchimp-api:
+    image: ghcr.io/logchimp/logchimp/api:0.9.4@sha256:de6e356644d0b6692a7e9e038eb90da5c09ab5ae86e9836a5ec658e3611f3e8e
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      <<: *db-env
+      PORT: 8000
+      LOGCHIMP_IS_SELF_HOSTED: "true"
+      LOGCHIMP_SECRET_KEY: ${LOGCHIMP_SECRET_KEY}
+      LOGCHIMP_MACHINE_SIGNATURE: ${LOGCHIMP_MACHINE_SIGNATURE}
+      LOGCHIMP_WEB_URL: ${LOGCHIMP_WEB_URL}
+      LOGCHIMP_VALKEY_URL: redis://logchimp-valkey:6379
+      LOGCHIMP_MAIL_HOST: ${LOGCHIMP_MAIL_HOST}
+      LOGCHIMP_MAIL_PORT: ${LOGCHIMP_MAIL_PORT}
+      LOGCHIMP_MAIL_USER: ${LOGCHIMP_MAIL_USER}
+      LOGCHIMP_MAIL_PASSWORD: ${LOGCHIMP_MAIL_PASSWORD}
+    depends_on:
+      logchimp-db:
+        condition: service_healthy
+      logchimp-valkey:
+        condition: service_healthy
+      logchimp-migrate:
+        condition: service_completed_successfully
+
+  logchimp-migrate:
+    image: ghcr.io/logchimp/logchimp/api:0.9.4@sha256:de6e356644d0b6692a7e9e038eb90da5c09ab5ae86e9836a5ec658e3611f3e8e
+    restart: "no"
+    command: ["./scripts/migrate.sh"]
+    environment:
+      <<: *db-env
+    depends_on:
+      logchimp-db:
+        condition: service_healthy
+
+  logchimp-db:
+    image: postgres:18.7-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - logchimp-db:/var/lib/postgresql
+
+  logchimp-valkey:
+    image: valkey/valkey:8.1-alpine@sha256:9971099af41c36e887aabdfe22b80c0fe45df949163dfc9cb434febc57cfc3fc
+    restart: unless-stopped
+    command: ["valkey-server", "--save", "60", "1", "--loglevel", "warning", "--dir", "/data"]
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - logchimp-valkey:/data
+
+volumes:
+  logchimp-db: {}
+  logchimp-valkey: {}
