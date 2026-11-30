@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted file converter for documents, images, audio, video and e-books, with OCR, Whisper transcription and text-to-speech in a web UI.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "LoredCast",
+    "url": "https://github.com/LoredCast"
+  },
+  "links": {
+    "github": "https://github.com/LoredCast/filewizard",
+    "docs": [
+      "https://github.com/LoredCast/filewizard/blob/main/docs/docker.md",
+      "https://github.com/LoredCast/filewizard/wiki"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The instance has no login by default: anyone who knows its URL can convert files and change settings. To require sign-in, configure an OIDC provider in settings.yml and set LOCAL_ONLY to False.",
+      "link": "https://github.com/LoredCast/filewizard#security"
+    }
+  ]
+}

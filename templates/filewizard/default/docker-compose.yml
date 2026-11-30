@@ -1,0 +1,26 @@
+services:
+  filewizard:
+    image: loredcast/filewizard:0.5.4@sha256:1bcb442685e3c6543d95343b1400d3ca338343bbc6be82fdac9ea5cdabe4ffa8
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      LOCAL_ONLY: ${LOCAL_ONLY}
+      PUID: "1000"
+      PGID: "1000"
+      DOWNLOAD_KOKORO_ON_STARTUP: "true"
+      SESSION_COOKIE_SECURE: "true"
+      CSRF_TRUSTED_ORIGINS: ${CSRF_TRUSTED_ORIGINS}
+    volumes:
+      - filewizard-config:/app/config
+      - filewizard-data:/app/data
+      - filewizard-models:/app/models
+      - filewizard-uploads:/app/uploads
+      - filewizard-processed:/app/processed
+
+volumes:
+  filewizard-config: {}
+  filewizard-data: {}
+  filewizard-models: {}
+  filewizard-uploads: {}
+  filewizard-processed: {}
