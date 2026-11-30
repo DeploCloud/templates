@@ -1,0 +1,13 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "daily-stars-explorer"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+PAT = ""
+YOUTUBE_API_KEY = ""
