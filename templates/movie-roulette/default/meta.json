@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Picks a random movie from your Plex, Jellyfin or Emby library, with filters, collections, a cinema poster mode and request service integrations.",
+  "category": "media",
+  "developedBy": {
+    "label": "sahara101",
+    "url": "https://github.com/sahara101"
+  },
+  "links": {
+    "github": "https://github.com/sahara101/Movie-Roulette",
+    "docs": [
+      "https://github.com/sahara101/Movie-Roulette#readme",
+      "https://github.com/sahara101/Movie-Roulette/blob/main/sample-compose.yml"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the first visitor is asked to create the admin account. Then connect at least one media server (Plex, Jellyfin or Emby) in Settings; it must be reachable from this server.",
+      "link": "https://github.com/sahara101/Movie-Roulette#first-run"
+    }
+  ]
+}

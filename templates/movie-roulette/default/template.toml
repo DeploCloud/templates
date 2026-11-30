@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "movie-roulette"
+port = 4_000
+host = "${domain}"
+
+[config.env]
+FLASK_SECRET_KEY = "${secret:64}"
+CORS_ALLOWED_ORIGINS = "https://${domain}"
+AUTH_ENABLED = "TRUE"
+TZ = "UTC"
