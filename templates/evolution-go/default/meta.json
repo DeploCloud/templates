@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "WhatsApp REST API written in Go on top of whatsmeow, with a built-in manager UI, webhooks, Swagger docs and PostgreSQL storage for sessions and instances.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Evolution Foundation",
+    "url": "https://evolutionfoundation.com.br"
+  },
+  "links": {
+    "github": "https://github.com/evolution-foundation/evolution-go",
+    "website": "https://evolutionfoundation.com.br",
+    "docs": [
+      "https://docs.evolutionfoundation.com.br/en/evolution-go/installation",
+      "https://docs.evolutionfoundation.com.br/en/licensing",
+      "https://docs.evolutionfoundation.com.br/en/evolution-go/create-a-new-instance"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The API returns 503 until a free license is activated. Open /manager on your domain, sign in with the server URL and the generated GLOBAL_API_KEY from the environment, and complete the registration flow (email and phone number). API requests send the same key in the apikey header.",
+      "link": "https://docs.evolutionfoundation.com.br/en/licensing"
+    }
+  ]
+}
