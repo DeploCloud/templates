@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Open source uptime monitoring for HTTP, TCP, ping, JSON and push checks, with status pages, incidents and notifications.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "KSJaay",
+    "url": "https://github.com/KSJaay"
+  },
+  "links": {
+    "github": "https://github.com/KSJaay/Lunalytics",
+    "website": "https://lunalytics.xyz",
+    "docs": [
+      "https://docs.lunalytics.xyz/docs/guides/getting-started",
+      "https://docs.lunalytics.xyz/docs/guides/intro"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying and complete the /setup wizard: it creates the owner account and stores the database choice. Pick SQLite and enter the public HTTPS URL as the website URL."
+    }
+  ]
+}

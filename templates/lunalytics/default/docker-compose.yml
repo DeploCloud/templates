@@ -1,0 +1,13 @@
+services:
+  lunalytics:
+    image: ksjaay/lunalytics:0.10.24@sha256:12e3417453118b61e98a7a897c5e8edb8509ed1fd6a1cbf113b3442de9a03e21
+    restart: unless-stopped
+    expose:
+      - 2308
+    volumes:
+      - lunalytics-data:/app/data
+      - lunalytics-logs:/app/logs
+
+volumes:
+  lunalytics-data: {}
+  lunalytics-logs: {}
