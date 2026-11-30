@@ -1,0 +1,1 @@
+Deploys Reubah, a stateless web tool that converts images and documents (via a bundled LibreOffice) and returns the result immediately. Uploaded files are processed in a temporary directory and cleaned up automatically, so nothing is stored and no volume is needed. There are no accounts or login, so anyone who can reach the domain can use it.
