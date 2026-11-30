@@ -1,0 +1,19 @@
+services:
+  specter-desktop:
+    image: ghcr.io/cryptoadvance/specter-desktop:v2.3.0@sha256:583735f94ae2556a0b089edcacc282431688d9670bacbce097391eff683086e6
+    restart: unless-stopped
+    expose:
+      - 25441
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+    volumes:
+      - specter-data:/data/.specter
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:25441/')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  specter-data: {}
