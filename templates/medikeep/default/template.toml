@@ -1,0 +1,18 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "medikeep"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+DB_NAME = "medical_records"
+DB_USER = "medapp"
+DB_PASSWORD = "${db_password}"
+SECRET_KEY = "${secret:64}"
+ADMIN_DEFAULT_PASSWORD = "${password:20}"
+TZ = "UTC"

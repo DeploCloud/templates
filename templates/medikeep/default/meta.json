@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted personal health record manager for medications, lab results, conditions and documents, backed by PostgreSQL.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "afairgiant",
+    "url": "https://github.com/afairgiant"
+  },
+  "links": {
+    "github": "https://github.com/afairgiant/MediKeep",
+    "docs": [
+      "https://github.com/afairgiant/MediKeep/wiki/Deployment-Guide",
+      "https://github.com/afairgiant/MediKeep/wiki/Admin-Guide",
+      "https://github.com/afairgiant/MediKeep/wiki/User-Guide"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in with the username admin and the password from the ADMIN_DEFAULT_PASSWORD variable; MediKeep asks you to change it at first login. Public sign-up is on by default and can be turned off in the admin settings."
+    }
+  ]
+}
