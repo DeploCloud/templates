@@ -1,0 +1,16 @@
+{
+  "name": "Default",
+  "shortDescription": "Web UI for capturing and inspecting incoming HTTP requests and webhooks in real time, with configurable custom responses.",
+  "category": "development",
+  "developedBy": {
+    "label": "tarampampam",
+    "url": "https://github.com/tarampampam"
+  },
+  "links": {
+    "github": "https://github.com/tarampampam/webhook-tester",
+    "website": "https://wh.tarampamp.am",
+    "docs": [
+      "https://github.com/tarampampam/webhook-tester#readme"
+    ]
+  }
+}

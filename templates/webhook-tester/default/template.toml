@@ -1,0 +1,15 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "webhook-tester"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+HTTP_PORT = "8080"
+STORAGE_DRIVER = "fs"
+FS_STORAGE_DIR = "/data"
+SESSION_TTL = "168h"
+MAX_REQUESTS = "128"
+PUBLIC_URL_ROOT = "https://${domain}"
