@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "listenarr"
+port = 4_545
+host = "${domain}"
+
+[config.env]
+LISTENARR_LOG_LEVEL = "Information"
+LISTENARR_PUBLIC_URL = "https://${domain}"
