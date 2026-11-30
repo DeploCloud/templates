@@ -1,0 +1,102 @@
+services:
+  # creates the shared media folders and seeds config.ini once; later edits happen in the web UI
+  soularr-init:
+    image: mrusse08/soularr:v1.2.3@sha256:e448d49d0ca6091a35653ff9198ebb4a3acf42abfc2f2056490a9a0f0cffd210
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - mkdir -p /media/downloads /media/incomplete /media/music && chown ${PUID}:${PGID} /media /media/downloads /media/incomplete /media/music /data && if [ ! -f /data/config.ini ]; then cp /seed/config.ini /data/config.ini && chown ${PUID}:${PGID} /data/config.ini; fi
+    volumes:
+      - soularr-data:/data
+      - soularr-media:/media
+      - ./config.ini:/seed/config.ini:ro
+
+  soularr:
+    image: mrusse08/soularr:v1.2.3@sha256:e448d49d0ca6091a35653ff9198ebb4a3acf42abfc2f2056490a9a0f0cffd210
+    restart: unless-stopped
+    user: "${PUID}:${PGID}"
+    expose:
+      - 8265
+    environment:
+      TZ: ${TZ}
+      SCRIPT_INTERVAL: ${SCRIPT_INTERVAL}
+      WEBUI_ENABLED: "true"
+      LIDARR_API_KEY: ${LIDARR_API_KEY}
+      SLSKD_API_KEY: ${SLSKD_API_KEY}
+    volumes:
+      - soularr-data:/data
+      - soularr-media:/media
+    depends_on:
+      soularr-init:
+        condition: service_completed_successfully
+      soularr-lidarr:
+        condition: service_started
+      soularr-slskd:
+        condition: service_started
+
+  # the Soularr web UI has no login and shows the config; the gateway adds basic auth
+  soularr-gateway:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      SOULARR_USERNAME: ${SOULARR_USERNAME}
+      SOULARR_PASSWORD: ${SOULARR_PASSWORD}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - export SOULARR_PASSWORD_HASH="$$(caddy hash-password --plaintext "$$SOULARR_PASSWORD")" && exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - soularr
+
+  soularr-lidarr:
+    image: lscr.io/linuxserver/lidarr:3.1.6.5079-ls50@sha256:c4285344c994b34e1ae7db8d57c1702dcfe88b8e10c98a0cdf0f74aba8b58b9c
+    restart: unless-stopped
+    expose:
+      - 8686
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      LIDARR__AUTH__APIKEY: ${LIDARR_API_KEY}
+    volumes:
+      - soularr-lidarr-config:/config
+      - soularr-media:/media
+    depends_on:
+      soularr-init:
+        condition: service_completed_successfully
+
+  soularr-slskd:
+    image: slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843
+    restart: unless-stopped
+    expose:
+      - 5030
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      SLSKD_NO_HTTPS: "true"
+      SLSKD_REMOTE_CONFIGURATION: "true"
+      SLSKD_USERNAME: ${SLSKD_USERNAME}
+      SLSKD_PASSWORD: ${SLSKD_PASSWORD}
+      SLSKD_JWT_KEY: ${SLSKD_JWT_KEY}
+      SLSKD_API_KEY: ${SLSKD_API_KEY}
+      SLSKD_SLSK_USERNAME: ${SLSKD_SLSK_USERNAME}
+      SLSKD_SLSK_PASSWORD: ${SLSKD_SLSK_PASSWORD}
+      SLSKD_DOWNLOADS_DIR: /media/downloads
+      SLSKD_INCOMPLETE_DIR: /media/incomplete
+    volumes:
+      - soularr-slskd-data:/app
+      - soularr-media:/media
+    depends_on:
+      soularr-init:
+        condition: service_completed_successfully
+
+volumes:
+  soularr-data: {}
+  soularr-media: {}
+  soularr-lidarr-config: {}
+  soularr-slskd-data: {}

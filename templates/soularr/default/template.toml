@@ -1,0 +1,114 @@
+[variables]
+lidarr_domain = "lidarr.${domain}"
+slskd_domain = "slskd.${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "soularr-gateway"
+port = 80
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "soularr-lidarr"
+port = 8_686
+host = "${lidarr_domain}"
+
+[[config.domains]]
+serviceName = "soularr-slskd"
+port = 5_030
+host = "${slskd_domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+TZ = "Etc/UTC"
+SCRIPT_INTERVAL = "300"
+SOULARR_USERNAME = "admin"
+SOULARR_PASSWORD = "${password:24}"
+LIDARR_API_KEY = "${hash:32}"
+SLSKD_API_KEY = "${hash:32}"
+SLSKD_USERNAME = "slskd"
+SLSKD_PASSWORD = "${password:24}"
+SLSKD_JWT_KEY = "${password:48}"
+SLSKD_SLSK_USERNAME = ""
+SLSKD_SLSK_PASSWORD = ""
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = """
+{
+	admin off
+	auto_https off
+}
+
+:80 {
+	basic_auth {
+		{$SOULARR_USERNAME} {$SOULARR_PASSWORD_HASH}
+	}
+	reverse_proxy soularr:8265
+}
+"""
+
+# API keys are read from the container environment when Soularr loads the file
+[[config.mounts]]
+filePath = "config.ini"
+content = """
+[Lidarr]
+api_key = $LIDARR_API_KEY
+host_url = http://soularr-lidarr:8686
+download_dir = /media/downloads
+disable_sync = False
+
+[Slskd]
+api_key = $SLSKD_API_KEY
+host_url = http://soularr-slskd:5030
+url_base = /
+download_dir = /media/downloads
+delete_searches = False
+stalled_timeout = 3600
+remote_queue_timeout = 300
+
+[Release Settings]
+use_selected_lidarr_release = False
+use_most_common_tracknum = True
+allow_multi_disc = True
+accepted_countries = Europe,Japan,United Kingdom,United States,[Worldwide],Australia,Canada
+skip_region_check = False
+accepted_formats = CD,Digital Media,Vinyl
+
+[Search Settings]
+search_timeout = 5000
+maximum_peer_queue = 50
+minimum_peer_upload_speed = 0
+minimum_filename_match_ratio = 0.8
+minimum_search_interval = 5
+search_retry_wait_hours = 0
+allowed_filetypes = flac 24/192,flac 16/44.1,flac,mp3 320,mp3
+ignored_users =
+album_prepend_artist = False
+search_type = incrementing_page
+number_of_albums_to_grab = 10
+title_blacklist =
+search_blacklist =
+search_source = missing
+failed_import_denylist = True
+ignore_failed_users = False
+failed_user_ignore_hours = 168
+
+[Download Settings]
+download_filtering = True
+use_extension_whitelist = False
+extensions_whitelist = lrc,nfo,txt
+rename_download_folders = True
+
+[Logging]
+level = INFO
+format = [%(levelname)s|%(module)s|L%(lineno)d] %(asctime)s: %(message)s
+datefmt = %Y-%m-%dT%H:%M:%S%z
+log_to_file = True
+log_file = soularr.log
+max_bytes = 1048576
+backup_count = 3
+"""
