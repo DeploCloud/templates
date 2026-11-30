@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "deemix"
+port = 6595
+host = "${domain}"
+
+[config.env]
+DEEMIX_SINGLE_USER = "false"
+PUID = "1000"
+PGID = "1000"
