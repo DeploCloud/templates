@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted, multi-currency personal finance tracker with a no-budget approach, backed by PostgreSQL and a built-in background task worker.",
+  "category": "finance",
+  "developedBy": {
+    "label": "eitchtee",
+    "url": "https://github.com/eitchtee"
+  },
+  "links": {
+    "github": "https://github.com/eitchtee/WYGIWYH",
+    "website": "https://wygiwyh.herculino.com",
+    "docs": [
+      "https://github.com/eitchtee/WYGIWYH#how-to-use",
+      "https://github.com/eitchtee/WYGIWYH#environment-variables"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "An admin account is created on first start from ADMIN_EMAIL (admin@example.com by default) and the generated ADMIN_PASSWORD; sign in with them and change the password."
+    }
+  ]
+}
