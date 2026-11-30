@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted outdoor activity tracker that imports GPX, FIT, KML, KMZ and TCX files, with maps, statistics and records, backed by PostGIS.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "FitTrackee",
+    "url": "https://codeberg.org/FitTrackee"
+  },
+  "links": {
+    "github": "https://github.com/SamR1/FitTrackee",
+    "website": "https://docs.fittrackee.org/",
+    "docs": [
+      "https://docs.fittrackee.org/en/installation/installation.html#docker",
+      "https://docs.fittrackee.org/en/installation/environments_variables.html",
+      "https://docs.fittrackee.org/en/cli.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "New accounts stay inactive until activated. Register in the web UI, then open the fittrackee container terminal and run `ftcli users update <username> --set-role owner` to activate your account and make it the instance owner. Email is not available in this variant, so activate other users the same way.",
+      "link": "https://docs.fittrackee.org/en/cli.html"
+    },
+    {
+      "type": "destructive",
+      "message": "HTTPS is required: sign-in uses secure cookies, so logging in over plain HTTP fails."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

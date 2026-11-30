@@ -1,0 +1,34 @@
+{
+  "name": "Workers",
+  "shortDescription": "FitTrackee with Redis and Dramatiq workers for email sending, user data exports and background workout archive uploads, backed by PostGIS.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "FitTrackee",
+    "url": "https://codeberg.org/FitTrackee"
+  },
+  "links": {
+    "github": "https://github.com/SamR1/FitTrackee",
+    "website": "https://docs.fittrackee.org/",
+    "docs": [
+      "https://docs.fittrackee.org/en/installation/installation.html#docker",
+      "https://docs.fittrackee.org/en/installation/tasks_processing.html",
+      "https://docs.fittrackee.org/en/installation/emails.html",
+      "https://docs.fittrackee.org/en/cli.html"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Email is off until you set EMAIL_URL (for example smtp://user:password@smtp.example.com:587/?tls=True) and SENDER_EMAIL, then redeploy. Without email, new accounts stay inactive: register in the web UI, then run `ftcli users update <username> --set-role owner` in the fittrackee container terminal to activate your account and make it the instance owner.",
+      "link": "https://docs.fittrackee.org/en/installation/emails.html"
+    },
+    {
+      "type": "destructive",
+      "message": "HTTPS is required: sign-in uses secure cookies, so logging in over plain HTTP fails."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

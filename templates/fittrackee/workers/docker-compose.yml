@@ -1,0 +1,90 @@
+services:
+  # uploads and staticmap cache are not in the image, so the volumes start root-owned; the app runs as uid 1000
+  fittrackee-init:
+    image: fittrackee/fittrackee:v1.3.8@sha256:b17f9d4c01d0987ed2080ee48be4f7fff57a812fbc8d490a99cb44df82cc20a3
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "-R", "1000:1000", "/usr/src/app/uploads", "/usr/src/app/.staticmap_cache"]
+    volumes:
+      - fittrackee-uploads:/usr/src/app/uploads
+      - fittrackee-staticmap-cache:/usr/src/app/.staticmap_cache
+
+  fittrackee:
+    image: fittrackee/fittrackee:v1.3.8@sha256:b17f9d4c01d0987ed2080ee48be4f7fff57a812fbc8d490a99cb44df82cc20a3
+    restart: unless-stopped
+    command: ["sh", "docker-entrypoint.sh"]
+    expose:
+      - 5000
+    environment: &fittrackee-env
+      APP_SECRET_KEY: ${APP_SECRET_KEY}
+      DATABASE_URL: postgresql://fittrackee:${POSTGRES_PASSWORD}@fittrackee-db:5432/fittrackee
+      UI_URL: ${UI_URL}
+      UPLOAD_FOLDER: /usr/src/app/uploads
+      STATICMAP_CACHE_DIR: /usr/src/app/.staticmap_cache
+      GUNICORN_LOG: "-"
+      REDIS_URL: redis://fittrackee-redis:6379
+      EMAIL_URL: ${EMAIL_URL}
+      SENDER_EMAIL: ${SENDER_EMAIL}
+    volumes:
+      - fittrackee-uploads:/usr/src/app/uploads
+      - fittrackee-staticmap-cache:/usr/src/app/.staticmap_cache
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:5000/api/check-db || exit 1"]
+      interval: 10s
+      timeout: 15s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      fittrackee-init:
+        condition: service_completed_successfully
+      fittrackee-db:
+        condition: service_healthy
+      fittrackee-redis:
+        condition: service_healthy
+
+  # processes emails, user data exports and workout archive uploads
+  fittrackee-workers:
+    image: fittrackee/fittrackee:v1.3.8@sha256:b17f9d4c01d0987ed2080ee48be4f7fff57a812fbc8d490a99cb44df82cc20a3
+    restart: unless-stopped
+    command: ["dramatiq", "fittrackee.tasks:broker", "--processes=2"]
+    environment: *fittrackee-env
+    volumes:
+      - fittrackee-uploads:/usr/src/app/uploads
+      - fittrackee-staticmap-cache:/usr/src/app/.staticmap_cache
+    depends_on:
+      fittrackee:
+        condition: service_healthy
+      fittrackee-redis:
+        condition: service_healthy
+
+  fittrackee-db:
+    image: postgis/postgis:18-3.6-alpine@sha256:c53a483fc274072dfa02cd491efa79f3c8ae0a10774a0ece6c9c53b6a632cdef
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fittrackee
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: fittrackee
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fittrackee -d fittrackee"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - fittrackee-db:/var/lib/postgresql
+
+  fittrackee-redis:
+    image: redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - fittrackee-redis:/data
+
+volumes:
+  fittrackee-uploads: {}
+  fittrackee-staticmap-cache: {}
+  fittrackee-db: {}
+  fittrackee-redis: {}
