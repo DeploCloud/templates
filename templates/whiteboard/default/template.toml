@@ -1,0 +1,15 @@
+[config]
+
+[[config.mounts]]
+filePath = "config.run.yml"
+content = """
+backend:
+  accessToken: ""
+  enableWebdav: false
+  enableFileDatabase: true
+"""
+
+[[config.domains]]
+serviceName = "whiteboard"
+port = 8_080
+host = "${domain}"
