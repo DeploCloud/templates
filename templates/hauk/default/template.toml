@@ -1,0 +1,27 @@
+[variables]
+hauk_password = "${password:24}"
+
+[config]
+
+[[config.domains]]
+serviceName = "hauk"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "config.php"
+content = """<?php
+// Runtime define() so the bcrypt hash is built from the env password; see include/config-sample.php upstream.
+define("CONFIG", array(
+    "storage_backend" => MEMCACHED,
+    "memcached_host"  => "localhost",
+    "memcached_port"  => 11211,
+    "auth_method"     => PASSWORD,
+    "password_hash"   => password_hash((string) getenv("HAUK_PASSWORD"), PASSWORD_BCRYPT, ["cost" => 4]),
+    "public_url"      => rtrim((string) getenv("HAUK_PUBLIC_URL"), "/") . "/",
+));
+"""
+
+[config.env]
+HAUK_PASSWORD = "${hauk_password}"
+HAUK_PUBLIC_URL = "https://${domain}/"

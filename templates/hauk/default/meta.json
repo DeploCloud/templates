@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted realtime location sharing backend for the Hauk Android app, with a web map that shows shared locations.",
+  "category": "communication",
+  "developedBy": {
+    "label": "bilde2910",
+    "url": "https://github.com/bilde2910"
+  },
+  "links": {
+    "github": "https://github.com/bilde2910/Hauk",
+    "docs": [
+      "https://github.com/bilde2910/Hauk#via-docker-compose",
+      "https://github.com/bilde2910/Hauk/blob/master/backend-php/include/config-sample.php",
+      "https://github.com/bilde2910/Hauk/wiki/FAQ"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Install the Hauk companion app on Android, set the server to your HTTPS domain and use the generated HAUK_PASSWORD environment variable as the server password."
+    }
+  ]
+}
