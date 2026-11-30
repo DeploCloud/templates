@@ -1,0 +1,35 @@
+services:
+  papermerge:
+    image: papermerge/papermerge:3.5.3@sha256:78c7a24609066b253cad18c6f8486af505e3b8da30aa73a45f064359a6516d16
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      PAPERMERGE__SECURITY__SECRET_KEY: ${PAPERMERGE__SECURITY__SECRET_KEY}
+      PAPERMERGE__AUTH__USERNAME: ${PAPERMERGE__AUTH__USERNAME}
+      PAPERMERGE__AUTH__PASSWORD: ${PAPERMERGE__AUTH__PASSWORD}
+      PAPERMERGE__MAIN__TIMEZONE: ${PAPERMERGE__MAIN__TIMEZONE}
+      PAPERMERGE__DATABASE__URL: postgresql://papermerge:${DB_PASSWORD}@papermerge-db:5432/papermerge
+    volumes:
+      - papermerge-media:/core_app/media
+    depends_on:
+      papermerge-db:
+        condition: service_healthy
+  papermerge-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: papermerge
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: papermerge
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U papermerge -d papermerge"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - papermerge-postgres:/var/lib/postgresql/data
+
+volumes:
+  papermerge-media: {}
+  papermerge-postgres: {}

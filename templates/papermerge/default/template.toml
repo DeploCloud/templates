@@ -1,0 +1,18 @@
+[variables]
+admin_password = "${password:24}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "papermerge"
+port = 80
+host = "${domain}"
+
+[config.env]
+PAPERMERGE__SECURITY__SECRET_KEY = "${secret:64}"
+PAPERMERGE__AUTH__USERNAME = "admin"
+PAPERMERGE__AUTH__PASSWORD = "${admin_password}"
+PAPERMERGE__MAIN__TIMEZONE = "UTC"
+DB_PASSWORD = "${db_password}"
