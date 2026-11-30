@@ -1,0 +1,51 @@
+services:
+  postfixadmin:
+    image: postfixadmin:4.0.7-apache@sha256:cb154a054c437a46b2158e637eb2045e0216718fd4ffadc6f7428c5eeec7de5c
+    restart: unless-stopped
+    expose:
+      - 80
+    # setup.php only accepts a password_hash() value, so the generated setup password is hashed at start.
+    entrypoint:
+      - /bin/bash
+      - -c
+      - >-
+        hash="$$(php -r 'echo password_hash(getenv("SETUP_PASSWORD"), PASSWORD_DEFAULT);')" &&
+        export POSTFIXADMIN_SETUP_PASSWORD="$$hash" &&
+        exec docker-entrypoint.sh apache2-foreground
+    environment:
+      SETUP_PASSWORD: ${SETUP_PASSWORD}
+      POSTFIXADMIN_DB_TYPE: mysqli
+      POSTFIXADMIN_DB_HOST: postfixadmin-db
+      POSTFIXADMIN_DB_PORT: "3306"
+      POSTFIXADMIN_DB_NAME: postfixadmin
+      POSTFIXADMIN_DB_USER: postfixadmin
+      POSTFIXADMIN_DB_PASSWORD: ${DB_PASSWORD}
+      POSTFIXADMIN_SMTP_SERVER: ${SMTP_SERVER}
+      POSTFIXADMIN_SMTP_PORT: ${SMTP_PORT}
+      POSTFIXADMIN_ENCRYPT: ${PASSWORD_SCHEME}
+    volumes:
+      # TLS ends at the proxy: mark forwarded HTTPS requests so session cookies are Secure.
+      - ./forwarded-proto.conf:/etc/apache2/conf-enabled/forwarded-proto.conf
+    depends_on:
+      postfixadmin-db:
+        condition: service_healthy
+
+  postfixadmin-db:
+    image: mariadb:11.8.9@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: postfixadmin
+      MARIADB_USER: postfixadmin
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - postfixadmin-db:/var/lib/mysql
+
+volumes:
+  postfixadmin-db: {}
