@@ -1,0 +1,12 @@
+[variables]
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "scribble-rs"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+ROOT_URL = "https://${domain}"

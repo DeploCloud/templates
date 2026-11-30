@@ -1,0 +1,1 @@
+Deploys the Scribble.rs server, a multiplayer drawing and guessing game played over WebSockets in the browser. Lobbies and games live in memory only, so nothing persists across restarts and no volume is needed. No accounts or setup are required: open the domain, create a lobby and share its link with other players.
