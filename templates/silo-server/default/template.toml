@@ -1,0 +1,24 @@
+[variables]
+jellyfin_domain = "jellyfin.${domain}"
+secret_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "silo"
+port = 8_080
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "silo"
+port = 8_096
+host = "${jellyfin_domain}"
+
+[config.env]
+TZ = "Etc/UTC"
+SECRET_KEY = "${secret_key}"
+ENABLE_REDIS = "true"
+SILO_PUBLIC_URL = "https://${domain}"
+SILO_JELLYFIN_PUBLIC_URL = "https://${jellyfin_domain}"
