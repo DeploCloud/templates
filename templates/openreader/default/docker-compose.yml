@@ -1,0 +1,45 @@
+services:
+  openreader:
+    image: ghcr.io/richardr1126/openreader:5.6.0@sha256:62a38df1d5863a5e5a5ab4722a6c342696f37dcc4597792bd55488d2abd41e37
+    restart: unless-stopped
+    depends_on:
+      openreader-tts:
+        condition: service_started
+    expose:
+      - 3003
+      - 8081
+    environment:
+      BASE_URL: ${BASE_URL}
+      AUTH_SECRET: ${AUTH_SECRET}
+      BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD}
+      COMPUTE_WORKER_HOST: 0.0.0.0
+      COMPUTE_WORKER_PUBLIC_URL: ${COMPUTE_WORKER_PUBLIC_URL}
+      RUNTIME_SEED_JSON: |-
+        {
+          "version": 1,
+          "runtimeConfig": {
+            "defaultTtsProvider": "kokoro"
+          },
+          "providers": [
+            {
+              "slug": "kokoro",
+              "displayName": "Kokoro",
+              "providerType": "custom-openai",
+              "baseUrl": "http://openreader-tts:8880/v1",
+              "defaultModel": "kokoro",
+              "enabled": true
+            }
+          ]
+        }
+    volumes:
+      - openreader-docstore:/app/docstore
+
+  openreader-tts:
+    image: ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0@sha256:f54c5960c2b9387f6349080a9944f8bc7e8cdb98a4ef9238cb0b0f9ff9795f44
+    restart: unless-stopped
+    expose:
+      - 8880
+
+volumes:
+  openreader-docstore: {}

@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Read-along document reader with text-to-speech, synchronized highlighting and audiobook export, bundled with a local Kokoro TTS service.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Richard Roberson",
+    "url": "https://github.com/richardr1126"
+  },
+  "links": {
+    "github": "https://github.com/richardr1126/openreader",
+    "website": "https://docs.openreader.richardr.dev/",
+    "docs": [
+      "https://docs.openreader.richardr.dev/deploy/docker-compose/",
+      "https://docs.openreader.richardr.dev/reference/environment-variables/",
+      "https://docs.openreader.richardr.dev/configure/admin-panel/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first administrator is created from BOOTSTRAP_ADMIN_EMAIL and BOOTSTRAP_ADMIN_PASSWORD. Sign in with them and change the password in Settings - Account; the Admin tab appears after that. New sign-ups are open by default; restrict them in Settings - Admin - Access."
+    }
+  ]
+}
