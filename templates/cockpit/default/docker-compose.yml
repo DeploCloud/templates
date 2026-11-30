@@ -1,0 +1,17 @@
+services:
+  cockpit:
+    image: cockpithq/cockpit:core-2.14.1@sha256:79fd16eee81bcb3015a10c64ffe03bc8ec06aa3d35c04253305e8f6c6e9cc239
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      COCKPIT_SEC_KEY: ${COCKPIT_SEC_KEY}
+      COCKPIT_SITE_URL: ${COCKPIT_SITE_URL}
+    volumes:
+      - cockpit-storage:/var/www/html/storage
+      - cockpit-spaces:/var/www/html/.spaces
+      - ./config.php:/var/www/html/config/config.php:ro
+
+volumes:
+  cockpit-storage: {}
+  cockpit-spaces: {}
