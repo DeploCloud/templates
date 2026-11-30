@@ -1,0 +1,43 @@
+services:
+  teammapper:
+    image: ghcr.io/b310-digital/teammapper:v0.4.3-2@sha256:5904c34aa20a0fa11e7e848ac108cafa10df6c08f437dde35a33f91d8d498b83
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      MODE: PROD
+      BINDING: 0.0.0.0
+      PORT: "3000"
+      POSTGRES_HOST: teammapper-db
+      POSTGRES_PORT: "5432"
+      POSTGRES_DATABASE: teammapper
+      POSTGRES_USER: teammapper
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_SSL: "false"
+      POSTGRES_SSL_REJECT_UNAUTHORIZED: "false"
+      POSTGRES_QUERY_TIMEOUT: "100000"
+      POSTGRES_STATEMENT_TIMEOUT: "100000"
+      DELETE_AFTER_DAYS: ${DELETE_AFTER_DAYS}
+      JWT_SECRET: ${JWT_SECRET}
+      WS_TRUST_PROXY: "1"
+      AI_ENABLED: "false"
+      LOG_LEVEL: warn
+    depends_on:
+      teammapper-db:
+        condition: service_healthy
+  teammapper-db:
+    image: postgres:15.20-alpine@sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: teammapper
+      POSTGRES_USER: teammapper
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U teammapper -d teammapper"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - teammapper-db-data:/var/lib/postgresql/data
+volumes:
+  teammapper-db-data: {}
