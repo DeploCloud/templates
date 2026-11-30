@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Web-based amateur radio logbook for QSOs, awards, QSL cards and CAT integration, with a bundled MariaDB database and persistent config and uploads.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "magicbug",
+    "url": "https://github.com/magicbug"
+  },
+  "links": {
+    "github": "https://github.com/magicbug/Cloudlog",
+    "website": "https://cloudlog.org",
+    "docs": [
+      "https://docs.cloudlog.org/Installing-Cloudlog-with-Docker/",
+      "https://github.com/axon07/cloudlog-docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "After deploy, open https://<your-domain>/install/ right away and run the web installer: the database fields are prefilled, set Website URL to https://<your-domain>/. Then restart the app once so the installer is removed (it can wipe the database while it exists). Log in with the demo account m0abc / demo, create your own admin account and delete m0abc."
+    }
+  ]
+}

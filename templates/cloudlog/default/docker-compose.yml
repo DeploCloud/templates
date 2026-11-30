@@ -1,0 +1,46 @@
+services:
+  cloudlog:
+    image: ghcr.io/axon07/cloudlog:2.9.0@sha256:a8459f5a11f185916c7147eef7e284ba783f2471851491b16264bd1aee4c4813
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BASE_URL: ${BASE_URL}
+      MYSQL_HOST: cloudlog-db
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - cloudlog-config:/var/www/html/application/config
+      - cloudlog-uploads:/var/www/html/uploads
+      - cloudlog-backup:/var/www/html/backup
+      - cloudlog-qslcard:/var/www/html/assets/qslcard
+      - cloudlog-eqsl:/var/www/html/images/eqsl_card_images
+    depends_on:
+      cloudlog-db:
+        condition: service_healthy
+
+  cloudlog-db:
+    image: mariadb:11.8@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088
+    restart: unless-stopped
+    environment:
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - cloudlog-dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  cloudlog-config: {}
+  cloudlog-uploads: {}
+  cloudlog-backup: {}
+  cloudlog-qslcard: {}
+  cloudlog-eqsl: {}
+  cloudlog-dbdata: {}
