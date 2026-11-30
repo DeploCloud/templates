@@ -1,0 +1,15 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "lidify"
+port = 5000
+host = "${domain}"
+
+[config.env]
+LIDIFY_MODE = "LastFM"
+LAST_FM_API_KEY = ""
+LAST_FM_API_SECRET = ""
+LIDARR_ADDRESS = ""
+LIDARR_API_KEY = ""
+ROOT_FOLDER_PATH = ""
