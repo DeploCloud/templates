@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "filewizard"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+CSRF_TRUSTED_ORIGINS = "https://${domain}"
+LOCAL_ONLY = "True"
