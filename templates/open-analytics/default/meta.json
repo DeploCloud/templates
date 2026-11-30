@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Cookieless web analytics with a realtime dashboard and revenue attribution, running on ClickHouse, PostgreSQL and Valkey.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "OpenLabs",
+    "url": "https://github.com/OpenLabs-so"
+  },
+  "links": {
+    "github": "https://github.com/OpenLabs-so/openanalytics",
+    "website": "https://getopen.so",
+    "docs": [
+      "https://github.com/OpenLabs-so/openanalytics/blob/main/SELF-HOSTING.md",
+      "https://github.com/OpenLabs-so/openanalytics/blob/main/infra/selfhost/README.md"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "The first visitor of the dashboard is offered to create the first account. Open it and sign up right after the deploy finishes."
+    },
+    {
+      "type": "info",
+      "message": "Three more domains are used besides the main one: api.<your domain>, collector.<your domain> and realtime.<your domain>. All of them must resolve to the server."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}

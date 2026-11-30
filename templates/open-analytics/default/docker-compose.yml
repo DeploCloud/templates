@@ -1,0 +1,373 @@
+x-node-healthcheck: &node-healthcheck
+  test:
+    - CMD
+    - node
+    - -e
+    - "fetch('http://127.0.0.1:'+process.env.PORT+'/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+  interval: 15s
+  timeout: 5s
+  retries: 10
+  start_period: 30s
+
+services:
+  open-analytics:
+    image: ghcr.io/openlabs-so/openanalytics/web:v0.8.0@sha256:ff88f61994181a97c9d77424c638aa65bf12c636762d88c7caa51b5e9135f0f2
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      NEXT_PUBLIC_API_URL: ${API_URL}
+      NEXT_PUBLIC_REALTIME_URL: ${REALTIME_URL}
+      NEXT_PUBLIC_COLLECTOR_URL: ${COLLECTOR_URL}
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/login').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 40s
+    depends_on:
+      open-analytics-api:
+        condition: service_healthy
+    mem_limit: 512m
+
+  open-analytics-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: openanalytics
+      POSTGRES_DB: openanalytics
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  open-analytics-clickhouse:
+    image: ghcr.io/openlabs-so/openanalytics/clickhouse:v0.8.0@sha256:5e89e7b5403c7c521e446d929ede70824b907004a2ea9325c2dce3ff5ff38ccc
+    restart: unless-stopped
+    environment:
+      CLICKHOUSE_INGEST_PASSWORD: ${CH_INGEST_PASSWORD}
+      CLICKHOUSE_READ_PASSWORD: ${CH_READ_PASSWORD}
+      CLICKHOUSE_MAINTENANCE_PASSWORD: ${CH_MAINTENANCE_PASSWORD}
+      CLICKHOUSE_MIGRATION_PASSWORD: ${CH_MIGRATION_PASSWORD}
+    volumes:
+      - ch-data:/var/lib/clickhouse
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    healthcheck:
+      test: ["CMD", "clickhouse-client", "--query", "SELECT 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+  # Durable event queue: holds the only copy of an event until the worker inserts it.
+  open-analytics-queue:
+    image: ghcr.io/openlabs-so/openanalytics/valkey:v0.8.0@sha256:6763a82e400003ab4603854c1b386de0bbeeadf122f155ac75a58d2869c08de9
+    restart: unless-stopped
+    environment:
+      VALKEY_PASSWORD: ${VALKEY_QUEUE_PASSWORD}
+      OA_VALKEY_CONF: /usr/local/etc/valkey/valkey-queue.conf
+    volumes:
+      - valkey-queue-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=\"$$VALKEY_PASSWORD\" valkey-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    mem_limit: 1536m
+
+  open-analytics-cache:
+    image: ghcr.io/openlabs-so/openanalytics/valkey:v0.8.0@sha256:6763a82e400003ab4603854c1b386de0bbeeadf122f155ac75a58d2869c08de9
+    restart: unless-stopped
+    environment:
+      VALKEY_PASSWORD: ${VALKEY_REALTIME_PASSWORD}
+      OA_VALKEY_CONF: /usr/local/etc/valkey/valkey-realtime.conf
+    volumes:
+      - valkey-realtime-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=\"$$VALKEY_PASSWORD\" valkey-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    mem_limit: 768m
+
+  # One-shot: Ed25519 signing pairs and the credential keyring, generated once.
+  open-analytics-keygen:
+    image: alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+    restart: "no"
+    command:
+      - sh
+      - -ec
+      - |
+        apk add --no-cache openssl >/dev/null
+        mkdir -p /keys/api /keys/gateway /keys/realtime /keyring
+        for entry in "query gateway" "realtime realtime"; do
+          set -- $$entry
+          pair=$$1
+          dest=$$2
+          if [ ! -f "/keys/api/$$pair.private.pem" ]; then
+            openssl genpkey -algorithm ed25519 -out "/keys/api/$$pair.private.pem"
+          fi
+          if [ ! -f "/keys/$$dest/$$pair.public.pem" ]; then
+            openssl pkey -in "/keys/api/$$pair.private.pem" -pubout -out "/keys/$$dest/$$pair.public.pem"
+          fi
+        done
+        if [ ! -f /keyring/credential-keyring.json ]; then
+          printf '{"active":"k1","keys":{"k1":"%s"}}' "$$(openssl rand -base64 32)" > /keyring/credential-keyring.json
+        fi
+        chown -R 1000:1000 /keys /keyring
+        chmod 700 /keys/api /keys/gateway /keys/realtime /keyring
+        chmod 400 /keys/api/*.pem /keyring/credential-keyring.json
+        chmod 444 /keys/gateway/*.pem /keys/realtime/*.pem
+    volumes:
+      - keys-api:/keys/api
+      - keys-gateway:/keys/gateway
+      - keys-realtime:/keys/realtime
+      - keyring:/keyring
+
+  # One-shot: downloads the DB-IP City Lite geo database (CC BY 4.0) on first deploy.
+  open-analytics-geoip:
+    image: alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+    restart: "no"
+    command:
+      - sh
+      - -ec
+      - |
+        if [ -f /geoip/dbip-city-lite.mmdb ]; then
+          echo "geoip: database present, left alone"
+          exit 0
+        fi
+        apk add --no-cache curl >/dev/null
+        y=$$(date -u +%Y)
+        m=$$(date -u +%m | sed "s/^0*//")
+        pm=$$((m - 1))
+        py=$$y
+        if [ "$$pm" -le 0 ]; then pm=12; py=$$((y - 1)); fi
+        prev=$$(printf "%04d-%02d" "$$py" "$$pm")
+        fetched=""
+        for month in "$$(date -u +%Y-%m)" "$$prev"; do
+          if curl -fsSL --retry 2 --max-time 300 -o /tmp/dbip.gz "https://download.db-ip.com/free/dbip-city-lite-$$month.mmdb.gz"; then
+            fetched="$$month"
+            break
+          fi
+        done
+        if [ -z "$$fetched" ]; then
+          echo "geoip: no build available" >&2
+          exit 1
+        fi
+        gzip -dc /tmp/dbip.gz > /tmp/dbip.mmdb
+        mv /tmp/dbip.mmdb /geoip/dbip-city-lite.mmdb
+        chown 1000:1000 /geoip/dbip-city-lite.mmdb
+        chmod 444 /geoip/dbip-city-lite.mmdb
+        echo "geoip: wrote dbip-city-lite.mmdb ($$fetched)"
+    volumes:
+      - geoip:/geoip
+
+  # One-shot: Postgres then ClickHouse schema migrations; safe to re-run on every start.
+  open-analytics-migrate:
+    image: ghcr.io/openlabs-so/openanalytics/migrate:v0.8.0@sha256:f9f81b4d1fc3d8f1a272ccc9b7d10eebdcc5c8250af709bd1cb1d72cb7dfa9a1
+    restart: "no"
+    entrypoint:
+      - sh
+      - -c
+      - |
+        node packages/postgres/dist/cli.js && node packages/clickhouse/dist/cli.js || exit 1
+        node packages/clickhouse/dist/cli.js backfill-15m --if-needed || echo 'migrate: backfill-15m failed, retried on next start' >&2
+        node packages/clickhouse/dist/cli.js backfill-15m --sessions --if-needed || echo 'migrate: backfill-15m --sessions failed, retried on next start' >&2
+        node apps/worker/dist/revenue/seed-15m-reroll.js --if-needed || echo 'migrate: seed-15m-reroll failed, retried on next start' >&2
+    environment:
+      ENVIRONMENT: production
+      POSTGRES_MIGRATION_URL: postgres://openanalytics:${POSTGRES_PASSWORD}@open-analytics-db:5432/openanalytics
+      CLICKHOUSE_URL: http://open-analytics-clickhouse:8123
+      CLICKHOUSE_DATABASE: analytics
+      CLICKHOUSE_MIGRATION_USER: oa_migration
+      CLICKHOUSE_MIGRATION_PASSWORD: ${CH_MIGRATION_PASSWORD}
+    depends_on:
+      open-analytics-db:
+        condition: service_healthy
+      open-analytics-clickhouse:
+        condition: service_healthy
+
+  open-analytics-gateway:
+    image: ghcr.io/openlabs-so/openanalytics/query-gateway:v0.8.0@sha256:204aab1f98ae800f83299ab2a84dce3463783e9c68242c6e61bafa5960e2f4bb
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+      PORT: 8081
+      CLICKHOUSE_URL: http://open-analytics-clickhouse:8123
+      CLICKHOUSE_DB: analytics
+      CLICKHOUSE_READ_USER: oa_read
+      CLICKHOUSE_READ_PASSWORD: ${CH_READ_PASSWORD}
+      REALTIME_CACHE_REDIS_URL: redis://:${VALKEY_REALTIME_PASSWORD}@open-analytics-cache:6379
+      QUERY_SIGNING_KEY_ID: oa-selfhost-1
+      QUERY_SIGNING_PUBLIC_KEY_FILE: /keys/query.public.pem
+    volumes:
+      - keys-gateway:/keys:ro
+    healthcheck: *node-healthcheck
+    depends_on:
+      open-analytics-migrate:
+        condition: service_completed_successfully
+      open-analytics-keygen:
+        condition: service_completed_successfully
+      open-analytics-cache:
+        condition: service_healthy
+    mem_limit: 512m
+
+  open-analytics-api:
+    image: ghcr.io/openlabs-so/openanalytics/api:v0.8.0@sha256:dba94e6f589b59f3b87f18625e1cb21ca582f8cb92dc5b993d6e3e5db60faa17
+    restart: unless-stopped
+    expose:
+      - "8082"
+    environment:
+      NODE_ENV: production
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+      PORT: 8082
+      DATABASE_URL: postgres://openanalytics:${POSTGRES_PASSWORD}@open-analytics-db:5432/openanalytics
+      REALTIME_CACHE_REDIS_URL: redis://:${VALKEY_REALTIME_PASSWORD}@open-analytics-cache:6379
+      QUERY_GATEWAY_URL: http://open-analytics-gateway:8081
+      AUTH_BASE_URL: ${API_URL}
+      APP_BASE_URL: ${APP_URL}
+      COLLECTOR_BASE_URL: ${COLLECTOR_URL}
+      AUTH_TRUSTED_ORIGINS: ${APP_URL}
+      PRODUCT_NAME: Open Analytics
+      AUTH_SECRET: ${OA_AUTH_KEY}
+      TRIAL_IDENTITY_SECRET: ${TRIAL_IDENTITY_SECRET}
+      CREDENTIAL_SOURCE_SECRET: ${OA_CREDENTIAL_SOURCE_KEY}
+      OA_CREDENTIAL_KEYRING_FILE: /keyring/credential-keyring.json
+      QUERY_SIGNING_KEY_ID: oa-selfhost-1
+      AUTH_PASSWORD_SIGNIN: enabled
+      QUERY_SIGNING_PRIVATE_KEY_FILE: /keys/query.private.pem
+      REALTIME_TOKEN_SIGNING_KEY_FILE: /keys/realtime.private.pem
+    volumes:
+      - keys-api:/keys:ro
+      - keyring:/keyring:ro
+    healthcheck: *node-healthcheck
+    depends_on:
+      open-analytics-migrate:
+        condition: service_completed_successfully
+      open-analytics-keygen:
+        condition: service_completed_successfully
+      open-analytics-gateway:
+        condition: service_healthy
+      open-analytics-cache:
+        condition: service_healthy
+    mem_limit: 512m
+
+  # Ingest endpoint; also serves the tracker script at /oa.js.
+  open-analytics-collector:
+    image: ghcr.io/openlabs-so/openanalytics/collector:v0.8.0@sha256:bc669488aa34918f1c11915fa20e8afb8aa599f71ae7640156750bf70ed3cac6
+    restart: unless-stopped
+    expose:
+      - "8083"
+    environment:
+      NODE_ENV: production
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+      PORT: 8083
+      DATABASE_URL: postgres://openanalytics:${POSTGRES_PASSWORD}@open-analytics-db:5432/openanalytics
+      EVENT_STREAM_REDIS_URL: redis://:${VALKEY_QUEUE_PASSWORD}@open-analytics-queue:6379
+      REALTIME_CACHE_REDIS_URL: redis://:${VALKEY_REALTIME_PASSWORD}@open-analytics-cache:6379
+      ANONYMOUS_IDENTITY_SECRET: ${OA_ANONYMOUS_IDENTITY_KEY}
+      ANONYMOUS_IDENTITY_KEY_VERSION: 1
+      GEOIP_DB_PATH: /geoip/dbip-city-lite.mmdb
+    volumes:
+      - geoip:/geoip
+    healthcheck: *node-healthcheck
+    depends_on:
+      open-analytics-migrate:
+        condition: service_completed_successfully
+      open-analytics-keygen:
+        condition: service_completed_successfully
+      open-analytics-geoip:
+        condition: service_completed_successfully
+      open-analytics-queue:
+        condition: service_healthy
+      open-analytics-cache:
+        condition: service_healthy
+    mem_limit: 512m
+
+  open-analytics-realtime:
+    image: ghcr.io/openlabs-so/openanalytics/realtime:v0.8.0@sha256:304e04a3423dd62f1c96ed7067aefc09069dc4528bd8868dc37865cacc80681a
+    restart: unless-stopped
+    expose:
+      - "8084"
+    environment:
+      NODE_ENV: production
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+      PORT: 8084
+      REALTIME_CACHE_REDIS_URL: redis://:${VALKEY_REALTIME_PASSWORD}@open-analytics-cache:6379
+      REALTIME_TOKEN_VERIFY_KEY_FILE: /keys/realtime.public.pem
+    volumes:
+      - keys-realtime:/keys:ro
+    healthcheck: *node-healthcheck
+    depends_on:
+      open-analytics-migrate:
+        condition: service_completed_successfully
+      open-analytics-keygen:
+        condition: service_completed_successfully
+      open-analytics-cache:
+        condition: service_healthy
+    mem_limit: 512m
+
+  open-analytics-worker:
+    image: ghcr.io/openlabs-so/openanalytics/worker:v0.8.0@sha256:039beb9ac4c8b95e346df977fd02d60d6a492646c4d7dbef94cf568938f8474d
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      ENVIRONMENT: production
+      LOG_LEVEL: info
+      PORT: 8085
+      DATABASE_URL: postgres://openanalytics:${POSTGRES_PASSWORD}@open-analytics-db:5432/openanalytics
+      EVENT_STREAM_REDIS_URL: redis://:${VALKEY_QUEUE_PASSWORD}@open-analytics-queue:6379
+      REALTIME_CACHE_REDIS_URL: redis://:${VALKEY_REALTIME_PASSWORD}@open-analytics-cache:6379
+      CLICKHOUSE_URL: http://open-analytics-clickhouse:8123
+      CLICKHOUSE_DB: analytics
+      CLICKHOUSE_INGEST_USER: oa_ingest
+      CLICKHOUSE_INGEST_PASSWORD: ${CH_INGEST_PASSWORD}
+      CLICKHOUSE_MAINTENANCE_USER: oa_maintenance
+      CLICKHOUSE_MAINTENANCE_PASSWORD: ${CH_MAINTENANCE_PASSWORD}
+      ANONYMOUS_IDENTITY_SECRET: ${OA_ANONYMOUS_IDENTITY_KEY}
+      ANONYMOUS_IDENTITY_KEY_VERSION: 1
+      OA_CREDENTIAL_KEYRING_FILE: /keyring/credential-keyring.json
+      PRODUCT_NAME: Open Analytics
+      EMAIL_FROM: ${EMAIL_FROM}
+    volumes:
+      - keyring:/keyring:ro
+    healthcheck: *node-healthcheck
+    depends_on:
+      open-analytics-migrate:
+        condition: service_completed_successfully
+      open-analytics-keygen:
+        condition: service_completed_successfully
+      open-analytics-queue:
+        condition: service_healthy
+      open-analytics-cache:
+        condition: service_healthy
+    mem_limit: 768m
+
+volumes:
+  pg-data:
+  ch-data:
+  valkey-queue-data:
+  valkey-realtime-data:
+  keys-api:
+  keys-gateway:
+  keys-realtime:
+  keyring:
+  geoip:
