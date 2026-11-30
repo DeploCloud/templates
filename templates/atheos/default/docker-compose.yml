@@ -1,0 +1,11 @@
+services:
+  atheos:
+    image: hlsiira/atheos:latest@sha256:157f3c1189b0385a7e4c6e150548b3d0b591d692ac76f3e53b093495e2c868d6
+    restart: unless-stopped
+    expose:
+      - "80"
+    volumes:
+      - atheos-app:/var/www/html
+
+volumes:
+  atheos-app:
