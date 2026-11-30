@@ -1,0 +1,25 @@
+{
+  "name": "Default",
+  "shortDescription": "Themeable ListenBrainz-compatible music scrobbler that stores your listening history in SQLite and shows charts and stats.",
+  "category": "media",
+  "developedBy": {
+    "label": "gabehf",
+    "url": "https://github.com/gabehf"
+  },
+  "links": {
+    "github": "https://github.com/gabehf/Koito",
+    "website": "https://koito.io",
+    "docs": [
+      "https://koito.io/guides/installation/",
+      "https://koito.io/reference/configuration/",
+      "https://koito.io/guides/scrobbler/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as admin with the generated KOITO_DEFAULT_PASSWORD from the environment, then copy the generated API key from the API Keys tab in settings to use as the ListenBrainz token in your scrobbler.",
+      "link": "https://koito.io/guides/scrobbler/"
+    }
+  ]
+}
