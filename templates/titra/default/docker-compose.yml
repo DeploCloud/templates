@@ -1,0 +1,33 @@
+services:
+  titra:
+    image: titraio/titra:v1.2.1@sha256:473e77d3210ca77fc7fb802908266f9a085dfafe4be03a3863bd92616aef0245
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      ROOT_URL: ${ROOT_URL}
+      MONGO_URL: mongodb://titra:${MONGO_PASSWORD}@titra-db:27017/titra?authSource=admin&directConnection=true
+      PORT: 3000
+      MAIL_URL: ${MAIL_URL}
+    depends_on:
+      titra-db:
+        condition: service_healthy
+  titra-db:
+    image: mongo:8.0.28@sha256:98605bfa1bb2a15dd82109e1d78ad31527a9a744909fab4606076fa71a0ae515
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: titra
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+      MONGO_INITDB_DATABASE: titra
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - titra-db-data:/data/db
+      - titra-db-config:/data/configdb
+
+volumes:
+  titra-db-data:
+  titra-db-config:

@@ -1,0 +1,15 @@
+[variables]
+mongo_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "titra"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+ROOT_URL = "https://${domain}"
+MONGO_PASSWORD = "${mongo_password}"
+MAIL_URL = ""
