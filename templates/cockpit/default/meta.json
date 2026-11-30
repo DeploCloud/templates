@@ -1,0 +1,24 @@
+{
+  "name": "Default",
+  "shortDescription": "Headless CMS with REST and GraphQL APIs, flexible content models and asset management, backed by an embedded SQLite store.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Cockpit HQ",
+    "url": "https://getcockpit.com"
+  },
+  "links": {
+    "github": "https://github.com/Cockpit-HQ/Cockpit",
+    "website": "https://getcockpit.com",
+    "docs": [
+      "https://getcockpit.com/documentation/core/quickstart/installation",
+      "https://getcockpit.com/documentation/core/quickstart/configuration",
+      "https://getcockpit.com/documentation/core/api/introduction"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /install on your domain right after deployment to create the admin account; anyone who reaches it first becomes admin."
+    }
+  ]
+}

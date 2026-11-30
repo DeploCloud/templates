@@ -1,0 +1,25 @@
+[config]
+
+[[config.mounts]]
+filePath = "config.php"
+content = """
+<?php
+
+return [
+    'sec-key' => getenv('COCKPIT_SEC_KEY'),
+    'site_url' => getenv('COCKPIT_SITE_URL'),
+    'assets' => [
+        'vips' => true,
+        'ffmpeg' => true,
+    ],
+];
+"""
+
+[[config.domains]]
+serviceName = "cockpit"
+port = 80
+host = "${domain}"
+
+[config.env]
+COCKPIT_SEC_KEY = "${secret:48}"
+COCKPIT_SITE_URL = "https://${domain}"
