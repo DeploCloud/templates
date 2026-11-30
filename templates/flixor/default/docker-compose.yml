@@ -1,0 +1,23 @@
+services:
+  flixor:
+    image: ghcr.io/flixorui/flixor:latest@sha256:dd28cf46901737b580217aa8b78e1b54c10befef646d1cfa5ef268b6b65b0fa6
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      NODE_ENV: production
+      SESSION_SECRET: ${SESSION_SECRET}
+      CONFIG_DIRECTORY: /app/config
+    volumes:
+      - flixor-config:/app/config
+      - flixor-cache:/app/backend/cache
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  flixor-config:
+  flixor-cache:
