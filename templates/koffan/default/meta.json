@@ -1,0 +1,22 @@
+{
+  "name": "Default",
+  "shortDescription": "Self-hosted shared shopping list for families and households, with real-time sync across devices, offline PWA support and optional per-user accounts.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "PanSalut",
+    "url": "https://github.com/PanSalut"
+  },
+  "links": {
+    "github": "https://github.com/PanSalut/Koffan",
+    "docs": [
+      "https://github.com/PanSalut/Koffan#environment-variables",
+      "https://github.com/PanSalut/Koffan/wiki/REST-API"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Log in with the generated APP_PASSWORD shown in the environment variables of this deployment."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "koffan"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_PASSWORD = "${password:24}"
+MULTI_USER = "false"
