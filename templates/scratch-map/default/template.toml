@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "scratch-map"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+ENABLE_SHARE = "false"

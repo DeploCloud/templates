@@ -1,0 +1,16 @@
+services:
+  scratch-map:
+    image: ad3m3r5/scratch-map:1.2.4@sha256:cc0e7b6d075dca3fa4993d4c6af5cc3499879de03a7685204f499ee1a2a820cd
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      ADDRESS: 0.0.0.0
+      PORT: 3000
+      DATA_DIR: /app/data
+      ENABLE_SHARE: ${ENABLE_SHARE}
+    volumes:
+      - scratch-map-data:/app/data
+
+volumes:
+  scratch-map-data: {}
