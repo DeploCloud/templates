@@ -1,0 +1,8 @@
+services:
+  aonsoku:
+    image: ghcr.io/victoralvesf/aonsoku:0.15.0@sha256:9bdfc8f1d7f462c7f4da90e70598696057ab765972f4b6a7f09f6f85ef1a2460
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SERVER_URL: ${SERVER_URL}
