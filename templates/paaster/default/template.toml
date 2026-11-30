@@ -1,0 +1,16 @@
+[variables]
+mongo_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "paaster"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+ORIGIN = "https://${domain}"
+MONGO_USER = "paaster"
+MONGO_PASSWORD = "${mongo_password}"
+MAX_UPLOAD_SIZE = "10"

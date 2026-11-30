@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "End-to-end encrypted pastebin with paste history, file drag and drop and expiring pastes, storing encrypted chunks on disk and metadata in MongoDB.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Ward Pearce",
+    "url": "https://github.com/WardPearce"
+  },
+  "links": {
+    "github": "https://github.com/WardPearce/paaster",
+    "website": "https://paaster.io",
+    "docs": [
+      "https://docs.paaster.io/docs/deployment/filesystem/",
+      "https://docs.paaster.io/docs/configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
