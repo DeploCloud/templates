@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Ad blocker for podcasts: transcribes episodes with Whisper, lets an LLM find the ad segments and serves ad-free RSS feeds.",
+  "category": "media",
+  "developedBy": {
+    "label": "Podly Pure Podcasts",
+    "url": "https://github.com/podly-pure-podcasts"
+  },
+  "links": {
+    "github": "https://github.com/podly-pure-podcasts/podly_pure_podcasts",
+    "docs": [
+      "https://github.com/podly-pure-podcasts/podly_pure_podcasts/blob/main/docs/how_to_run_beginners.md",
+      "https://github.com/podly-pure-podcasts/podly_pure_podcasts/blob/main/.env.local.example"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Sign in as podly_admin with the generated PODLY_ADMIN_PASSWORD, then open the Config page and add an LLM API key and a remote Whisper provider (a single Groq key covers both). This lite image has no local Whisper.",
+      "link": "https://github.com/podly-pure-podcasts/podly_pure_podcasts/blob/main/.env.local.example"
+    }
+  ]
+}

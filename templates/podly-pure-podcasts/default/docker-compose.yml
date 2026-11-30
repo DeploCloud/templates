@@ -1,0 +1,26 @@
+services:
+  podly-pure-podcasts:
+    image: ghcr.io/podly-pure-podcasts/podly-pure-podcasts:2.12.0-lite@sha256:c5ea92f0f2fa26bd117d5734e1aecc49fe7e7d4c455f9ea9251f942ede9ae13a
+    restart: unless-stopped
+    expose:
+      - 5001
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      SERVER_THREADS: "1"
+      REQUIRE_AUTH: "true"
+      PODLY_ADMIN_USERNAME: ${PODLY_ADMIN_USERNAME}
+      PODLY_ADMIN_PASSWORD: ${PODLY_ADMIN_PASSWORD}
+      PODLY_SECRET_KEY: ${PODLY_SECRET_KEY}
+      PODLY_IPC_AUTHKEY: ${PODLY_IPC_AUTHKEY}
+    volumes:
+      - podly-instance:/app/src/instance
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5001/')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  podly-instance: {}

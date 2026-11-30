@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "podly-pure-podcasts"
+port = 5_001
+host = "${domain}"
+
+[config.env]
+PODLY_ADMIN_USERNAME = "podly_admin"
+PODLY_ADMIN_PASSWORD = "${password:24}"
+PODLY_SECRET_KEY = "${secret:64}"
+PODLY_IPC_AUTHKEY = "${secret:32}"
