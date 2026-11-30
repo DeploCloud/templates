@@ -1,0 +1,23 @@
+services:
+  sickgear:
+    image: sickgear/sickgear:latest@sha256:f65512fd1fab0ac1759b76c3e099402eb48da2c38888d6474a162440fd086a8b
+    restart: unless-stopped
+    # the image only chowns /data; fresh named volumes for /tv and /incoming are root-owned
+    entrypoint: ["/bin/sh", "-c", "chown 1000:1000 /tv /incoming && exec /entrypoint.sh sickgear.py"]
+    expose:
+      - 8081
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8081/', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    volumes:
+      - sickgear-data:/data
+      - sickgear-incoming:/incoming
+      - sickgear-tv:/tv
+
+volumes:
+  sickgear-data: {}
+  sickgear-incoming: {}
+  sickgear-tv: {}
