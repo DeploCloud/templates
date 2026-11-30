@@ -1,0 +1,23 @@
+{
+  "name": "MariaDB",
+  "shortDescription": "Self-hosted bookmark manager with tags, nested groups and smart groups, backed by a separate MariaDB database container.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "beromir",
+    "url": "https://github.com/beromir"
+  },
+  "links": {
+    "github": "https://github.com/beromir/Servas",
+    "website": "https://servas.app",
+    "docs": [
+      "https://github.com/beromir/Servas#how-to-install",
+      "https://github.com/beromir/Servas#configuration"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open /register after deployment to create your account. Registration stays open to anyone until you set SERVAS_ENABLE_REGISTRATION to false and redeploy."
+    }
+  ]
+}
