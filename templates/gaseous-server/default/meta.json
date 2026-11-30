@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Game ROM manager with metadata matching, a web library and a built-in browser emulator, backed by MariaDB.",
+  "category": "media",
+  "developedBy": {
+    "label": "Gaseous Project",
+    "url": "https://github.com/gaseous-project"
+  },
+  "links": {
+    "github": "https://github.com/gaseous-project/gaseous-server",
+    "docs": [
+      "https://github.com/gaseous-project/gaseous-server/wiki/Installation",
+      "https://github.com/gaseous-project/gaseous-server/wiki/Configuration-File",
+      "https://github.com/gaseous-project/gaseous-server/wiki/Metadata",
+      "https://github.com/gaseous-project/gaseous-server/wiki/Adding-ROMs"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Game metadata needs an IGDB API key: set IGDB_CLIENT_ID and IGDB_CLIENT_SECRET, then redeploy.",
+      "link": "https://github.com/gaseous-project/gaseous-server/wiki/Metadata"
+    },
+    {
+      "type": "warning",
+      "message": "The first visitor is asked to create the administrator account. Open the site and create it right after deploying."
+    }
+  ]
+}
