@@ -1,0 +1,36 @@
+services:
+  hollo:
+    image: ghcr.io/fedify-dev/hollo:0.9.26@sha256:a10dd500445f8c56c09c5d6b0021889e5edf71dc93228389147211b49b5e7bfc
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATABASE_URL: "postgres://hollo:${DB_PASSWORD}@hollo-db:5432/hollo"
+      SECRET_KEY: "${SECRET_KEY}"
+      BEHIND_PROXY: "true"
+      LOG_LEVEL: "${LOG_LEVEL}"
+      DRIVE_DISK: fs
+      FS_STORAGE_PATH: /var/lib/hollo
+      STORAGE_URL_BASE: "${STORAGE_URL_BASE}"
+    volumes:
+      - hollo-assets:/var/lib/hollo
+    depends_on:
+      hollo-db:
+        condition: service_healthy
+  hollo-db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hollo
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+      POSTGRES_DB: hollo
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hollo -d hollo"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - hollo-db-data:/var/lib/postgresql/data
+volumes:
+  hollo-assets: {}
+  hollo-db-data: {}
