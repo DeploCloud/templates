@@ -1,0 +1,94 @@
+services:
+  geopulse:
+    image: tess1o/geopulse-ui:2.4.0@sha256:d66d8cdb0dec3a6b4afd5b574eb51695b35938e0c8263f66c04d4c208c97f04b
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GEOPULSE_BACKEND_URL: http://geopulse-backend:8080
+      CLIENT_MAX_BODY_SIZE: 1000M
+    depends_on:
+      geopulse-backend:
+        condition: service_healthy
+
+  geopulse-backend:
+    image: tess1o/geopulse-backend:2.4.0-native@sha256:019858a83b1662b179cb150dea3d7d267906b42d4e4ddefa19d99b97c91c7f72
+    restart: unless-stopped
+    init: true
+    mem_limit: 512m
+    expose:
+      - 8080
+    environment:
+      GEOPULSE_POSTGRES_URL: jdbc:postgresql://geopulse-db:5432/geopulse
+      GEOPULSE_POSTGRES_USERNAME: geopulse
+      GEOPULSE_POSTGRES_PASSWORD: ${GEOPULSE_POSTGRES_PASSWORD}
+      GEOPULSE_PUBLIC_BASE_URL: ${GEOPULSE_PUBLIC_BASE_URL}
+      GEOPULSE_AUTH_SECURE_COOKIES: "true"
+      GEOPULSE_ADMIN_EMAIL: ${GEOPULSE_ADMIN_EMAIL}
+    volumes:
+      - geopulse-keys:/app/keys
+      - geopulse-backups:/data/geopulse-backups
+    depends_on:
+      geopulse-keygen:
+        condition: service_completed_successfully
+      geopulse-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/system/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 10s
+
+  # One-shot: creates the AES key the backend uses to encrypt stored secrets.
+  geopulse-keygen:
+    image: alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+    restart: "no"
+    volumes:
+      - geopulse-keys:/keys
+    command:
+      - sh
+      - -ec
+      - |
+        [ -s /keys/ai-encryption-key.txt ] && exit 0
+        head -c 32 /dev/urandom | base64 > /keys/ai-encryption-key.txt
+        chmod 644 /keys/ai-encryption-key.txt
+
+  geopulse-db:
+    image: postgis/postgis:18-3.6@sha256:4a43e3c3e5d55b9208240fc71db543b79c638766280c625a425bd0a2390989c4
+    restart: unless-stopped
+    shm_size: 256mb
+    environment:
+      POSTGRES_USER: geopulse
+      POSTGRES_PASSWORD: ${GEOPULSE_POSTGRES_PASSWORD}
+      POSTGRES_DB: geopulse
+    volumes:
+      - geopulse-db:/var/lib/postgresql
+    command:
+      - postgres
+      - -c
+      - timezone=UTC
+      - -c
+      - shared_buffers=256MB
+      - -c
+      - work_mem=8MB
+      - -c
+      - maintenance_work_mem=64MB
+      - -c
+      - effective_cache_size=1GB
+      - -c
+      - max_wal_size=512MB
+      - -c
+      - checkpoint_timeout=30s
+      - -c
+      - random_page_cost=1.1
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geopulse -d geopulse"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  geopulse-keys: {}
+  geopulse-backups: {}
+  geopulse-db: {}
