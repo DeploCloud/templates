@@ -1,0 +1,19 @@
+services:
+  remux:
+    image: ghcr.io/lostb1t/remux:0.42.0@sha256:f86cfff8e3903104fb9b2810386a2e609207daa13ddfe912a234182bc4dd4c3d
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      PORT: ${PORT}
+    volumes:
+      - remux-data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:3000/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  remux-data:

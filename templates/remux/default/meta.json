@@ -1,0 +1,23 @@
+{
+  "name": "Default",
+  "shortDescription": "Rust media server with a Jellyfin-compatible API that streams from Stremio add-ons, WebDAV, torrents and IPTV, with a bundled web client.",
+  "category": "media",
+  "developedBy": {
+    "label": "lostb1t",
+    "url": "https://github.com/lostb1t"
+  },
+  "links": {
+    "github": "https://github.com/lostb1t/remux",
+    "website": "https://lostb1t.github.io/remux-wiki/",
+    "docs": [
+      "https://lostb1t.github.io/remux-wiki/remux-setup-guide/",
+      "https://lostb1t.github.io/remux-wiki/remux-paradigms/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Open the app right after deploying: the startup wizard creates the first account, which becomes the administrator."
+    }
+  ]
+}
