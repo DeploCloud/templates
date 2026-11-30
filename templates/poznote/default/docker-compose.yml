@@ -1,0 +1,19 @@
+services:
+  poznote:
+    image: ghcr.io/timothepoznanski/poznote:6.161.0@sha256:51a4474a9861de3670b5c6cf59ba9102c0a4ced71debd1aa25bc7661a7c671cc
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      SQLITE_DATABASE: /var/www/html/data/database/poznote.db
+      POZNOTE_APP_URL: ${POZNOTE_APP_URL}
+    volumes:
+      - poznote-data:/var/www/html/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --tries=1 --timeout=5 -O /dev/null http://127.0.0.1/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+volumes:
+  poznote-data: {}
