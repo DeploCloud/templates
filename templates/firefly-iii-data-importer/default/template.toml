@@ -1,0 +1,18 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "firefly-iii-data-importer"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_URL = "https://${domain}"
+TRUSTED_PROXIES = "**"
+TZ = "UTC"
+FIREFLY_III_URL = ""
+VANITY_URL = ""
+FIREFLY_III_CLIENT_ID = ""
+NORDIGEN_ID = ""
+NORDIGEN_KEY = ""
+SIMPLEFIN_TOKEN = ""
