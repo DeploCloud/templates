@@ -1,0 +1,13 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "upvote-rss"
+port = 80
+host = "${domain}"
+
+[config.env]
+REDDIT_USER = ""
+REDDIT_CLIENT_ID = ""
+REDDIT_CLIENT_SECRET = ""
+TZ = "UTC"

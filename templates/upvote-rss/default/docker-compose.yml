@@ -1,0 +1,22 @@
+services:
+  upvote-rss:
+    image: ghcr.io/johnwarne/upvote-rss:v1.8.2@sha256:41fc220b484c744db06e27bb7353a0dc83492b87eebd14fc3b50906962fba14b
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      REDDIT_USER: ${REDDIT_USER}
+      REDDIT_CLIENT_ID: ${REDDIT_CLIENT_ID}
+      REDDIT_CLIENT_SECRET: ${REDDIT_CLIENT_SECRET}
+      TZ: ${TZ}
+    volumes:
+      - upvote-rss-cache:/app/cache
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:80"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  upvote-rss-cache: {}
