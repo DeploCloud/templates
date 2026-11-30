@@ -1,0 +1,6 @@
+services:
+  caddygen:
+    image: wardy784/caddygen:latest@sha256:f64af70c0ba3525e47c8166e626a5544af35309818e87b1ee8998e5eae821b40
+    restart: unless-stopped
+    expose:
+      - 80
