@@ -1,0 +1,27 @@
+services:
+  arcadedb:
+    image: arcadedata/arcadedb:26.11.1@sha256:22a049898f34f01c256b56a1ba95fb01d32e5e14755d3c4367415c8e55ae5035
+    restart: unless-stopped
+    expose:
+      - 2480
+    environment:
+      ARCADEDB_SETTINGS: "-Darcadedb.server.rootPassword=${ARCADEDB_ROOT_PASSWORD}"
+    volumes:
+      - arcadedb-databases:/home/arcadedb/databases
+      - arcadedb-config:/home/arcadedb/config
+      - arcadedb-backups:/home/arcadedb/backups
+      - arcadedb-replication:/home/arcadedb/replication
+      - arcadedb-log:/home/arcadedb/log
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:2480/api/v1/ready || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 30s
+
+volumes:
+  arcadedb-databases: {}
+  arcadedb-config: {}
+  arcadedb-backups: {}
+  arcadedb-replication: {}
+  arcadedb-log: {}
