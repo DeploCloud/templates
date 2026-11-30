@@ -1,0 +1,13 @@
+services:
+  docat:
+    image: ghcr.io/docat-org/docat:1.6.1@sha256:d7c499737fdcfe9f5e1f9b79336c14f36f0321d858bfec205d42aca91a1c4bc3
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      MAX_UPLOAD_SIZE: ${MAX_UPLOAD_SIZE}
+    volumes:
+      - docat-data:/var/docat
+
+volumes:
+  docat-data: {}
