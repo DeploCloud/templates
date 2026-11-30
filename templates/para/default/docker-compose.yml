@@ -1,0 +1,21 @@
+services:
+  para:
+    image: erudikaltd/para:1.57.1@sha256:14cfdafe0c3a972dc70c4a5105013057146cba79cd1e616f2cba987eb6cd7868
+    restart: unless-stopped
+    expose:
+      - "8080"
+    environment:
+      PARA_ENV: production
+      PARA_DAO: H2DAO
+      PARA_SEARCH: LuceneSearch
+      PARA_DB_DIR: /para/data
+      PARA_LUCENE_DIR: /para
+      PARA_APP_SECRET_KEY: ${PARA_APP_SECRET_KEY}
+      PARA_ROOT_SECRET_OVERRIDE: ${PARA_ROOT_SECRET_OVERRIDE}
+    volumes:
+      - para-data:/para/data
+      - para-lib:/para/lib
+
+volumes:
+  para-data:
+  para-lib:

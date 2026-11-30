@@ -1,0 +1,28 @@
+{
+  "name": "Default",
+  "shortDescription": "Multitenant backend server with a REST API for persistence, full-text search, users and permissions, storing data in embedded H2 and Lucene.",
+  "category": "development",
+  "developedBy": {
+    "label": "Erudika",
+    "url": "https://erudika.com"
+  },
+  "links": {
+    "github": "https://github.com/Erudika/para",
+    "website": "https://paraio.org",
+    "docs": [
+      "https://paraio.org/docs/",
+      "https://github.com/Erudika/para#docker"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "Para has no built-in UI. Sign in from the Para Web Console or para-cli with your domain as the endpoint, access key app:para and the generated PARA_ROOT_SECRET_OVERRIDE as the secret key.",
+      "link": "https://console.paraio.org"
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
