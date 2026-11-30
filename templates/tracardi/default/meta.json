@@ -1,0 +1,27 @@
+{
+  "name": "Default",
+  "shortDescription": "Open-source customer data platform that collects events, builds customer profiles and automates workflows, backed by Elasticsearch, MySQL and Redis.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Tracardi",
+    "url": "https://www.tracardi.com"
+  },
+  "links": {
+    "github": "https://github.com/Tracardi/tracardi",
+    "website": "https://www.tracardi.com",
+    "docs": [
+      "https://docs.tracardi.com/installation/opensource/",
+      "https://docs.tracardi.com/configuration/tracardi_configuration/"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit the GUI asks for the Tracardi API URL: enter https://<your-domain>/api. Then run the installer with the INSTALLATION_TOKEN value from the environment variables and create the admin account (login must be an email)."
+    },
+    {
+      "type": "info",
+      "message": "This image runs on x86_64 servers only."
+    }
+  ]
+}
