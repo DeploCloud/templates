@@ -1,0 +1,21 @@
+{
+  "name": "Default",
+  "shortDescription": "Ebook and audiobook collection manager for Usenet and BitTorrent that monitors authors and grabs, sorts and renames new books, using Hardcover metadata.",
+  "category": "media",
+  "developedBy": {
+    "label": "pennydreadful",
+    "url": "https://github.com/pennydreadful"
+  },
+  "links": {
+    "github": "https://github.com/pennydreadful/bookshelf",
+    "docs": [
+      "https://github.com/pennydreadful/bookshelf#getting-started"
+    ]
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "On first visit the web UI asks you to set up authentication; choose a username and password before using it."
+    }
+  ]
+}
