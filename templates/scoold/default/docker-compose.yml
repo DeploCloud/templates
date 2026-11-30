@@ -1,0 +1,41 @@
+services:
+  scoold:
+    image: erudikaltd/scoold:1.70.5@sha256:1f3a64de8e83aad587b2a26a98e19fb0e15603b5e6efc699b62a6e4eba970938
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      JAVA_OPTS: "${SCOOLD_JAVA_OPTS}"
+      SCOOLD_PARA_ENDPOINT: "${SCOOLD_PARA_ENDPOINT}"
+      SCOOLD_AUTOINIT_ROOT_APP_SECRET_KEY: "${PARA_ROOT_SECRET}"
+      SCOOLD_APP_SECRET_KEY: "${SCOOLD_APP_SECRET_KEY}"
+      SCOOLD_HOST_URL: "https://${DOMAIN}"
+    volumes:
+      - scoold-data:/scoold/data
+    depends_on:
+      scoold-para:
+        condition: service_healthy
+  scoold-para:
+    # 1.57.1 stops authenticating /v1/_setup/{app}, which breaks Scoold auto-init
+    image: erudikaltd/para:1.57.0@sha256:0f2a7fec2a481046eef6e9ae8f899cf9786420abc83d127d7419a0a8793ee817
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PARA_ROOT_SECRET_OVERRIDE: "${PARA_ROOT_SECRET}"
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'bash -c ''exec 3<>/dev/tcp/127.0.0.1/8080 && printf "GET /v1/_health HTTP/1.0\r\nHost: localhost\r\n\r\n" >&3 && head -n 1 <&3 | grep -q " 200"'''
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    volumes:
+      - para-data:/para/data
+      - para-lib:/para/lib
+
+volumes:
+  scoold-data: {}
+  para-data: {}
+  para-lib: {}
