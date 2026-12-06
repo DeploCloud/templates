@@ -12,11 +12,5 @@
     "docs": [
       "https://github.com/louislam/uptime-kuma/wiki"
     ]
-  },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "This variant uses Docker socket access for container monitoring."
-    }
-  ]
+  }
 }

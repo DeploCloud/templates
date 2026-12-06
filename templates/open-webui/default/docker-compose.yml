@@ -8,8 +8,6 @@ services:
       - WEBUI_SECRET_KEY=${webui_secret_key}
     volumes:
       - open-webui:/app/backend/data
-    extra_hosts:
-      - host.docker.internal:host-gateway
 
 volumes:
   open-webui: {}

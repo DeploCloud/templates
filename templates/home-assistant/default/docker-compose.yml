@@ -12,8 +12,6 @@ services:
       - ./automations.yaml:/config/automations.yaml
       - ./scripts.yaml:/config/scripts.yaml
       - ./scenes.yaml:/config/scenes.yaml
-      - /etc/localtime:/etc/localtime:ro
-      - /run/dbus:/run/dbus:ro
     stop_grace_period: 60s
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8123/"]

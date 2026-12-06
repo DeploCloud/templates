@@ -1,6 +1,6 @@
 {
-  "name": "Standalone",
-  "shortDescription": "Uptime Kuma monitoring without Docker socket access for a smaller privilege surface.",
+  "name": "Container Monitoring",
+  "shortDescription": "Uptime Kuma that can also watch the other apps on its server; it needs host access.",
   "category": "monitoring",
   "developedBy": {
     "label": "Uptime Kuma",
@@ -12,5 +12,11 @@
     "docs": [
       "https://github.com/louislam/uptime-kuma/wiki"
     ]
-  }
+  },
+  "alerts": [
+    {
+      "type": "warning",
+      "message": "This variant uses Docker socket access for container monitoring."
+    }
+  ]
 }

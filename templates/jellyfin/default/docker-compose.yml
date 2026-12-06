@@ -10,8 +10,6 @@ services:
     restart: unless-stopped
     environment:
       - JELLYFIN_PublishedServerUrl=https://${JELLYFIN_HOST}
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
 
 volumes:
   config:

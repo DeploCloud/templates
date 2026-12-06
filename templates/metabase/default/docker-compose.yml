@@ -4,8 +4,6 @@ services:
     restart: unless-stopped
     expose:
       - 3000
-    volumes:
-      - /dev/urandom:/dev/random:ro
     environment:
       MB_DB_TYPE: ${MB_DB_TYPE}
       MB_DB_DBNAME: ${MB_DB_DBNAME}
