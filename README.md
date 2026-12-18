@@ -11,6 +11,11 @@ from the environment, no host access and no special hardware, and it runs on a s
 server. One template per app, one variant unless a second one is a genuinely
 different product. If a template needs an alert to be usable, it is not ready.
 
+The one thing a deploy may ask is a value only the user has, such as the API key
+of an AI provider: declare it as an [input](#values-only-the-user-has) and the
+panel asks for it before Deploy. A password the app needs at first sign-in is
+generated in `template.toml` and read from the App's Variables.
+
 ## Adding a template
 
 Each template owns only its name. Every deployable variant owns its metadata and assets:
@@ -88,6 +93,32 @@ Write for the person deploying the app, not for an operator: what the app does,
 what people use it for, and what happens on the first visit. Keep
 `description.md` to a few sentences, with no titles, and leave out infrastructure
 words (container, volume, port, environment variable).
+
+### Values only the user has
+
+An input is a value the panel asks for before Deploy and writes into the
+variable `env`. Declare it in `meta.json`, translate its `label` and `help` under
+`translations.<locale>.inputs.<env>`, and declare the variable empty in
+`template.toml` (under `[config.env]` when the template has one, otherwise under
+`[variables]`):
+
+```json
+"inputs": [
+  {
+    "env": "OPENAI_API_KEY",
+    "label": "OpenAI API key",
+    "help": "Create one at platform.openai.com, under API keys.",
+    "secret": true
+  }
+]
+```
+
+```toml
+[config.env]
+OPENAI_API_KEY = ""
+```
+
+Panels released before inputs existed never list a variant that has them.
 
 ### Routed services
 

@@ -5,7 +5,7 @@
 ## Validation
 
 - [ ] The bundled validator passed (`./validate` on macOS and Linux, or `.\validate.cmd` on Windows).
-- [ ] It works with one click: nothing to set up outside the app, no alert needed (see [What makes the catalog](../README.md#what-makes-the-catalog)).
+- [ ] It works with one click: nothing to set up outside the app except a declared input, no alert needed (see [What makes the catalog](../README.md#what-makes-the-catalog)).
 - [ ] Every variant is written in all six languages.
 
 ## Deployment verification
