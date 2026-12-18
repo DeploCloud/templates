@@ -1,0 +1,1 @@
+Uptime Kuma controlla i tuoi siti e servizi online e ti avvisa appena uno smette di funzionare. Verifica siti, API e server all'intervallo che scegli, ricevi notifiche via email, app di chat e decine di altri canali, e condividi con i tuoi utenti una pagina di stato pubblica. Alla prima apertura scegli una delle opzioni di database integrate, poi crea l'account amministratore.

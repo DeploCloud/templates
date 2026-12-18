@@ -1,1 +1,3 @@
-IT Tools is a collection of developer and IT utilities such as encoders, converters, token and UUID generators, hash functions and network calculators. The official image serves the static web app with nginx on port 80. All tools run in the browser, so the stack is stateless and needs no volumes, accounts or setup.
+IT Tools is a collection of handy utilities for developers and IT work, gathered on one searchable page. Format and convert JSON, encode and decode Base64 and URLs, generate UUIDs, passwords and hashes, or work out network subnets.
+
+Every tool runs in your browser, so there is no account, no setup and nothing stored on the server.

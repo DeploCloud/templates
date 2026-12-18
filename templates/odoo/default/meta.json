@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Odoo business management with persistent filestore and PostgreSQL.",
+  "shortDescription": "Run sales, invoicing, inventory and more for your business from one connected suite.",
   "category": "productivity",
   "developedBy": {
     "label": "Odoo",
@@ -12,5 +12,22 @@
     "docs": [
       "https://www.odoo.com/documentation/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci vendite, fatturazione, magazzino e altro della tua azienda da un'unica suite integrata."
+    },
+    "es": {
+      "shortDescription": "Gestiona ventas, facturación, inventario y más de tu negocio desde una única suite conectada."
+    },
+    "de": {
+      "shortDescription": "Steuere Vertrieb, Rechnungen, Lager und mehr für dein Unternehmen aus einer vernetzten Suite."
+    },
+    "fr": {
+      "shortDescription": "Gérez ventes, facturation, stocks et plus encore pour votre entreprise depuis une suite unique et connectée."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie vendas, faturamento, estoque e mais da sua empresa em uma única suíte integrada."
+    }
   }
 }

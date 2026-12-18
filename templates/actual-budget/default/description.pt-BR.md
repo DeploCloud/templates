@@ -1,0 +1,1 @@
+O Actual Budget organiza suas finanças pessoais com o método dos envelopes: você decide para onde vai seu dinheiro antes de gastá-lo. Acompanhe suas contas e gastos, importe transações dos arquivos exportados pelo seu banco e mantenha o mesmo orçamento sincronizado em todos os seus dispositivos. Na primeira vez que abrir, você escolhe a senha que protege seus orçamentos.

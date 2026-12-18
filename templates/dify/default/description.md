@@ -1,1 +1,3 @@
-Dify is an open-source platform for building LLM applications, agentic workflows and RAG knowledge bases. This template runs the API, Celery worker and scheduler, web console, plugin daemon, agent backend and code sandboxes behind one nginx gateway, with PostgreSQL, Redis and Weaviate. Uploaded files, installed plugins, the database, the vector index and the agent workspaces persist on named volumes. Open /install after the first deploy to create the admin account, then add a model provider and its API key under Settings.
+Dify is a platform for building AI apps without starting from code. Design chatbots and agents, chain steps into visual workflows, and upload documents to knowledge bases so the answers draw on your own content.
+
+On your first visit you create the administrator account. Then connect the AI model provider you use, with its API key, in the settings to start building.

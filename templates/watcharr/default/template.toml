@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "watcharr"
-port = 3_080
-host = "${domain}"

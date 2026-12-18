@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "File storage, synchronization and collaboration for teams and personal data.",
+  "shortDescription": "Store, sync and share your files across devices, then add calendars, contacts and more.",
   "category": "storage",
   "developedBy": {
     "label": "Nextcloud",
@@ -13,11 +13,21 @@
       "https://docs.nextcloud.com/"
     ]
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "The deployment domain must be listed in trusted_domains.",
-      "link": "https://docs.nextcloud.com/server/stable/admin_manual/installation/installation_wizard.html"
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia, sincronizza e condividi i tuoi file su tutti i dispositivi, poi aggiungi calendari, contatti e altro."
+    },
+    "es": {
+      "shortDescription": "Guarda, sincroniza y comparte tus archivos entre dispositivos, y añade calendarios, contactos y más."
+    },
+    "de": {
+      "shortDescription": "Speichere, synchronisiere und teile deine Dateien auf allen Geräten, und ergänze Kalender, Kontakte und mehr."
+    },
+    "fr": {
+      "shortDescription": "Stockez, synchronisez et partagez vos fichiers sur tous vos appareils, puis ajoutez agendas, contacts et plus encore."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde, sincronize e compartilhe seus arquivos entre dispositivos, e adicione agendas, contatos e mais."
     }
-  ]
+  }
 }

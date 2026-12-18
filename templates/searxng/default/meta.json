@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Privacy-respecting metasearch engine that aggregates results from many search services without tracking or profiling users.",
+  "shortDescription": "Search the web privately, with results from many search engines and no tracking.",
   "category": "productivity",
   "developedBy": {
     "label": "SearXNG",
@@ -8,11 +8,23 @@
   },
   "links": {
     "github": "https://github.com/searxng/searxng",
-    "website": "https://docs.searxng.org",
-    "docs": [
-      "https://docs.searxng.org/admin/installation-docker.html",
-      "https://docs.searxng.org/admin/settings/index.html",
-      "https://docs.searxng.org/admin/settings/settings_server.html"
-    ]
+    "website": "https://docs.searxng.org"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cerca sul web in privato, con risultati da molti motori di ricerca e nessun tracciamento."
+    },
+    "es": {
+      "shortDescription": "Busca en la web con privacidad, con resultados de muchos buscadores y sin rastreo."
+    },
+    "de": {
+      "shortDescription": "Durchsuche das Web privat, mit Ergebnissen vieler Suchmaschinen und ganz ohne Tracking."
+    },
+    "fr": {
+      "shortDescription": "Cherchez sur le web en toute confidentialité, avec les résultats de nombreux moteurs et sans pistage."
+    },
+    "pt-BR": {
+      "shortDescription": "Pesquise na web com privacidade, com resultados de vários buscadores e sem rastreamento."
+    }
   }
 }

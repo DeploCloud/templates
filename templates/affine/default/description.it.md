@@ -1,0 +1,1 @@
+AFFiNE è uno spazio di lavoro in cui documenti e lavagne stanno fianco a fianco. Scrivi note e wiki, pianifica il lavoro con tabelle e bacheche kanban, abbozza idee su una tela infinita e modifica insieme al tuo team in tempo reale. Il primo account che crei diventa l'amministratore.

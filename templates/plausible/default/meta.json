@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Privacy-friendly web analytics with a lightweight dashboard.",
+  "shortDescription": "See how many people visit your websites and where they come from, without cookies.",
   "category": "analytics",
   "developedBy": {
     "label": "Plausible",
@@ -12,5 +12,22 @@
     "docs": [
       "https://plausible.io/docs"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri quante persone visitano i tuoi siti e da dove arrivano, senza cookie."
+    },
+    "es": {
+      "shortDescription": "Descubre cuántas personas visitan tus sitios web y de dónde vienen, sin cookies."
+    },
+    "de": {
+      "shortDescription": "Sieh, wie viele Menschen deine Websites besuchen und woher sie kommen, ganz ohne Cookies."
+    },
+    "fr": {
+      "shortDescription": "Découvrez combien de personnes visitent vos sites web et d'où elles viennent, sans cookies."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quantas pessoas visitam seus sites e de onde elas vêm, sem cookies."
+    }
   }
 }

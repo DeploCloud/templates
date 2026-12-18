@@ -1,1 +1,3 @@
-This deploys the build of BentoPDF, a PDF toolkit served as a static web app by an unprivileged nginx, with every tool and none of the marketing pages of the public site. All processing happens in the visitor's browser: PDFs are never uploaded, there is no account or database, and nothing persists on the server, so no volume is needed. Tools built on PyMuPDF, Ghostscript and CoherentPDF (such as PDF/A conversion, compression and PDF to Word) download their WebAssembly modules from the jsDelivr CDN at first use.
+BentoPDF is a PDF toolkit with more than 100 tools in one web page. Merge, split and reorder pages, sign documents, compress files, convert to and from other formats or make scanned pages searchable with OCR.
+
+Every file is processed in your browser and never uploaded, and there are no accounts, so nothing is stored on the server. A few tools, such as PDF to Word, download an extra component the first time you use them.

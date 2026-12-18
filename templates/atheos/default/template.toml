@@ -1,9 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "atheos"
-port = 80
-host = "${domain}"
-
-[config.env]

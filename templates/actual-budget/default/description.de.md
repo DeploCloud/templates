@@ -1,0 +1,1 @@
+Actual Budget ist eine App für private Finanzen nach der Umschlagmethode: Du legst fest, wofür dein Geld da ist, bevor du es ausgibst. Behalte Konten und Ausgaben im Blick, importiere Buchungen aus den Exportdateien deiner Bank und nutze dasselbe Budget synchron auf all deinen Geräten. Beim ersten Öffnen wählst du das Passwort, das deine Budgets schützt.

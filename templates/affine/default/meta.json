@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "AFFiNE collaborative workspace with PostgreSQL, Redis and persistent storage.",
+  "shortDescription": "Write docs, sketch on whiteboards and organize your team's knowledge in one place.",
   "category": "productivity",
   "developedBy": {
     "label": "AFFiNE",
@@ -10,7 +10,24 @@
     "github": "https://github.com/toeverything/AFFiNE",
     "website": "https://affine.pro/",
     "docs": [
-      "https://docs.affine.pro/self-host-affine"
+      "https://docs.affine.pro/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi documenti, disegna su lavagne e organizza le conoscenze del tuo team in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Escribe documentos, dibuja en pizarras y organiza el conocimiento de tu equipo en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Schreibe Dokumente, skizziere auf Whiteboards und bündle das Wissen deines Teams an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Rédigez des documents, dessinez sur des tableaux blancs et réunissez le savoir de votre équipe au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva documentos, desenhe em quadros brancos e organize o conhecimento da sua equipe em um só lugar."
+    }
   }
 }

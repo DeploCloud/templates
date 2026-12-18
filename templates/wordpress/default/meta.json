@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "WordPress website with Apache, MySQL and persistent application and database storage.",
+  "shortDescription": "Build a website or blog, publish posts and pages, and extend it with themes and plugins.",
   "category": "cms",
   "developedBy": {
     "label": "WordPress",
@@ -12,5 +12,22 @@
     "docs": [
       "https://wordpress.org/documentation/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea un sito o un blog, pubblica articoli e pagine ed estendilo con temi e plugin."
+    },
+    "es": {
+      "shortDescription": "Crea un sitio web o un blog, publica entradas y páginas, y amplíalo con temas y plugins."
+    },
+    "de": {
+      "shortDescription": "Baue eine Website oder einen Blog, veröffentliche Beiträge und Seiten und erweitere alles mit Themes und Plugins."
+    },
+    "fr": {
+      "shortDescription": "Créez un site ou un blog, publiez articles et pages, et enrichissez-le avec des thèmes et des extensions."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie um site ou blog, publique posts e páginas e amplie tudo com temas e plugins."
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Website change detection and monitoring with alerts for content changes, price drops and restocks, using a plain HTTP fetcher.",
+  "shortDescription": "Get an alert when a web page changes, a price drops or an item is back in stock.",
   "category": "monitoring",
   "developedBy": {
     "label": "dgtlmoon",
@@ -10,15 +10,24 @@
     "github": "https://github.com/dgtlmoon/changedetection.io",
     "website": "https://changedetection.io",
     "docs": [
-      "https://github.com/dgtlmoon/changedetection.io/wiki/Running-changedetection.io-behind-a-reverse-proxy",
       "https://changedetection.io/tutorials"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The web UI has no password by default. Set one under Settings > General right after deploying.",
-      "link": "https://github.com/dgtlmoon/changedetection.io/wiki"
+  "translations": {
+    "it": {
+      "shortDescription": "Ricevi un avviso quando una pagina web cambia, un prezzo scende o un prodotto torna disponibile."
+    },
+    "es": {
+      "shortDescription": "Recibe un aviso cuando una página web cambia, baja un precio o un producto vuelve a estar disponible."
+    },
+    "de": {
+      "shortDescription": "Lass dich benachrichtigen, wenn sich eine Webseite ändert, ein Preis fällt oder ein Artikel wieder auf Lager ist."
+    },
+    "fr": {
+      "shortDescription": "Recevez une alerte quand une page web change, qu'un prix baisse ou qu'un article revient en stock."
+    },
+    "pt-BR": {
+      "shortDescription": "Receba um alerta quando uma página da web mudar, um preço cair ou um produto voltar ao estoque."
     }
-  ]
+  }
 }

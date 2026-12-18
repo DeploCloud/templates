@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Uptime monitoring for websites, services and alerting channels.",
+  "shortDescription": "Get alerted the moment a website or service goes down, and share a public status page.",
   "category": "monitoring",
   "developedBy": {
     "label": "Uptime Kuma",
@@ -8,9 +8,23 @@
   },
   "links": {
     "github": "https://github.com/louislam/uptime-kuma",
-    "website": "https://uptime.kuma.pet/",
-    "docs": [
-      "https://github.com/louislam/uptime-kuma/wiki"
-    ]
+    "website": "https://uptime.kuma.pet/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ricevi un avviso appena un sito o un servizio online smette di funzionare e condividi una pagina di stato pubblica."
+    },
+    "es": {
+      "shortDescription": "Recibe un aviso en cuanto una web o un servicio deja de funcionar y comparte una página de estado pública."
+    },
+    "de": {
+      "shortDescription": "Werde sofort benachrichtigt, wenn eine Website oder ein Dienst ausfällt, und teile eine öffentliche Statusseite."
+    },
+    "fr": {
+      "shortDescription": "Soyez alerté dès qu'un site ou un service tombe en panne, et partagez une page de statut publique."
+    },
+    "pt-BR": {
+      "shortDescription": "Receba um alerta assim que um site ou serviço sair do ar e compartilhe uma página de status pública."
+    }
   }
 }

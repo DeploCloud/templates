@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "High-performance photo and video backup for phones and personal libraries.",
+  "shortDescription": "Back up photos and videos from your phone automatically and browse them in a private gallery.",
   "category": "media",
   "developedBy": {
     "label": "Immich",
@@ -10,14 +10,24 @@
     "github": "https://github.com/immich-app/immich",
     "website": "https://immich.app/",
     "docs": [
-      "https://immich.app/docs/overview/introduction"
+      "https://docs.immich.app/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "At least 6 GB RAM is recommended; use the no-machine-learning variant on hosts with only 4 GB.",
-      "link": "https://docs.immich.app/install/requirements/"
+  "translations": {
+    "it": {
+      "shortDescription": "Fai il backup automatico di foto e video dal telefono e sfogliali in una galleria privata."
+    },
+    "es": {
+      "shortDescription": "Haz una copia de seguridad automática de las fotos y videos de tu teléfono y explóralos en una galería privada."
+    },
+    "de": {
+      "shortDescription": "Sichere Fotos und Videos von deinem Smartphone automatisch und stöbere in einer privaten Galerie."
+    },
+    "fr": {
+      "shortDescription": "Sauvegardez automatiquement les photos et vidéos de votre téléphone et parcourez-les dans une galerie privée."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça backup automático das fotos e vídeos do celular e veja tudo em uma galeria privada."
     }
-  ]
+  }
 }

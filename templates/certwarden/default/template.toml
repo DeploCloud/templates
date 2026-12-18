@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "certwarden"
-port = 4_050
-host = "${domain}"

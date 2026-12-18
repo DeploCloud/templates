@@ -1,0 +1,1 @@
+Plausible é uma ferramenta de análise web simples e que respeita a privacidade. Ela conta visitantes, páginas mais vistas, origens de tráfego e países em um painel claro, sem cookies e sem coletar dados pessoais. Na primeira visita você cria sua conta, depois adiciona um site e cola nas suas páginas o pequeno script fornecido para começar a contar as visitas.

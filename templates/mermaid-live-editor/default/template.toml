@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "mermaid-live-editor"
-port = 8_080
-host = "${domain}"

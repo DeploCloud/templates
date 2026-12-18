@@ -1,1 +1,1 @@
-Linkwarden collaborative bookmark manager with persistent link metadata and archived resources.
+Linkwarden is a bookmark manager that keeps a copy of every page you save, such as a screenshot, a PDF or a readable version, so you can still read it after the original changes or disappears. Sort links into collections and tags, and share collections with others to build a reading list together. Start by creating your account on the sign-up page.

@@ -1,0 +1,1 @@
+draw.io est un éditeur de diagrammes qui fonctionne dans votre navigateur. Dessinez des logigrammes, des organigrammes, des schémas réseau et des maquettes à partir d'une vaste bibliothèque de formes, puis exportez-les en PNG ou en SVG. Il n'y a pas de compte et rien n'est stocké sur le serveur : enregistrez vos diagrammes sur votre appareil pour les conserver.

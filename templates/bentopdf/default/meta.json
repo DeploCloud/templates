@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "PDF toolkit with over 100 tools to merge, split, edit, sign, convert, compress and OCR PDFs, all processed in the visitor's browser.",
+  "shortDescription": "Merge, split, sign, compress and convert PDFs in your browser, without uploading a single file.",
   "category": "productivity",
   "developedBy": {
     "label": "BentoPDF",
@@ -10,14 +10,24 @@
     "github": "https://github.com/alam00000/bentopdf",
     "website": "https://www.bentopdf.com/",
     "docs": [
-      "https://www.bentopdf.com/docs",
-      "https://www.bentopdf.com/docs/self-hosting/docker"
+      "https://www.bentopdf.com/docs"
     ]
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "Files are never stored on the server: every tool runs in the browser and results must be downloaded before closing the tab. Some advanced tools and OCR load their WebAssembly modules and language data from the jsDelivr CDN, so visitors need internet access."
+  "translations": {
+    "it": {
+      "shortDescription": "Unisci, dividi, firma, comprimi e converti PDF nel browser, senza caricare nessun file."
+    },
+    "es": {
+      "shortDescription": "Une, divide, firma, comprime y convierte PDF en tu navegador, sin subir ningún archivo."
+    },
+    "de": {
+      "shortDescription": "PDFs direkt im Browser zusammenführen, teilen, signieren, komprimieren und umwandeln, ganz ohne Upload."
+    },
+    "fr": {
+      "shortDescription": "Fusionnez, divisez, signez, compressez et convertissez vos PDF dans le navigateur, sans rien téléverser."
+    },
+    "pt-BR": {
+      "shortDescription": "Junte, divida, assine, comprima e converta PDFs no navegador, sem enviar nenhum arquivo."
     }
-  ]
+  }
 }

@@ -1,2 +1,1 @@
-n8n is a visual workflow automation platform for connecting applications and APIs. This template
-includes the n8n service and persistent storage for its workflows, credentials and execution data.
+n8n is a workflow automation tool with a visual editor. Connect hundreds of apps and APIs, start workflows on a schedule or from a webhook, and add your own JavaScript or Python steps when you need more control. The first account you create becomes the owner.

@@ -1,3 +1,3 @@
-NocoDB turns a local SQLite database into a browser-based workspace for tables, views and APIs.
-This lightweight variant persists its application data and is suited to evaluation or small
-workloads; use the PostgreSQL variant for a production-shaped deployment.
+NocoDB gives your team a spreadsheet-style workspace for organizing data in tables. Switch between grid, kanban, gallery, calendar and form views, link records across tables, and reach your data through an automatically generated API.
+
+Data is kept in a built-in database that suits personal use and small teams. The first account you create becomes the administrator.

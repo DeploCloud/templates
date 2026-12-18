@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Twenty CRM with its API, worker, PostgreSQL and Redis services.",
+  "shortDescription": "Track companies, contacts and deals in a flexible CRM that your whole team can use.",
   "category": "productivity",
   "developedBy": {
     "label": "Twenty",
@@ -10,7 +10,24 @@
     "github": "https://github.com/twentyhq/twenty",
     "website": "https://twenty.com/",
     "docs": [
-      "https://docs.twenty.com/developers/self-host/capabilities/docker-compose"
+      "https://twenty.com/user-guide"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci aziende, contatti e trattative in un CRM flessibile che tutto il tuo team può usare."
+    },
+    "es": {
+      "shortDescription": "Gestiona empresas, contactos y oportunidades en un CRM flexible que todo tu equipo puede usar."
+    },
+    "de": {
+      "shortDescription": "Verwalte Firmen, Kontakte und Deals in einem flexiblen CRM, das dein ganzes Team nutzen kann."
+    },
+    "fr": {
+      "shortDescription": "Suivez entreprises, contacts et affaires dans un CRM flexible que toute votre équipe peut utiliser."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe empresas, contatos e negócios em um CRM flexível que toda a sua equipe pode usar."
+    }
   }
 }

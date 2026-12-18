@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "omni-tools"
-port = 80
-host = "${domain}"

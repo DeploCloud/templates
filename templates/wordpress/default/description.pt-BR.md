@@ -1,0 +1,1 @@
+WordPress é uma plataforma de publicação para sites e blogs. Escreva posts e páginas em um editor visual, mude a aparência com temas e adicione recursos como formulários, galerias ou uma loja virtual com plugins. Na primeira visita o WordPress pede o título do site e cria sua conta de administrador. Você pode enviar arquivos de até 64 MB.

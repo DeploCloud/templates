@@ -1,1 +1,1 @@
-Mattermost team collaboration server with persistent files and PostgreSQL-backed application data.
+Mattermost is an open source team chat for working together in channels, threads and direct messages. Share files, search past conversations and connect the desktop and mobile apps to your own address. The first account you create becomes the administrator, and you can bring in the rest of the team with an invite link from inside Mattermost.

@@ -1,0 +1,1 @@
+Nextcloud é uma nuvem privada para seus arquivos: guarde, sincronize com as apps de desktop e celular e compartilhe com sua equipe ou por link. A loja de apps integrada adiciona agendas, contatos, notas e muito mais. Na primeira visita, ele pede que você crie a conta de administrador.

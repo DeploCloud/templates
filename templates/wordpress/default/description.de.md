@@ -1,0 +1,1 @@
+WordPress ist eine Publishing-Plattform für Websites und Blogs. Schreibe Beiträge und Seiten in einem visuellen Editor, ändere das Aussehen mit Themes und ergänze Funktionen wie Formulare, Galerien oder einen Onlineshop mit Plugins. Beim ersten Aufruf fragt WordPress nach dem Titel deiner Website und legt dein Administratorkonto an. Du kannst Dateien bis 64 MB hochladen.

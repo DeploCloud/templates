@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open source invoicing for individuals and businesses: estimates, invoices, recurring billing, payments and expenses, stored in SQLite.",
+  "shortDescription": "Create estimates and invoices, bill clients on a schedule and keep track of payments and expenses.",
   "category": "finance",
   "developedBy": {
     "label": "InvoiceShelf",
@@ -10,15 +10,24 @@
     "github": "https://github.com/InvoiceShelf/InvoiceShelf",
     "website": "https://invoiceshelf.com",
     "docs": [
-      "https://docs.invoiceshelf.com/installation.html",
-      "https://github.com/InvoiceShelf/docker"
+      "https://docs.invoiceshelf.com/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Open the app after deployment to run the installation wizard. Keep the prefilled SQLite path in the database step; the wizard then creates the administrator account and company. The wizard is open to anyone who reaches the URL until it is finished, so complete it right after deployment.",
-      "link": "https://docs.invoiceshelf.com/installation.html"
+  "translations": {
+    "it": {
+      "shortDescription": "Crea preventivi e fatture, imposta la fatturazione ricorrente e tieni traccia di pagamenti e spese."
+    },
+    "es": {
+      "shortDescription": "Crea presupuestos y facturas, programa facturas recurrentes y controla pagos y gastos."
+    },
+    "de": {
+      "shortDescription": "Erstelle Angebote und Rechnungen, richte wiederkehrende Rechnungen ein und behalte Zahlungen und Ausgaben im Blick."
+    },
+    "fr": {
+      "shortDescription": "Créez devis et factures, programmez la facturation récurrente et suivez paiements et dépenses."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie orçamentos e faturas, programe cobranças recorrentes e acompanhe pagamentos e despesas."
     }
-  ]
+  }
 }

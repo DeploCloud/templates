@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "moodist"
-port = 8_080
-host = "${domain}"

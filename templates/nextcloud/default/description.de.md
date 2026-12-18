@@ -1,0 +1,1 @@
+Nextcloud ist eine private Cloud für deine Dateien: Speichere sie, synchronisiere sie mit den Desktop- und Mobil-Apps und teile sie mit deinem Team oder per Link. Über den eingebauten App-Store kommen Kalender, Kontakte, Notizen und vieles mehr dazu. Beim ersten Aufruf legst du das Administratorkonto an.

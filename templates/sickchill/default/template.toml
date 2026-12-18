@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "sickchill"
-port = 8_081
-host = "${domain}"

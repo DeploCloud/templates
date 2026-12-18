@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "gridcraft"
-port = 8_080
-host = "${domain}"

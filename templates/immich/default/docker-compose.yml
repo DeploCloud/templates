@@ -3,6 +3,7 @@ services:
     image: ghcr.io/immich-app/immich-server:v3.3.5@sha256:485d546a2e31d6a8b4db8423fcba5c109de8c218d93410af115fd1ccfc4352a6
     volumes:
       - immich-library:/data
+      - /etc/localtime:/etc/localtime:ro
     depends_on:
       immich-redis:
         condition: service_healthy
@@ -18,14 +19,6 @@ services:
       REDIS_PORT: ${REDIS_PORT}
       REDIS_DBINDEX: ${REDIS_DBINDEX}
       TZ: ${TZ}
-    restart: unless-stopped
-    healthcheck:
-      disable: false
-
-  immich-machine-learning:
-    image: ghcr.io/immich-app/immich-machine-learning:v3.3.5@sha256:5b28c9352c8374b8a1ed96fbdd8d6755fea6e43510ec43fdf6538aa02ea40f56
-    volumes:
-      - immich-model-cache:/cache
     restart: unless-stopped
     healthcheck:
       disable: false
@@ -59,7 +52,6 @@ services:
     restart: unless-stopped
 
 volumes:
-  immich-model-cache:
   immich-postgres:
   immich-library:
   immich-redis-data:

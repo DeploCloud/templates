@@ -1,0 +1,1 @@
+Ghostfolio è uno strumento di finanza personale per tenere sotto controllo i tuoi investimenti. Registra azioni, ETF e criptovalute che hai presso broker e conti diversi, poi segui nel tempo rendimento, ripartizione e dividendi. Il primo utente che crei diventa l'amministratore; conserva il token di sicurezza mostrato alla registrazione, perché ti serve per accedere di nuovo.

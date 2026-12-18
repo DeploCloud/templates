@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Browser-based database entity relationship diagram editor that imports and exports SQL, served as the official static web app.",
+  "shortDescription": "Draw database diagrams in your browser, then export them as SQL or import an existing schema.",
   "category": "development",
   "developedBy": {
     "label": "drawDB",
@@ -10,14 +10,24 @@
     "github": "https://github.com/drawdb-io/drawdb",
     "website": "https://drawdb.app",
     "docs": [
-      "https://github.com/drawdb-io/drawdb#docker-build",
-      "https://www.drawdb.app/docs/how-it-works"
+      "https://www.drawdb.app/docs/"
     ]
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "Diagrams are stored in each browser, not on the server. Export them to files to keep them across browsers and devices."
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna diagrammi di database nel browser, poi esportali in SQL o importa uno schema esistente."
+    },
+    "es": {
+      "shortDescription": "Dibuja diagramas de bases de datos en el navegador y expórtalos a SQL, o importa un esquema existente."
+    },
+    "de": {
+      "shortDescription": "Zeichne Datenbankdiagramme im Browser und exportiere sie als SQL, oder importiere ein bestehendes Schema."
+    },
+    "fr": {
+      "shortDescription": "Dessinez vos schémas de base de données dans le navigateur, puis exportez-les en SQL ou importez un schéma existant."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe diagramas de banco de dados no navegador e exporte para SQL, ou importe um esquema existente."
     }
-  ]
+  }
 }

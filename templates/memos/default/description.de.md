@@ -1,0 +1,1 @@
+Memos ist eine schlanke Notiz-App, um Gedanken festzuhalten, sobald sie kommen. Schreibe kurze Notizen in Markdown, ordne sie mit Tags und halte jede privat oder teile sie mit anderen. Alles landet in einer einfachen, durchsuchbaren Timeline. Das erste Konto, das du anlegst, wird zum Administrator.

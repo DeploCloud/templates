@@ -1,2 +1,1 @@
-Home Assistant Container is a home automation hub. The configuration and automation
-files are materialized by the template, while the rest of `/config` stays on a persistent volume.
+Home Assistant is an open-source hub that brings your smart home together in one place. Control lights, sensors and appliances from a single dashboard, and create automations that react to the time of day, who is home or a change in a sensor. On first visit you create the owner account. Devices are not discovered on their own, so you add each one from the settings.

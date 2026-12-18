@@ -1,0 +1,1 @@
+O Linkwarden é um gerenciador de favoritos que guarda uma cópia de cada página salva, como captura de tela, PDF ou versão para leitura, para você continuar lendo mesmo se o original mudar ou sumir. Organize os links em coleções e tags e compartilhe coleções com outras pessoas para montar juntos uma lista de leitura. Para começar, crie sua conta na página de cadastro.

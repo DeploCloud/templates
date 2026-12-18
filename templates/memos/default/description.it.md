@@ -1,0 +1,1 @@
+Memos è un'app leggera per prendere appunti e fissare i pensieri appena arrivano. Scrivi note brevi in Markdown, organizzale con i tag e tieni ognuna privata o condividila con altre persone. Tutto finisce in una semplice timeline in cui puoi cercare. Il primo account che crei diventa l'amministratore.

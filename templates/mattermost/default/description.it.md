@@ -1,0 +1,1 @@
+Mattermost è una chat open source per lavorare in team con canali, thread e messaggi diretti. Condividi file, cerca nelle conversazioni passate e collega le app desktop e mobile al tuo indirizzo. Il primo account che crei diventa l'amministratore, e puoi far entrare il resto del team con un link di invito direttamente da Mattermost.

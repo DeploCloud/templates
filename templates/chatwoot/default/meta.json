@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Complete Chatwoot production stack with Rails, Sidekiq, PostgreSQL and Redis.",
+  "shortDescription": "Answer website chat, email and messaging apps from one shared team inbox.",
   "category": "communication",
   "developedBy": {
     "label": "Chatwoot",
@@ -10,13 +10,24 @@
     "github": "https://github.com/chatwoot/chatwoot",
     "website": "https://www.chatwoot.com/",
     "docs": [
-      "https://developers.chatwoot.com/self-hosted/deployment/docker"
+      "https://chatwoot.help/hc/user-guide/en"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "This stack needs at least 4 GB of RAM and should be served behind HTTPS before production use."
+  "translations": {
+    "it": {
+      "shortDescription": "Rispondi a chat del sito, email e app di messaggistica da un'unica casella condivisa del team."
+    },
+    "es": {
+      "shortDescription": "Responde al chat de tu web, al correo y a las apps de mensajería desde una bandeja de entrada compartida."
+    },
+    "de": {
+      "shortDescription": "Beantworte Website-Chat, E-Mails und Messenger-Nachrichten in einem gemeinsamen Team-Posteingang."
+    },
+    "fr": {
+      "shortDescription": "Répondez au chat de votre site, aux e-mails et aux messageries depuis une boîte de réception partagée."
+    },
+    "pt-BR": {
+      "shortDescription": "Responda ao chat do site, a e-mails e a aplicativos de mensagens em uma caixa de entrada compartilhada."
     }
-  ]
+  }
 }

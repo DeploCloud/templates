@@ -1,0 +1,1 @@
+Infisical est un gestionnaire de secrets pour les équipes. Stockez de façon chiffrée vos clés d'API, mots de passe et réglages d'apps, gardez des valeurs distinctes pour le développement et la production, choisissez qui peut voir chacune et revenez à n'importe quelle version précédente. Le premier compte avec lequel vous vous inscrivez devient l'administrateur.

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open source wealth management app to track stocks, ETFs and crypto across accounts, backed by PostgreSQL and Redis.",
+  "shortDescription": "Track your stocks, ETFs and crypto across every account in one clear portfolio.",
   "category": "finance",
   "developedBy": {
     "label": "Ghostfolio",
@@ -10,15 +10,24 @@
     "github": "https://github.com/ghostfolio/ghostfolio",
     "website": "https://ghostfol.io",
     "docs": [
-      "https://github.com/ghostfolio/ghostfolio#self-hosting",
-      "https://ghostfol.io/en/faq/self-hosting"
+      "https://ghostfol.io/en/faq"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The first user created via Get Started gets the ADMIN role. Sign-in uses a security token shown once at sign-up, so store it safely.",
-      "link": "https://github.com/ghostfolio/ghostfolio#setup"
+  "translations": {
+    "it": {
+      "shortDescription": "Segui azioni, ETF e criptovalute di tutti i tuoi conti in un unico portafoglio chiaro."
+    },
+    "es": {
+      "shortDescription": "Sigue tus acciones, ETF y criptomonedas de todas tus cuentas en una sola cartera clara."
+    },
+    "de": {
+      "shortDescription": "Behalte Aktien, ETFs und Krypto aus all deinen Depots in einem übersichtlichen Portfolio im Blick."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos actions, ETF et cryptomonnaies de tous vos comptes dans un seul portefeuille clair."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas ações, ETFs e criptomoedas de todas as contas em uma única carteira."
     }
-  ]
+  }
 }

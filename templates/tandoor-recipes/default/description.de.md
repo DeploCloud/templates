@@ -1,0 +1,1 @@
+Tandoor Recipes ist eine Rezeptverwaltung für deine Küche und deinen Haushalt. Importiere Rezepte direkt von Kochwebsites, plane die Mahlzeiten der Woche und mach daraus eine gemeinsame Einkaufsliste. Beim ersten Aufruf legst du das Administratorkonto an; der erste Start kann ein paar Minuten dauern.

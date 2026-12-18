@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "IT asset and license management with check-in/check-out tracking, audits and a REST API, backed by MariaDB.",
+  "shortDescription": "Track company hardware, software licenses and accessories, and who has each one checked out.",
   "category": "productivity",
   "developedBy": {
     "label": "Grokability",
@@ -10,21 +10,24 @@
     "github": "https://github.com/grokability/snipe-it",
     "website": "https://snipeitapp.com",
     "docs": [
-      "https://snipe-it.readme.io/docs/docker",
-      "https://snipe-it.readme.io/docs/configuration",
-      "https://snipe-it.readme.io/docs/getting-started"
+      "https://snipe-it.readme.io/docs"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Open the app right after deployment: the setup wizard creates the first administrator account, and whoever completes it first becomes the admin.",
-      "link": "https://snipe-it.readme.io/docs/getting-started"
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di hardware aziendale, licenze software e accessori, e di chi ha in uso ciascun elemento."
     },
-    {
-      "type": "warning",
-      "message": "Outgoing email is written to the container log by default. Set MAIL_MAILER to smtp and fill in the MAIL_* variables to send password resets and notifications.",
-      "link": "https://snipe-it.readme.io/docs/configuration"
+    "es": {
+      "shortDescription": "Controla el hardware, las licencias de software y los accesorios de la empresa, y quién tiene cada uno."
+    },
+    "de": {
+      "shortDescription": "Behalte Hardware, Softwarelizenzen und Zubehör deiner Firma im Blick, und wer gerade was ausgeliehen hat."
+    },
+    "fr": {
+      "shortDescription": "Suivez le matériel, les licences logicielles et les accessoires de l'entreprise, et qui utilise quoi."
+    },
+    "pt-BR": {
+      "shortDescription": "Controle o hardware, as licenças de software e os acessórios da empresa, e quem está com cada item."
     }
-  ]
+  }
 }

@@ -1,21 +1,29 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight password manager server with persistent encrypted vault data.",
+  "shortDescription": "Keep your passwords in your own encrypted vault, synced across all your devices.",
   "category": "security",
   "developedBy": {
     "label": "Vaultwarden",
     "url": "https://github.com/dani-garcia"
   },
   "links": {
-    "github": "https://github.com/dani-garcia/vaultwarden",
-    "docs": [
-      "https://github.com/dani-garcia/vaultwarden/wiki"
-    ]
+    "github": "https://github.com/dani-garcia/vaultwarden"
   },
-  "alerts": [
-    {
-      "type": "destructive",
-      "message": "HTTPS is required before connecting password-manager clients; use the generated secure domain."
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni le tue password in una cassaforte cifrata tutta tua, sincronizzata su tutti i tuoi dispositivi."
+    },
+    "es": {
+      "shortDescription": "Guarda tus contraseñas en tu propia bóveda cifrada, sincronizada en todos tus dispositivos."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Passwörter in deinem eigenen verschlüsselten Tresor auf, synchronisiert auf all deinen Geräten."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos mots de passe dans votre propre coffre chiffré, synchronisé sur tous vos appareils."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde suas senhas no seu próprio cofre criptografado, sincronizado em todos os seus dispositivos."
     }
-  ]
+  }
 }

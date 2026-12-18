@@ -1,0 +1,1 @@
+Actual Budget è un'app per le finanze personali basata sul metodo delle buste: decidi dove vanno i tuoi soldi prima di spenderli. Tieni traccia di conti e spese, importa i movimenti dai file esportati dalla tua banca e ritrova lo stesso budget sincronizzato su tutti i tuoi dispositivi. Al primo accesso scegli la password che protegge i tuoi budget.

@@ -1,0 +1,1 @@
+Linkwarden è un gestore di segnalibri che conserva una copia di ogni pagina che salvi, come screenshot, PDF o versione leggibile, così puoi rileggerla anche se l'originale cambia o sparisce. Organizza i link in raccolte e tag, e condividi le raccolte con altre persone per costruire insieme una lista di letture. Per iniziare, crea il tuo account dalla pagina di registrazione.

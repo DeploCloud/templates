@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Personal subscription tracker for recurring expenses, budgets, payment reminders and spending statistics, backed by SQLite.",
+  "shortDescription": "Track your subscriptions and recurring bills, with payment reminders and spending stats.",
   "category": "finance",
   "developedBy": {
     "label": "Miguel Ribeiro",
@@ -8,17 +8,23 @@
   },
   "links": {
     "github": "https://github.com/ellite/Wallos",
-    "website": "https://wallosapp.com",
-    "docs": [
-      "https://github.com/ellite/Wallos#docker-compose",
-      "https://github.com/ellite/Wallos#usage",
-      "https://api.wallosapp.com/"
-    ]
+    "website": "https://wallosapp.com"
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Open the app right after deploying and register the first account: it becomes the administrator."
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di abbonamenti e spese ricorrenti, con promemoria dei pagamenti e statistiche di spesa."
+    },
+    "es": {
+      "shortDescription": "Controla tus suscripciones y pagos recurrentes, con recordatorios de pago y estadísticas de gasto."
+    },
+    "de": {
+      "shortDescription": "Behalte Abos und wiederkehrende Kosten im Blick, mit Zahlungserinnerungen und Ausgabenstatistiken."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos abonnements et dépenses récurrentes, avec rappels de paiement et statistiques de dépenses."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas assinaturas e contas recorrentes, com lembretes de pagamento e estatísticas de gastos."
     }
-  ]
+  }
 }

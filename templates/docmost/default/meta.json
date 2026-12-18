@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Collaborative wiki with persistent attachments and PostgreSQL.",
+  "shortDescription": "A shared wiki where your team writes, organizes and edits documents together in real time.",
   "category": "productivity",
   "developedBy": {
     "label": "Docmost",
@@ -12,5 +12,22 @@
     "docs": [
       "https://docmost.com/docs/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un wiki condiviso dove il tuo team scrive, organizza e modifica documenti insieme in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Una wiki compartida para que tu equipo escriba, organice y edite documentos en tiempo real."
+    },
+    "de": {
+      "shortDescription": "Ein gemeinsames Wiki, in dem dein Team Dokumente in Echtzeit zusammen schreibt, ordnet und bearbeitet."
+    },
+    "fr": {
+      "shortDescription": "Un wiki partagé où votre équipe rédige, organise et modifie des documents ensemble en temps réel."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma wiki compartilhada para sua equipe escrever, organizar e editar documentos em tempo real."
+    }
   }
 }

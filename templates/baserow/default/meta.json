@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "No-code database and application builder with a spreadsheet-like interface, run from the all-in-one image with embedded PostgreSQL and Redis on one persistent volume.",
+  "shortDescription": "Build databases and simple apps without code, in an interface that feels like a spreadsheet.",
   "category": "database",
   "developedBy": {
     "label": "Baserow",
@@ -10,14 +10,24 @@
     "github": "https://github.com/baserow/baserow",
     "website": "https://baserow.io",
     "docs": [
-      "https://baserow.io/docs/installation/install-with-docker",
-      "https://baserow.io/docs/installation/configuration"
+      "https://baserow.io/user-docs"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The first account that signs up becomes the instance admin. Create it right after deploying, then restrict sign-ups in the admin settings if the instance is private."
+  "translations": {
+    "it": {
+      "shortDescription": "Crea database e semplici app senza scrivere codice, in un'interfaccia simile a un foglio di calcolo."
+    },
+    "es": {
+      "shortDescription": "Crea bases de datos y apps sencillas sin programar, en una interfaz parecida a una hoja de cálculo."
+    },
+    "de": {
+      "shortDescription": "Erstelle Datenbanken und einfache Apps ohne Code, in einer Oberfläche, die sich wie eine Tabellenkalkulation anfühlt."
+    },
+    "fr": {
+      "shortDescription": "Créez des bases de données et des apps simples sans coder, dans une interface proche d'un tableur."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie bancos de dados e apps simples sem programar, em uma interface parecida com uma planilha."
     }
-  ]
+  }
 }

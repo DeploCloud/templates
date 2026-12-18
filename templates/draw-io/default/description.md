@@ -1,3 +1,1 @@
-draw.io is a browser-based diagramming and whiteboarding application for flowcharts, architecture
-diagrams and wireframes. The self-contained image includes the editor and its optional export
-integration; the editor itself does not require an application database.
+draw.io is a diagram editor that runs in your browser. Draw flowcharts, org charts, network diagrams and wireframes from a large library of shapes, then export them as PNG or SVG. There are no accounts and nothing is stored on the server, so save your diagrams to your device to keep them.

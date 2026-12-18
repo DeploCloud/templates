@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "To-do list and time tracker with timeboxing, focus mode and Jira, GitLab and GitHub integrations, served as a browser web app.",
+  "shortDescription": "A to-do list and time tracker with focus mode and Jira, GitHub and GitLab integrations.",
   "category": "productivity",
   "developedBy": {
     "label": "Johannes Millan",
@@ -8,17 +8,23 @@
   },
   "links": {
     "github": "https://github.com/super-productivity/super-productivity",
-    "website": "https://super-productivity.com/",
-    "docs": [
-      "https://github.com/super-productivity/super-productivity/wiki/2.13-Run-with-Docker",
-      "https://github.com/super-productivity/super-productivity/wiki/2.09-Configure-Sync-Backend"
-    ]
+    "website": "https://super-productivity.com/"
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Tasks are stored only in each browser's local storage, not on the server. Configure a sync provider in the app to share or back up your data; the sync server must allow this domain as a CORS origin.",
-      "link": "https://github.com/super-productivity/super-productivity/wiki/2.09-Configure-Sync-Backend"
+  "translations": {
+    "it": {
+      "shortDescription": "Lista di cose da fare e time tracker con modalità focus e integrazioni con Jira, GitHub e GitLab."
+    },
+    "es": {
+      "shortDescription": "Lista de tareas y control de tiempo con modo concentración e integraciones con Jira, GitHub y GitLab."
+    },
+    "de": {
+      "shortDescription": "To-do-Liste und Zeiterfassung mit Fokusmodus und Integrationen für Jira, GitHub und GitLab."
+    },
+    "fr": {
+      "shortDescription": "Liste de tâches et suivi du temps avec mode concentration et intégrations Jira, GitHub et GitLab."
+    },
+    "pt-BR": {
+      "shortDescription": "Lista de tarefas e controle de tempo com modo foco e integrações com Jira, GitHub e GitLab."
     }
-  ]
+  }
 }

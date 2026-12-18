@@ -1,6 +1,1 @@
-Twenty is an open-source CRM for managing companies, people and sales workflows. This template uses
-the documented layout: an API server, background worker, PostgreSQL database and Redis.
-Files are stored on a persistent local volume and the application is exposed through the generated
-domain.
-
-After upgrading an existing instance to v2.51.0, run `docker compose exec twenty-server yarn command:prod upgrade:2-51:migrate-rich-text-to-tiptap` once to migrate stored rich-text records.
+Twenty is an open-source CRM for keeping track of the companies, people and deals your team works with. Follow opportunities on a pipeline board, log notes and tasks on every record, and add your own fields and objects so it fits the way you work. The first account you create sets up your workspace, and you can invite teammates from Settings.

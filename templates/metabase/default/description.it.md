@@ -1,0 +1,1 @@
+Metabase trasforma i dati dei tuoi database in grafici e dashboard che chiunque nel team può leggere. Fai domande con un editor visuale a clic o in SQL, raccogli le risposte nelle dashboard e condividile con i colleghi. Al primo accesso una breve configurazione crea l'account amministratore, e i dati di esempio inclusi ti permettono di provare tutto prima di collegare i tuoi.

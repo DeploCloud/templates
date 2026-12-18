@@ -1,0 +1,1 @@
+Chatwoot ist eine Kundensupport-Plattform, die Gespräche aus deinem Website-Chat, aus E-Mails und Messenger-Apps in einem gemeinsamen Posteingang bündelt. Dein Team kann Gespräche zuweisen, mit gespeicherten Antworten schneller reagieren und Notizen zu jedem Kunden festhalten. Das erste Konto, das du erstellst, wird zum Administrator.

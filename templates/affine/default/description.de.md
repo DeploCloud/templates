@@ -1,0 +1,1 @@
+AFFiNE ist ein Arbeitsbereich, in dem Dokumente und Whiteboards nebeneinander stehen. Schreibe Notizen und Wikis, plane Arbeit in Tabellen und Kanban-Boards, skizziere Ideen auf einer endlosen Leinwand und bearbeite alles in Echtzeit gemeinsam mit deinem Team. Das erste Konto, das du erstellst, wird zum Administrator.

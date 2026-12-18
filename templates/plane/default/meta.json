@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Project management workspace for issues, sprints, roadmaps and team collaboration.",
+  "shortDescription": "Plan and track your team's work with issues, sprints, modules and shared pages.",
   "category": "productivity",
   "developedBy": {
     "label": "Plane",
@@ -10,13 +10,24 @@
     "github": "https://github.com/makeplane/plane",
     "website": "https://plane.so/",
     "docs": [
-      "https://developers.plane.so/self-hosting/methods/docker-compose"
+      "https://docs.plane.so/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The bundled stack needs at least 2 vCPUs and 4 GB RAM."
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica e segui il lavoro del team con attività, sprint, moduli e pagine condivise."
+    },
+    "es": {
+      "shortDescription": "Planifica y sigue el trabajo de tu equipo con tareas, sprints, módulos y páginas compartidas."
+    },
+    "de": {
+      "shortDescription": "Die Arbeit deines Teams planen und verfolgen, mit Aufgaben, Sprints, Modulen und gemeinsamen Seiten."
+    },
+    "fr": {
+      "shortDescription": "Planifiez et suivez le travail de votre équipe avec tickets, sprints, modules et pages partagées."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje e acompanhe o trabalho da sua equipe com tarefas, sprints, módulos e páginas compartilhadas."
     }
-  ]
+  }
 }

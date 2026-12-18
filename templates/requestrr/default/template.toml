@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "requestrr"
-port = 4545
-host = "${domain}"

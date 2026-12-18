@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "synclounge"
-port = 8_088
-host = "${domain}"

@@ -1,0 +1,1 @@
+draw.io ist ein Diagramm-Editor, der im Browser läuft. Zeichne Flussdiagramme, Organigramme, Netzwerkpläne und Wireframes mit einer großen Formenbibliothek und exportiere sie anschließend als PNG oder SVG. Es gibt keine Konten und auf dem Server wird nichts gespeichert: Speichere deine Diagramme auf deinem Gerät, um sie zu behalten.

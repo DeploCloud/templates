@@ -1,0 +1,1 @@
+n8n es una herramienta de automatización de flujos de trabajo con un editor visual. Conecta cientos de apps y APIs, inicia flujos según un horario o desde un webhook y añade tus propios pasos en JavaScript o Python cuando necesites más control. La primera cuenta que crees será la del propietario.

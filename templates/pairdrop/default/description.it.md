@@ -1,0 +1,1 @@
+PairDrop ti permette di inviare file e testo tra telefoni, tablet e computer da qualsiasi browser. I dispositivi sulla stessa rete si trovano da soli, e puoi associare due dispositivi o entrare in una stanza temporanea per condividere anche tra reti diverse. I file passano direttamente da un dispositivo all'altro, sul server non resta nulla e non devi creare nessun account.

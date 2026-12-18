@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "mollysocket"
-port = 8_020
-host = "${domain}"

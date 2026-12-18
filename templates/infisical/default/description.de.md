@@ -1,0 +1,1 @@
+Infisical ist ein Secrets-Manager für Teams. Speichere API-Schlüssel, Passwörter und App-Einstellungen verschlüsselt, halte getrennte Werte für Entwicklung und Produktion, lege fest, wer welchen Wert sehen darf, und kehre zu jeder früheren Version zurück. Das erste Konto, mit dem du dich registrierst, wird zum Administrator.

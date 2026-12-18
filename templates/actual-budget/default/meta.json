@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Private budgeting server with a persistent data directory and HTTPS access.",
+  "shortDescription": "Plan your money with envelope budgeting and keep every budget private on your own server.",
   "category": "finance",
   "developedBy": {
     "label": "Actual Budget",
@@ -10,14 +10,24 @@
     "github": "https://github.com/actualbudget/actual",
     "website": "https://actualbudget.org/",
     "docs": [
-      "https://actualbudget.org/docs/install/docker/"
+      "https://actualbudget.org/docs/"
     ]
   },
-  "alerts": [
-    {
-      "type": "destructive",
-      "message": "HTTPS is required; the generated HTTP URL will not work in supported browsers.",
-      "link": "https://actualbudget.org/docs/troubleshooting/shared-array-buffer/"
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica le tue spese con il metodo delle buste e tieni ogni budget privato sul tuo server."
+    },
+    "es": {
+      "shortDescription": "Planifica tu dinero con el método de los sobres y mantén cada presupuesto privado en tu propio servidor."
+    },
+    "de": {
+      "shortDescription": "Plane dein Geld mit der Umschlagmethode und behalte jedes Budget privat auf deinem eigenen Server."
+    },
+    "fr": {
+      "shortDescription": "Gérez votre argent avec la méthode des enveloppes et gardez chaque budget privé sur votre propre serveur."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje seu dinheiro com o método dos envelopes e mantenha cada orçamento privado no seu próprio servidor."
     }
-  ]
+  }
 }

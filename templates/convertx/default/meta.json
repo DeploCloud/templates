@@ -1,28 +1,29 @@
 {
   "name": "Default",
-  "shortDescription": "Online file converter for images, video, audio, documents, e-books and 3D assets, supporting over a thousand formats.",
+  "shortDescription": "Convert images, video, audio, documents and e-books between more than a thousand formats.",
   "category": "media",
   "developedBy": {
     "label": "C4illin",
     "url": "https://github.com/C4illin"
   },
   "links": {
-    "github": "https://github.com/C4illin/ConvertX",
-    "docs": [
-      "https://github.com/C4illin/ConvertX#deployment",
-      "https://github.com/C4illin/ConvertX#environment-variables"
-    ]
+    "github": "https://github.com/C4illin/ConvertX"
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Anyone who opens the site first can register the first account. Create your account right after deployment; further sign-ups stay disabled unless ACCOUNT_REGISTRATION is set to true.",
-      "link": "https://github.com/C4illin/ConvertX#deployment"
+  "translations": {
+    "it": {
+      "shortDescription": "Converti immagini, video, audio, documenti ed e-book tra oltre mille formati."
     },
-    {
-      "type": "destructive",
-      "message": "HTTPS is required: the login cookie is marked secure, so signing in fails on a plain HTTP domain.",
-      "link": "https://github.com/C4illin/ConvertX#deployment"
+    "es": {
+      "shortDescription": "Convierte imágenes, video, audio, documentos y libros electrónicos entre más de mil formatos."
+    },
+    "de": {
+      "shortDescription": "Wandle Bilder, Videos, Audio, Dokumente und E-Books zwischen mehr als tausend Formaten um."
+    },
+    "fr": {
+      "shortDescription": "Convertissez images, vidéos, audio, documents et livres numériques entre plus de mille formats."
+    },
+    "pt-BR": {
+      "shortDescription": "Converta imagens, vídeos, áudio, documentos e e-books entre mais de mil formatos."
     }
-  ]
+  }
 }

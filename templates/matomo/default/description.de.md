@@ -1,0 +1,1 @@
+Matomo ist eine Webanalyse-Plattform, die zeigt, wie Menschen deine Website finden und nutzen. Verfolge Besuche, beliebte Seiten, Traffic-Quellen und Ziele in Echtzeit-Dashboards, während alle Daten auf deinem eigenen Server bleiben. Beim ersten Aufruf legt eine kurze Einrichtung dein Administratorkonto und deine erste Website an und gibt dir den Tracking-Code für deine Seiten.

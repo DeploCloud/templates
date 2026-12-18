@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open-source low-code workflow automation for connecting apps, APIs and business processes.",
+  "shortDescription": "Automate repetitive work by connecting your apps in visual workflows.",
   "category": "automation",
   "developedBy": {
     "label": "n8n",
@@ -12,5 +12,22 @@
     "docs": [
       "https://docs.n8n.io/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Automatizza il lavoro ripetitivo collegando le tue app in flussi di lavoro visuali."
+    },
+    "es": {
+      "shortDescription": "Automatiza el trabajo repetitivo conectando tus apps en flujos de trabajo visuales."
+    },
+    "de": {
+      "shortDescription": "Automatisiere wiederkehrende Aufgaben, indem du deine Apps in visuellen Workflows verbindest."
+    },
+    "fr": {
+      "shortDescription": "Automatisez les tâches répétitives en connectant vos apps dans des workflows visuels."
+    },
+    "pt-BR": {
+      "shortDescription": "Automatize tarefas repetitivas conectando seus apps em fluxos de trabalho visuais."
+    }
   }
 }

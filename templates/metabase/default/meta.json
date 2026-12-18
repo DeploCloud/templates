@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open-source business intelligence dashboard backed by PostgreSQL for durable application data.",
+  "shortDescription": "Explore your data, build charts and dashboards, and share answers with your team.",
   "category": "analytics",
   "developedBy": {
     "label": "Metabase",
@@ -10,7 +10,24 @@
     "github": "https://github.com/metabase/metabase",
     "website": "https://www.metabase.com/",
     "docs": [
-      "https://www.metabase.com/docs/latest/"
+      "https://www.metabase.com/docs"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esplora i tuoi dati, crea grafici e dashboard e condividi le risposte con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Explora tus datos, crea gráficos y paneles, y comparte las respuestas con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Erkunde deine Daten, baue Diagramme und Dashboards und teile Antworten mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Explorez vos données, créez des graphiques et des tableaux de bord, et partagez les réponses avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Explore seus dados, crie gráficos e painéis e compartilhe as respostas com sua equipe."
+    }
   }
 }

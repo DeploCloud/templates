@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "companion"
-port = 8_000
-host = "${domain}"

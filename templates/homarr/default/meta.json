@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Home dashboard for organizing services, links and widgets with a zero-setup SQLite database.",
+  "shortDescription": "A customizable start page that brings your apps, links and widgets together on one dashboard.",
   "category": "other",
   "developedBy": {
     "label": "Homarr",
@@ -10,7 +10,24 @@
     "github": "https://github.com/homarr-labs/homarr",
     "website": "https://homarr.dev/",
     "docs": [
-      "https://homarr.dev/docs/getting-started/installation/docker/"
+      "https://homarr.dev/docs/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Una pagina iniziale personalizzabile che riunisce app, link e widget in un'unica dashboard."
+    },
+    "es": {
+      "shortDescription": "Una página de inicio personalizable que reúne tus apps, enlaces y widgets en un solo panel."
+    },
+    "de": {
+      "shortDescription": "Eine anpassbare Startseite, die deine Apps, Links und Widgets auf einem Dashboard bündelt."
+    },
+    "fr": {
+      "shortDescription": "Une page d'accueil personnalisable qui réunit vos apps, liens et widgets sur un seul tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma página inicial personalizável que reúne seus apps, links e widgets em um só painel."
+    }
   }
 }

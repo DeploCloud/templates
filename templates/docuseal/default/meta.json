@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open source document signing platform: build fillable PDF forms and collect e-signatures, with an embedded SQLite database.",
+  "shortDescription": "Turn PDFs into fillable forms and collect legally binding e-signatures from any device.",
   "category": "productivity",
   "developedBy": {
     "label": "DocuSeal",
@@ -10,15 +10,24 @@
     "github": "https://github.com/docusealco/docuseal",
     "website": "https://www.docuseal.com",
     "docs": [
-      "https://www.docuseal.com/install",
-      "https://www.docuseal.com/docs/configuring-docuseal-via-environment-variables"
+      "https://www.docuseal.com/guides"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The first visit opens a setup page: the account created there becomes the admin. Configure SMTP under Settings > Email so signature requests can be sent by email.",
-      "link": "https://www.docuseal.com/install"
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma i PDF in moduli compilabili e raccogli firme elettroniche con valore legale da qualsiasi dispositivo."
+    },
+    "es": {
+      "shortDescription": "Convierte tus PDF en formularios rellenables y recoge firmas electrónicas con validez legal desde cualquier dispositivo."
+    },
+    "de": {
+      "shortDescription": "Mach aus PDFs ausfüllbare Formulare und sammle rechtsgültige elektronische Unterschriften auf jedem Gerät."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos PDF en formulaires à remplir et recueillez des signatures électroniques ayant valeur légale depuis n'importe quel appareil."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme PDFs em formulários preenchíveis e colete assinaturas eletrônicas com validade jurídica em qualquer dispositivo."
     }
-  ]
+  }
 }

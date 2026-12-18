@@ -1,2 +1,1 @@
-Nextcloud provides private file storage, synchronization and collaboration tools for teams and
-personal data. This template includes the web app, a MariaDB database, Redis and a cron worker.
+Nextcloud is a private cloud for your files: store them, sync them with the desktop and mobile apps, and share them with your team or by link. Its built-in app store adds calendars, contacts, notes and much more. The first visit asks you to create the administrator account.

@@ -1,3 +1,1 @@
-Chatwoot is an open-source customer communication platform for live chat, email and social
-channels. This template follows the production Docker layout with separate Rails and Sidekiq
-processes, PostgreSQL with pgvector, Redis and persistent Active Storage.
+Chatwoot is a customer support platform that gathers conversations from your website chat, email and messaging apps into one shared inbox. Your team can assign conversations, reply faster with saved answers and keep notes on every customer. The first account you create becomes the administrator.

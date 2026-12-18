@@ -1,1 +1,1 @@
-Memos is a lightweight Markdown note-taking and knowledge base application for private or shared notes. This single-container variant uses SQLite and persists the database and local assets in `/var/opt/memos`. The generated domain is configured as the instance URL.
+Memos is a lightweight note-taking app for capturing thoughts as they come. Write short notes in Markdown, organize them with tags, and keep each one private or share it with others. Everything lands on a simple timeline you can search. The first account you create becomes the administrator.

@@ -1,6 +1,1 @@
-# Plausible
-
-Plausible is a privacy-friendly web analytics platform with a simple dashboard
-for understanding website traffic.
-
-The template includes the application, PostgreSQL and ClickHouse storage.
+Plausible is a simple, privacy-friendly analytics tool for your websites. It counts visitors, top pages, traffic sources and countries on one clear dashboard, without cookies and without collecting personal data. On first visit you create your account, then add a site and paste the short script it gives you into your pages to start counting visits.

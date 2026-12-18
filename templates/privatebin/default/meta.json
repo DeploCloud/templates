@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Minimalist zero-knowledge pastebin: pastes are encrypted and decrypted in the browser with 256-bit AES, so the server never sees their content.",
+  "shortDescription": "Share text through links that are encrypted in your browser, so the server never reads them.",
   "category": "productivity",
   "developedBy": {
     "label": "PrivateBin",
@@ -8,18 +8,23 @@
   },
   "links": {
     "github": "https://github.com/PrivateBin/PrivateBin",
-    "website": "https://privatebin.info/",
-    "docs": [
-      "https://github.com/PrivateBin/docker-nginx-fpm-alpine/blob/master/README.md",
-      "https://github.com/PrivateBin/PrivateBin/wiki/Configuration",
-      "https://github.com/PrivateBin/PrivateBin/wiki/FAQ"
-    ]
+    "website": "https://privatebin.info/"
   },
-  "alerts": [
-    {
-      "type": "destructive",
-      "message": "HTTPS is required; over plain HTTP the browser blocks the Web Crypto API and pastes cannot be created or read.",
-      "link": "https://github.com/PrivateBin/PrivateBin/wiki/FAQ#why-does-it-show-me-an-error-about-an-insecure-connection"
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi testi tramite link cifrati nel tuo browser, così il server non può mai leggerli."
+    },
+    "es": {
+      "shortDescription": "Comparte textos mediante enlaces cifrados en tu navegador, para que el servidor nunca pueda leerlos."
+    },
+    "de": {
+      "shortDescription": "Teile Texte über Links, die in deinem Browser verschlüsselt werden, damit der Server sie nie lesen kann."
+    },
+    "fr": {
+      "shortDescription": "Partagez du texte via des liens chiffrés dans votre navigateur, pour que le serveur ne puisse jamais le lire."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe textos por links criptografados no seu navegador, para que o servidor nunca consiga lê-los."
     }
-  ]
+  }
 }

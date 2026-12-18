@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Local file and text sharing between devices in the browser over peer-to-peer WebRTC, with automatic discovery on the same network and device pairing.",
+  "shortDescription": "Send files and text between your devices straight from the browser, no account needed.",
   "category": "storage",
   "developedBy": {
     "label": "schlagmichdoch",
@@ -8,17 +8,23 @@
   },
   "links": {
     "github": "https://github.com/schlagmichdoch/PairDrop",
-    "website": "https://pairdrop.net",
-    "docs": [
-      "https://github.com/schlagmichdoch/PairDrop/blob/master/docs/host-your-own.md",
-      "https://github.com/schlagmichdoch/PairDrop/blob/master/docs/how-to.md"
-    ]
+    "website": "https://pairdrop.net"
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "Transfers between devices on different networks need a TURN server; only a public STUN server is configured by default. Set WS_FALLBACK to true to relay transfers through this server when WebRTC is unavailable.",
-      "link": "https://github.com/schlagmichdoch/PairDrop/blob/master/docs/host-your-own.md#specify-stunturn-servers"
+  "translations": {
+    "it": {
+      "shortDescription": "Invia file e testo tra i tuoi dispositivi direttamente dal browser, senza account."
+    },
+    "es": {
+      "shortDescription": "Envía archivos y texto entre tus dispositivos directamente desde el navegador, sin cuenta."
+    },
+    "de": {
+      "shortDescription": "Sende Dateien und Text zwischen deinen Geräten direkt im Browser, ganz ohne Konto."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des fichiers et du texte entre vos appareils directement depuis le navigateur, sans compte."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie arquivos e textos entre seus dispositivos direto do navegador, sem precisar de conta."
     }
-  ]
+  }
 }

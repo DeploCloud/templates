@@ -1,0 +1,1 @@
+draw.io es un editor de diagramas que funciona en el navegador. Dibuja diagramas de flujo, organigramas, esquemas de red y wireframes con una amplia biblioteca de formas, y luego expórtalos en PNG o SVG. No hay cuentas y no se guarda nada en el servidor, así que guarda tus diagramas en tu dispositivo para conservarlos.

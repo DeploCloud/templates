@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "directory-lister"
-port = 80
-host = "${domain}"

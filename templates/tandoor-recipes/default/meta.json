@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Recipe manager with meal planning, shopping lists and recipe import from websites, backed by PostgreSQL.",
+  "shortDescription": "Collect your recipes, plan meals for the week and turn them into shopping lists.",
   "category": "productivity",
   "developedBy": {
     "label": "Tandoor Recipes",
@@ -10,15 +10,24 @@
     "github": "https://github.com/TandoorRecipes/recipes",
     "website": "https://tandoor.dev/",
     "docs": [
-      "https://docs.tandoor.dev/install/docker/",
-      "https://docs.tandoor.dev/system/configuration/"
+      "https://docs.tandoor.dev/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "On first visit Tandoor shows a setup page: the first account created there becomes the superuser. Create it right after deployment. The very first start runs database migrations and can take 2-3 minutes.",
-      "link": "https://docs.tandoor.dev/install/docker/"
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli le tue ricette, pianifica i pasti della settimana e trasformali in liste della spesa."
+    },
+    "es": {
+      "shortDescription": "Reúne tus recetas, planifica las comidas de la semana y conviértelas en listas de la compra."
+    },
+    "de": {
+      "shortDescription": "Sammle deine Rezepte, plane die Mahlzeiten der Woche und mach daraus Einkaufslisten."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez vos recettes, planifiez les repas de la semaine et transformez-les en listes de courses."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna suas receitas, planeje as refeições da semana e transforme tudo em listas de compras."
     }
-  ]
+  }
 }

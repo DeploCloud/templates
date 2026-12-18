@@ -1,0 +1,1 @@
+Tandoor Recipes é um gerenciador de receitas para sua cozinha e sua casa. Importe receitas direto de sites de culinária, planeje as refeições da semana e transforme tudo em uma lista de compras compartilhada. Na primeira visita você cria a conta de administrador; a primeira inicialização pode levar alguns minutos.

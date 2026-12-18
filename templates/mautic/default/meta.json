@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open source marketing automation with campaigns, segments, emails and landing pages, backed by MySQL with cron and queue workers.",
+  "shortDescription": "Marketing automation for contacts, email campaigns, forms and landing pages.",
   "category": "automation",
   "developedBy": {
     "label": "Mautic",
@@ -10,15 +10,24 @@
     "github": "https://github.com/mautic/mautic",
     "website": "https://www.mautic.org/",
     "docs": [
-      "https://docs.mautic.org/en/latest/getting_started/how_to_install_mautic.html",
-      "https://docs.mautic.org/en/latest/configuration/cron_jobs.html",
-      "https://github.com/mautic/docker-mautic"
+      "https://docs.mautic.org/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Open the app right after deploying and finish the web installer: the database step is prefilled (leave its password field empty) and the first visitor creates the admin account. Sending email needs an external SMTP server or email provider configured in Mautic."
+  "translations": {
+    "it": {
+      "shortDescription": "Marketing automation per contatti, campagne email, moduli e landing page."
+    },
+    "es": {
+      "shortDescription": "Automatización de marketing para contactos, campañas de email, formularios y landing pages."
+    },
+    "de": {
+      "shortDescription": "Marketing-Automatisierung für Kontakte, E-Mail-Kampagnen, Formulare und Landingpages."
+    },
+    "fr": {
+      "shortDescription": "Automatisation marketing pour vos contacts, campagnes d'e-mails, formulaires et landing pages."
+    },
+    "pt-BR": {
+      "shortDescription": "Automação de marketing para contatos, campanhas de e-mail, formulários e landing pages."
     }
-  ]
+  }
 }

@@ -1,1 +1,1 @@
-Matomo web analytics platform with persistent plugins, configuration and reports.
+Matomo is a web analytics platform that shows how people find and use your website. Follow visits, popular pages, traffic sources and goals in real-time dashboards, with all the data kept on your own server. On first visit a short setup creates your administrator account and your first website, then gives you the tracking code to add to your pages.

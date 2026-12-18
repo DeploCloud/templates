@@ -1,1 +1,1 @@
-Docmost collaborative wiki and knowledge base with persistent attachments, PostgreSQL and Redis.
+Docmost is a collaborative wiki and knowledge base for teams. Write pages together in real time, organize them into spaces with their own permissions, and add comments, diagrams and file attachments. On first visit you set up your workspace and create the administrator account.

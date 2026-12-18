@@ -1,0 +1,1 @@
+Firefly III è un gestore di finanze personali che ti aiuta a capire dove vanno i tuoi soldi. Registra entrate e uscite dei tuoi conti bancari, imposta budget e categorie, tieni d'occhio bollette e abbonamenti e consulta report chiari su qualsiasi periodo. Le transazioni ricorrenti vengono create in automatico alla scadenza. Il primo account che registri diventa l'amministratore.

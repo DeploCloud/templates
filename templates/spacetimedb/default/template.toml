@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "spacetimedb"
-port = 3_000
-host = "${domain}"

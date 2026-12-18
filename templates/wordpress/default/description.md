@@ -1,3 +1,1 @@
-WordPress is a web publishing and content management platform. The Apache image runs with a
-persistent application volume and a bundled MySQL database; uploads and installed plugins survive
-redeploys.
+WordPress is a publishing platform for websites and blogs. Write posts and pages in a visual editor, change the look with themes, and add features such as forms, galleries or an online shop with plugins. On first visit WordPress asks for your site title and creates your administrator account. Files up to 64 MB can be uploaded.

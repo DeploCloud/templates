@@ -1,1 +1,0 @@
-Deploys Note Mark, a web-based Markdown notes app, as its official all-in-one image serving both the web UI and the API. Notes (stored as plain Markdown files), uploaded assets and the SQLite database persist on a volume mounted at `/data`. Open the app and register an account; sign-up stays open to anyone until you set ENABLE_INTERNAL_SIGNUP to false.

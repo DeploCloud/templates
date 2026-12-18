@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Low-code platform for internal apps, forms, automations and AI agents, using the all-in-one image with bundled CouchDB, MinIO and Redis.",
+  "shortDescription": "Build internal apps, forms and automations for your team with little or no code.",
   "category": "development",
   "developedBy": {
     "label": "Budibase",
@@ -10,14 +10,24 @@
     "github": "https://github.com/Budibase/budibase",
     "website": "https://budibase.com",
     "docs": [
-      "https://docs.budibase.com/docs/docker",
-      "https://docs.budibase.com/docs/hosting-methods"
+      "https://docs.budibase.com/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The first account created in the web UI becomes the instance administrator. Open the app right after deployment and create it."
+  "translations": {
+    "it": {
+      "shortDescription": "Crea app interne, moduli e automazioni per il tuo team scrivendo poco o nessun codice."
+    },
+    "es": {
+      "shortDescription": "Crea apps internas, formularios y automatizaciones para tu equipo con poco o nada de código."
+    },
+    "de": {
+      "shortDescription": "Erstelle interne Apps, Formulare und Automatisierungen für dein Team mit wenig oder ganz ohne Code."
+    },
+    "fr": {
+      "shortDescription": "Créez des apps internes, des formulaires et des automatisations pour votre équipe avec peu ou pas de code."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie apps internos, formulários e automações para sua equipe com pouco ou nenhum código."
     }
-  ]
+  }
 }

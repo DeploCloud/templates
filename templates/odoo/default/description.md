@@ -1,1 +1,1 @@
-Odoo business management suite with persistent filestore and a PostgreSQL database.
+Odoo is a suite of business apps that work together in one place, here in its free Community edition. Install the ones you need, such as CRM, sales, invoicing, inventory or a website, and they all share the same customers, products and data. On first visit you create your company database and administrator login; keep the master password the form shows somewhere safe, since it protects your databases.

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Web analytics with persistent reports and configuration.",
+  "shortDescription": "See who visits your website and what they do, with analytics data you fully own.",
   "category": "analytics",
   "developedBy": {
     "label": "Matomo",
@@ -12,5 +12,22 @@
     "docs": [
       "https://matomo.org/docs/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi visita il tuo sito e cosa fa, con dati di analisi che restano solo tuoi."
+    },
+    "es": {
+      "shortDescription": "Descubre quién visita tu web y qué hace en ella, con datos de analítica que son solo tuyos."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer deine Website besucht und was dort passiert, mit Analysedaten, die ganz dir gehören."
+    },
+    "fr": {
+      "shortDescription": "Découvrez qui visite votre site et ce qu'il y fait, avec des données d'audience qui vous appartiennent."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem visita seu site e o que faz nele, com dados de análise que são só seus."
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Personal RSS reader with persistent feeds and configuration.",
+  "shortDescription": "Follow your favorite websites and blogs in one fast, private feed reader.",
   "category": "productivity",
   "developedBy": {
     "label": "FreshRSS",
@@ -12,5 +12,22 @@
     "docs": [
       "https://freshrss.github.io/FreshRSS/en/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui i tuoi siti e blog preferiti in un unico lettore di feed, veloce e privato."
+    },
+    "es": {
+      "shortDescription": "Sigue tus sitios web y blogs favoritos en un único lector de feeds, rápido y privado."
+    },
+    "de": {
+      "shortDescription": "Verfolge deine liebsten Websites und Blogs in einem schnellen, privaten Feedreader."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos sites et blogs préférés dans un lecteur de flux rapide et privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe seus sites e blogs favoritos em um leitor de feeds rápido e privado."
+    }
   }
 }

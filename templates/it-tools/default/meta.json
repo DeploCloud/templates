@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Static web app with browser-side utilities for developers and IT work: encoders, converters, generators, hashing, network calculators and more.",
+  "shortDescription": "Handy developer utilities in one place: converters, encoders, generators, hashes and more.",
   "category": "development",
   "developedBy": {
     "label": "Corentin Thomasset",
@@ -8,9 +8,23 @@
   },
   "links": {
     "github": "https://github.com/CorentinTh/it-tools",
-    "website": "https://it-tools.tech",
-    "docs": [
-      "https://github.com/CorentinTh/it-tools#self-host"
-    ]
+    "website": "https://it-tools.tech"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Utility per sviluppatori in un unico posto: convertitori, codificatori, generatori, hash e altro."
+    },
+    "es": {
+      "shortDescription": "Utilidades para desarrolladores en un solo lugar: conversores, codificadores, generadores, hashes y más."
+    },
+    "de": {
+      "shortDescription": "Praktische Tools für Entwickler an einem Ort: Konverter, Encoder, Generatoren, Hashes und mehr."
+    },
+    "fr": {
+      "shortDescription": "Des utilitaires pour développeurs réunis au même endroit : convertisseurs, encodeurs, générateurs, hachages et plus."
+    },
+    "pt-BR": {
+      "shortDescription": "Utilitários para desenvolvedores em um só lugar: conversores, codificadores, geradores, hashes e mais."
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Default",
-  "shortDescription": "Home automation hub with persistent configuration and a generated HTTPS domain.",
-  "category": "other",
+  "shortDescription": "Control lights, sensors and smart devices from one dashboard, and automate your home.",
+  "category": "automation",
   "developedBy": {
     "label": "Home Assistant",
     "url": "https://github.com/home-assistant/core"
@@ -10,13 +10,24 @@
     "github": "https://github.com/home-assistant/core",
     "website": "https://www.home-assistant.io/",
     "docs": [
-      "https://www.home-assistant.io/installation/linux/"
+      "https://www.home-assistant.io/docs/"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Bluetooth and other hardware integrations may require additional host device access."
+  "translations": {
+    "it": {
+      "shortDescription": "Controlla luci, sensori e dispositivi smart da un'unica dashboard e automatizza la tua casa."
+    },
+    "es": {
+      "shortDescription": "Controla luces, sensores y dispositivos inteligentes desde un solo panel y automatiza tu casa."
+    },
+    "de": {
+      "shortDescription": "Steuere Lichter, Sensoren und smarte Geräte über ein Dashboard und automatisiere dein Zuhause."
+    },
+    "fr": {
+      "shortDescription": "Contrôlez lumières, capteurs et appareils connectés depuis un seul tableau de bord, et automatisez votre maison."
+    },
+    "pt-BR": {
+      "shortDescription": "Controle luzes, sensores e dispositivos inteligentes em um só painel e automatize sua casa."
     }
-  ]
+  }
 }

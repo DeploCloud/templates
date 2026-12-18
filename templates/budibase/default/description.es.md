@@ -1,0 +1,1 @@
+Budibase es una plataforma low-code para crear las herramientas internas con las que trabaja un equipo. Crea apps y formularios sobre tus datos, automatiza tareas repetitivas y configura agentes de IA que ayudan en el trabajo diario. En la primera visita creas la cuenta de administrador; el primer arranque puede tardar unos minutos.

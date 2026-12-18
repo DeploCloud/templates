@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "vane"
-port = 3_000
-host = "${domain}"

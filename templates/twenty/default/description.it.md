@@ -1,0 +1,1 @@
+Twenty è un CRM open source per tenere traccia delle aziende, delle persone e delle trattative con cui lavora il tuo team. Sposta le opportunità lungo la pipeline, aggiungi note e attività a ogni scheda e crea campi e oggetti tuoi, così si adatta al tuo modo di lavorare. Il primo account che crei configura il tuo workspace, e dalle impostazioni puoi invitare i colleghi.

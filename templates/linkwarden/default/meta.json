@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Collaborative bookmark manager with persistent links and archives.",
+  "shortDescription": "Save, organize and share bookmarks, with a lasting copy of every page you keep.",
   "category": "productivity",
   "developedBy": {
     "label": "Linkwarden",
@@ -12,5 +12,22 @@
     "docs": [
       "https://docs.linkwarden.app/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva, organizza e condividi i segnalibri, con una copia duratura di ogni pagina che conservi."
+    },
+    "es": {
+      "shortDescription": "Guarda, organiza y comparte marcadores, con una copia duradera de cada página."
+    },
+    "de": {
+      "shortDescription": "Speichere, ordne und teile Lesezeichen, mit einer dauerhaften Kopie jeder Seite, die du behältst."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez, organisez et partagez vos favoris, avec une copie durable de chaque page conservée."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve, organize e compartilhe favoritos, com uma cópia duradoura de cada página que você guardar."
+    }
   }
 }

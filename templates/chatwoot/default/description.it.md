@@ -1,0 +1,1 @@
+Chatwoot è una piattaforma di assistenza clienti che raccoglie le conversazioni dalla chat del tuo sito, dalle email e dalle app di messaggistica in un'unica casella condivisa. Il tuo team può assegnare le conversazioni, rispondere più in fretta con risposte salvate e prendere note su ogni cliente. Il primo account che crei diventa l'amministratore.

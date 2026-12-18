@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Open-source secrets management platform for syncing secrets, certificates and configuration across teams and infrastructure, backed by PostgreSQL and Redis.",
+  "shortDescription": "Keep your team's API keys, passwords and app settings in one encrypted vault.",
   "category": "security",
   "developedBy": {
     "label": "Infisical",
@@ -10,20 +10,24 @@
     "github": "https://github.com/Infisical/infisical",
     "website": "https://infisical.com",
     "docs": [
-      "https://infisical.com/docs/self-hosting/deployment-options/docker-compose",
-      "https://infisical.com/docs/self-hosting/configuration/envars"
+      "https://infisical.com/docs"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "The first account that signs up becomes the instance administrator. Create it right after deployment, before sharing the URL.",
-      "link": "https://infisical.com/docs/self-hosting/deployment-options/docker-compose"
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni chiavi API, password e impostazioni delle app del tuo team in un'unica cassaforte cifrata."
     },
-    {
-      "type": "warning",
-      "message": "ENCRYPTION_KEY encrypts every stored secret. Back it up together with the database; losing it makes the data unrecoverable. Email invitations and password resets need SMTP variables added separately.",
-      "link": "https://infisical.com/docs/self-hosting/configuration/envars"
+    "es": {
+      "shortDescription": "Guarda las claves de API, contraseñas y ajustes de las apps de tu equipo en una bóveda cifrada."
+    },
+    "de": {
+      "shortDescription": "Bewahre API-Schlüssel, Passwörter und App-Einstellungen deines Teams in einem verschlüsselten Tresor auf."
+    },
+    "fr": {
+      "shortDescription": "Gardez les clés d'API, mots de passe et réglages des apps de votre équipe dans un coffre chiffré."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde chaves de API, senhas e configurações dos apps da sua equipe em um cofre criptografado."
     }
-  ]
+  }
 }

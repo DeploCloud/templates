@@ -1,0 +1,1 @@
+Memos est une app de prise de notes légère pour capturer vos idées dès qu'elles arrivent. Écrivez de courtes notes en Markdown, classez-les avec des tags et gardez chacune privée ou partagez-la avec d'autres. Tout s'affiche sur une chronologie simple où vous pouvez faire des recherches. Le premier compte que vous créez devient administrateur.

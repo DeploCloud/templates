@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Browser-based diagramming and whiteboarding tool for flowcharts, maps and wireframes.",
+  "shortDescription": "Draw flowcharts, diagrams and wireframes right in your browser.",
   "category": "productivity",
   "developedBy": {
     "label": "draw.io",
@@ -12,5 +12,22 @@
     "docs": [
       "https://www.drawio.com/doc/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna diagrammi di flusso, schemi e wireframe direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Dibuja diagramas de flujo, esquemas y wireframes directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Zeichne Flussdiagramme, Schaubilder und Wireframes direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Dessinez des logigrammes, des schémas et des maquettes directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe fluxogramas, diagramas e wireframes direto no navegador."
+    }
   }
 }

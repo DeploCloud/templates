@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "slash"
-port = 5_231
-host = "${domain}"

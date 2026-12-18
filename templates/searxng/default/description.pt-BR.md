@@ -1,0 +1,1 @@
+SearXNG é um metabuscador privado que envia sua pesquisa para vários buscadores ao mesmo tempo e junta os resultados. Ele não guarda seu histórico nem cria um perfil sobre você, e na página de preferências você escolhe buscadores, idioma e tema. Não há conta: é só abrir e pesquisar, ou defini-lo como buscador padrão do seu navegador.

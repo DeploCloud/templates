@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight NocoDB workspace using persistent built-in SQLite storage.",
+  "shortDescription": "Organize data in smart spreadsheets with grid, kanban, gallery, calendar and form views.",
   "category": "database",
   "developedBy": {
     "label": "NocoDB",
@@ -10,7 +10,24 @@
     "github": "https://github.com/nocodb/nocodb",
     "website": "https://www.nocodb.com/",
     "docs": [
-      "https://www.nocodb.com/docs/self-hosting/environment-variables"
+      "https://nocodb.com/docs"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza i dati in fogli di calcolo intelligenti con viste griglia, kanban, galleria, calendario e modulo."
+    },
+    "es": {
+      "shortDescription": "Organiza tus datos en hojas de cálculo inteligentes con vistas de cuadrícula, kanban, galería, calendario y formulario."
+    },
+    "de": {
+      "shortDescription": "Daten in smarten Tabellen organisieren, mit Raster-, Kanban-, Galerie-, Kalender- und Formularansicht."
+    },
+    "fr": {
+      "shortDescription": "Organisez vos données dans des tableurs intelligents avec vues grille, kanban, galerie, calendrier et formulaire."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize dados em planilhas inteligentes com visualizações de grade, kanban, galeria, calendário e formulário."
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Hand-drawn style virtual whiteboard served as the official static web client, with drawings kept in the browser.",
+  "shortDescription": "Sketch diagrams, flowcharts and wireframes on a whiteboard with a hand-drawn look.",
   "category": "productivity",
   "developedBy": {
     "label": "Excalidraw",
@@ -8,16 +8,23 @@
   },
   "links": {
     "github": "https://github.com/excalidraw/excalidraw",
-    "website": "https://excalidraw.com",
-    "docs": [
-      "https://plus.excalidraw.com/docs/sdk/development#self-hosting"
-    ]
+    "website": "https://excalidraw.com"
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "Drawings are stored in the browser's local storage, not on the server. Export or save files to keep them across browsers and devices.",
-      "link": "https://plus.excalidraw.com/docs/sdk/development#self-hosting"
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna diagrammi, flowchart e wireframe su una lavagna dall'aspetto fatto a mano."
+    },
+    "es": {
+      "shortDescription": "Dibuja diagramas, flujos y wireframes en una pizarra con aspecto hecho a mano."
+    },
+    "de": {
+      "shortDescription": "Diagramme, Flussdiagramme und Wireframes auf einem Whiteboard im Look einer Handzeichnung skizzieren."
+    },
+    "fr": {
+      "shortDescription": "Esquissez diagrammes, organigrammes et maquettes sur un tableau blanc au style dessiné à la main."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe diagramas, fluxogramas e wireframes em um quadro branco com cara de feito à mão."
     }
-  ]
+  }
 }

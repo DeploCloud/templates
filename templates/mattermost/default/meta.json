@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Team collaboration server with persistent files and PostgreSQL.",
+  "shortDescription": "Chat with your team in channels, threads and direct messages, and share files in one place.",
   "category": "communication",
   "developedBy": {
     "label": "Mattermost",
@@ -13,10 +13,21 @@
       "https://docs.mattermost.com/"
     ]
   },
-  "alerts": [
-    {
-      "type": "info",
-      "message": "Email notifications require an SMTP provider."
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con il tuo team in canali, thread e messaggi diretti, e condividi file in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Chatea con tu equipo en canales, hilos y mensajes directos, y comparte archivos en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Chatte mit deinem Team in Kanälen, Threads und Direktnachrichten und teile Dateien an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec votre équipe dans des canaux, des fils et des messages directs, et partagez vos fichiers au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com sua equipe em canais, threads e mensagens diretas, e compartilhe arquivos em um só lugar."
     }
-  ]
+  }
 }

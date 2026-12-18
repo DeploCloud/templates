@@ -1,2 +1,1 @@
-Vaultwarden is a lightweight password manager server written in Rust. The template keeps
-vault data in a persistent volume and exposes the web service through the generated domain.
+Vaultwarden is a lightweight password manager that keeps your passwords and secure notes in an encrypted vault. Use it in the browser, or connect the Bitwarden apps and browser extensions to sync across all your devices, and share items with your team through organizations. Sign-ups are open: anyone who can reach the address can create their own account.

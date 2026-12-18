@@ -1,1 +1,3 @@
-Wallos is a personal subscription tracker that keeps your recurring expenses, categories, currencies and household members in one place, with payment reminders and spending statistics. This template runs the official image with nginx, PHP-FPM and the built-in cron jobs in a single container. The SQLite database and the uploaded subscription logos persist on named volumes. Register the first account right after deployment, since it becomes the administrator; currency conversion needs a free Fixer API key added in the settings.
+Wallos is a personal subscription tracker that keeps all your recurring payments in one place. Organize subscriptions by category, currency and household member, get reminders before a payment is due, and see where your money goes with spending statistics.
+
+Create your account as soon as the app is live, since the first account becomes the administrator. Converting between currencies needs a free Fixer API key, added in the settings.

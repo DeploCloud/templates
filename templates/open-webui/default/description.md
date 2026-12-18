@@ -1,2 +1,1 @@
-Open WebUI is a chat interface for local language models and OpenAI-compatible APIs.
-The template persists users, conversations and application settings.
+Open WebUI is a private chat interface for AI models, with saved conversations, document uploads you can ask questions about, and an account for each person on your team. Connect it to any provider with an OpenAI-compatible API, or to models you run yourself, from the Admin Panel. The first account you create becomes the administrator, and anyone who signs up after that waits for your approval.

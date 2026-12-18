@@ -1,4 +1,1 @@
-Paperless-ngx turns scanned documents into an indexed online archive. This recommended deployment
-uses PostgreSQL for metadata, Valkey as the task broker and persistent data, media, export and
-consume directories. The webserver is kept private to the stack and exposed through the generated
-domain.
+Paperless-ngx turns scanned paper and PDFs into a searchable online archive. Upload documents from the browser or have them collected from an email inbox, and it reads their text so you can find any document by what it says. Over time it learns to assign tags, correspondents and document types for you. The first account you create becomes the administrator.

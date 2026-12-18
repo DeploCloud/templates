@@ -1,2 +1,1 @@
-Uptime Kuma monitors websites and services and sends alerts when checks fail. The template persists
-monitor definitions, history and notification settings.
+Uptime Kuma watches your websites and services and alerts you the moment one goes down. Check sites, APIs and servers at the interval you choose, get notified by email, chat apps and dozens of other channels, and share a public status page with your users. On first visit, choose one of the built-in database options, then create the administrator account.

@@ -1,3 +1,1 @@
-Actual Budget is a local-first personal finance application focused on envelope budgeting. The
-official server image stores encrypted account data under `/data`; this template keeps that
-directory on a persistent volume.
+Actual Budget is a personal finance app built around envelope budgeting: you decide where your money goes before you spend it. Track your accounts and spending, import transactions from your bank's export files, and keep the same budget in sync across your devices. The first time you open it, you choose the password that protects your budgets.

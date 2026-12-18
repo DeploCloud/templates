@@ -1,3 +1,1 @@
-Firefly III is a personal finance manager for transactions, budgets, bills and reports.
-This template follows the official Docker layout with the Firefly application, MariaDB and a
-scheduled cron worker. Uploads and database data are persistent.
+Firefly III is a personal finance manager that helps you understand where your money goes. Record income and expenses across your bank accounts, set budgets and categories, keep an eye on bills and subscriptions, and read clear reports for any period. Recurring transactions are created automatically on schedule. The first account you register becomes the administrator.

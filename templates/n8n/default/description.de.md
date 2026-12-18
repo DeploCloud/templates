@@ -1,0 +1,1 @@
+n8n ist ein Werkzeug zur Workflow-Automatisierung mit visuellem Editor. Verbinde Hunderte Apps und APIs, starte Workflows nach Zeitplan oder per Webhook und ergänze eigene Schritte in JavaScript oder Python, wenn du mehr Kontrolle brauchst. Das erste Konto, das du erstellst, wird zum Inhaber.

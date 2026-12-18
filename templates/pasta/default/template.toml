@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "pasta"
-port = 80
-host = "${domain}"

@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Chat interface for local language models and OpenAI-compatible APIs.",
+  "shortDescription": "Chat with AI models from one private interface that your whole team can share.",
   "category": "ai",
   "developedBy": {
     "label": "Open WebUI",
@@ -12,5 +12,22 @@
     "docs": [
       "https://docs.openwebui.com/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i modelli di IA da un'unica interfaccia privata, condivisa con tutto il tuo team."
+    },
+    "es": {
+      "shortDescription": "Chatea con modelos de IA desde una interfaz privada que todo tu equipo puede compartir."
+    },
+    "de": {
+      "shortDescription": "Chatte mit KI-Modellen über eine private Oberfläche, die dein ganzes Team nutzen kann."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec des modèles d'IA depuis une interface privée que toute votre équipe peut partager."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com modelos de IA em uma interface privada que toda a sua equipe pode usar."
+    }
   }
 }

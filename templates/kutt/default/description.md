@@ -1,4 +1,1 @@
-Deploys the Kutt URL shortener as a single container using SQLite, which is enough for most personal and small-team setups.
-The SQLite database and the custom theme folder (/kutt/custom) persist in named volumes.
-On the first visit Kutt asks you to create the admin account; public sign-up and anonymous links are disabled by default, and the admin can add users from the admin page.
-Password reset, email verification and public sign-up need SMTP: set MAIL_ENABLED=true with the MAIL_* variables, plus DISALLOW_REGISTRATION=false to open sign-up.
+Kutt is a link shortener that turns long addresses into short, readable links on your own domain. Choose a custom ending, protect a link with a password or let it expire, and see clicks, referrers and countries for each one. On first visit you create the administrator account. Public sign-up is off, so the administrator adds other people from the admin page.

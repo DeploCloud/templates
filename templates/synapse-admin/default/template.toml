@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "synapse-admin"
-port = 80
-host = "${domain}"

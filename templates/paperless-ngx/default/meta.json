@@ -1,16 +1,30 @@
 {
   "name": "Default",
-  "shortDescription": "Paperless-ngx document management with PostgreSQL, Valkey and persistent document volumes.",
-  "category": "other",
+  "shortDescription": "Turn paper and PDFs into a searchable online archive that tags and files documents for you.",
+  "category": "storage",
   "developedBy": {
     "label": "Paperless-ngx",
     "url": "https://github.com/paperless-ngx/paperless-ngx"
   },
   "links": {
     "github": "https://github.com/paperless-ngx/paperless-ngx",
-    "website": "https://docs.paperless-ngx.com/",
-    "docs": [
-      "https://docs.paperless-ngx.com/setup/"
-    ]
+    "website": "https://docs.paperless-ngx.com/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma carta e PDF in un archivio online ricercabile che etichetta e archivia i documenti per te."
+    },
+    "es": {
+      "shortDescription": "Convierte papeles y PDF en un archivo en línea con búsqueda, que etiqueta y ordena los documentos por ti."
+    },
+    "de": {
+      "shortDescription": "Mach aus Papier und PDFs ein durchsuchbares Online-Archiv, das Dokumente für dich verschlagwortet und ablegt."
+    },
+    "fr": {
+      "shortDescription": "Transformez papiers et PDF en archive en ligne consultable, qui classe et étiquette vos documents pour vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme papéis e PDFs em um arquivo online pesquisável, que organiza e classifica os documentos para você."
+    }
   }
 }

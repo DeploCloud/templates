@@ -1,0 +1,1 @@
+SearXNG è un motore di ricerca privato che invia la tua ricerca a molti motori contemporaneamente e ne unisce i risultati. Non conserva la cronologia e non crea profili su di te, e dalla pagina delle preferenze puoi scegliere motori, lingua e tema. Non serve alcun account: aprilo e cerca, oppure impostalo come motore di ricerca predefinito del tuo browser.

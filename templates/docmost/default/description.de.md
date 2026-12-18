@@ -1,0 +1,1 @@
+Docmost ist ein kollaboratives Wiki und eine Wissensdatenbank für Teams. Schreibe Seiten in Echtzeit mit deinem Team, ordne sie in Bereichen mit eigenen Berechtigungen und füge Kommentare, Diagramme und Dateianhänge hinzu. Beim ersten Aufruf richtest du deinen Workspace ein und legst das Administratorkonto an.

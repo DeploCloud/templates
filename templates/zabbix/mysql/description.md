@@ -1,1 +1,0 @@
-Zabbix monitoring stack with its official server and Nginx web interface backed by mysql. The database persists in a volume.

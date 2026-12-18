@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Lightweight Markdown note-taking and knowledge base for private or shared memos.",
+  "shortDescription": "Jot down quick notes in Markdown and keep them private or share them with others.",
   "category": "productivity",
   "developedBy": {
     "label": "Memos",
@@ -10,7 +10,24 @@
     "github": "https://github.com/usememos/memos",
     "website": "https://usememos.com/",
     "docs": [
-      "https://usememos.com/docs/deploy/docker"
+      "https://usememos.com/docs"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Annota idee al volo in Markdown e tienile private o condividile con altre persone."
+    },
+    "es": {
+      "shortDescription": "Apunta notas rápidas en Markdown y guárdalas en privado o compártelas con otras personas."
+    },
+    "de": {
+      "shortDescription": "Halte schnelle Notizen in Markdown fest und behalte sie für dich oder teile sie mit anderen."
+    },
+    "fr": {
+      "shortDescription": "Notez vos idées en Markdown et gardez-les privées ou partagez-les avec d'autres personnes."
+    },
+    "pt-BR": {
+      "shortDescription": "Anote ideias rápidas em Markdown e mantenha cada nota privada ou compartilhe com outras pessoas."
+    }
   }
 }

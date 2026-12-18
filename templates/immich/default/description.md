@@ -1,3 +1,1 @@
-Immich is a photo and video backup platform with mobile upload, search and library
-management. This template includes the server, machine-learning worker, Redis-compatible cache and
-vector-enabled PostgreSQL database.
+Immich backs up the photos and videos from your phone automatically and gives you a fast, private gallery to enjoy them. Scroll through your timeline, organize memories into albums and share them with family and friends through shared albums or links. Install the Immich mobile app and sign in with the address you open in your browser to start backing up. The first account you create becomes the administrator.

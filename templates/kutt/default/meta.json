@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "URL shortener with custom domains, link statistics, an admin panel and a REST API, backed by a SQLite database.",
+  "shortDescription": "Shorten long links, pick custom short names and see how many people click them.",
   "category": "productivity",
   "developedBy": {
     "label": "The Devs Network",
@@ -10,14 +10,24 @@
     "github": "https://github.com/thedevs-network/kutt",
     "website": "https://kutt.to",
     "docs": [
-      "https://github.com/thedevs-network/kutt#configuration",
       "https://docs.kutt.to"
     ]
   },
-  "alerts": [
-    {
-      "type": "warning",
-      "message": "Open the site right after deployment: the first visitor is asked to create the admin account. Public sign-up is off by default; the admin can add users from the admin page. Password reset, email verification and public sign-up need SMTP: set MAIL_ENABLED=true and the MAIL_* variables (and DISALLOW_REGISTRATION=false for sign-up)."
+  "translations": {
+    "it": {
+      "shortDescription": "Accorcia i link lunghi, scegli nomi brevi personalizzati e scopri quante persone li cliccano."
+    },
+    "es": {
+      "shortDescription": "Acorta enlaces largos, elige nombres cortos personalizados y mira cuántas personas hacen clic."
+    },
+    "de": {
+      "shortDescription": "Kürze lange Links, wähle eigene Kurznamen und sieh, wie viele Leute sie anklicken."
+    },
+    "fr": {
+      "shortDescription": "Raccourcissez les liens longs, choisissez des noms courts personnalisés et voyez combien de personnes cliquent."
+    },
+    "pt-BR": {
+      "shortDescription": "Encurte links longos, escolha nomes curtos personalizados e veja quantas pessoas clicam neles."
     }
-  ]
+  }
 }

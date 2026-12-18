@@ -1,7 +1,0 @@
-[config]
-mounts = []
-
-[[config.domains]]
-serviceName = "lunalytics"
-port = 2_308
-host = "${domain}"

@@ -1,4 +1,1 @@
-AFFiNE is a privacy-first collaborative workspace for documents, whiteboards and knowledge
-management. The official deployment layout is used here with a migration job, the AFFiNE server,
-Redis and PostgreSQL. Storage and configuration survive redeploys, and the server is routed through
-the supplied domain.
+AFFiNE is a workspace where documents and whiteboards live side by side. Write notes and wikis, plan work in tables and kanban boards, sketch ideas on an endless canvas and edit together with your team in real time. The first account you create becomes the administrator.

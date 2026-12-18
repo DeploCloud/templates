@@ -1,1 +1,1 @@
-FreshRSS personal feed reader with persistent feeds, users and configuration.
+FreshRSS is a fast feed reader that gathers the latest articles from the websites and blogs you follow into one place. Sort feeds into categories, search and star articles, and give each person in your household or team their own account. New articles are fetched automatically twice an hour. The first visit walks you through a short setup where you create the administrator account.

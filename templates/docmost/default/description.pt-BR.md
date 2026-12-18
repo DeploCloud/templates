@@ -1,0 +1,1 @@
+Docmost é uma wiki colaborativa e base de conhecimento para equipes. Escreva páginas com sua equipe em tempo real, organize-as em espaços com permissões próprias e adicione comentários, diagramas e anexos. Na primeira visita você configura seu espaço de trabalho e cria a conta de administrador.

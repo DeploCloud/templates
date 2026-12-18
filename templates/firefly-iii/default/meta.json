@@ -1,6 +1,6 @@
 {
   "name": "Default",
-  "shortDescription": "Firefly III personal finance manager with MariaDB, scheduled tasks and persistent storage.",
+  "shortDescription": "Track your spending, budgets and bills in one place to see where your money goes.",
   "category": "finance",
   "developedBy": {
     "label": "Firefly III",
@@ -10,7 +10,24 @@
     "github": "https://github.com/firefly-iii/firefly-iii",
     "website": "https://firefly-iii.org/",
     "docs": [
-      "https://www.mintlify.com/firefly-iii/firefly-iii/installation/docker"
+      "https://docs.firefly-iii.org/"
     ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di spese, budget e bollette in un unico posto per capire dove vanno i tuoi soldi."
+    },
+    "es": {
+      "shortDescription": "Controla tus gastos, presupuestos y facturas en un solo lugar para saber a dónde va tu dinero."
+    },
+    "de": {
+      "shortDescription": "Behalte Ausgaben, Budgets und Rechnungen an einem Ort im Blick und sieh, wohin dein Geld fließt."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos dépenses, budgets et factures au même endroit pour savoir où va votre argent."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe gastos, orçamentos e contas a pagar em um só lugar e veja para onde vai seu dinheiro."
+    }
   }
 }
