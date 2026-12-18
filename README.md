@@ -2,6 +2,15 @@
 
 Template definitions, metadata and assets for Deplo.
 
+## What makes the catalog
+
+A template is in the catalog only if it works with one click: deploy it, open the
+address, and everything left to do happens in the app's own web UI (a sign-up page,
+a setup wizard). It needs no terminal, no edited variables or files, no password read
+from the environment, no host access and no special hardware, and it runs on a small
+server. One template per app, one variant unless a second one is a genuinely
+different product. If a template needs an alert to be usable, it is not ready.
+
 ## Adding a template
 
 Each template owns only its name. Every deployable variant owns its metadata and assets:
@@ -13,6 +22,7 @@ templates/<template>/
 └── <variant>/
     ├── meta.json
     ├── description.md
+    ├── description.<locale>.md   # one per translation: it, es, de, fr, pt-BR
     ├── logo.png              # optional
     ├── images/               # optional screenshots
     ├── docker-compose.yml
@@ -23,7 +33,7 @@ Template and variant slugs are derived from their names and must be unique in
 their respective scope. `category` must be one of the identifiers allowed by
 `schemas/variant.schema.json`. Every template must include a variant
 named `Default` (slug `default`), which is the store's canonical variant.
-`links.docs` is an array of HTTPS URLs.
+`links.docs` holds at most one HTTPS URL, and no link may repeat another.
 
 ### Metadata examples
 
@@ -40,14 +50,23 @@ named `Default` (slug `default`), which is the store's canonical variant.
 ```json
 {
   "name": "Default",
-  "shortDescription": "Private budgeting server with a persistent data directory and HTTPS access.",
+  "shortDescription": "Plan your budget and track every expense in a private app of your own.",
   "category": "finance",
   "developedBy": {
     "label": "Actual Budget",
     "url": "https://actualbudget.org/"
   },
   "links": {
-    "website": "https://actualbudget.org/"
+    "github": "https://github.com/actualbudget/actual",
+    "website": "https://actualbudget.org/",
+    "docs": ["https://actualbudget.org/docs/"]
+  },
+  "translations": {
+    "it": { "shortDescription": "..." },
+    "es": { "shortDescription": "..." },
+    "de": { "shortDescription": "..." },
+    "fr": { "shortDescription": "..." },
+    "pt-BR": { "shortDescription": "..." }
   }
 }
 ```
@@ -56,11 +75,19 @@ See the [family schema](schemas/template.schema.json) and
 [variant schema](schemas/variant.schema.json) for the allowed fields.
 Open a pull request with the template files and assets you changed.
 
-### Descriptions
+### Descriptions and languages
 
-Keep `description.md` concise and omit titles and documentation-style sections.
-Explain what the variant deploys, what data persists, and any manual setup
-required before or after deployment.
+The panel speaks English, Italian, Spanish, German, French and Brazilian
+Portuguese, and every variant is written in all six. English goes in
+`shortDescription` and `description.md`; each other language goes in
+`translations.<locale>.shortDescription` and `description.<locale>.md`. When a
+variant has `alerts`, every translation also lists their messages under
+`alerts`, in the same order.
+
+Write for the person deploying the app, not for an operator: what the app does,
+what people use it for, and what happens on the first visit. Keep
+`description.md` to a few sentences, with no titles, and leave out infrastructure
+words (container, volume, port, environment variable).
 
 ### Routed services
 

@@ -8,7 +8,8 @@
     "shortDescription",
     "category",
     "developedBy",
-    "links"
+    "links",
+    "translations"
   ],
   "properties": {
     "name": {
@@ -66,7 +67,9 @@
           "type": "array",
           "items": {
             "$ref": "#/definitions/httpsUrl"
-          }
+          },
+          "maxItems": 1,
+          "description": "One documentation URL, different from github and website."
         }
       }
     },
@@ -99,6 +102,35 @@
           }
         }
       }
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "it",
+        "es",
+        "de",
+        "fr",
+        "pt-BR"
+      ],
+      "description": "The variant text in every other language the panel speaks. The long description goes in description.<locale>.md.",
+      "properties": {
+        "it": {
+          "$ref": "#/definitions/translation"
+        },
+        "es": {
+          "$ref": "#/definitions/translation"
+        },
+        "de": {
+          "$ref": "#/definitions/translation"
+        },
+        "fr": {
+          "$ref": "#/definitions/translation"
+        },
+        "pt-BR": {
+          "$ref": "#/definitions/translation"
+        }
+      }
     }
   },
   "definitions": {
@@ -124,6 +156,31 @@
         },
         "url": {
           "$ref": "#/definitions/httpsUrl"
+        }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shortDescription"
+      ],
+      "properties": {
+        "shortDescription": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 240,
+          "pattern": "^\\S[\\s\\S]*\\S$"
+        },
+        "alerts": {
+          "type": "array",
+          "description": "Translated alert messages, in the same order as alerts.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000,
+            "pattern": "\\S"
+          }
         }
       }
     }
