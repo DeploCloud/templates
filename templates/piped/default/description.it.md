@@ -1,0 +1,1 @@
+Piped ti fa guardare YouTube senza pubblicità né tracciamento, dal tuo sito privato e senza un account Google. Cerca video, iscriviti ai canali e crea playlist direttamente nel browser, con i segmenti sponsorizzati saltati in automatico. Crea un account sul sito per tenere iscrizioni e playlist sincronizzate tra i tuoi dispositivi; chiunque raggiunga l'indirizzo può registrarsi.

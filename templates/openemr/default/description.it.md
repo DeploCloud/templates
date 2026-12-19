@@ -1,0 +1,1 @@
+OpenEMR gestisce uno studio medico da un unico posto: cartelle dei pazienti, appuntamenti, prescrizioni, fatturazione e report, usato da cliniche in tutto il mondo. Il primo avvio richiede circa 10 minuti mentre prepara il database. Accedi come admin con la password che trovi nelle Variabili dell'App.

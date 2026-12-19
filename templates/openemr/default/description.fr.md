@@ -1,0 +1,1 @@
+OpenEMR gère un cabinet médical depuis un seul endroit : dossiers des patients, rendez-vous, ordonnances, facturation et rapports, utilisé par des cliniques du monde entier. Le premier démarrage prend environ 10 minutes, le temps de préparer sa base de données. Connectez-vous en tant qu'admin avec le mot de passe indiqué dans les Variables de l'App.

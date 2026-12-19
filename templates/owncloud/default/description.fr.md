@@ -1,0 +1,1 @@
+ownCloud garde vos fichiers dans un seul espace privé : envoyez-les depuis le navigateur, synchronisez-les avec les apps de bureau et mobiles, et partagez-les avec votre équipe ou par lien. Connectez-vous en tant qu'admin avec le mot de passe indiqué dans les Variables de l'App, puis créez des comptes pour les personnes avec qui vous travaillez.

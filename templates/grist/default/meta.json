@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build spreadsheets that work like a database, with formulas, forms, charts and sharing rules.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Grist Labs",
+    "url": "https://www.getgrist.com/"
+  },
+  "links": {
+    "github": "https://github.com/gristlabs/grist-core",
+    "website": "https://www.getgrist.com/",
+    "docs": [
+      "https://support.getgrist.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea fogli di calcolo che funzionano come un database, con formule, moduli, grafici e regole di condivisione."
+    },
+    "es": {
+      "shortDescription": "Crea hojas de cálculo que funcionan como una base de datos, con fórmulas, formularios, gráficos y reglas de acceso."
+    },
+    "de": {
+      "shortDescription": "Erstelle Tabellen, die wie eine Datenbank funktionieren, mit Formeln, Formularen, Diagrammen und Freigaberegeln."
+    },
+    "fr": {
+      "shortDescription": "Créez des feuilles de calcul qui fonctionnent comme une base de données, avec formules, formulaires, graphiques et règles d'accès."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie planilhas que funcionam como um banco de dados, com fórmulas, formulários, gráficos e regras de acesso."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+YaCy is a search engine of your own. Point it at the websites you care about and it crawls and indexes them, so you can search them from a private search page, or join the shared YaCy network to search what other people have indexed. Sign in as admin with the password from the App's Variables to start a crawl and change the settings.

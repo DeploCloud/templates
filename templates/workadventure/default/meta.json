@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Meet your team in a pixel-art virtual office where walking up to someone starts a video call.",
+  "category": "communication",
+  "developedBy": {
+    "label": "WorkAdventure",
+    "url": "https://github.com/workadventure"
+  },
+  "links": {
+    "github": "https://github.com/workadventure/workadventure",
+    "website": "https://workadventu.re",
+    "docs": [
+      "https://docs.workadventu.re/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Incontra il tuo team in un ufficio virtuale in pixel art dove avvicinarti a qualcuno avvia una videochiamata."
+    },
+    "es": {
+      "shortDescription": "Reúnete con tu equipo en una oficina virtual de pixel art donde acercarte a alguien inicia una videollamada."
+    },
+    "de": {
+      "shortDescription": "Triff dein Team in einem virtuellen Pixel-Art-Büro, in dem ein Videoanruf startet, sobald du zu jemandem gehst."
+    },
+    "fr": {
+      "shortDescription": "Retrouvez votre équipe dans un bureau virtuel en pixel art où s'approcher de quelqu'un lance un appel vidéo."
+    },
+    "pt-BR": {
+      "shortDescription": "Encontre sua equipe em um escritório virtual em pixel art onde chegar perto de alguém inicia uma videochamada."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+ownCloud bewahrt deine Dateien an einem privaten Ort auf: Lade sie im Browser hoch, synchronisiere sie mit den Desktop- und Mobil-Apps und teile sie mit deinem Team oder per Link. Melde dich als admin mit dem Passwort aus den Variablen der App an und lege dann Konten für die Leute an, mit denen du arbeitest.

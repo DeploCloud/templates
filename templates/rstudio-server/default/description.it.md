@@ -1,0 +1,1 @@
+RStudio Server porta l'editor RStudio completo per R nel tuo browser: scrivi script, esplora dati, disegna grafici e crea report con R Markdown e Quarto. I tuoi progetti, i file e i pacchetti che installi restano salvati tra un riavvio e l'altro. Accedi come rstudio con la password che trovi nelle Variabili dell'App.

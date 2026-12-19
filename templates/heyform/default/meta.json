@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build friendly forms, surveys and quizzes, share them with a link and see every answer in one place.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "HeyForm",
+    "url": "https://github.com/heyform"
+  },
+  "links": {
+    "github": "https://github.com/heyform/heyform",
+    "website": "https://heyform.net",
+    "docs": [
+      "https://docs.heyform.net/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea moduli, sondaggi e quiz piacevoli, condividili con un link e trova tutte le risposte in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Crea formularios, encuestas y cuestionarios agradables, compártelos con un enlace y ve todas las respuestas en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Erstelle ansprechende Formulare, Umfragen und Quizze, teile sie per Link und sieh alle Antworten an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Créez des formulaires, sondages et quiz agréables, partagez-les par un lien et retrouvez toutes les réponses au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie formulários, pesquisas e quizzes agradáveis, compartilhe com um link e veja todas as respostas em um só lugar."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+ownCloud tiene i tuoi file in un unico posto privato: caricali dal browser, sincronizzali con le app desktop e mobile e condividili con il tuo team o tramite link. Accedi come admin con la password che trovi nelle Variabili dell'App, poi crea gli account per le persone con cui lavori.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Sell tickets for your events from your own pages, then manage orders and check attendees in at the door.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Hi.Events",
+    "url": "https://github.com/HiEventsDev"
+  },
+  "links": {
+    "github": "https://github.com/HiEventsDev/Hi.Events",
+    "website": "https://hi.events",
+    "docs": [
+      "https://hi.events/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Vendi i biglietti dei tuoi eventi da pagine tutte tue, poi gestisci gli ordini e registra i partecipanti all'ingresso."
+    },
+    "es": {
+      "shortDescription": "Vende entradas para tus eventos desde tus propias páginas, gestiona los pedidos y registra a los asistentes en la puerta."
+    },
+    "de": {
+      "shortDescription": "Verkaufe Tickets für deine Veranstaltungen über eigene Seiten, verwalte Bestellungen und checke Gäste am Eingang ein."
+    },
+    "fr": {
+      "shortDescription": "Vendez les billets de vos événements depuis vos propres pages, gérez les commandes et accueillez les participants à l'entrée."
+    },
+    "pt-BR": {
+      "shortDescription": "Venda ingressos para seus eventos nas suas próprias páginas, gerencie pedidos e faça o check-in dos participantes."
+    }
+  }
+}

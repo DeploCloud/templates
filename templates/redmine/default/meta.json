@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track issues, plan projects with Gantt charts and log time, with a wiki and forum for every project.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Redmine",
+    "url": "https://www.redmine.org/"
+  },
+  "links": {
+    "github": "https://github.com/redmine/redmine",
+    "website": "https://www.redmine.org/",
+    "docs": [
+      "https://www.redmine.org/projects/redmine/wiki/Guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui le segnalazioni, pianifica i progetti con diagrammi di Gantt e registra il tempo, con wiki e forum per ogni progetto."
+    },
+    "es": {
+      "shortDescription": "Sigue incidencias, planifica proyectos con diagramas de Gantt y registra el tiempo, con wiki y foro en cada proyecto."
+    },
+    "de": {
+      "shortDescription": "Verfolge Tickets, plane Projekte mit Gantt-Diagrammen und erfasse Zeiten, mit Wiki und Forum für jedes Projekt."
+    },
+    "fr": {
+      "shortDescription": "Suivez les demandes, planifiez vos projets avec des diagrammes de Gantt et notez le temps passé, avec wiki et forum par projet."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe tarefas, planeje projetos com gráficos de Gantt e registre horas, com wiki e fórum em cada projeto."
+    }
+  }
+}

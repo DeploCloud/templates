@@ -1,0 +1,1 @@
+Hi.Events vende las entradas de tus eventos desde páginas propias. Crea un evento con tipos de entrada, precios y aforo, personaliza su página y el pago, y luego sigue los pedidos, escribe a los asistentes y regístralos en la puerta desde tu teléfono. En la primera visita registras tu cuenta, que es la dueña de tus eventos.

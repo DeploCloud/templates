@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Read your comics, manga and ebooks in the browser or on your e-reader, from a library that remembers where you stopped.",
+  "category": "media",
+  "developedBy": {
+    "label": "Gauthier Roebroeck",
+    "url": "https://github.com/gotson"
+  },
+  "links": {
+    "github": "https://github.com/gotson/komga",
+    "website": "https://komga.org",
+    "docs": [
+      "https://komga.org/docs/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi fumetti, manga ed ebook nel browser o sul tuo e-reader, da una libreria che ricorda dove ti eri fermato."
+    },
+    "es": {
+      "shortDescription": "Lee tus cómics, manga y libros electrónicos en el navegador o en tu lector, desde una biblioteca que recuerda dónde te quedaste."
+    },
+    "de": {
+      "shortDescription": "Lies deine Comics, Mangas und E-Books im Browser oder auf deinem E-Reader, aus einer Bibliothek, die weiß, wo du warst."
+    },
+    "fr": {
+      "shortDescription": "Lisez vos BD, mangas et livres numériques dans le navigateur ou sur votre liseuse, depuis une bibliothèque qui retient où vous en êtes."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia seus quadrinhos, mangás e e-books no navegador ou no seu leitor digital, em uma biblioteca que lembra onde você parou."
+    }
+  }
+}

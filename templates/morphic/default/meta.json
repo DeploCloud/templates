@@ -1,0 +1,94 @@
+{
+  "name": "Default",
+  "shortDescription": "Ask anything and get a clear answer written from live web searches, with links to every source.",
+  "category": "ai",
+  "developedBy": {
+    "label": "miurla",
+    "url": "https://github.com/miurla"
+  },
+  "links": {
+    "github": "https://github.com/miurla/morphic",
+    "website": "https://www.morphic.sh"
+  },
+  "inputs": [
+    {
+      "env": "OPENAI_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com, under API keys.",
+      "secret": true
+    },
+    {
+      "env": "BOOTSTRAP_ADMIN_EMAIL",
+      "label": "Your email address",
+      "help": "Sign up with this address on your first visit to become the administrator.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Chiedi qualsiasi cosa e ricevi una risposta chiara scritta da ricerche sul web in tempo reale, con il link a ogni fonte.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com, nella sezione API keys."
+        },
+        "BOOTSTRAP_ADMIN_EMAIL": {
+          "label": "Il tuo indirizzo email",
+          "help": "Registrati con questo indirizzo alla prima visita per diventare amministratore."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Pregunta lo que quieras y recibe una respuesta clara escrita a partir de búsquedas web en vivo, con enlaces a cada fuente.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clave API de OpenAI",
+          "help": "Crea una en platform.openai.com, en el apartado API keys."
+        },
+        "BOOTSTRAP_ADMIN_EMAIL": {
+          "label": "Tu dirección de correo",
+          "help": "Regístrate con esta dirección en tu primera visita para ser el administrador."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Frag, was du willst, und bekomm eine klare Antwort aus aktuellen Websuchen, mit einem Link zu jeder Quelle.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys."
+        },
+        "BOOTSTRAP_ADMIN_EMAIL": {
+          "label": "Deine E-Mail-Adresse",
+          "help": "Registriere dich beim ersten Besuch mit dieser Adresse, um Administrator zu werden."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Posez n'importe quelle question et obtenez une réponse claire rédigée à partir de recherches web en direct, avec un lien vers chaque source.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clé API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, dans la section API keys."
+        },
+        "BOOTSTRAP_ADMIN_EMAIL": {
+          "label": "Votre adresse e-mail",
+          "help": "Inscrivez-vous avec cette adresse lors de votre première visite pour devenir administrateur."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Pergunte o que quiser e receba uma resposta clara escrita a partir de buscas na web em tempo real, com link para cada fonte.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys."
+        },
+        "BOOTSTRAP_ADMIN_EMAIL": {
+          "label": "Seu endereço de e-mail",
+          "help": "Cadastre-se com esse endereço na primeira visita para virar o administrador."
+        }
+      }
+    }
+  }
+}

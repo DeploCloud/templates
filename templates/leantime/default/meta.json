@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan projects around your goals with tasks, kanban boards, timelines, timesheets and shared docs.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Leantime",
+    "url": "https://github.com/Leantime"
+  },
+  "links": {
+    "github": "https://github.com/Leantime/leantime",
+    "website": "https://leantime.io/",
+    "docs": [
+      "https://docs.leantime.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica i progetti attorno ai tuoi obiettivi con attività, bacheche kanban, timeline, timesheet e documenti condivisi."
+    },
+    "es": {
+      "shortDescription": "Planifica tus proyectos en torno a tus objetivos con tareas, tableros kanban, cronogramas, hojas de horas y documentos compartidos."
+    },
+    "de": {
+      "shortDescription": "Plane Projekte rund um deine Ziele mit Aufgaben, Kanban-Boards, Zeitplänen, Zeiterfassung und gemeinsamen Dokumenten."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos projets autour de vos objectifs avec tâches, tableaux kanban, chronologies, feuilles de temps et documents partagés."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje projetos em torno dos seus objetivos com tarefas, quadros kanban, cronogramas, planilhas de horas e documentos compartilhados."
+    }
+  }
+}

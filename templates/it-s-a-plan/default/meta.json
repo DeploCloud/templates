@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan projects with issues, boards, cycles and docs, and hand work to AI agents the way you assign it to teammates.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "croffasia",
+    "url": "https://github.com/croffasia"
+  },
+  "links": {
+    "github": "https://github.com/croffasia/itsaplan",
+    "website": "https://itsaplan.dev/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica progetti con issue, board, cicli e documenti, e affida il lavoro agli agenti AI come lo assegni ai colleghi."
+    },
+    "es": {
+      "shortDescription": "Planifica proyectos con incidencias, tableros, ciclos y documentos, y delega trabajo en agentes de IA como lo asignas a tus compañeros."
+    },
+    "de": {
+      "shortDescription": "Plane Projekte mit Issues, Boards, Zyklen und Docs und übergib Arbeit an KI-Agenten so, wie du sie Kollegen zuweist."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos projets avec tickets, tableaux, cycles et docs, et confiez du travail à des agents IA comme à vos collègues."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje projetos com issues, quadros, ciclos e documentos, e passe trabalho para agentes de IA como faz com colegas."
+    }
+  }
+}

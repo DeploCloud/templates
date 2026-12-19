@@ -1,0 +1,1 @@
+Hi.Events verkauft Tickets für deine Veranstaltungen über eigene Seiten. Lege eine Veranstaltung mit Ticketarten, Preisen und Kapazität an, gestalte ihre Seite und den Bestellvorgang, verfolge dann Bestellungen, schreib den Gästen und checke sie am Eingang mit dem Handy ein. Beim ersten Besuch registrierst du dein Konto, dem deine Veranstaltungen gehören.

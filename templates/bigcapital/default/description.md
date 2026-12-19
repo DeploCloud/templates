@@ -1,0 +1,1 @@
+Bigcapital keeps the books of a small business. Send invoices and estimates, record bills and expenses, track stock and bank accounts, and read the balance sheet, profit and loss and other financial reports at any time. On the first visit you sign up to create the first user and your organization.

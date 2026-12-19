@@ -1,0 +1,1 @@
+O Bigcapital cuida da contabilidade de uma pequena empresa. Envie faturas e orçamentos, registre contas a pagar e despesas, acompanhe estoque e contas bancárias e consulte a qualquer momento o balanço, o demonstrativo de resultados e outros relatórios financeiros. Na primeira visita você se cadastra para criar o primeiro usuário e sua organização.

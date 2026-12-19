@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Translate your app or website with your team in a shared editor, with translation memory and screenshots for context.",
+  "category": "development",
+  "developedBy": {
+    "label": "Tolgee",
+    "url": "https://github.com/tolgee"
+  },
+  "links": {
+    "github": "https://github.com/tolgee/tolgee-platform",
+    "website": "https://tolgee.io",
+    "docs": [
+      "https://docs.tolgee.io/platform"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Traduci la tua app o il tuo sito con il team in un editor condiviso, con memoria di traduzione e screenshot di contesto."
+    },
+    "es": {
+      "shortDescription": "Traduce tu app o tu web con tu equipo en un editor compartido, con memoria de traducción y capturas para dar contexto."
+    },
+    "de": {
+      "shortDescription": "Übersetze deine App oder Website im Team in einem gemeinsamen Editor, mit Übersetzungsspeicher und Screenshots als Kontext."
+    },
+    "fr": {
+      "shortDescription": "Traduisez votre app ou votre site en équipe dans un éditeur partagé, avec mémoire de traduction et captures pour le contexte."
+    },
+    "pt-BR": {
+      "shortDescription": "Traduza seu app ou site com a equipe num editor compartilhado, com memória de tradução e capturas de tela para contexto."
+    }
+  }
+}

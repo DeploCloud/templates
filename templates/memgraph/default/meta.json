@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A fast graph database with a visual web studio to run queries, explore connections and analyze networks of data.",
+  "category": "database",
+  "developedBy": {
+    "label": "Memgraph",
+    "url": "https://memgraph.com"
+  },
+  "links": {
+    "github": "https://github.com/memgraph/memgraph",
+    "website": "https://memgraph.com",
+    "docs": [
+      "https://memgraph.com/docs/memgraph-lab"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un database a grafo veloce con uno studio web visuale per eseguire query, esplorare collegamenti e analizzare reti di dati."
+    },
+    "es": {
+      "shortDescription": "Una base de datos de grafos rápida con un estudio web visual para hacer consultas, explorar conexiones y analizar redes."
+    },
+    "de": {
+      "shortDescription": "Eine schnelle Graphdatenbank mit visuellem Webstudio, um Abfragen zu starten, Verbindungen zu erkunden und Netze zu analysieren."
+    },
+    "fr": {
+      "shortDescription": "Une base de données graphe rapide avec un studio web visuel pour lancer des requêtes, explorer les liens et analyser des réseaux."
+    },
+    "pt-BR": {
+      "shortDescription": "Um banco de dados de grafos rápido com um estúdio web visual para rodar consultas, explorar conexões e analisar redes."
+    }
+  }
+}

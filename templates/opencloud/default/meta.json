@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store, sync and share your files across every device, with shared spaces for your team.",
+  "category": "storage",
+  "developedBy": {
+    "label": "OpenCloud GmbH",
+    "url": "https://opencloud.eu"
+  },
+  "links": {
+    "github": "https://github.com/opencloud-eu/opencloud",
+    "website": "https://opencloud.eu",
+    "docs": [
+      "https://docs.opencloud.eu/docs/user/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia, sincronizza e condividi i tuoi file su ogni dispositivo, con spazi condivisi per il tuo team."
+    },
+    "es": {
+      "shortDescription": "Guarda, sincroniza y comparte tus archivos en todos tus dispositivos, con espacios compartidos para tu equipo."
+    },
+    "de": {
+      "shortDescription": "Speichere, synchronisiere und teile deine Dateien auf allen Geräten, mit gemeinsamen Bereichen für dein Team."
+    },
+    "fr": {
+      "shortDescription": "Stockez, synchronisez et partagez vos fichiers sur tous vos appareils, avec des espaces partagés pour votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde, sincronize e compartilhe seus arquivos em todos os dispositivos, com espaços compartilhados para sua equipe."
+    }
+  }
+}

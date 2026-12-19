@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch YouTube without ads or tracking, with subscriptions and playlists that stay private.",
+  "category": "media",
+  "developedBy": {
+    "label": "TeamPiped",
+    "url": "https://github.com/TeamPiped"
+  },
+  "links": {
+    "github": "https://github.com/TeamPiped/Piped",
+    "website": "https://piped.video",
+    "docs": [
+      "https://docs.piped.video/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda YouTube senza pubblicità né tracciamento, con iscrizioni e playlist che restano private."
+    },
+    "es": {
+      "shortDescription": "Mira YouTube sin anuncios ni rastreo, con suscripciones y listas de reproducción que siguen siendo privadas."
+    },
+    "de": {
+      "shortDescription": "Schau YouTube ohne Werbung und Tracking, mit Abos und Playlists, die privat bleiben."
+    },
+    "fr": {
+      "shortDescription": "Regardez YouTube sans publicité ni pistage, avec des abonnements et des playlists qui restent privés."
+    },
+    "pt-BR": {
+      "shortDescription": "Assista ao YouTube sem anúncios nem rastreamento, com inscrições e playlists que continuam privadas."
+    }
+  }
+}

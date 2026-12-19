@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Log the places you have been, plan trips day by day and fill in a world map of the countries and regions you visited.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Sean Morley",
+    "url": "https://github.com/seanmorley15"
+  },
+  "links": {
+    "github": "https://github.com/seanmorley15/AdventureLog",
+    "website": "https://adventurelog.app",
+    "docs": [
+      "https://adventurelog.app/docs/usage/usage.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra i luoghi che hai visitato, pianifica i viaggi giorno per giorno e colora una mappa del mondo con paesi e regioni visti."
+    },
+    "es": {
+      "shortDescription": "Registra los lugares que visitaste, planifica viajes día a día y completa un mapa del mundo con los países y regiones que conoces."
+    },
+    "de": {
+      "shortDescription": "Halte fest, wo du warst, plane Reisen Tag für Tag und fülle eine Weltkarte mit den Ländern und Regionen, die du besucht hast."
+    },
+    "fr": {
+      "shortDescription": "Notez les lieux visités, planifiez vos voyages jour par jour et remplissez une carte du monde avec les pays et régions découverts."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre os lugares que você visitou, planeje viagens dia a dia e preencha um mapa-múndi com os países e regiões que conheceu."
+    }
+  }
+}

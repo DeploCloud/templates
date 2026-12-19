@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and run R code, analyze data and build reports in the RStudio editor, right in your browser.",
+  "category": "development",
+  "developedBy": {
+    "label": "Posit",
+    "url": "https://posit.co/"
+  },
+  "links": {
+    "github": "https://github.com/rstudio/rstudio",
+    "website": "https://posit.co/products/open-source/rstudio-server/",
+    "docs": [
+      "https://docs.posit.co/ide/user/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi ed esegui codice R, analizza dati e crea report nell'editor RStudio, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Escribe y ejecuta código R, analiza datos y crea informes en el editor RStudio, directamente en el navegador."
+    },
+    "de": {
+      "shortDescription": "Schreibe und starte R-Code, analysiere Daten und erstelle Berichte im RStudio-Editor, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Écrivez et exécutez du code R, analysez des données et créez des rapports dans l'éditeur RStudio, dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e rode código R, analise dados e crie relatórios no editor RStudio, direto no navegador."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Hi.Events vende i biglietti dei tuoi eventi da pagine tutte tue. Crea un evento con tipi di biglietto, prezzi e posti disponibili, personalizza la sua pagina e il checkout, poi segui gli ordini, scrivi ai partecipanti e registrane l'ingresso alla porta dal telefono. Alla prima visita registri il tuo account, a cui appartengono i tuoi eventi.

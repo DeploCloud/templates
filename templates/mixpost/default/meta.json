@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write, schedule and publish your social media posts from one calendar, for Mastodon, Bluesky, Pixelfed, Facebook and X.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Inovector",
+    "url": "https://github.com/inovector"
+  },
+  "links": {
+    "github": "https://github.com/inovector/mixpost",
+    "website": "https://mixpost.app",
+    "docs": [
+      "https://docs.mixpost.app/lite/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi, programma e pubblica i tuoi post social da un unico calendario, per Mastodon, Bluesky, Pixelfed, Facebook e X."
+    },
+    "es": {
+      "shortDescription": "Escribe, programa y publica tus publicaciones en redes sociales desde un calendario, para Mastodon, Bluesky, Pixelfed, Facebook y X."
+    },
+    "de": {
+      "shortDescription": "Schreibe, plane und veröffentliche deine Social-Media-Beiträge aus einem Kalender, für Mastodon, Bluesky, Pixelfed, Facebook und X."
+    },
+    "fr": {
+      "shortDescription": "Rédigez, planifiez et publiez vos posts sur les réseaux sociaux depuis un calendrier, pour Mastodon, Bluesky, Pixelfed, Facebook et X."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva, agende e publique seus posts nas redes sociais a partir de um calendário, para Mastodon, Bluesky, Pixelfed, Facebook e X."
+    }
+  }
+}

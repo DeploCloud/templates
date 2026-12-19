@@ -1,0 +1,1 @@
+Piped lets you watch YouTube without ads or tracking, through your own private site and without a Google account. Search, subscribe to channels and build playlists right in the browser, with sponsored segments skipped for you. Create an account on the site to keep your subscriptions and playlists in sync across devices; anyone who can reach the address can sign up.

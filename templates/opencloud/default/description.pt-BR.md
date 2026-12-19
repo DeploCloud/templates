@@ -1,0 +1,1 @@
+O OpenCloud guarda seus arquivos em um só lugar e os sincroniza entre seus computadores e celulares. Compartilhe arquivos e pastas por link, trabalhe em equipe em espaços de projeto e abra tudo pelo navegador ou pelos apps de desktop e celular. Entre como admin com a senha das Variáveis do App e depois crie as contas da sua equipe nas configurações de administração.

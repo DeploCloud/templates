@@ -1,0 +1,1 @@
+HumHub gives your company, club or community its own private social network. People join spaces for their teams and projects, share posts and files, comment and like, and follow what matters to them in one activity stream. On first visit a short setup asks for your network's name, and the account you create there becomes the administrator.

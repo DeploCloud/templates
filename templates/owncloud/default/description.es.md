@@ -1,0 +1,1 @@
+ownCloud guarda tus archivos en un solo lugar privado: súbelos desde el navegador, sincronízalos con las apps de escritorio y móviles y compártelos con tu equipo o mediante un enlace. Inicia sesión como admin con la contraseña de las Variables de la App y luego crea cuentas para las personas con las que trabajas.

@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "rotki-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+ROTKI_SESSION_KEY = "${hash:64}"
+ADMIN_PASSWORD = "${admin_password}"

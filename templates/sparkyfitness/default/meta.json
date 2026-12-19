@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track meals, exercise, water, sleep and body measurements for your whole family in one private app.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "CodeWithCJ",
+    "url": "https://github.com/CodeWithCJ"
+  },
+  "links": {
+    "github": "https://github.com/CodeWithCJ/SparkyFitness",
+    "website": "https://codewithcj.github.io/SparkyFitness/",
+    "docs": [
+      "https://codewithcj.github.io/SparkyFitness/features/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di pasti, allenamenti, acqua, sonno e misure corporee per tutta la famiglia in un'unica app privata."
+    },
+    "es": {
+      "shortDescription": "Registra comidas, ejercicio, agua, sueño y medidas corporales de toda tu familia en una sola app privada."
+    },
+    "de": {
+      "shortDescription": "Erfasse Mahlzeiten, Training, Wasser, Schlaf und Körpermaße für deine ganze Familie in einer privaten App."
+    },
+    "fr": {
+      "shortDescription": "Suivez repas, exercice, eau, sommeil et mensurations pour toute votre famille dans une seule app privée."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre refeições, exercícios, água, sono e medidas corporais da família toda em um único app privado."
+    }
+  }
+}

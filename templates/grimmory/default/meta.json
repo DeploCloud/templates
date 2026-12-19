@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your ebooks, comics and audiobooks in one library you can read and listen to from any browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Grimmory",
+    "url": "https://github.com/grimmory-tools"
+  },
+  "links": {
+    "github": "https://github.com/grimmory-tools/grimmory",
+    "website": "https://grimmory.org",
+    "docs": [
+      "https://grimmory.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni ebook, fumetti e audiolibri in un'unica libreria da leggere e ascoltare da qualsiasi browser."
+    },
+    "es": {
+      "shortDescription": "Guarda tus ebooks, cómics y audiolibros en una sola biblioteca para leer y escuchar desde cualquier navegador."
+    },
+    "de": {
+      "shortDescription": "Bewahre E-Books, Comics und Hörbücher in einer Bibliothek auf, die du in jedem Browser lesen und hören kannst."
+    },
+    "fr": {
+      "shortDescription": "Rangez vos ebooks, BD et livres audio dans une seule bibliothèque à lire et écouter depuis n'importe quel navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde seus ebooks, quadrinhos e audiolivros numa só biblioteca para ler e ouvir em qualquer navegador."
+    }
+  }
+}

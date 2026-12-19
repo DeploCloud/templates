@@ -1,0 +1,21 @@
+services:
+  grist:
+    image: gristlabs/grist:1.7.23@sha256:5a64d8ab13357582e7846a0fb12b18b23f3273416a62b524d73f174b4353d827
+    restart: unless-stopped
+    expose:
+      - 8484
+    environment:
+      APP_HOME_URL: ${APP_HOME_URL}
+      GRIST_SESSION_SECRET: ${GRIST_SESSION_SECRET}
+      GRIST_BOOT_KEY: ${GRIST_BOOT_KEY}
+    volumes:
+      - grist-data:/persist
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8484/status"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  grist-data: {}

@@ -1,0 +1,1 @@
+ownCloud keeps your files in one private place: upload them from the browser, sync them with the desktop and mobile apps, and share them with your team or by link. Sign in as admin with the password from the App's Variables, then create accounts for the people you work with.

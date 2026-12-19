@@ -1,0 +1,1 @@
+Leantime aiuta il tuo team a pianificare i progetti attorno ai propri obiettivi, con attività, bacheche kanban, timeline gantt, timesheet, documenti e bacheche delle idee in un unico posto. È pensato per restare semplice anche per chi non è un project manager. Alla prima visita inserisci il nome della tua azienda e crei l'account amministratore.

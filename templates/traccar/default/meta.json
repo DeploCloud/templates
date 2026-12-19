@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See your phones and vehicles on a live map, with route history, geofences, reports and alerts.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Traccar",
+    "url": "https://www.traccar.org"
+  },
+  "links": {
+    "github": "https://github.com/traccar/traccar",
+    "website": "https://www.traccar.org",
+    "docs": [
+      "https://www.traccar.org/documentation/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Vedi i tuoi telefoni e veicoli su una mappa in tempo reale, con storico dei percorsi, aree, report e avvisi."
+    },
+    "es": {
+      "shortDescription": "Ve tus teléfonos y vehículos en un mapa en tiempo real, con historial de rutas, geocercas, informes y avisos."
+    },
+    "de": {
+      "shortDescription": "Sieh deine Smartphones und Fahrzeuge auf einer Live-Karte, mit Routenverlauf, Geofences, Berichten und Benachrichtigungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos téléphones et véhicules sur une carte en direct, avec historique des trajets, zones, rapports et alertes."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja seus celulares e veículos em um mapa ao vivo, com histórico de trajetos, cercas virtuais, relatórios e alertas."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Save and tag the links that matter to you, find them again in seconds, and get told when a page goes dead.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kevin Woblick",
+    "url": "https://github.com/Kovah"
+  },
+  "links": {
+    "github": "https://github.com/Kovah/LinkAce",
+    "website": "https://www.linkace.org",
+    "docs": [
+      "https://www.linkace.org/docs/v2/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva e tagga i link che contano per te, ritrovali in pochi secondi e ricevi un avviso quando una pagina sparisce."
+    },
+    "es": {
+      "shortDescription": "Guarda y etiqueta los enlaces que te importan, encuéntralos en segundos y recibe un aviso cuando una página desaparece."
+    },
+    "de": {
+      "shortDescription": "Speichere und verschlagworte die Links, die dir wichtig sind, finde sie in Sekunden wieder und erfahre, wenn eine Seite verschwindet."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez et étiquetez les liens qui comptent pour vous, retrouvez-les en quelques secondes et soyez averti quand une page disparaît."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve e marque os links que importam para você, encontre-os em segundos e seja avisado quando uma página sumir."
+    }
+  }
+}

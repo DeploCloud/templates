@@ -1,0 +1,1 @@
+Faraday gathers the results of your security scans in one place so your team can review and fix them together. Upload reports from more than 80 scanning tools, and it merges duplicates, groups findings by workspace and tracks the status of each one. Sign in as faraday with the password from the App's Variables. The first start takes a minute or two while it prepares its database.

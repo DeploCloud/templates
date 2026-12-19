@@ -1,0 +1,1 @@
+Grimmory keeps your EPUB, PDF, comic and audiobook files in one library with covers and details fetched for you. Read and listen in the browser, sort books onto smart shelves and sync your progress with Kobo and KOReader devices. On first visit you create the administrator account, then add a library on the books folder and upload your files from the web page.

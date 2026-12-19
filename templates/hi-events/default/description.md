@@ -1,0 +1,1 @@
+Hi.Events sells tickets for your events from pages of your own. Create an event with ticket types, prices and capacity, customize its page and checkout, then follow orders, message attendees and check them in at the door from your phone. On the first visit you register your account, which owns your events.

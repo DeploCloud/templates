@@ -1,0 +1,1 @@
+Bigcapital tient la comptabilité d'une petite entreprise. Envoyez factures et devis, enregistrez factures fournisseurs et dépenses, suivez le stock et les comptes bancaires, et consultez à tout moment le bilan, le compte de résultat et les autres rapports financiers. Lors de la première visite, vous vous inscrivez pour créer le premier utilisateur et votre organisation.

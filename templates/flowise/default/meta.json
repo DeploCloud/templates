@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Build AI chatbots and agents by connecting blocks on a canvas, then put them on your website.",
+  "category": "ai",
+  "developedBy": {
+    "label": "FlowiseAI",
+    "url": "https://github.com/FlowiseAI"
+  },
+  "links": {
+    "github": "https://github.com/FlowiseAI/Flowise"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea chatbot e agenti AI collegando blocchi su una tela, poi pubblicali sul tuo sito."
+    },
+    "es": {
+      "shortDescription": "Crea chatbots y agentes de IA conectando bloques en un lienzo y luego ponlos en tu sitio web."
+    },
+    "de": {
+      "shortDescription": "Baue KI-Chatbots und Agenten, indem du Bausteine auf einer Arbeitsfläche verbindest, und bring sie auf deine Website."
+    },
+    "fr": {
+      "shortDescription": "Créez des chatbots et des agents IA en reliant des blocs sur un canevas, puis intégrez-les à votre site."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie chatbots e agentes de IA conectando blocos em uma tela e depois coloque-os no seu site."
+    }
+  }
+}

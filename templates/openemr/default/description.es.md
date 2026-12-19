@@ -1,0 +1,1 @@
+OpenEMR gestiona una consulta médica desde un solo lugar: historias clínicas de pacientes, citas, recetas, facturación e informes, y lo usan clínicas de todo el mundo. El primer arranque tarda unos 10 minutos mientras prepara su base de datos. Inicia sesión como admin con la contraseña de las Variables de la App.

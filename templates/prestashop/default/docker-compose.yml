@@ -1,0 +1,49 @@
+services:
+  prestashop:
+    image: prestashop/prestashop:9.2.2-apache@sha256:23fc0b5271eda52606b07d4de7f67b49dfc277696acbbb7c8585ce7934bbd185
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - prestashop-app:/var/www/html
+      - ./reverse-proxy.conf:/etc/apache2/conf-enabled/reverse-proxy.conf:ro
+    environment:
+      DB_SERVER: prestashop-db
+      DB_PORT: "3306"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWD: ${DB_PASSWD}
+      DB_PREFIX: ${DB_PREFIX}
+      PS_INSTALL_AUTO: "1"
+      PS_DOMAIN: ${PS_DOMAIN}
+      PS_ENABLE_SSL: ${PS_ENABLE_SSL}
+      PS_TRUSTED_PROXIES: REMOTE_ADDR
+      PS_FOLDER_ADMIN: ${PS_FOLDER_ADMIN}
+      PS_LANGUAGE: ${PS_LANGUAGE}
+      PS_COUNTRY: ${PS_COUNTRY}
+      ADMIN_MAIL: ${ADMIN_MAIL}
+      ADMIN_PASSWD: ${ADMIN_PASSWD}
+    depends_on:
+      prestashop-db:
+        condition: service_healthy
+
+  prestashop-db:
+    image: mariadb:11.4.14@sha256:a106fece95d9c406df814614fb6c7922df0687a04b38810c794223e12758eca0
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWD}
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - prestashop-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  prestashop-app: {}
+  prestashop-db: {}

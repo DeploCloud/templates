@@ -1,0 +1,1 @@
+OpenCloud tiene i tuoi file in un unico posto e li sincronizza tra computer e telefoni. Condividi file e cartelle con un link, lavora insieme negli spazi di progetto e apri tutto dal browser o dalle app desktop e mobile. Accedi come admin con la password che trovi nelle Variabili dell'App, poi crea gli account per il tuo team dalle impostazioni di amministrazione.

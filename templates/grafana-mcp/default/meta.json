@@ -1,0 +1,96 @@
+{
+  "name": "Default",
+  "shortDescription": "Let your AI assistant search your Grafana dashboards, query metrics and logs, and work with alerts and incidents.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Grafana Labs",
+    "url": "https://github.com/grafana"
+  },
+  "links": {
+    "github": "https://github.com/grafana/mcp-grafana",
+    "docs": [
+      "https://grafana.com/docs/grafana-cloud/ai-tools/mcp-servers/oss-mcp/"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "GRAFANA_URL",
+      "label": "Grafana address",
+      "help": "The web address you open your Grafana at, for example https://grafana.acme.com.",
+      "secret": false
+    },
+    {
+      "env": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+      "label": "Grafana service account token",
+      "help": "Create one in Grafana under Administration, Service accounts, with the Editor role.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Lascia che il tuo assistente AI cerchi nelle dashboard di Grafana, interroghi metriche e log e lavori su avvisi e incidenti.",
+      "inputs": {
+        "GRAFANA_URL": {
+          "label": "Indirizzo di Grafana",
+          "help": "L'indirizzo web da cui apri il tuo Grafana, per esempio https://grafana.acme.com."
+        },
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": {
+          "label": "Token dell'account di servizio Grafana",
+          "help": "Crealo in Grafana sotto Amministrazione, Account di servizio, con il ruolo Editor."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Deja que tu asistente de IA busque en tus paneles de Grafana, consulte métricas y logs, y trabaje con alertas e incidentes.",
+      "inputs": {
+        "GRAFANA_URL": {
+          "label": "Dirección de Grafana",
+          "help": "La dirección web en la que abres tu Grafana, por ejemplo https://grafana.acme.com."
+        },
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": {
+          "label": "Token de cuenta de servicio de Grafana",
+          "help": "Créalo en Grafana en Administración, Cuentas de servicio, con el rol Editor."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Lass deinen KI-Assistenten deine Grafana-Dashboards durchsuchen, Metriken und Logs abfragen und mit Alerts und Vorfällen arbeiten.",
+      "inputs": {
+        "GRAFANA_URL": {
+          "label": "Grafana-Adresse",
+          "help": "Die Webadresse, unter der du dein Grafana öffnest, zum Beispiel https://grafana.acme.com."
+        },
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": {
+          "label": "Token des Grafana-Dienstkontos",
+          "help": "Erstelle es in Grafana unter Verwaltung, Dienstkonten, mit der Rolle Editor."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Laissez votre assistant IA chercher dans vos tableaux de bord Grafana, interroger métriques et logs, et gérer alertes et incidents.",
+      "inputs": {
+        "GRAFANA_URL": {
+          "label": "Adresse de Grafana",
+          "help": "L'adresse web à laquelle vous ouvrez votre Grafana, par exemple https://grafana.acme.com."
+        },
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": {
+          "label": "Jeton de compte de service Grafana",
+          "help": "Créez-le dans Grafana sous Administration, Comptes de service, avec le rôle Editor."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe seu assistente de IA pesquisar seus painéis do Grafana, consultar métricas e logs e trabalhar com alertas e incidentes.",
+      "inputs": {
+        "GRAFANA_URL": {
+          "label": "Endereço do Grafana",
+          "help": "O endereço web em que você abre seu Grafana, por exemplo https://grafana.acme.com."
+        },
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": {
+          "label": "Token da conta de serviço do Grafana",
+          "help": "Crie em Grafana em Administração, Contas de serviço, com a função Editor."
+        }
+      }
+    }
+  }
+}

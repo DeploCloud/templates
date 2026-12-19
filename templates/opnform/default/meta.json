@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build forms and surveys with a drag and drop editor, share them with a link and collect the answers in one place.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpnForm",
+    "url": "https://github.com/OpnForm"
+  },
+  "links": {
+    "github": "https://github.com/OpnForm/OpnForm",
+    "website": "https://opnform.com",
+    "docs": [
+      "https://docs.opnform.com/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea moduli e sondaggi con un editor drag and drop, condividili con un link e raccogli le risposte in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Crea formularios y encuestas con un editor de arrastrar y soltar, compártelos con un enlace y reúne las respuestas en un lugar."
+    },
+    "de": {
+      "shortDescription": "Erstelle Formulare und Umfragen per Drag and Drop, teile sie über einen Link und sammle die Antworten an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Créez des formulaires et des sondages par glisser-déposer, partagez-les par lien et rassemblez les réponses en un seul endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie formulários e pesquisas com um editor de arrastar e soltar, compartilhe por link e reúna as respostas em um só lugar."
+    }
+  }
+}

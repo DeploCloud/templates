@@ -1,0 +1,1 @@
+OpnForm lets you build forms and surveys with a simple editor, with logic, file uploads and your own branding. Share a form by link or embed it in your site, then read, filter and export the answers, or send them on to other tools. On first visit a setup page creates your administrator account, and the free edition allows up to two users.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store, sync and share your files across your devices and with your team, in one private place.",
+  "category": "storage",
+  "developedBy": {
+    "label": "ownCloud",
+    "url": "https://github.com/owncloud"
+  },
+  "links": {
+    "github": "https://github.com/owncloud/core",
+    "website": "https://owncloud.com/",
+    "docs": [
+      "https://doc.owncloud.com/server/11.1/classic_ui/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia, sincronizza e condividi i tuoi file tra i tuoi dispositivi e con il tuo team, in un unico posto privato."
+    },
+    "es": {
+      "shortDescription": "Guarda, sincroniza y comparte tus archivos entre tus dispositivos y con tu equipo, en un solo lugar privado."
+    },
+    "de": {
+      "shortDescription": "Speichere, synchronisiere und teile deine Dateien auf deinen Geräten und mit deinem Team, an einem privaten Ort."
+    },
+    "fr": {
+      "shortDescription": "Stockez, synchronisez et partagez vos fichiers entre vos appareils et avec votre équipe, dans un seul espace privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde, sincronize e compartilhe seus arquivos entre seus dispositivos e com sua equipe, em um só lugar privado."
+    }
+  }
+}

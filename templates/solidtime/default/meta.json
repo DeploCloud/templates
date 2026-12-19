@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track the time you spend on projects and clients, and turn it into billable hours and reports.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "solidtime",
+    "url": "https://www.solidtime.io"
+  },
+  "links": {
+    "github": "https://github.com/solidtime-io/solidtime",
+    "website": "https://www.solidtime.io",
+    "docs": [
+      "https://docs.solidtime.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra il tempo che dedichi a progetti e clienti e trasformalo in ore fatturabili e report."
+    },
+    "es": {
+      "shortDescription": "Registra el tiempo que dedicas a proyectos y clientes y conviértelo en horas facturables e informes."
+    },
+    "de": {
+      "shortDescription": "Erfasse die Zeit, die du in Projekte und Kunden steckst, und mach daraus abrechenbare Stunden und Berichte."
+    },
+    "fr": {
+      "shortDescription": "Suivez le temps passé sur vos projets et clients, et transformez-le en heures facturables et en rapports."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre o tempo que você dedica a projetos e clientes e transforme isso em horas faturáveis e relatórios."
+    }
+  }
+}

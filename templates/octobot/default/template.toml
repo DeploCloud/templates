@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "octobot-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+CORS_ALLOWED_ORIGINS = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"

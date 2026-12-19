@@ -1,0 +1,1 @@
+Mailtrain sends newsletters to your own mailing lists: build subscriber lists with sign-up forms, split them into segments, design emails from templates and track who opens and clicks each campaign. Before your first campaign, add the details of the email service you send with in the app's send settings. Sign in as admin with the password from the App's Variables.

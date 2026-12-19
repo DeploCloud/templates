@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Link your WhatsApp number to your automations and chatbots, and read and answer chats from a dashboard.",
+  "category": "communication",
+  "developedBy": {
+    "label": "devlikeapro",
+    "url": "https://github.com/devlikeapro"
+  },
+  "links": {
+    "github": "https://github.com/devlikeapro/waha",
+    "website": "https://waha.devlike.pro/",
+    "docs": [
+      "https://waha.devlike.pro/docs/how-to/dashboard/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega il tuo numero WhatsApp alle tue automazioni e ai chatbot, e leggi e rispondi alle chat da una dashboard."
+    },
+    "es": {
+      "shortDescription": "Conecta tu número de WhatsApp a tus automatizaciones y chatbots, y lee y responde chats desde un panel."
+    },
+    "de": {
+      "shortDescription": "Verbinde deine WhatsApp-Nummer mit deinen Automatisierungen und Chatbots, und lies und beantworte Chats in einem Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Reliez votre numéro WhatsApp à vos automatisations et chatbots, et lisez et répondez aux discussions depuis un tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte seu número de WhatsApp às suas automações e chatbots, e leia e responda conversas em um painel."
+    }
+  }
+}

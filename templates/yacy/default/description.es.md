@@ -1,0 +1,1 @@
+YaCy es un buscador propio. Indícale los sitios web que te interesan y los rastrea e indexa para que puedas buscarlos desde una página de búsqueda privada, o únete a la red compartida de YaCy para buscar en lo que otras personas han indexado. Inicia sesión como admin con la contraseña de las Variables de la App para lanzar un rastreo y cambiar los ajustes.

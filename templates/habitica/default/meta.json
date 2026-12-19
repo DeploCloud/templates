@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your habits, daily tasks and to-dos into a role-playing game that rewards you for getting things done.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "HabitRPG",
+    "url": "https://github.com/HabitRPG"
+  },
+  "links": {
+    "github": "https://github.com/HabitRPG/habitica",
+    "website": "https://habitica.com",
+    "docs": [
+      "https://habitica.com/static/faq"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma abitudini, attività quotidiane e cose da fare in un gioco di ruolo che ti premia quando porti a termine le cose."
+    },
+    "es": {
+      "shortDescription": "Convierte tus hábitos, tareas diarias y pendientes en un juego de rol que te recompensa por cumplir lo que te propones."
+    },
+    "de": {
+      "shortDescription": "Mach aus Gewohnheiten, täglichen Aufgaben und To-dos ein Rollenspiel, das dich belohnt, wenn du Dinge erledigst."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos habitudes, tâches quotidiennes et choses à faire en jeu de rôle qui vous récompense quand vous avancez."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme hábitos, tarefas diárias e afazeres em um jogo de RPG que recompensa você por concluir o que precisa fazer."
+    }
+  }
+}

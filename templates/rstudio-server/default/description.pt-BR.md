@@ -1,0 +1,1 @@
+O RStudio Server coloca o editor RStudio completo para R no seu navegador: escreva scripts, explore dados, desenhe gráficos e crie relatórios com R Markdown e Quarto. Seus projetos, arquivos e os pacotes que você instala são mantidos entre reinicializações. Entre como rstudio com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+Leantime ayuda a tu equipo a planificar los proyectos en torno a sus objetivos, con tareas, tableros kanban, cronogramas gantt, hojas de horas, documentos y tableros de ideas en un solo lugar. Está pensado para seguir siendo sencillo para quienes no son jefes de proyecto. En la primera visita escribes el nombre de tu empresa y creas la cuenta de administrador.

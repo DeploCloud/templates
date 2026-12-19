@@ -1,0 +1,1 @@
+O Hi.Events vende ingressos para seus eventos em páginas suas. Crie um evento com tipos de ingresso, preços e lotação, personalize a página e o checkout, depois acompanhe os pedidos, envie mensagens aos participantes e faça o check-in na entrada pelo celular. Na primeira visita você cadastra sua conta, que é a dona dos seus eventos.

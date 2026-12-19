@@ -1,0 +1,1 @@
+Hi.Events vend les billets de vos événements depuis vos propres pages. Créez un événement avec types de billets, prix et jauge, personnalisez sa page et le paiement, puis suivez les commandes, écrivez aux participants et enregistrez leur entrée à la porte depuis votre téléphone. Lors de la première visite, vous créez votre compte, à qui appartiennent vos événements.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your crypto and other investments, with profit and loss reports for taxes, in encrypted accounts only you can open.",
+  "category": "finance",
+  "developedBy": {
+    "label": "rotki",
+    "url": "https://rotki.com"
+  },
+  "links": {
+    "github": "https://github.com/rotki/rotki",
+    "website": "https://rotki.com",
+    "docs": [
+      "https://docs.rotki.com/usage-guides/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia delle tue cripto e degli altri investimenti, con report di guadagni e perdite per le tasse, in account cifrati solo tuoi."
+    },
+    "es": {
+      "shortDescription": "Controla tus criptomonedas y otras inversiones, con informes de ganancias y pérdidas para impuestos, en cuentas cifradas solo tuyas."
+    },
+    "de": {
+      "shortDescription": "Behalte deine Kryptowährungen und andere Anlagen im Blick, mit Gewinn- und Verlustberichten für die Steuer, in verschlüsselten Konten."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos cryptos et vos autres placements, avec des rapports de gains et pertes pour vos impôts, dans des comptes chiffrés."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas criptomoedas e outros investimentos, com relatórios de lucro e prejuízo para o imposto, em contas criptografadas."
+    }
+  }
+}

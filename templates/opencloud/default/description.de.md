@@ -1,0 +1,1 @@
+OpenCloud hält deine Dateien an einem Ort und synchronisiert sie zwischen deinen Computern und Smartphones. Teile Dateien und Ordner per Link, arbeite gemeinsam in Projektbereichen und öffne alles im Browser oder in den Desktop- und Mobil-Apps. Melde dich als admin mit dem Passwort aus den Variablen der App an und lege dann in den Admin-Einstellungen Konten für dein Team an.

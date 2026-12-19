@@ -1,0 +1,67 @@
+services:
+  opensign-proxy:
+    image: caddy:2.11.9@sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - opensign-server
+      - opensign-client
+
+  opensign-client:
+    image: opensign/opensign:main@sha256:383082af21be6462a76710a24296cf0955c42a5d9a3e06da4aab24ee210471fe
+    restart: unless-stopped
+    expose:
+      - 3000
+
+  opensign-server:
+    image: opensign/opensignserver:main@sha256:d6d79c624891ef1cb9ecafac95c107eaab2a49d83172bd938c99a6989f9b975b
+    restart: unless-stopped
+    command: ["sh", "/opensign-start.sh"]
+    expose:
+      - 8080
+    volumes:
+      - ./opensign-start.sh:/opensign-start.sh:ro
+      - opensign-files:/usr/src/app/files
+      - opensign-certs:/usr/src/app/certs
+    environment:
+      NODE_ENV: production
+      APP_ID: opensign
+      PARSE_MOUNT: /app
+      MASTER_KEY: ${MASTER_KEY}
+      MONGODB_URI: mongodb://opensign:${MONGO_PASSWORD}@opensign-db:27017/OpenSignDB?authSource=admin
+      SERVER_URL: https://${DOMAIN}/api/app
+      PUBLIC_URL: https://${DOMAIN}
+      USE_LOCAL: "true"
+      PASS_PHRASE: ${PASS_PHRASE}
+      SMTP_ENABLE: ${SMTP_ENABLE}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USERNAME: ${SMTP_USERNAME}
+      SMTP_USER_EMAIL: ${SMTP_USER_EMAIL}
+      SMTP_PASS: ${SMTP_PASS}
+    depends_on:
+      opensign-db:
+        condition: service_healthy
+
+  opensign-db:
+    image: mongo:8.0.40@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: opensign
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    volumes:
+      - opensign-db:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+volumes:
+  opensign-files: {}
+  opensign-certs: {}
+  opensign-db: {}

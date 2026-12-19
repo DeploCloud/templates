@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track the books, shows, games, music and podcasts you enjoy and the workouts you do, with progress, reviews and stats.",
+  "category": "media",
+  "developedBy": {
+    "label": "IgnisDa",
+    "url": "https://github.com/IgnisDa"
+  },
+  "links": {
+    "github": "https://github.com/IgnisDa/ryot",
+    "website": "https://ryot.io",
+    "docs": [
+      "https://docs.ryot.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di libri, serie, giochi, musica e podcast che ami e degli allenamenti che fai, con progressi, recensioni e statistiche."
+    },
+    "es": {
+      "shortDescription": "Lleva la cuenta de los libros, series, juegos, música y podcasts que disfrutas y de tus entrenamientos, con progreso, reseñas y datos."
+    },
+    "de": {
+      "shortDescription": "Halte Bücher, Serien, Spiele, Musik und Podcasts fest, die du magst, und dein Training, mit Fortschritt, Bewertungen und Statistiken."
+    },
+    "fr": {
+      "shortDescription": "Suivez les livres, séries, jeux, musiques et podcasts que vous aimez ainsi que vos séances de sport, avec progression, avis et stats."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe os livros, séries, jogos, músicas e podcasts que você curte e os seus treinos, com progresso, resenhas e estatísticas."
+    }
+  }
+}

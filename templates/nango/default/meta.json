@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Let your product connect to hundreds of APIs, with sign-in flows, stored credentials and token refresh handled for you.",
+  "category": "development",
+  "developedBy": {
+    "label": "Nango",
+    "url": "https://nango.dev"
+  },
+  "links": {
+    "github": "https://github.com/NangoHQ/nango",
+    "website": "https://nango.dev",
+    "docs": [
+      "https://nango.dev/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega il tuo prodotto a centinaia di API, con flussi di accesso, credenziali salvate e rinnovo dei token gestiti per te."
+    },
+    "es": {
+      "shortDescription": "Conecta tu producto a cientos de API, con flujos de inicio de sesión, credenciales guardadas y renovación de tokens resueltos por ti."
+    },
+    "de": {
+      "shortDescription": "Verbinde dein Produkt mit Hunderten von APIs, mit Anmeldeabläufen, gespeicherten Zugangsdaten und Token-Erneuerung für dich erledigt."
+    },
+    "fr": {
+      "shortDescription": "Connectez votre produit à des centaines d'API, avec les parcours de connexion, les identifiants et le renouvellement des jetons gérés pour vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte seu produto a centenas de APIs, com fluxos de login, credenciais salvas e renovação de tokens resolvidos para você."
+    }
+  }
+}

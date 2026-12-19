@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your medical practice with patient charts, scheduling, prescriptions and billing in one place.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpenEMR",
+    "url": "https://www.open-emr.org/"
+  },
+  "links": {
+    "github": "https://github.com/openemr/openemr",
+    "website": "https://www.open-emr.org/",
+    "docs": [
+      "https://www.open-emr.org/wiki/index.php/OpenEMR_8.0.0_Users_Guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci il tuo studio medico con cartelle cliniche, appuntamenti, prescrizioni e fatturazione in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Gestiona tu consulta médica con historias clínicas, citas, recetas y facturación en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Führe deine Arztpraxis mit Patientenakten, Terminen, Rezepten und Abrechnung an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Gérez votre cabinet médical avec dossiers patients, rendez-vous, ordonnances et facturation au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie seu consultório médico com prontuários, agendamentos, receitas e faturamento em um só lugar."
+    }
+  }
+}

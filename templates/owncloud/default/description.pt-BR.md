@@ -1,0 +1,1 @@
+O ownCloud guarda seus arquivos em um só lugar privado: envie-os pelo navegador, sincronize-os com os apps para desktop e celular e compartilhe-os com sua equipe ou por link. Entre como admin com a senha das Variáveis do App e depois crie contas para as pessoas com quem você trabalha.

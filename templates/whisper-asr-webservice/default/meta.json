@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn speech in audio and video into text and subtitles, in dozens of languages, for the apps that need transcripts.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Ahmet Oner",
+    "url": "https://github.com/ahmetoner"
+  },
+  "links": {
+    "github": "https://github.com/ahmetoner/whisper-asr-webservice",
+    "website": "https://ahmetoner.github.io/whisper-asr-webservice",
+    "docs": [
+      "https://ahmetoner.github.io/whisper-asr-webservice/endpoints/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma il parlato di audio e video in testo e sottotitoli, in decine di lingue, per le app che hanno bisogno di trascrizioni."
+    },
+    "es": {
+      "shortDescription": "Convierte la voz de audios y vídeos en texto y subtítulos, en decenas de idiomas, para las apps que necesitan transcripciones."
+    },
+    "de": {
+      "shortDescription": "Mach aus Sprache in Audio und Video Text und Untertitel, in Dutzenden Sprachen, für die Apps, die Transkripte brauchen."
+    },
+    "fr": {
+      "shortDescription": "Transformez la parole de vos fichiers audio et vidéo en texte et sous-titres, dans des dizaines de langues, pour les apps qui en ont besoin."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme a fala de áudios e vídeos em texto e legendas, em dezenas de idiomas, para os apps que precisam de transcrições."
+    }
+  }
+}

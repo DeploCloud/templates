@@ -1,0 +1,1 @@
+Bigcapital führt die Buchhaltung eines kleinen Unternehmens. Verschicke Rechnungen und Angebote, erfasse Lieferantenrechnungen und Ausgaben, behalte Lagerbestand und Bankkonten im Blick und lies jederzeit Bilanz, Gewinn- und Verlustrechnung und weitere Finanzberichte. Beim ersten Besuch registrierst du dich und legst den ersten Benutzer und deine Organisation an.

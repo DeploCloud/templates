@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Send newsletters to your own mailing lists, with sign-up forms, segments, email templates and open tracking.",
+  "category": "email",
+  "developedBy": {
+    "label": "Mailtrain",
+    "url": "https://github.com/Mailtrain-org"
+  },
+  "links": {
+    "github": "https://github.com/Mailtrain-org/mailtrain"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia newsletter alle tue liste di contatti, con moduli di iscrizione, segmenti, modelli di email e statistiche di apertura."
+    },
+    "es": {
+      "shortDescription": "Envía boletines a tus propias listas de correo, con formularios de suscripción, segmentos, plantillas y seguimiento de aperturas."
+    },
+    "de": {
+      "shortDescription": "Verschicke Newsletter an deine eigenen Verteiler, mit Anmeldeformularen, Segmenten, E-Mail-Vorlagen und Öffnungsstatistik."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des newsletters à vos propres listes, avec formulaires d'inscription, segments, modèles d'e-mails et suivi des ouvertures."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie newsletters para suas próprias listas, com formulários de inscrição, segmentos, modelos de e-mail e acompanhamento de aberturas."
+    }
+  }
+}

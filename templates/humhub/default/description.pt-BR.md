@@ -1,0 +1,1 @@
+O HumHub dá à sua empresa, clube ou comunidade uma rede social privada só sua. As pessoas entram em espaços dos seus times e projetos, compartilham publicações e arquivos, comentam e curtem, e acompanham o que importa para elas em um único feed de atividades. No primeiro acesso, uma configuração rápida pede o nome da sua rede, e a conta que você cria ali vira a de administrador.

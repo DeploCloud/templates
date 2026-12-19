@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A private social network for your company or community, with team spaces, posts and file sharing.",
+  "category": "communication",
+  "developedBy": {
+    "label": "HumHub",
+    "url": "https://www.humhub.com"
+  },
+  "links": {
+    "github": "https://github.com/humhub/humhub",
+    "website": "https://www.humhub.com",
+    "docs": [
+      "https://docs.humhub.org/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un social network privato per la tua azienda o community, con spazi per i team, post e condivisione di file."
+    },
+    "es": {
+      "shortDescription": "Una red social privada para tu empresa o comunidad, con espacios para equipos, publicaciones y archivos compartidos."
+    },
+    "de": {
+      "shortDescription": "Ein privates soziales Netzwerk für deine Firma oder Community, mit Team-Bereichen, Beiträgen und Dateifreigabe."
+    },
+    "fr": {
+      "shortDescription": "Un réseau social privé pour votre entreprise ou votre communauté, avec des espaces d'équipe, des publications et le partage de fichiers."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma rede social privada para sua empresa ou comunidade, com espaços para times, publicações e compartilhamento de arquivos."
+    }
+  }
+}

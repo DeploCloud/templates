@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Understand how people use your mobile apps and websites, with events, crash reports and shared dashboards.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Countly",
+    "url": "https://github.com/Countly"
+  },
+  "links": {
+    "github": "https://github.com/Countly/countly-server",
+    "website": "https://countly.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri come le persone usano le tue app e i tuoi siti, con eventi, report dei crash e dashboard condivise."
+    },
+    "es": {
+      "shortDescription": "Entiende cómo la gente usa tus apps móviles y sitios web, con eventos, informes de fallos y paneles compartidos."
+    },
+    "de": {
+      "shortDescription": "Versteh, wie Menschen deine Apps und Websites nutzen, mit Events, Absturzberichten und geteilten Dashboards."
+    },
+    "fr": {
+      "shortDescription": "Comprenez comment vos applications mobiles et sites sont utilisés, avec événements, rapports de plantage et tableaux partagés."
+    },
+    "pt-BR": {
+      "shortDescription": "Entenda como as pessoas usam seus apps e sites, com eventos, relatórios de falhas e painéis compartilhados."
+    }
+  }
+}

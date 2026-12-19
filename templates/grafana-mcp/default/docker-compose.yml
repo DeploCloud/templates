@@ -1,0 +1,12 @@
+services:
+  grafana-mcp:
+    image: grafana/mcp-grafana:2.10.0@sha256:9386f8f1779b6bdbe25e50b54754348bbea39f1e37894f4e1601c18e2cef983d
+    restart: unless-stopped
+    # the platform proxy already only routes this App's own domains here; MCP at / so the root answers 401, not 404
+    command: ["-t", "streamable-http", "--endpoint-path", "/", "--allowed-hosts", "*"]
+    expose:
+      - 8000
+    environment:
+      GRAFANA_URL: ${GRAFANA_URL}
+      GRAFANA_SERVICE_ACCOUNT_TOKEN: ${GRAFANA_SERVICE_ACCOUNT_TOKEN}
+      MCP_GRAFANA_SERVER_TOKEN: ${MCP_GRAFANA_SERVER_TOKEN}

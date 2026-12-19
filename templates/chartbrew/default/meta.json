@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build live dashboards and charts from your databases and APIs, then share them or send them as scheduled reports.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Chartbrew",
+    "url": "https://github.com/chartbrew"
+  },
+  "links": {
+    "github": "https://github.com/chartbrew/chartbrew",
+    "website": "https://chartbrew.com",
+    "docs": [
+      "https://docs.chartbrew.com/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea dashboard e grafici dal vivo dai tuoi database e dalle tue API, poi condividili o inviali come report programmati."
+    },
+    "es": {
+      "shortDescription": "Crea paneles y gráficos en vivo a partir de tus bases de datos y APIs, y compártelos o envíalos como informes programados."
+    },
+    "de": {
+      "shortDescription": "Erstelle Live-Dashboards und Diagramme aus deinen Datenbanken und APIs und teile sie oder verschicke sie als geplante Berichte."
+    },
+    "fr": {
+      "shortDescription": "Créez des tableaux de bord et des graphiques en direct à partir de vos bases de données et API, à partager ou envoyer en rapports."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie painéis e gráficos ao vivo a partir dos seus bancos de dados e APIs, e compartilhe ou envie como relatórios agendados."
+    }
+  }
+}

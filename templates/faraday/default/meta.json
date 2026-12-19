@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect the findings of your security scans in one place, remove duplicates and track every fix with your team.",
+  "category": "security",
+  "developedBy": {
+    "label": "Infobyte",
+    "url": "https://github.com/infobyte"
+  },
+  "links": {
+    "github": "https://github.com/infobyte/faraday",
+    "website": "https://faradaysec.com/",
+    "docs": [
+      "https://docs.faradaysec.com/First-Steps/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli in un unico posto i risultati delle tue scansioni di sicurezza, elimina i doppioni e segui ogni correzione con il team."
+    },
+    "es": {
+      "shortDescription": "Reúne en un solo lugar los resultados de tus análisis de seguridad, quita duplicados y sigue cada corrección con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Sammle die Ergebnisse deiner Sicherheitsscans an einem Ort, entferne Duplikate und verfolge jede Behebung mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez les résultats de vos analyses de sécurité, supprimez les doublons et suivez chaque correction avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna em um só lugar os resultados das suas varreduras de segurança, remova duplicados e acompanhe cada correção com a equipe."
+    }
+  }
+}

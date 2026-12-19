@@ -1,0 +1,37 @@
+[variables]
+mysql_root_password = "${password:32}"
+ssh_user_password = "${password:32}"
+admin_password = "${password:16}"
+
+[config]
+
+[[config.mounts]]
+filePath = "qloapps-setup.sh"
+content = """
+#!/bin/bash
+# First start: run the QloApps installer from the command line, then remove it, so no web installer or terminal is needed.
+cd /home/qloapps/www/QloApps || exit 1
+if [ -d install ]; then
+  echo "Require all denied" > install/.htaccess
+  runuser -u qloapps -- php install/index_cli.php --domain="$QLO_DOMAIN" --db_server=127.0.0.1 --db_user=root --db_password="$MYSQL_ROOT_PASSWORD" --db_name="$MYSQL_DATABASE" --name=QloApps --country=us --timezone=UTC --firstname=Admin --lastname=Admin --email="$ADMIN_EMAIL" --password="$ADMIN_PASSWORD" --ssl=1 --newsletter=0 | tee /tmp/qloapps-install.log
+  grep -q "Installation successfull" /tmp/qloapps-install.log || exit 1
+  rm -rf install
+fi
+if [ -d admin ] && [ ! -e backoffice ]; then
+  mv admin backoffice
+fi
+exec tail -f /dev/null
+"""
+
+[[config.domains]]
+serviceName = "qloapps"
+port = 80
+host = "${domain}"
+
+[config.env]
+MYSQL_ROOT_PASSWORD = "${mysql_root_password}"
+MYSQL_DATABASE = "qloapps"
+USER_PASSWORD = "${ssh_user_password}"
+QLO_DOMAIN = "${domain}"
+ADMIN_EMAIL = "admin@example.com"
+ADMIN_PASSWORD = "${admin_password}"

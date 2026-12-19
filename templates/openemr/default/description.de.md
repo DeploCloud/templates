@@ -1,0 +1,1 @@
+OpenEMR führt eine Arztpraxis an einem Ort: Patientenakten, Termine, Rezepte, Abrechnung und Berichte, genutzt von Kliniken auf der ganzen Welt. Der erste Start dauert etwa 10 Minuten, während die Datenbank vorbereitet wird. Melde dich als admin mit dem Passwort aus den Variablen der App an.

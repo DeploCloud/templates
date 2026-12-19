@@ -1,0 +1,1 @@
+O OpenEMR gerencia um consultório médico em um só lugar: prontuários de pacientes, agendamentos, receitas, faturamento e relatórios, usado por clínicas do mundo todo. A primeira inicialização leva cerca de 10 minutos enquanto ele prepara o banco de dados. Entre como admin com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+rotki tracks your crypto and traditional assets across exchanges, wallets and blockchains, and turns your history into profit and loss reports for your taxes. Every account keeps its data encrypted with its own password, which cannot be recovered if you lose it. Open the address and sign in as admin with the password from the App's Variables, then create your rotki account.

@@ -1,0 +1,1 @@
+O Tolgee ajuda sua equipe a traduzir um app ou site. Importe seus textos, traduza num editor compartilhado com sugestões da memória de tradução, anexe capturas de tela para dar contexto e exporte o resultado no formato que seu código usa. Entre com o usuário admin e a senha que está nas Variáveis do App (o formulário pede um e-mail, digite admin) e depois convide sua equipe.

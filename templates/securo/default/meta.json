@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your accounts, spending and budgets in one place, with reports, goals and several currencies.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Securo",
+    "url": "https://github.com/securo-finance"
+  },
+  "links": {
+    "github": "https://github.com/securo-finance/securo",
+    "website": "https://usesecuro.com/",
+    "docs": [
+      "https://docs.usesecuro.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni d'occhio conti, spese e budget in un unico posto, con report, obiettivi e più valute."
+    },
+    "es": {
+      "shortDescription": "Controla tus cuentas, gastos y presupuestos en un solo lugar, con informes, metas y varias monedas."
+    },
+    "de": {
+      "shortDescription": "Behalte Konten, Ausgaben und Budgets an einem Ort im Blick, mit Berichten, Zielen und mehreren Währungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos comptes, vos dépenses et vos budgets au même endroit, avec rapports, objectifs et plusieurs devises."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe contas, gastos e orçamentos num só lugar, com relatórios, metas e várias moedas."
+    }
+  }
+}

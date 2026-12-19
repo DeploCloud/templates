@@ -1,0 +1,1 @@
+Bigcapital tiene la contabilità di una piccola impresa. Invia fatture e preventivi, registra bollette e spese, tieni traccia di magazzino e conti bancari e consulta in qualsiasi momento stato patrimoniale, conto economico e gli altri report finanziari. Alla prima visita ti registri per creare il primo utente e la tua organizzazione.

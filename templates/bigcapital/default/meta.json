@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep the books of your small business, with invoices, expenses, inventory and financial reports.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Bigcapital",
+    "url": "https://github.com/bigcapitalhq"
+  },
+  "links": {
+    "github": "https://github.com/bigcapitalhq/bigcapital",
+    "website": "https://bigcapital.app",
+    "docs": [
+      "https://docs.bigcapital.app/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni la contabilità della tua piccola impresa, con fatture, spese, magazzino e report finanziari."
+    },
+    "es": {
+      "shortDescription": "Lleva la contabilidad de tu pequeña empresa, con facturas, gastos, inventario e informes financieros."
+    },
+    "de": {
+      "shortDescription": "Führe die Buchhaltung deines kleinen Unternehmens, mit Rechnungen, Ausgaben, Lager und Finanzberichten."
+    },
+    "fr": {
+      "shortDescription": "Tenez la comptabilité de votre petite entreprise, avec factures, dépenses, stock et rapports financiers."
+    },
+    "pt-BR": {
+      "shortDescription": "Cuide da contabilidade da sua pequena empresa, com faturas, despesas, estoque e relatórios financeiros."
+    }
+  }
+}

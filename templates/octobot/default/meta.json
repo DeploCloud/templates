@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a crypto trading bot with grid, DCA and signal strategies, test them on past prices and trade with play money first.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Drakkar-Software",
+    "url": "https://github.com/Drakkar-Software"
+  },
+  "links": {
+    "github": "https://github.com/Drakkar-Software/OctoBot",
+    "website": "https://www.octobot.cloud"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai girare un bot di trading crypto con strategie grid, DCA e a segnali, provale sui prezzi passati e inizia con soldi finti."
+    },
+    "es": {
+      "shortDescription": "Ejecuta un bot de trading de criptomonedas con estrategias grid, DCA y de señales, pruébalas con precios pasados y empieza con dinero simulado."
+    },
+    "de": {
+      "shortDescription": "Betreibe einen Krypto-Trading-Bot mit Grid-, DCA- und Signal-Strategien, teste sie an alten Kursen und handle zuerst mit Spielgeld."
+    },
+    "fr": {
+      "shortDescription": "Faites tourner un bot de trading crypto avec des stratégies grid, DCA et à signaux, testez-les sur l'historique et commencez en argent fictif."
+    },
+    "pt-BR": {
+      "shortDescription": "Rode um bot de trading de cripto com estratégias grid, DCA e de sinais, teste com preços passados e comece com dinheiro simulado."
+    }
+  }
+}

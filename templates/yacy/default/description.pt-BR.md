@@ -1,0 +1,1 @@
+O YaCy é um buscador só seu. Indique os sites que te interessam e ele os percorre e indexa, para você pesquisar numa página de busca privada, ou entre na rede compartilhada do YaCy para pesquisar no que outras pessoas indexaram. Entre como admin com a senha que está nas Variáveis do App para iniciar uma varredura e mudar as configurações.

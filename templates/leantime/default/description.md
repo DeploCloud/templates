@@ -1,0 +1,1 @@
+Leantime helps your team plan projects around their goals, with tasks, kanban boards, gantt timelines, timesheets, docs and idea boards in one place. It is designed to stay simple for people who are not project managers. On first visit you enter your company name and create the administrator account.

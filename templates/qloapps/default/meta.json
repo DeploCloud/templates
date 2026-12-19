@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Take hotel bookings on your own website and manage rooms, rates and reservations from one back office.",
+  "category": "other",
+  "developedBy": {
+    "label": "QloApps",
+    "url": "https://qloapps.com"
+  },
+  "links": {
+    "github": "https://github.com/Qloapps/QloApps",
+    "website": "https://qloapps.com",
+    "docs": [
+      "https://docs.qloapps.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ricevi prenotazioni sul sito del tuo hotel e gestisci camere, tariffe e prenotazioni da un unico back office."
+    },
+    "es": {
+      "shortDescription": "Recibe reservas en la web de tu hotel y gestiona habitaciones, tarifas y reservas desde un único panel de gestión."
+    },
+    "de": {
+      "shortDescription": "Nimm Buchungen auf der eigenen Website deines Hotels an und verwalte Zimmer, Preise und Reservierungen an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Recevez des réservations sur le site de votre hôtel et gérez chambres, tarifs et réservations depuis un seul back-office."
+    },
+    "pt-BR": {
+      "shortDescription": "Receba reservas no site do seu hotel e gerencie quartos, tarifas e reservas em um único painel administrativo."
+    }
+  }
+}

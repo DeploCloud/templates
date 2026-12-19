@@ -1,0 +1,1 @@
+YaCy è un motore di ricerca tutto tuo. Indicagli i siti che ti interessano e li esplora e li indicizza, così puoi cercarli da una pagina di ricerca privata, oppure unisciti alla rete condivisa di YaCy per cercare in ciò che altre persone hanno indicizzato. Accedi come admin con la password che trovi nelle Variabili dell'App per avviare una scansione e cambiare le impostazioni.

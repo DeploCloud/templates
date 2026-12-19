@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See how your engineering team ships: DORA metrics and delivery dashboards built from GitHub, GitLab, Jira and more.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://github.com/apache"
+  },
+  "links": {
+    "github": "https://github.com/apache/devlake",
+    "website": "https://devlake.apache.org/",
+    "docs": [
+      "https://devlake.apache.org/docs/Configuration/Tutorial"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri come consegna il tuo team di sviluppo: metriche DORA e dashboard di delivery da GitHub, GitLab, Jira e altri."
+    },
+    "es": {
+      "shortDescription": "Descubre cómo entrega tu equipo de ingeniería: métricas DORA y paneles de entrega a partir de GitHub, GitLab, Jira y más."
+    },
+    "de": {
+      "shortDescription": "Sieh, wie dein Entwicklungsteam liefert: DORA-Metriken und Delivery-Dashboards aus GitHub, GitLab, Jira und mehr."
+    },
+    "fr": {
+      "shortDescription": "Voyez comment votre équipe livre : métriques DORA et tableaux de bord de livraison à partir de GitHub, GitLab, Jira et plus."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja como sua equipe de engenharia entrega: métricas DORA e painéis de entrega a partir de GitHub, GitLab, Jira e mais."
+    }
+  }
+}

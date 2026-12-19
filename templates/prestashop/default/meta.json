@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open your own online shop with a product catalog, cart and checkout, and run orders and customers from one back office.",
+  "category": "other",
+  "developedBy": {
+    "label": "PrestaShop",
+    "url": "https://github.com/PrestaShop"
+  },
+  "links": {
+    "github": "https://github.com/PrestaShop/PrestaShop",
+    "website": "https://www.prestashop-project.org/",
+    "docs": [
+      "https://docs.prestashop-project.org/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri il tuo negozio online con catalogo, carrello e checkout, e gestisci ordini e clienti da un unico pannello di amministrazione."
+    },
+    "es": {
+      "shortDescription": "Abre tu propia tienda online con catálogo, carrito y pago, y gestiona pedidos y clientes desde un único panel de administración."
+    },
+    "de": {
+      "shortDescription": "Eröffne deinen eigenen Onlineshop mit Produktkatalog, Warenkorb und Kasse, und verwalte Bestellungen und Kunden an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez votre propre boutique en ligne avec catalogue, panier et paiement, et gérez commandes et clients depuis un seul back-office."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra sua própria loja virtual com catálogo, carrinho e checkout, e gerencie pedidos e clientes em um único painel administrativo."
+    }
+  }
+}

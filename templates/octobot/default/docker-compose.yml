@@ -1,0 +1,44 @@
+services:
+  octobot:
+    image: drakkarsoftware/octobot:2.1.1@sha256:415d93a9d676817bbe52fcd2a8d47fba146f04392e8a24651e4a432abdbf4628
+    restart: unless-stopped
+    expose:
+      - 5001
+    environment:
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS}
+    volumes:
+      - octobot-user:/octobot/user
+      - octobot-tentacles:/octobot/tentacles
+      - octobot-logs:/octobot/logs
+      - octobot-backtesting:/octobot/backtesting
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sS http://127.0.0.1:5001 || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+  # OctoBot's page is open by default, so this gate asks for the password first.
+  octobot-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy octobot:5001\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      octobot:
+        condition: service_healthy
+
+volumes:
+  octobot-user: {}
+  octobot-tentacles: {}
+  octobot-logs: {}
+  octobot-backtesting: {}

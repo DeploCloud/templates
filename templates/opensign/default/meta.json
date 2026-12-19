@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Prepare PDFs, sign them and collect signatures from other people, with a full audit trail for every document.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpenSign Labs",
+    "url": "https://www.opensignlabs.com"
+  },
+  "links": {
+    "github": "https://github.com/OpenSignLabs/OpenSign",
+    "website": "https://www.opensignlabs.com",
+    "docs": [
+      "https://docs.opensignlabs.com/docs/help/intro"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Prepara PDF, firmali e raccogli le firme di altre persone, con una cronologia completa per ogni documento."
+    },
+    "es": {
+      "shortDescription": "Prepara PDF, fírmalos y recoge las firmas de otras personas, con un registro completo de cada documento."
+    },
+    "de": {
+      "shortDescription": "Bereite PDFs vor, unterschreibe sie und sammle Unterschriften anderer, mit lückenlosem Protokoll pro Dokument."
+    },
+    "fr": {
+      "shortDescription": "Préparez des PDF, signez-les et recueillez les signatures d'autres personnes, avec un historique complet par document."
+    },
+    "pt-BR": {
+      "shortDescription": "Prepare PDFs, assine e colete assinaturas de outras pessoas, com um histórico completo de cada documento."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a search engine of your own that crawls the sites you choose, or join a shared network of other peers.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "YaCy",
+    "url": "https://yacy.net"
+  },
+  "links": {
+    "github": "https://github.com/yacy/yacy_search_server",
+    "website": "https://yacy.net"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un motore di ricerca tutto tuo che esplora i siti che scegli, o unisciti a una rete condivisa di altri utenti."
+    },
+    "es": {
+      "shortDescription": "Ten un buscador propio que rastrea los sitios que eliges, o únete a una red compartida con otros usuarios."
+    },
+    "de": {
+      "shortDescription": "Betreibe deine eigene Suchmaschine, die die Websites deiner Wahl durchsucht, oder tritt einem gemeinsamen Netz bei."
+    },
+    "fr": {
+      "shortDescription": "Ayez votre propre moteur de recherche qui explore les sites de votre choix, ou rejoignez un réseau partagé."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um buscador só seu que percorre os sites que você escolher, ou entre numa rede compartilhada com outras pessoas."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+OpenEMR runs a medical practice from one place: patient charts, appointments, prescriptions, billing and reports, used by clinics around the world. The first start takes about 10 minutes while it prepares its database. Sign in as admin with the password from the App's Variables.

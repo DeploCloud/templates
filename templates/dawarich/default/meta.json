@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See everywhere you have been on a map, with trips, visits and travel stats from your phone or your imported history.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Freika",
+    "url": "https://github.com/Freika"
+  },
+  "links": {
+    "github": "https://github.com/Freika/dawarich",
+    "website": "https://dawarich.app/",
+    "docs": [
+      "https://dawarich.app/docs/category/features/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda su una mappa tutti i posti in cui sei stato, con viaggi, visite e statistiche dal telefono o dalla cronologia importata."
+    },
+    "es": {
+      "shortDescription": "Ve en un mapa todos los lugares donde has estado, con viajes, visitas y estadísticas desde tu teléfono o tu historial importado."
+    },
+    "de": {
+      "shortDescription": "Sieh auf einer Karte, wo du überall warst, mit Reisen, Besuchen und Statistiken von deinem Handy oder deinem importierten Verlauf."
+    },
+    "fr": {
+      "shortDescription": "Retrouvez sur une carte tous les lieux où vous êtes allé, avec trajets, visites et statistiques depuis votre téléphone ou votre historique."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja no mapa todos os lugares por onde você passou, com viagens, visitas e estatísticas do seu celular ou do histórico importado."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Let AI title, tag and sort your Paperless-ngx documents, and ask questions about your whole archive.",
+  "category": "ai",
+  "developedBy": {
+    "label": "clusterzx",
+    "url": "https://github.com/clusterzx"
+  },
+  "links": {
+    "github": "https://github.com/clusterzx/paperless-ai",
+    "website": "https://clusterzx.github.io/paperless-ai/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Lascia che l'AI dia titolo, etichette e ordine ai documenti di Paperless-ngx, e fai domande su tutto l'archivio."
+    },
+    "es": {
+      "shortDescription": "Deja que la IA ponga título, etiquete y ordene tus documentos de Paperless-ngx, y pregunta sobre todo tu archivo."
+    },
+    "de": {
+      "shortDescription": "Lass KI deine Paperless-ngx-Dokumente benennen, verschlagworten und ordnen, und stell Fragen zu deinem ganzen Archiv."
+    },
+    "fr": {
+      "shortDescription": "Laissez l'IA titrer, étiqueter et classer vos documents Paperless-ngx, et posez des questions sur toute votre archive."
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe a IA dar título, etiquetar e organizar seus documentos do Paperless-ngx, e pergunte sobre todo o seu arquivo."
+    }
+  }
+}

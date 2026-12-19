@@ -1,0 +1,67 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "mixpost"
+port = 80
+host = "${domain}"
+
+[config.env]
+APP_KEY = "${password:32}"
+APP_URL = "https://${domain}"
+DB_DATABASE = "mixpost"
+DB_USERNAME = "mixpost"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+MAIL_HOST = ""
+MAIL_PORT = "587"
+MAIL_USERNAME = ""
+MAIL_PASSWORD = ""
+MAIL_ENCRYPTION = "tls"
+MAIL_FROM_ADDRESS = "noreply@${domain}"
+
+[[config.mounts]]
+filePath = "nginx.conf"
+content = """server {
+    listen 80;
+    server_tokens off;
+    root /var/www/html/public;
+    index index.php index.html;
+    client_max_body_size 210M;
+
+    add_header X-Frame-Options "SAMEORIGIN";
+    add_header X-XSS-Protection "1; mode=block";
+    add_header X-Content-Type-Options "nosniff";
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location = /robots.txt  { access_log off; log_not_found off; }
+
+    access_log off;
+    error_log  /var/log/nginx/mixpost-nginx-error.log error;
+
+    error_page 404 /index.php;
+
+    location ~ [.]php$ {
+        try_files $uri =404;
+        fastcgi_split_path_info ^(.+[.]php)(/.+)$;
+        fastcgi_pass unix:/var/run/php/php8.5-fpm.sock;
+
+        fastcgi_index index.php;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param PATH_INFO $fastcgi_path_info;
+        fastcgi_param HTTPS on;
+        fastcgi_read_timeout 1000;
+    }
+
+    location ~ /[.](?!well-known).* {
+        deny all;
+    }
+}
+"""

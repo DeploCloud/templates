@@ -1,0 +1,1 @@
+O Leantime ajuda sua equipe a planejar projetos em torno dos próprios objetivos, com tarefas, quadros kanban, cronogramas gantt, planilhas de horas, documentos e quadros de ideias em um só lugar. Ele foi pensado para continuar simples para quem não é gerente de projetos. Na primeira visita, você informa o nome da sua empresa e cria a conta de administrador.
