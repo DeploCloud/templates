@@ -1,0 +1,1 @@
+Gatus controlla il tuo sito ogni minuto e mostra se è online in una pagina di stato pulita, con i tempi di risposta e lo storico della disponibilità. Prima di fare il deploy, inserisci l'indirizzo del sito che vuoi tenere d'occhio. Non c'è nessun account da creare: la pagina di stato si apre subito e chiunque ne conosca l'indirizzo può vederla.

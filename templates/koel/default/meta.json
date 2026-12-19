@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Stream your own music collection from any browser, with playlists, instant search, podcasts and radio.",
+  "category": "media",
+  "developedBy": {
+    "label": "Koel",
+    "url": "https://github.com/koel"
+  },
+  "links": {
+    "github": "https://github.com/koel/koel",
+    "website": "https://koel.dev/",
+    "docs": [
+      "https://docs.koel.dev/usage/web-interface"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ascolta in streaming la tua collezione musicale da qualsiasi browser, con playlist, ricerca istantanea, podcast e radio."
+    },
+    "es": {
+      "shortDescription": "Escucha tu propia colección de música desde cualquier navegador, con listas, búsqueda instantánea, pódcasts y radio."
+    },
+    "de": {
+      "shortDescription": "Streame deine eigene Musiksammlung in jedem Browser, mit Playlists, Sofortsuche, Podcasts und Radio."
+    },
+    "fr": {
+      "shortDescription": "Écoutez votre propre collection musicale depuis n'importe quel navigateur, avec playlists, recherche instantanée, podcasts et radio."
+    },
+    "pt-BR": {
+      "shortDescription": "Ouça sua própria coleção de músicas em qualquer navegador, com playlists, busca instantânea, podcasts e rádio."
+    }
+  }
+}

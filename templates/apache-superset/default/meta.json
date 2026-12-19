@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your data into charts and interactive dashboards, and explore it with SQL right in the browser.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://github.com/apache"
+  },
+  "links": {
+    "github": "https://github.com/apache/superset",
+    "website": "https://superset.apache.org/",
+    "docs": [
+      "https://superset.apache.org/user-docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma i tuoi dati in grafici e dashboard interattive ed esplorali con SQL direttamente dal browser."
+    },
+    "es": {
+      "shortDescription": "Convierte tus datos en gráficos y paneles interactivos, y explóralos con SQL directamente en el navegador."
+    },
+    "de": {
+      "shortDescription": "Mach aus deinen Daten Diagramme und interaktive Dashboards und erkunde sie mit SQL direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos données en graphiques et tableaux de bord interactifs, et explorez-les en SQL dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme seus dados em gráficos e dashboards interativos e explore-os com SQL direto no navegador."
+    }
+  }
+}

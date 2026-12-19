@@ -1,0 +1,90 @@
+services:
+  flarum:
+    image: crazymax/flarum:2.0.2@sha256:edb33c2a046cbdfeff3af7f0f9a08f9a27e72c41387d75321d50758908a06ed2
+    restart: unless-stopped
+    expose:
+      - 8000
+    volumes:
+      - flarum-data:/data
+    environment:
+      FLARUM_BASE_URL: ${FLARUM_BASE_URL}
+      FLARUM_FORUM_TITLE: ${FLARUM_FORUM_TITLE}
+      DB_HOST: flarum-db
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      REAL_IP_FROM: ${REAL_IP_FROM}
+    depends_on:
+      flarum-db:
+        condition: service_healthy
+
+  # swaps the image's built-in flarum/flarum login for admin and the generated password, once
+  flarum-setup:
+    image: crazymax/flarum:2.0.2@sha256:edb33c2a046cbdfeff3af7f0f9a08f9a27e72c41387d75321d50758908a06ed2
+    restart: on-failure
+    environment:
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        db() { mariadb -h flarum-db -u "$$DB_USER" -p"$$DB_PASSWORD" "$$DB_NAME" -Nse "$$1"; }
+        for i in $$(seq 150); do
+          [ "$$(db 'SELECT COUNT(*) FROM flarum_users' 2>/dev/null)" -gt 0 ] 2>/dev/null && break
+          sleep 2
+        done
+        hash=$$(db "SELECT password FROM flarum_users WHERE username='flarum'") || exit 1
+        [ -n "$$hash" ] || exit 0
+        HASH="$$hash" php -r 'exit(password_verify("flarum", getenv("HASH")) ? 0 : 1);' || exit 0
+        new=$$(php -r 'echo password_hash(getenv("ADMIN_PASSWORD"), PASSWORD_BCRYPT);')
+        db "UPDATE flarum_users SET username='admin', password='$$new' WHERE username='flarum'"
+    depends_on:
+      flarum-db:
+        condition: service_healthy
+      flarum:
+        condition: service_started
+
+  flarum-cron:
+    image: crazymax/flarum:2.0.2@sha256:edb33c2a046cbdfeff3af7f0f9a08f9a27e72c41387d75321d50758908a06ed2
+    restart: unless-stopped
+    volumes:
+      - flarum-data:/data
+    environment:
+      FLARUM_BASE_URL: ${FLARUM_BASE_URL}
+      DB_HOST: flarum-db
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      SIDECAR_CRON: "1"
+    depends_on:
+      flarum-db:
+        condition: service_healthy
+      flarum:
+        condition: service_started
+
+  flarum-db:
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - flarum-db:/var/lib/mysql
+    environment:
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  flarum-data: {}
+  flarum-db: {}

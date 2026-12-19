@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync your Joplin notes, notebooks and attachments across all your devices with a sync service of your own.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Joplin",
+    "url": "https://github.com/laurent22"
+  },
+  "links": {
+    "github": "https://github.com/laurent22/joplin",
+    "website": "https://joplinapp.org/",
+    "docs": [
+      "https://joplinapp.org/help/apps/sync/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sincronizza note, taccuini e allegati di Joplin su tutti i tuoi dispositivi con un servizio di sincronizzazione tutto tuo."
+    },
+    "es": {
+      "shortDescription": "Sincroniza tus notas, libretas y adjuntos de Joplin en todos tus dispositivos con un servicio de sincronización propio."
+    },
+    "de": {
+      "shortDescription": "Synchronisiere deine Joplin-Notizen, Notizbücher und Anhänge auf all deinen Geräten mit einem eigenen Sync-Dienst."
+    },
+    "fr": {
+      "shortDescription": "Synchronisez vos notes, carnets et pièces jointes Joplin sur tous vos appareils avec votre propre service de synchronisation."
+    },
+    "pt-BR": {
+      "shortDescription": "Sincronize suas notas, cadernos e anexos do Joplin em todos os seus dispositivos com um serviço de sincronização próprio."
+    }
+  }
+}

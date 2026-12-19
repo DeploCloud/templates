@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with your own documents and websites using the AI model you choose, in a private workspace.",
+  "category": "ai",
+  "developedBy": {
+    "label": "AnythingLLM",
+    "url": "https://anythingllm.com/"
+  },
+  "links": {
+    "github": "https://github.com/Mintplex-Labs/anything-llm",
+    "website": "https://anythingllm.com/",
+    "docs": [
+      "https://docs.anythingllm.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i tuoi documenti e siti web usando il modello di IA che scegli, in uno spazio di lavoro privato."
+    },
+    "es": {
+      "shortDescription": "Chatea con tus propios documentos y sitios web usando el modelo de IA que elijas, en un espacio de trabajo privado."
+    },
+    "de": {
+      "shortDescription": "Chatte mit deinen eigenen Dokumenten und Websites über das KI-Modell deiner Wahl, in einem privaten Workspace."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec vos propres documents et sites web grâce au modèle d'IA de votre choix, dans un espace de travail privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com seus próprios documentos e sites usando o modelo de IA que preferir, em um espaço de trabalho privado."
+    }
+  }
+}

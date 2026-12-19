@@ -1,0 +1,1 @@
+Harness Open Source gives your team one home for its code: Git repositories, pull requests with code review, and registries for the packages and images you build. On first visit you sign up, and that first account becomes the administrator. Sign-up then closes, and the administrator adds everyone else from the Users list. Pipelines and Gitspaces are not available.

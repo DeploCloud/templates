@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch your IPTV channels, movies and series in the browser from M3U playlists or Xtream Codes and Stalker accounts.",
+  "category": "media",
+  "developedBy": {
+    "label": "4gray",
+    "url": "https://github.com/4gray"
+  },
+  "links": {
+    "github": "https://github.com/4gray/iptvnator",
+    "website": "https://4gray.github.io/iptvnator/",
+    "docs": [
+      "https://4gray.github.io/iptvnator/guides/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda i tuoi canali IPTV, film e serie nel browser da playlist M3U o da account Xtream Codes e Stalker."
+    },
+    "es": {
+      "shortDescription": "Mira tus canales IPTV, películas y series en el navegador desde listas M3U o cuentas de Xtream Codes y Stalker."
+    },
+    "de": {
+      "shortDescription": "Schau deine IPTV-Sender, Filme und Serien im Browser, aus M3U-Playlists oder Xtream-Codes- und Stalker-Konten."
+    },
+    "fr": {
+      "shortDescription": "Regardez vos chaînes IPTV, films et séries dans le navigateur depuis des playlists M3U ou des comptes Xtream Codes et Stalker."
+    },
+    "pt-BR": {
+      "shortDescription": "Assista aos seus canais IPTV, filmes e séries no navegador a partir de playlists M3U ou contas Xtream Codes e Stalker."
+    }
+  }
+}

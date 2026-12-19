@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your community a forum to discuss topics, ask questions and chat in real time.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Discourse",
+    "url": "https://github.com/discourse"
+  },
+  "links": {
+    "github": "https://github.com/discourse/discourse",
+    "website": "https://www.discourse.org/",
+    "docs": [
+      "https://meta.discourse.org/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alla tua community un forum per discutere argomenti, fare domande e chattare in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Dale a tu comunidad un foro para debatir temas, hacer preguntas y chatear en tiempo real."
+    },
+    "de": {
+      "shortDescription": "Gib deiner Community ein Forum, um Themen zu diskutieren, Fragen zu stellen und in Echtzeit zu chatten."
+    },
+    "fr": {
+      "shortDescription": "Offrez à votre communauté un forum pour débattre, poser des questions et discuter en temps réel."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê à sua comunidade um fórum para discutir assuntos, tirar dúvidas e conversar em tempo real."
+    }
+  }
+}

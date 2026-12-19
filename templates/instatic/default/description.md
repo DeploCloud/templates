@@ -1,0 +1,1 @@
+Instatic lets you design your website on a visual canvas, manage its pages, posts and media, and publish fast, clean pages at the App's address. Invite your team to write and edit, add forms and plugins, and connect an AI assistant with your own provider key if you want one. On first visit you create the site and its owner account.

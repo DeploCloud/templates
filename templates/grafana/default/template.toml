@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:16}"
+secret_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "grafana"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+GF_SERVER_ROOT_URL = "https://${domain}"
+GF_SECURITY_ADMIN_USER = "admin"
+GF_SECURITY_ADMIN_PASSWORD = "${admin_password}"
+GF_SECURITY_SECRET_KEY = "${secret_key}"

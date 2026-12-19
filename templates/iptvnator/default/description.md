@@ -1,0 +1,1 @@
+IPTVnator plays your IPTV channels, movies and series right in the browser. Add an M3U playlist, an Xtream Codes account or a Stalker portal once, and every browser you open it in shares the same library. On first visit it asks for an access token: enter the one from the App's Variables. The TV guide and external players are only available in the desktop app.

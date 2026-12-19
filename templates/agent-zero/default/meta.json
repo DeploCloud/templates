@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "An AI assistant that plans tasks, writes and runs code, browses the web and remembers what it learns.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Agent Zero",
+    "url": "https://github.com/agent0ai"
+  },
+  "links": {
+    "github": "https://github.com/agent0ai/agent-zero",
+    "website": "https://agent-zero.ai",
+    "docs": [
+      "https://github.com/agent0ai/agent-zero/blob/main/docs/guides/usage.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un assistente AI che pianifica attività, scrive ed esegue codice, naviga sul web e ricorda ciò che impara."
+    },
+    "es": {
+      "shortDescription": "Un asistente de IA que planifica tareas, escribe y ejecuta código, navega por la web y recuerda lo que aprende."
+    },
+    "de": {
+      "shortDescription": "Ein KI-Assistent, der Aufgaben plant, Code schreibt und ausführt, im Web surft und sich merkt, was er lernt."
+    },
+    "fr": {
+      "shortDescription": "Un assistant IA qui planifie des tâches, écrit et exécute du code, navigue sur le web et retient ce qu'il apprend."
+    },
+    "pt-BR": {
+      "shortDescription": "Um assistente de IA que planeja tarefas, escreve e executa código, navega na web e lembra o que aprende."
+    }
+  }
+}

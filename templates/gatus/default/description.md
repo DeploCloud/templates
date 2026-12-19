@@ -1,0 +1,1 @@
+Gatus checks your website every minute and shows whether it is up on a clean status page, with response times and uptime history. Before you deploy, enter the address of the site you want to watch. There is no account to create: the status page opens right away, and anyone with its address can see it.

@@ -1,0 +1,24 @@
+services:
+  filebrowser:
+    image: filebrowser/filebrowser:v2.63.23@sha256:a469ea076d4a1b4b1d86a41d130f2f536cd9da996a2b1fb39c0d7635f9d89b9a
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    # The first start creates the admin user from FB_PASSWORD, which must be a bcrypt hash.
+    entrypoint:
+      - /bin/tini
+      - --
+      - /bin/sh
+      - -c
+      - h="$$(filebrowser hash "$$ADMIN_PASSWORD")" && export FB_PASSWORD="$$h" && exec /init.sh
+    volumes:
+      - filebrowser-data:/srv
+      - filebrowser-database:/database
+      - filebrowser-config:/config
+
+volumes:
+  filebrowser-data: {}
+  filebrowser-database: {}
+  filebrowser-config: {}

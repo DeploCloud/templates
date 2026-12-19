@@ -1,0 +1,1 @@
+Beszel shows the CPU, memory, disk and network use of your machines on one dashboard, keeps their history and alerts you by email or chat when something crosses a limit you set. To watch a machine, add it from the dashboard and run the short install command it gives you on that machine. On first visit you create the administrator account.

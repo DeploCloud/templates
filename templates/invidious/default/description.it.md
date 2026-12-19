@@ -1,0 +1,1 @@
+Invidious ti fa guardare i video di YouTube senza pubblicità, senza tracciamento e senza un account Google. Iscriviti ai canali, crea playlist, importa le iscrizioni che hai già su YouTube e salva le tue preferenze in un account tutto tuo. Crea quell'account dalla pagina di accesso alla prima visita: la registrazione è aperta a chiunque possa raggiungere l'indirizzo.

@@ -1,0 +1,1 @@
+O Code Server coloca um editor VS Code completo no seu navegador, para você escrever, executar e depurar código de qualquer computador ou tablet. Seus projetos, extensões e configurações são mantidos entre as atualizações, e o terminal integrado permite instalar as ferramentas de que seu trabalho precisa. Entre com a senha que está nas Variáveis da App.

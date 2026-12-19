@@ -1,0 +1,37 @@
+services:
+  engram:
+    image: ghcr.io/gentleman-programming/engram:3.8.0@sha256:b2ed2761d3199f559f145421ae032ec5b019b0adc6ac2f7eede10b965075f844
+    restart: unless-stopped
+    command: ["cloud", "serve"]
+    expose:
+      - 18080
+    environment:
+      ENGRAM_DATABASE_URL: postgres://engram:${DB_PASSWORD}@engram-db:5432/engram?sslmode=disable
+      ENGRAM_CLOUD_HOST: 0.0.0.0
+      ENGRAM_PORT: "18080"
+      ENGRAM_CLOUD_TOKEN: ${ENGRAM_CLOUD_TOKEN}
+      ENGRAM_CLOUD_ADMIN: ${ENGRAM_CLOUD_ADMIN}
+      ENGRAM_JWT_SECRET: ${ENGRAM_JWT_SECRET}
+      ENGRAM_CLOUD_TOKEN_PEPPER: ${ENGRAM_CLOUD_TOKEN_PEPPER}
+      ENGRAM_CLOUD_ALLOWED_PROJECTS: ${ENGRAM_CLOUD_ALLOWED_PROJECTS}
+    depends_on:
+      engram-db:
+        condition: service_healthy
+
+  engram-db:
+    image: postgres:16.16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: engram
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: engram
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U engram -d engram"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - engram-db:/var/lib/postgresql/data
+
+volumes:
+  engram-db: {}

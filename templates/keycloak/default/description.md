@@ -1,0 +1,1 @@
+Keycloak gives your apps one shared sign-in: people log in once and reach every app you connect, with two-factor authentication and login through Google, GitHub or your company directory. You manage users, groups and roles from its web console. The first start takes a minute or two while it prepares itself. Sign in as admin with the password from the App's Variables.

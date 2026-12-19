@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Stream your audiobooks and podcasts from a private library, with your progress synced on every device.",
+  "category": "media",
+  "developedBy": {
+    "label": "Audiobookshelf",
+    "url": "https://www.audiobookshelf.org/"
+  },
+  "links": {
+    "github": "https://github.com/advplyr/audiobookshelf",
+    "website": "https://www.audiobookshelf.org/",
+    "docs": [
+      "https://www.audiobookshelf.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ascolta audiolibri e podcast da una libreria privata in streaming, con i progressi sincronizzati su ogni dispositivo."
+    },
+    "es": {
+      "shortDescription": "Escucha tus audiolibros y podcasts desde una biblioteca privada, con tu progreso sincronizado en cada dispositivo."
+    },
+    "de": {
+      "shortDescription": "Streame deine Hörbücher und Podcasts aus einer privaten Bibliothek, mit deinem Fortschritt auf jedem Gerät."
+    },
+    "fr": {
+      "shortDescription": "Écoutez vos livres audio et podcasts depuis une bibliothèque privée, avec votre progression synchronisée partout."
+    },
+    "pt-BR": {
+      "shortDescription": "Ouça seus audiolivros e podcasts em uma biblioteca privada, com o progresso sincronizado em todos os dispositivos."
+    }
+  }
+}

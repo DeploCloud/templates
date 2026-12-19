@@ -1,0 +1,95 @@
+{
+  "name": "Default",
+  "shortDescription": "Record your screen and share each video with a link, with every recording kept in your own storage.",
+  "category": "media",
+  "developedBy": {
+    "label": "Cap Software",
+    "url": "https://cap.so"
+  },
+  "links": {
+    "github": "https://github.com/CapSoftware/Cap",
+    "website": "https://cap.so",
+    "docs": ["https://cap.so/docs"]
+  },
+  "inputs": [
+    {
+      "env": "RESEND_API_KEY",
+      "label": "Resend API key",
+      "help": "Create one at resend.com, under API Keys, once your sending domain is verified there.",
+      "secret": true
+    },
+    {
+      "env": "RESEND_FROM_DOMAIN",
+      "label": "Sending domain",
+      "help": "The domain you verified in Resend, such as example.com: sign-in codes come from auth@ that domain.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Registra lo schermo e condividi ogni video con un link, con tutte le registrazioni conservate nel tuo spazio di archiviazione.",
+      "inputs": {
+        "RESEND_API_KEY": {
+          "label": "Chiave API di Resend",
+          "help": "Creane una su resend.com, nella sezione API Keys, dopo aver verificato lì il tuo dominio di invio."
+        },
+        "RESEND_FROM_DOMAIN": {
+          "label": "Dominio di invio",
+          "help": "Il dominio che hai verificato su Resend, come example.com: i codici di accesso arrivano da auth@ quel dominio."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Graba tu pantalla y comparte cada video con un enlace, con todas las grabaciones guardadas en tu propio almacenamiento.",
+      "inputs": {
+        "RESEND_API_KEY": {
+          "label": "Clave API de Resend",
+          "help": "Crea una en resend.com, en API Keys, cuando tu dominio de envío esté verificado allí."
+        },
+        "RESEND_FROM_DOMAIN": {
+          "label": "Dominio de envío",
+          "help": "El dominio que verificaste en Resend, como example.com: los códigos de acceso llegan desde auth@ ese dominio."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Nimm deinen Bildschirm auf und teile jedes Video per Link, wobei alle Aufnahmen in deinem eigenen Speicher bleiben.",
+      "inputs": {
+        "RESEND_API_KEY": {
+          "label": "Resend-API-Schlüssel",
+          "help": "Erstelle einen auf resend.com unter API Keys, sobald deine Absender-Domain dort verifiziert ist."
+        },
+        "RESEND_FROM_DOMAIN": {
+          "label": "Absender-Domain",
+          "help": "Die Domain, die du in Resend verifiziert hast, etwa example.com: Anmeldecodes kommen von auth@ dieser Domain."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Enregistrez votre écran et partagez chaque vidéo avec un lien, tous vos enregistrements restant dans votre propre stockage.",
+      "inputs": {
+        "RESEND_API_KEY": {
+          "label": "Clé API Resend",
+          "help": "Créez-en une sur resend.com, dans API Keys, une fois votre domaine d'envoi vérifié chez Resend."
+        },
+        "RESEND_FROM_DOMAIN": {
+          "label": "Domaine d'envoi",
+          "help": "Le domaine que vous avez vérifié dans Resend, par exemple example.com : les codes de connexion partent de auth@ ce domaine."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Grave sua tela e compartilhe cada vídeo com um link, com todas as gravações guardadas no seu próprio armazenamento.",
+      "inputs": {
+        "RESEND_API_KEY": {
+          "label": "Chave de API do Resend",
+          "help": "Crie uma em resend.com, em API Keys, depois que seu domínio de envio estiver verificado lá."
+        },
+        "RESEND_FROM_DOMAIN": {
+          "label": "Domínio de envio",
+          "help": "O domínio que você verificou no Resend, como example.com: os códigos de acesso vêm de auth@ esse domínio."
+        }
+      }
+    }
+  }
+}

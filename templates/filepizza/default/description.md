@@ -1,0 +1,1 @@
+FilePizza lets you send files of any size straight from your browser to someone else's: pick a file, share the link, and they download it while your page stays open. Files travel encrypted between the two browsers and are never uploaded or kept anywhere along the way. You can protect a link with a password, and nobody needs an account.

@@ -1,0 +1,1 @@
+O Gotify entrega as notificações dos seus scripts, apps e serviços direto no seu navegador e no seu celular. Crie um aplicativo na página web dele para obter um token, envie uma mensagem com uma simples requisição web e veja ela chegar na hora aqui e no app Gotify para Android. Entre como admin com a senha que está nas Variáveis do App.

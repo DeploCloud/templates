@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "A personal AI agent that remembers you, learns new skills, runs scheduled tasks and answers you on Telegram, Discord or Slack.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Nous Research",
+    "url": "https://nousresearch.com"
+  },
+  "links": {
+    "github": "https://github.com/NousResearch/hermes-agent",
+    "website": "https://hermes-agent.nousresearch.com",
+    "docs": ["https://hermes-agent.nousresearch.com/docs/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un agente AI personale che si ricorda di te, impara nuove abilità, esegue attività programmate e ti risponde su Telegram, Discord o Slack."
+    },
+    "es": {
+      "shortDescription": "Un agente de IA personal que te recuerda, aprende nuevas habilidades, ejecuta tareas programadas y te responde por Telegram, Discord o Slack."
+    },
+    "de": {
+      "shortDescription": "Ein persönlicher KI-Agent, der sich an dich erinnert, Neues lernt, Aufgaben nach Zeitplan erledigt und dir auf Telegram, Discord oder Slack antwortet."
+    },
+    "fr": {
+      "shortDescription": "Un agent IA personnel qui se souvient de vous, apprend de nouvelles compétences, planifie des tâches et vous répond sur Telegram, Discord ou Slack."
+    },
+    "pt-BR": {
+      "shortDescription": "Um agente de IA pessoal que lembra de você, aprende novas habilidades, executa tarefas agendadas e responde pelo Telegram, Discord ou Slack."
+    }
+  }
+}

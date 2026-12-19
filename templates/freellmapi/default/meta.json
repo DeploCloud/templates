@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Use the free plans of many AI providers through one OpenAI-compatible key that switches provider when one hits its limit.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Tashfeen Ahmed",
+    "url": "https://github.com/tashfeenahmed"
+  },
+  "links": {
+    "github": "https://github.com/tashfeenahmed/freellmapi",
+    "website": "https://freellmapi.co",
+    "docs": ["https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/01-agent-clients.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Usa i piani gratuiti di molti provider di AI con un'unica chiave compatibile con OpenAI, che cambia provider quando uno arriva al limite."
+    },
+    "es": {
+      "shortDescription": "Usa los planes gratuitos de muchos proveedores de IA con una sola clave compatible con OpenAI que cambia de proveedor al llegar al límite."
+    },
+    "de": {
+      "shortDescription": "Nutze die kostenlosen Tarife vieler KI-Anbieter mit einem OpenAI-kompatiblen Schlüssel, der beim Limit zum nächsten Anbieter wechselt."
+    },
+    "fr": {
+      "shortDescription": "Utilisez les offres gratuites de nombreux fournisseurs d'IA avec une seule clé compatible OpenAI, qui change de fournisseur à chaque limite atteinte."
+    },
+    "pt-BR": {
+      "shortDescription": "Use os planos gratuitos de vários provedores de IA com uma chave compatível com a OpenAI que troca de provedor quando um atinge o limite."
+    }
+  }
+}

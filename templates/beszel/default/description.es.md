@@ -1,0 +1,1 @@
+Beszel muestra el uso de CPU, memoria, disco y red de tus máquinas en un solo panel, guarda su historial y te avisa por correo o chat cuando algo supera un límite que hayas fijado. Para vigilar una máquina, añádela desde el panel y ejecuta en ella el breve comando de instalación que te indica. En la primera visita creas la cuenta de administrador.

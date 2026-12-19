@@ -1,0 +1,1 @@
+ERPNext runs your whole business in one place: accounting and invoicing, inventory, sales, purchasing, projects and HR. Sign in as Administrator with the admin password from the App's Variables, and a setup wizard asks for your company, country and currency. The first start takes several minutes while it prepares its data.

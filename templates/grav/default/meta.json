@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build a fast website or blog, and write and organize its pages in a simple admin panel.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Grav",
+    "url": "https://github.com/getgrav"
+  },
+  "links": {
+    "github": "https://github.com/getgrav/grav",
+    "website": "https://getgrav.org/",
+    "docs": [
+      "https://learn.getgrav.org/2/admin-panel"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea un sito web o un blog veloce, e scrivi e organizza le sue pagine in un pannello di amministrazione semplice."
+    },
+    "es": {
+      "shortDescription": "Crea un sitio web o un blog rápido, y escribe y organiza sus páginas en un panel de administración sencillo."
+    },
+    "de": {
+      "shortDescription": "Baue eine schnelle Website oder einen Blog und schreibe und ordne die Seiten in einem einfachen Admin-Bereich."
+    },
+    "fr": {
+      "shortDescription": "Créez un site web ou un blog rapide, et rédigez et organisez ses pages dans un panneau d'administration simple."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie um site ou blog rápido, e escreva e organize as páginas em um painel de administração simples."
+    }
+  }
+}

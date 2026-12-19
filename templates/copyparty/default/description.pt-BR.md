@@ -1,0 +1,1 @@
+O Copyparty guarda seus arquivos em um único lugar privado que você acessa de qualquer navegador. Envie pastas inteiras com envios que continuam de onde pararam depois de uma queda de conexão, veja prévias das suas fotos e vídeos, ouça suas músicas e pesquise em tudo o que você guardou. Entre como admin com a senha que está nas Variáveis da App.

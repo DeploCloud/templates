@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect metrics and sensor readings over time, then explore them in charts and dashboards from your browser.",
+  "category": "database",
+  "developedBy": {
+    "label": "InfluxData",
+    "url": "https://www.influxdata.com/"
+  },
+  "links": {
+    "github": "https://github.com/influxdata/influxdb",
+    "website": "https://www.influxdata.com/products/influxdb/",
+    "docs": ["https://docs.influxdata.com/influxdb/v2/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli metriche e letture dei sensori nel tempo, poi esplorale in grafici e dashboard dal browser."
+    },
+    "es": {
+      "shortDescription": "Recoge métricas y lecturas de sensores a lo largo del tiempo y explóralas en gráficos y paneles desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Sammle Metriken und Sensordaten über die Zeit und erkunde sie in Diagrammen und Dashboards im Browser."
+    },
+    "fr": {
+      "shortDescription": "Collectez métriques et relevés de capteurs au fil du temps, puis explorez-les en graphiques et tableaux de bord depuis votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Colete métricas e leituras de sensores ao longo do tempo e explore tudo em gráficos e dashboards pelo navegador."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn any website into clean markdown or structured data for your AI apps, from a web playground or an API.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Crawl4AI",
+    "url": "https://github.com/unclecode"
+  },
+  "links": {
+    "github": "https://github.com/unclecode/crawl4ai",
+    "website": "https://crawl4ai.com",
+    "docs": ["https://docs.crawl4ai.com/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma qualsiasi sito in markdown pulito o dati strutturati per le tue app di AI, da un playground web o da un'API."
+    },
+    "es": {
+      "shortDescription": "Convierte cualquier sitio web en markdown limpio o datos estructurados para tus apps de IA, desde un playground web o una API."
+    },
+    "de": {
+      "shortDescription": "Verwandle jede Website in sauberes Markdown oder strukturierte Daten für deine KI-Apps, per Web-Playground oder API."
+    },
+    "fr": {
+      "shortDescription": "Transformez n'importe quel site web en markdown propre ou en données structurées pour vos apps d'IA, via un playground web ou une API."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme qualquer site em markdown limpo ou dados estruturados para seus apps de IA, por um playground web ou uma API."
+    }
+  }
+}

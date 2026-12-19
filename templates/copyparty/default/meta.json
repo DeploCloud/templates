@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Upload, browse and share your files from any browser, with resumable uploads, media previews and a music player.",
+  "category": "storage",
+  "developedBy": {
+    "label": "9001",
+    "url": "https://github.com/9001"
+  },
+  "links": {
+    "github": "https://github.com/9001/copyparty",
+    "website": "https://copyparty.eu",
+    "docs": ["https://github.com/9001/copyparty#the-browser"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Carica, sfoglia e condividi i tuoi file da qualsiasi browser, con caricamenti ripresi, anteprime e un lettore musicale."
+    },
+    "es": {
+      "shortDescription": "Sube, explora y comparte tus archivos desde cualquier navegador, con subidas reanudables, vistas previas y un reproductor de música."
+    },
+    "de": {
+      "shortDescription": "Lade deine Dateien aus jedem Browser hoch, durchsuche und teile sie, mit fortsetzbaren Uploads, Vorschauen und Musikplayer."
+    },
+    "fr": {
+      "shortDescription": "Envoyez, parcourez et partagez vos fichiers depuis n'importe quel navigateur, avec envois reprenables, aperçus et lecteur de musique."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie, navegue e compartilhe seus arquivos em qualquer navegador, com envios retomáveis, prévias de mídia e um player de música."
+    }
+  }
+}

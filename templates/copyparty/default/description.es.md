@@ -1,0 +1,1 @@
+Copyparty guarda tus archivos en un único lugar privado al que llegas desde cualquier navegador. Sube carpetas enteras con subidas que continúan donde se quedaron tras una caída de la conexión, ve vistas previas de tus fotos y videos, escucha tu música y busca en todo lo que guardaste. Inicia sesión como admin con la contraseña que encontrarás en las Variables de la App.

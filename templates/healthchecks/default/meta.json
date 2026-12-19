@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Get an alert the moment a scheduled job, backup or background task stops checking in on time.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Healthchecks.io",
+    "url": "https://healthchecks.io"
+  },
+  "links": {
+    "github": "https://github.com/healthchecks/healthchecks",
+    "website": "https://healthchecks.io/",
+    "docs": [
+      "https://healthchecks.io/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ricevi un avviso appena un job pianificato, un backup o un'attività in background non si fa sentire in tempo."
+    },
+    "es": {
+      "shortDescription": "Recibe un aviso en cuanto una tarea programada, una copia de seguridad o un proceso en segundo plano no da señales a tiempo."
+    },
+    "de": {
+      "shortDescription": "Werde sofort benachrichtigt, wenn sich ein geplanter Job, ein Backup oder eine Hintergrundaufgabe nicht rechtzeitig meldet."
+    },
+    "fr": {
+      "shortDescription": "Recevez une alerte dès qu'une tâche planifiée, une sauvegarde ou une tâche en arrière-plan ne se signale pas à temps."
+    },
+    "pt-BR": {
+      "shortDescription": "Receba um alerta assim que uma tarefa agendada, um backup ou uma tarefa em segundo plano não der sinal a tempo."
+    }
+  }
+}

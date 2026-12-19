@@ -1,0 +1,15 @@
+services:
+  appsmith:
+    image: appsmith/appsmith-ce:v2.8.3@sha256:cd282845f4dab5c9f29fdb430125e8c7dfd3404d0d0d2a9178512ec226aebf39
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      APPSMITH_BASE_URL: ${APPSMITH_BASE_URL}
+      APPSMITH_ENCRYPTION_PASSWORD: ${APPSMITH_ENCRYPTION_PASSWORD}
+      APPSMITH_ENCRYPTION_SALT: ${APPSMITH_ENCRYPTION_SALT}
+    volumes:
+      - appsmith-stacks:/appsmith-stacks
+
+volumes:
+  appsmith-stacks: {}

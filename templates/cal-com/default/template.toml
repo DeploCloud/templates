@@ -1,0 +1,19 @@
+[variables]
+db_password = "${password:32}"
+nextauth_secret = "${password:64}"
+# Cal.com encrypts with AES-256: the key must be exactly 32 characters.
+encryption_key = "${password:32}"
+[config]
+
+[[config.domains]]
+serviceName = "calcom"
+port = 3000
+host = "${domain}"
+
+[config.env]
+NEXT_PUBLIC_WEBAPP_URL = "https://${domain}"
+NEXTAUTH_URL = "https://${domain}"
+NEXTAUTH_SECRET = "${nextauth_secret}"
+CALENDSO_ENCRYPTION_KEY = "${encryption_key}"
+DATABASE_URL = "postgresql://calcom:${db_password}@db:5432/calcom"
+POSTGRES_PASSWORD = "${db_password}"

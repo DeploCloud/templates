@@ -1,0 +1,1 @@
+O Koel transmite sua própria coleção de músicas para qualquer navegador, no celular ou no computador. Envie músicas direto pela página web e depois crie playlists, pesquise na biblioteca inteira na hora e acompanhe podcasts e rádios online. Entre com o e-mail admin@koel.dev e a senha ADMIN_PASSWORD que está nas Variáveis da App, e depois troque os dois em Configurações.

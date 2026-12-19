@@ -1,0 +1,1 @@
+File Browser gives you a private space for your files that you open from any browser. Upload files and whole folders, preview photos, videos and documents, edit text files in place, and share a file or folder with a link that can expire or ask for a password. Add more users and choose what each one can see and do. Sign in as admin with the password from the App's Variables.

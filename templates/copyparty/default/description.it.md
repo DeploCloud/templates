@@ -1,0 +1,1 @@
+Copyparty tiene i tuoi file in un unico posto privato che raggiungi da qualsiasi browser. Carica intere cartelle con caricamenti che riprendono da dove si erano fermati dopo una connessione caduta, guarda le anteprime di foto e video, ascolta la tua musica e cerca in tutto quello che hai salvato. Accedi come admin con la password che trovi nelle Variabili dell'App.

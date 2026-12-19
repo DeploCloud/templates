@@ -1,0 +1,1 @@
+Bitwarden conserva password, passkey e note sicure in una cassaforte cifrata. Usalo dal browser, oppure collega le app e le estensioni per browser di Bitwarden a questo indirizzo per sincronizzare tutti i tuoi dispositivi. Alla prima visita crei il tuo account dalla pagina di accesso. Le registrazioni restano aperte, quindi chiunque raggiunga l'indirizzo può creare un account.

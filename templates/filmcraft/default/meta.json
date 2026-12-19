@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Edit videos in your browser with a multi-track timeline, color grading, effects, audio mixing and export.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/filmcraft",
+    "website": "https://getartcraft.com/apps/filmcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Monta video nel browser con timeline multitraccia, correzione colore, effetti, mixaggio audio ed esportazione."
+    },
+    "es": {
+      "shortDescription": "Edita videos en tu navegador con línea de tiempo multipista, corrección de color, efectos, mezcla de audio y exportación."
+    },
+    "de": {
+      "shortDescription": "Schneide Videos im Browser mit mehrspuriger Timeline, Farbkorrektur, Effekten, Audiomischung und Export."
+    },
+    "fr": {
+      "shortDescription": "Montez vos vidéos dans le navigateur avec une timeline multipiste, l'étalonnage, des effets, le mixage audio et l'export."
+    },
+    "pt-BR": {
+      "shortDescription": "Edite vídeos no navegador com linha do tempo multipista, correção de cor, efeitos, mixagem de áudio e exportação."
+    }
+  }
+}

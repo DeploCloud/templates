@@ -1,0 +1,1 @@
+Gatus comprueba tu sitio web cada minuto y muestra si está en línea en una página de estado clara, con los tiempos de respuesta y el historial de disponibilidad. Antes de hacer deploy, escribe la dirección del sitio que quieres vigilar. No hay ninguna cuenta que crear: la página de estado se abre al instante y cualquiera que tenga su dirección puede verla.

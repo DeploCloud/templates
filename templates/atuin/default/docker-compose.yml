@@ -1,0 +1,35 @@
+services:
+  atuin:
+    image: ghcr.io/atuinsh/atuin:18.29.0@sha256:b489e06ee1b0273856e93ee82ff27060b62ee85f986f28b5f46f1bf237b29e93
+    restart: unless-stopped
+    command: start
+    expose:
+      - 8888
+    environment:
+      ATUIN_HOST: 0.0.0.0
+      ATUIN_PORT: 8888
+      ATUIN_OPEN_REGISTRATION: ${ATUIN_OPEN_REGISTRATION}
+      ATUIN_DB_URI: postgres://atuin:${DB_PASSWORD}@atuin-db/atuin
+    volumes:
+      - atuin-config:/config
+    depends_on:
+      atuin-db:
+        condition: service_healthy
+  atuin-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: atuin
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: atuin
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atuin -d atuin"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - atuin-db:/var/lib/postgresql
+
+volumes:
+  atuin-config: {}
+  atuin-db: {}

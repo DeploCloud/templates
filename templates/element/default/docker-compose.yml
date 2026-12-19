@@ -1,0 +1,8 @@
+services:
+  element:
+    image: vectorim/element-web:v1.12.38@sha256:12705b22eedb9345ea42b882e6296730b4c335e4dc02b7831ca2abeb79a9b99f
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ELEMENT_WEB_PORT: ${ELEMENT_WEB_PORT}

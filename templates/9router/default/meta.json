@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Point all your AI coding tools at one address that switches provider or model the moment one runs out.",
+  "category": "ai",
+  "developedBy": {
+    "label": "decolua",
+    "url": "https://github.com/decolua"
+  },
+  "links": {
+    "github": "https://github.com/decolua/9router",
+    "website": "https://9router.com",
+    "docs": ["https://9router.github.io/en/getting-started/quick-start/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega tutti i tuoi strumenti di programmazione con l'AI a un unico indirizzo che cambia provider o modello appena uno raggiunge il limite."
+    },
+    "es": {
+      "shortDescription": "Conecta todas tus herramientas de programación con IA a una sola dirección que cambia de proveedor o modelo en cuanto uno se agota."
+    },
+    "de": {
+      "shortDescription": "Richte alle deine KI-Coding-Tools auf eine Adresse aus, die Anbieter oder Modell wechselt, sobald eines ausgeschöpft ist."
+    },
+    "fr": {
+      "shortDescription": "Reliez tous vos outils de développement IA à une seule adresse qui change de fournisseur ou de modèle dès que l'un est épuisé."
+    },
+    "pt-BR": {
+      "shortDescription": "Aponte todas as suas ferramentas de programação com IA para um único endereço que troca de provedor ou modelo assim que um se esgota."
+    }
+  }
+}

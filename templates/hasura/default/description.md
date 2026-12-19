@@ -1,0 +1,1 @@
+Hasura turns a database into instant GraphQL and REST APIs, with permissions per role, event triggers and a web console to design tables and try queries. It comes with its own database already connected, so you can create tables and query them right away. Sign in to the console with the admin secret from the App's Variables.

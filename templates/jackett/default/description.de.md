@@ -1,0 +1,1 @@
+Jackett durchsucht für dich Hunderte Torrent-Seiten von einem einzigen Ort aus. Füge die Seiten hinzu, die du nutzt, durchsuche sie alle gleichzeitig auf seiner eigenen Seite und verbinde Apps wie Sonarr, Radarr oder deinen Torrent-Client, damit sie neue Veröffentlichungen selbst finden. Melde dich mit dem Passwort aus den Variablen der App an.

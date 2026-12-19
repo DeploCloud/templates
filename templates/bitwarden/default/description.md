@@ -1,0 +1,1 @@
+Bitwarden keeps your passwords, passkeys and secure notes in an encrypted vault. Use it in the browser, or point the Bitwarden apps and browser extensions at this address to sync across all your devices. On first visit, create your account from the sign-in page. Sign-ups stay open, so anyone who can reach the address can create an account too.

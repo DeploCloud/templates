@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Label images, text, audio and video with your team to build training data for your AI models.",
+  "category": "ai",
+  "developedBy": {
+    "label": "HumanSignal",
+    "url": "https://humansignal.com"
+  },
+  "links": {
+    "github": "https://github.com/HumanSignal/label-studio",
+    "website": "https://labelstud.io",
+    "docs": ["https://labelstud.io/guide/labeling"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Etichetta immagini, testi, audio e video con il tuo team per creare i dati di addestramento dei tuoi modelli di IA."
+    },
+    "es": {
+      "shortDescription": "Etiqueta imágenes, texto, audio y video con tu equipo para crear datos de entrenamiento para tus modelos de IA."
+    },
+    "de": {
+      "shortDescription": "Beschrifte Bilder, Texte, Audio und Videos mit deinem Team und erstelle Trainingsdaten für deine KI-Modelle."
+    },
+    "fr": {
+      "shortDescription": "Annotez images, texte, audio et vidéo avec votre équipe pour constituer les données d'entraînement de vos modèles d'IA."
+    },
+    "pt-BR": {
+      "shortDescription": "Rotule imagens, textos, áudio e vídeo com sua equipe para criar dados de treinamento para seus modelos de IA."
+    }
+  }
+}

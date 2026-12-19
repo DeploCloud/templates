@@ -1,0 +1,22 @@
+services:
+  duplicati:
+    image: duplicati/duplicati:2.4.1.2@sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937
+    restart: unless-stopped
+    expose:
+      - 8200
+    environment:
+      SETTINGS_ENCRYPTION_KEY: ${SETTINGS_ENCRYPTION_KEY}
+      DUPLICATI__WEBSERVICE_PASSWORD: ${DUPLICATI__WEBSERVICE_PASSWORD}
+      DUPLICATI__WEBSERVICE_ALLOWED_HOSTNAMES: ${DUPLICATI__WEBSERVICE_ALLOWED_HOSTNAMES}
+      TZ: ${TZ}
+    volumes:
+      - duplicati-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://127.0.0.1:8200/"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  duplicati-data: {}

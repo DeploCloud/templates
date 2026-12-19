@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Protect your website's forms from bots with a privacy-friendly CAPTCHA, and see who solves it on a dashboard.",
+  "category": "security",
+  "developedBy": {
+    "label": "tiagozip",
+    "url": "https://github.com/tiagozip"
+  },
+  "links": {
+    "github": "https://github.com/tiagozip/cap",
+    "website": "https://trycap.dev",
+    "docs": [
+      "https://trycap.dev/guide/widget"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Proteggi i moduli del tuo sito dai bot con un CAPTCHA rispettoso della privacy e segui chi lo risolve da una dashboard."
+    },
+    "es": {
+      "shortDescription": "Protege los formularios de tu sitio web de los bots con un CAPTCHA que respeta la privacidad y mira quién lo resuelve en un panel."
+    },
+    "de": {
+      "shortDescription": "Schütze die Formulare deiner Website mit einem datenschutzfreundlichen CAPTCHA vor Bots und sieh im Dashboard, wer es löst."
+    },
+    "fr": {
+      "shortDescription": "Protégez les formulaires de votre site contre les robots avec un CAPTCHA respectueux de la vie privée et suivez qui le résout."
+    },
+    "pt-BR": {
+      "shortDescription": "Proteja os formulários do seu site contra bots com um CAPTCHA que respeita a privacidade e veja quem o resolve em um painel."
+    }
+  }
+}

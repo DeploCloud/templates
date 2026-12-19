@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your database into an editable diagram of its tables and relationships, then export it as SQL.",
+  "category": "database",
+  "developedBy": {
+    "label": "ChartDB",
+    "url": "https://github.com/chartdb"
+  },
+  "links": {
+    "github": "https://github.com/chartdb/chartdb",
+    "website": "https://chartdb.io/",
+    "docs": [
+      "https://docs.chartdb.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma il tuo database in un diagramma modificabile di tabelle e relazioni, poi esportalo come SQL."
+    },
+    "es": {
+      "shortDescription": "Convierte tu base de datos en un diagrama editable de sus tablas y relaciones, y luego expórtalo como SQL."
+    },
+    "de": {
+      "shortDescription": "Mach aus deiner Datenbank ein bearbeitbares Diagramm ihrer Tabellen und Beziehungen und exportiere es als SQL."
+    },
+    "fr": {
+      "shortDescription": "Transformez votre base de données en un diagramme modifiable de ses tables et relations, puis exportez-le en SQL."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme seu banco de dados em um diagrama editável das tabelas e relações e depois exporte como SQL."
+    }
+  }
+}

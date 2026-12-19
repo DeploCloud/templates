@@ -1,0 +1,1 @@
+O Adminer oferece um banco de dados PostgreSQL e uma página simples para gerenciá-lo pelo navegador. Navegue e edite tabelas, rode consultas SQL e importe ou exporte seus dados, tudo em um só lugar. Entre como postgres com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+Kanboard keeps your projects visible on simple kanban boards, so you always see what is in progress and what comes next. Move tasks between columns, split them into subtasks, track time, set due dates and add swimlanes when a board grows. Sign in as admin with the password from the App's Variables, then add your teammates under Users management.

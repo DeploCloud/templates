@@ -1,0 +1,1 @@
+HedgeDoc is a shared markdown editor where your team writes notes, documents, diagrams and slide decks together and sees every change as it is typed. Share a note with a link, choose who can read or edit it, and drop images straight into the page. On first visit, sign up with your email and a password; anyone who can reach the address can do the same.

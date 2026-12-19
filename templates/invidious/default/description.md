@@ -1,0 +1,1 @@
+Invidious lets you watch YouTube videos without ads, tracking or a Google account. Subscribe to channels, build playlists, import your existing YouTube subscriptions and keep your preferences in an account of your own. Create that account from the Log in page on your first visit; sign-ups are open to anyone who can reach the address.

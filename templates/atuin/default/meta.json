@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync your shell history across all your computers, encrypted end to end, and search it from any of them.",
+  "category": "development",
+  "developedBy": {
+    "label": "Atuin",
+    "url": "https://github.com/atuinsh"
+  },
+  "links": {
+    "github": "https://github.com/atuinsh/atuin",
+    "website": "https://atuin.sh",
+    "docs": ["https://docs.atuin.sh/latest/guide/sync/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sincronizza la cronologia della shell tra tutti i tuoi computer, cifrata end-to-end, e cercala da ognuno di loro."
+    },
+    "es": {
+      "shortDescription": "Sincroniza el historial de tu shell entre todos tus ordenadores, cifrado de extremo a extremo, y búscalo desde cualquiera."
+    },
+    "de": {
+      "shortDescription": "Synchronisiere deinen Shell-Verlauf Ende-zu-Ende-verschlüsselt über all deine Computer und durchsuche ihn von jedem aus."
+    },
+    "fr": {
+      "shortDescription": "Synchronisez l'historique de votre shell entre tous vos ordinateurs, chiffré de bout en bout, et retrouvez-le depuis chacun d'eux."
+    },
+    "pt-BR": {
+      "shortDescription": "Sincronize o histórico do shell entre todos os seus computadores, com criptografia de ponta a ponta, e pesquise nele de qualquer um."
+    }
+  }
+}

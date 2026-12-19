@@ -1,0 +1,22 @@
+services:
+  filestash:
+    image: machines/filestash:latest@sha256:ab84ae917d5a2ac172d1033451d716ae7d533dc7c6aa56258b1cab11f9ea98e2
+    restart: unless-stopped
+    # Give the local storage backend a persisted home instead of "/".
+    command: ["/bin/sh", "-c", "mkdir -p /app/data/state/files && exec /app/filestash"]
+    expose:
+      - 8334
+    environment:
+      APPLICATION_URL: ${APPLICATION_URL}
+      HOME: /app/data/state/files
+    volumes:
+      - filestash-state:/app/data/state
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8334/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  filestash-state: {}

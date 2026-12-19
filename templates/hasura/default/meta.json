@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Get instant GraphQL and REST APIs over your data, with role permissions and a console to build tables.",
+  "category": "development",
+  "developedBy": {
+    "label": "Hasura",
+    "url": "https://hasura.io"
+  },
+  "links": {
+    "github": "https://github.com/hasura/graphql-engine",
+    "website": "https://hasura.io",
+    "docs": [
+      "https://hasura.io/docs/2.0/index/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ottieni subito API GraphQL e REST sui tuoi dati, con permessi per ruolo e una console per creare le tabelle."
+    },
+    "es": {
+      "shortDescription": "Obtén al instante API GraphQL y REST sobre tus datos, con permisos por rol y una consola para crear tablas."
+    },
+    "de": {
+      "shortDescription": "Erhalte sofort GraphQL- und REST-APIs für deine Daten, mit Rollenberechtigungen und einer Konsole zum Anlegen von Tabellen."
+    },
+    "fr": {
+      "shortDescription": "Obtenez instantanément des API GraphQL et REST sur vos données, avec des permissions par rôle et une console pour créer vos tables."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha na hora APIs GraphQL e REST sobre seus dados, com permissões por função e um console para criar tabelas."
+    }
+  }
+}

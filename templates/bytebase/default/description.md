@@ -1,0 +1,1 @@
+Bytebase helps your team change databases safely: every change is reviewed and approved before it rolls out, everyone queries data in a shared SQL editor, and you decide who can see what. Connect the databases you already run and keep the history of every change in one place. On first visit you create your account, and the first one becomes the workspace administrator.

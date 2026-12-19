@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize your projects and tasks on simple kanban boards, alone or with a small team.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kanboard",
+    "url": "https://github.com/kanboard"
+  },
+  "links": {
+    "github": "https://github.com/kanboard/kanboard",
+    "website": "https://kanboard.org/",
+    "docs": [
+      "https://docs.kanboard.org/v1/user/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza progetti e attività su semplici bacheche kanban, da solo o con un piccolo team."
+    },
+    "es": {
+      "shortDescription": "Organiza tus proyectos y tareas en tableros kanban sencillos, solo o con un equipo pequeño."
+    },
+    "de": {
+      "shortDescription": "Organisiere deine Projekte und Aufgaben auf einfachen Kanban-Boards, allein oder mit einem kleinen Team."
+    },
+    "fr": {
+      "shortDescription": "Organisez vos projets et vos tâches sur des tableaux kanban simples, seul ou avec une petite équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize seus projetos e tarefas em quadros kanban simples, sozinho ou com uma equipe pequena."
+    }
+  }
+}

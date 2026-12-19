@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your passwords and passkeys in the official Bitwarden vault, synced across all your devices.",
+  "category": "security",
+  "developedBy": {
+    "label": "Bitwarden",
+    "url": "https://bitwarden.com"
+  },
+  "links": {
+    "github": "https://github.com/bitwarden/server",
+    "website": "https://bitwarden.com",
+    "docs": [
+      "https://bitwarden.com/help/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni password e passkey nella cassaforte ufficiale di Bitwarden, sincronizzata su tutti i tuoi dispositivi."
+    },
+    "es": {
+      "shortDescription": "Guarda tus contraseñas y passkeys en la bóveda oficial de Bitwarden, sincronizada en todos tus dispositivos."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Passwörter und Passkeys im offiziellen Bitwarden-Tresor auf, synchronisiert auf all deinen Geräten."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos mots de passe et passkeys dans le coffre officiel Bitwarden, synchronisé sur tous vos appareils."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde suas senhas e passkeys no cofre oficial do Bitwarden, sincronizado em todos os seus dispositivos."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your apps and your team one shared sign-in, with user management, single sign-on and two-factor login.",
+  "category": "security",
+  "developedBy": {
+    "label": "Casdoor",
+    "url": "https://github.com/casdoor"
+  },
+  "links": {
+    "github": "https://github.com/casdoor/casdoor",
+    "website": "https://casdoor.ai/",
+    "docs": [
+      "https://casdoor.ai/docs/overview/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue app e al tuo team un unico accesso condiviso, con gestione degli utenti, single sign-on e verifica in due passaggi."
+    },
+    "es": {
+      "shortDescription": "Da a tus apps y a tu equipo un único inicio de sesión compartido, con gestión de usuarios, single sign-on y verificación en dos pasos."
+    },
+    "de": {
+      "shortDescription": "Gib deinen Apps und deinem Team eine gemeinsame Anmeldung, mit Benutzerverwaltung, Single Sign-on und Zwei-Faktor-Login."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos apps et à votre équipe une connexion unique, avec gestion des utilisateurs, authentification unique et double authentification."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus apps e à sua equipe um login único compartilhado, com gestão de usuários, single sign-on e verificação em duas etapas."
+    }
+  }
+}

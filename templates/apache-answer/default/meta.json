@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a question-and-answer site where your community or team asks, answers and votes on the best solutions.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://www.apache.org/"
+  },
+  "links": {
+    "github": "https://github.com/apache/answer",
+    "website": "https://answer.apache.org/",
+    "docs": [
+      "https://answer.apache.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un sito di domande e risposte dove la tua community o il tuo team chiede, risponde e vota le soluzioni migliori."
+    },
+    "es": {
+      "shortDescription": "Crea un sitio de preguntas y respuestas donde tu comunidad o tu equipo pregunta, responde y vota las mejores soluciones."
+    },
+    "de": {
+      "shortDescription": "Betreibe eine Frage-und-Antwort-Seite, auf der deine Community oder dein Team fragt, antwortet und die besten Lösungen wählt."
+    },
+    "fr": {
+      "shortDescription": "Lancez un site de questions-réponses où votre communauté ou votre équipe pose des questions, répond et vote pour les meilleures solutions."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um site de perguntas e respostas onde sua comunidade ou equipe pergunta, responde e vota nas melhores soluções."
+    }
+  }
+}

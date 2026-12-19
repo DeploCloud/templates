@@ -1,0 +1,1 @@
+Activepieces collega le app che usi già e automatizza il lavoro tra di esse con flussi che costruisci in modo visuale, senza scrivere codice. Scegli tra centinaia di integrazioni, aggiungi agenti AI e passaggi di approvazione, e avvia un flusso a orari prestabiliti, da un webhook o quando succede qualcosa in un'altra app. Il primo account che crei diventa l'amministratore.

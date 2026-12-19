@@ -1,0 +1,1 @@
+Grav turns simple pages into a fast website, with no database to look after. Write and organize your pages in its admin panel, upload images, and add themes and plugins to build a blog, a portfolio or a documentation site. On first visit you create the administrator account.

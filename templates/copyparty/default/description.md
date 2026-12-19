@@ -1,0 +1,1 @@
+Copyparty keeps your files in one private place you can reach from any browser. Upload whole folders with uploads that pick up where they left off after a dropped connection, see previews of your photos and videos, play your music, and search everything you stored. Sign in as admin with the password from the App's Variables.

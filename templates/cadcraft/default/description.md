@@ -1,0 +1,1 @@
+CADCraft is a 2D and 3D drawing and drafting app that runs entirely in your browser. Draw with layers, snaps, dimensions, hatches and blocks, open and save DXF and DWG files, and export your work to PDF, SVG or PNG. Your drawings stay on your own device, so save or export them before you close the tab. There is no account: open the address and start drawing.

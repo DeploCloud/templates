@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write, run and debug code from any browser in a full VS Code editor that keeps your projects and extensions.",
+  "category": "development",
+  "developedBy": {
+    "label": "Coder",
+    "url": "https://github.com/coder"
+  },
+  "links": {
+    "github": "https://github.com/coder/code-server",
+    "website": "https://coder.com/",
+    "docs": ["https://coder.com/docs/code-server/FAQ"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi, esegui e fai il debug del codice da qualsiasi browser in un editor VS Code completo che conserva progetti ed estensioni."
+    },
+    "es": {
+      "shortDescription": "Escribe, ejecuta y depura código desde cualquier navegador en un editor VS Code completo que conserva tus proyectos y extensiones."
+    },
+    "de": {
+      "shortDescription": "Schreibe, starte und debugge Code in jedem Browser mit einem vollständigen VS-Code-Editor, der deine Projekte und Erweiterungen behält."
+    },
+    "fr": {
+      "shortDescription": "Écrivez, exécutez et déboguez du code depuis n'importe quel navigateur dans un éditeur VS Code complet qui garde vos projets."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva, execute e depure código em qualquer navegador com um editor VS Code completo que guarda seus projetos e extensões."
+    }
+  }
+}

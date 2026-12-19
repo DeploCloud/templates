@@ -1,0 +1,1 @@
+httpbin answers any web request with exactly what you ask for, so you can test the code that talks to websites and APIs. Open the address to browse every endpoint and try it right from the page: see the headers, body and IP address your request carried, or get back a chosen status code, delay, redirect, cookie or sign-in challenge. It keeps no data and needs no setup.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Create animated titles, motion graphics and visual effects in your browser, then render them to video.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/effectcraft",
+    "website": "https://getartcraft.com/apps/effectcraft",
+    "docs": [
+      "https://github.com/storytold/effectcraft/blob/main/docs/user/index.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea titoli animati, motion graphics ed effetti visivi nel browser, poi esportali in video."
+    },
+    "es": {
+      "shortDescription": "Crea títulos animados, gráficos en movimiento y efectos visuales en tu navegador, y renderízalos como video."
+    },
+    "de": {
+      "shortDescription": "Erstelle animierte Titel, Motion Graphics und visuelle Effekte im Browser und rendere sie als Video."
+    },
+    "fr": {
+      "shortDescription": "Créez des titres animés, du motion design et des effets visuels dans votre navigateur, puis exportez-les en vidéo."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie títulos animados, motion graphics e efeitos visuais no navegador e depois renderize tudo em vídeo."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See the CPU, memory, disk and network use of all your machines on one dashboard, with history and alerts.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Beszel",
+    "url": "https://github.com/henrygd"
+  },
+  "links": {
+    "github": "https://github.com/henrygd/beszel",
+    "website": "https://beszel.dev/",
+    "docs": [
+      "https://beszel.dev/guide/what-is-beszel"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Vedi l'uso di CPU, memoria, disco e rete di tutte le tue macchine in un'unica dashboard, con storico e avvisi."
+    },
+    "es": {
+      "shortDescription": "Ve el uso de CPU, memoria, disco y red de todas tus máquinas en un solo panel, con historial y alertas."
+    },
+    "de": {
+      "shortDescription": "Sieh die CPU-, Speicher-, Festplatten- und Netzwerkauslastung all deiner Rechner in einem Dashboard, mit Verlauf und Warnungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez le processeur, la mémoire, le disque et le réseau de toutes vos machines sur un seul tableau de bord, avec historique et alertes."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja o uso de CPU, memória, disco e rede de todas as suas máquinas em um só painel, com histórico e alertas."
+    }
+  }
+}

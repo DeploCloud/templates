@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "calibre-web"
+port = 8_083
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+TZ = "Etc/UTC"
+# the suffix meets the app's rule of a digit, an upper case letter and a symbol
+ADMIN_PASSWORD = "${admin_password}-Aa1"

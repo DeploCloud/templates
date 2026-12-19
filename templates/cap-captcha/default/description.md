@@ -1,0 +1,1 @@
+Cap keeps bots and spam away from your website's sign-up, login and contact forms without making visitors click on pictures or tracking them. Create a site key in the dashboard, add the small widget to your pages and let your site check each answer, then follow solves, blocked attempts and rules from the same dashboard. Sign in with the admin key from the App's Variables.

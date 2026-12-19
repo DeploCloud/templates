@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your ebooks in a private online library you can browse, search and read from any browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Calibre-Web",
+    "url": "https://github.com/janeczku"
+  },
+  "links": {
+    "github": "https://github.com/janeczku/calibre-web",
+    "docs": ["https://github.com/janeczku/calibre-web/wiki"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni i tuoi ebook in una libreria online privata da sfogliare, cercare e leggere da qualsiasi browser."
+    },
+    "es": {
+      "shortDescription": "Guarda tus ebooks en una biblioteca en línea privada que puedes explorar, buscar y leer desde cualquier navegador."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine E-Books in einer privaten Online-Bibliothek auf, die du in jedem Browser durchstöbern, durchsuchen und lesen kannst."
+    },
+    "fr": {
+      "shortDescription": "Rangez vos livres numériques dans une bibliothèque en ligne privée à parcourir, chercher et lire depuis n'importe quel navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde seus e-books em uma biblioteca on-line privada para navegar, pesquisar e ler em qualquer navegador."
+    }
+  }
+}

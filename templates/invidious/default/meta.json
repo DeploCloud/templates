@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch YouTube without ads or tracking, with your own subscriptions, playlists and watch history.",
+  "category": "media",
+  "developedBy": {
+    "label": "Invidious",
+    "url": "https://invidious.io"
+  },
+  "links": {
+    "github": "https://github.com/iv-org/invidious",
+    "website": "https://invidious.io",
+    "docs": [
+      "https://docs.invidious.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda YouTube senza pubblicità né tracciamento, con le tue iscrizioni, le tue playlist e la tua cronologia."
+    },
+    "es": {
+      "shortDescription": "Mira YouTube sin anuncios ni rastreo, con tus propias suscripciones, listas de reproducción e historial."
+    },
+    "de": {
+      "shortDescription": "Schau YouTube ohne Werbung und Tracking, mit deinen eigenen Abos, Playlists und deinem Wiedergabeverlauf."
+    },
+    "fr": {
+      "shortDescription": "Regardez YouTube sans publicité ni pistage, avec vos propres abonnements, playlists et historique de visionnage."
+    },
+    "pt-BR": {
+      "shortDescription": "Assista ao YouTube sem anúncios nem rastreamento, com suas próprias inscrições, playlists e histórico."
+    }
+  }
+}

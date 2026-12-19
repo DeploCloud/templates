@@ -1,0 +1,1 @@
+CADCraft è un'app di disegno tecnico 2D e 3D che funziona interamente nel tuo browser. Disegna con layer, snap, quote, retini e blocchi, apri e salva file DXF e DWG ed esporta il tuo lavoro in PDF, SVG o PNG. I tuoi disegni restano sul tuo dispositivo, quindi salvali o esportali prima di chiudere la scheda. Non serve un account: apri l'indirizzo e inizia a disegnare.

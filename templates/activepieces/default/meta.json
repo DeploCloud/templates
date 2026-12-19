@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Automate the work between the apps you use with visual flows and AI agents, no code needed.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Activepieces",
+    "url": "https://github.com/activepieces"
+  },
+  "links": {
+    "github": "https://github.com/activepieces/activepieces",
+    "website": "https://www.activepieces.com",
+    "docs": [
+      "https://www.activepieces.com/docs/flows/building-flows"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Automatizza il lavoro tra le app che usi con flussi visuali e agenti AI, senza scrivere codice."
+    },
+    "es": {
+      "shortDescription": "Automatiza el trabajo entre las apps que usas con flujos visuales y agentes de IA, sin escribir código."
+    },
+    "de": {
+      "shortDescription": "Automatisiere die Arbeit zwischen deinen Apps mit visuellen Flows und KI-Agenten, ganz ohne Code."
+    },
+    "fr": {
+      "shortDescription": "Automatisez le travail entre les applications que vous utilisez avec des flux visuels et des agents IA, sans écrire de code."
+    },
+    "pt-BR": {
+      "shortDescription": "Automatize o trabalho entre os apps que você usa com fluxos visuais e agentes de IA, sem escrever código."
+    }
+  }
+}

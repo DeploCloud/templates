@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own discussion communities where members share links, vote on posts and comment in threads.",
+  "category": "communication",
+  "developedBy": {
+    "label": "LemmyNet",
+    "url": "https://github.com/LemmyNet"
+  },
+  "links": {
+    "github": "https://github.com/LemmyNet/lemmy",
+    "website": "https://join-lemmy.org",
+    "docs": [
+      "https://join-lemmy.org/docs/users/01-getting-started.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea le tue community di discussione, dove i membri condividono link, votano i post e commentano a thread."
+    },
+    "es": {
+      "shortDescription": "Crea tus propias comunidades de debate, donde los miembros comparten enlaces, votan publicaciones y comentan en hilos."
+    },
+    "de": {
+      "shortDescription": "Betreibe eigene Diskussions-Communities, in denen Mitglieder Links teilen, über Beiträge abstimmen und kommentieren."
+    },
+    "fr": {
+      "shortDescription": "Animez vos propres communautés de discussion, où les membres partagent des liens, votent et commentent en fil."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie suas próprias comunidades de discussão, onde membros compartilham links, votam em posts e comentam em threads."
+    }
+  }
+}

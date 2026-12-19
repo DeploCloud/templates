@@ -1,0 +1,1 @@
+Adminer gibt dir eine PostgreSQL-Datenbank und eine einfache Seite, um sie im Browser zu verwalten. Durchsuche und bearbeite Tabellen, führe SQL-Abfragen aus und importiere oder exportiere deine Daten, alles an einem Ort. Melde dich als postgres mit dem Passwort aus den Variablen der App an.

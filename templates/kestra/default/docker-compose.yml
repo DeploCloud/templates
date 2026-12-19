@@ -1,0 +1,55 @@
+services:
+  kestra:
+    image: kestra/kestra:v2.0.16@sha256:3d190982b172913f85e7dffb30b4e2e86a554eeaa0a3a0c20e469519203e96ac
+    restart: unless-stopped
+    # The image has no /app/storage, so the new volume is root-owned.
+    user: "root"
+    command: server standalone
+    # Kestra waits up to 5 minutes for running tasks on shutdown.
+    stop_grace_period: 6m
+    expose:
+      - 8080
+    volumes:
+      - kestra-data:/app/storage
+    environment:
+      KESTRA_CONFIGURATION: |
+        datasources:
+          postgres:
+            url: jdbc:postgresql://kestra-db:5432/kestra
+            driverClassName: org.postgresql.Driver
+            username: kestra
+            password: "${POSTGRES_PASSWORD}"
+        kestra:
+          repository:
+            type: postgres
+          queue:
+            type: postgres
+          storage:
+            type: local
+            local:
+              base-path: /app/storage
+          encryption:
+            secret-key: "${KESTRA_ENCRYPTION_KEY}"
+          url: "${KESTRA_URL}"
+    depends_on:
+      kestra-db:
+        condition: service_healthy
+
+  kestra-db:
+    image: postgres:18.7@sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kestra
+      POSTGRES_USER: kestra
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kestra -d kestra"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - kestra-db:/var/lib/postgresql
+
+volumes:
+  kestra-data: {}
+  kestra-db: {}

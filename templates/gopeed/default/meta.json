@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Download files, videos, torrents and magnet links from any browser, and let them finish while you are away.",
+  "category": "media",
+  "developedBy": {
+    "label": "GopeedLab",
+    "url": "https://github.com/GopeedLab"
+  },
+  "links": {
+    "github": "https://github.com/GopeedLab/gopeed",
+    "website": "https://gopeed.com",
+    "docs": ["https://gopeed.com/docs"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scarica file, video, torrent e link magnet da qualsiasi browser, e lascia che finiscano mentre sei via."
+    },
+    "es": {
+      "shortDescription": "Descarga archivos, videos, torrents y enlaces magnet desde cualquier navegador, y deja que terminen mientras no estás."
+    },
+    "de": {
+      "shortDescription": "Lade Dateien, Videos, Torrents und Magnet-Links aus jedem Browser herunter und lass sie fertig laden, während du weg bist."
+    },
+    "fr": {
+      "shortDescription": "Téléchargez fichiers, vidéos, torrents et liens magnet depuis n'importe quel navigateur, et laissez-les se terminer en votre absence."
+    },
+    "pt-BR": {
+      "shortDescription": "Baixe arquivos, vídeos, torrents e links magnet de qualquer navegador e deixe que terminem enquanto você está fora."
+    }
+  }
+}

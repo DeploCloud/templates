@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "See every call your AI app makes, test your prompts and track answer quality, cost and speed in one place.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Langfuse",
+    "url": "https://langfuse.com"
+  },
+  "links": {
+    "github": "https://github.com/langfuse/langfuse",
+    "website": "https://langfuse.com",
+    "docs": ["https://langfuse.com/docs"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Vedi ogni chiamata della tua app di IA, prova i tuoi prompt e segui qualità, costo e velocità delle risposte in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Ve cada llamada de tu app de IA, prueba tus prompts y sigue la calidad, el costo y la velocidad de las respuestas en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Sieh jeden Aufruf deiner KI-App, teste deine Prompts und verfolge Qualität, Kosten und Tempo der Antworten an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Voyez chaque appel de votre app d'IA, testez vos prompts et suivez la qualité, le coût et la vitesse des réponses au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja cada chamada do seu app de IA, teste seus prompts e acompanhe qualidade, custo e velocidade das respostas em um só lugar."
+    }
+  }
+}

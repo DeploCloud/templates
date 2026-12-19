@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Manage your content and data in a friendly app, with a ready-made API for your websites and apps.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Directus",
+    "url": "https://directus.com/"
+  },
+  "links": {
+    "github": "https://github.com/directus/directus",
+    "website": "https://directus.com/",
+    "docs": [
+      "https://directus.com/docs/getting-started/overview"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci contenuti e dati in un'app semplice, con un'API pronta per i tuoi siti e le tue app."
+    },
+    "es": {
+      "shortDescription": "Gestiona tu contenido y tus datos en una app sencilla, con una API lista para tus sitios web y apps."
+    },
+    "de": {
+      "shortDescription": "Verwalte deine Inhalte und Daten in einer einfachen App, mit fertiger API für deine Websites und Apps."
+    },
+    "fr": {
+      "shortDescription": "Gérez vos contenus et vos données dans une app conviviale, avec une API prête pour vos sites et vos apps."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie seu conteúdo e seus dados em um app amigável, com uma API pronta para seus sites e apps."
+    }
+  }
+}

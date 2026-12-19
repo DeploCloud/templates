@@ -1,0 +1,1 @@
+Com o Instatic você cria seu site em uma tela visual, gerencia páginas, posts e mídia e publica páginas rápidas e limpas no endereço da App. Convide sua equipe para escrever e editar, adicione formulários e plugins e conecte um assistente de IA com a chave do seu próprio provedor, se quiser. Na primeira visita, você cria o site e a conta do proprietário.

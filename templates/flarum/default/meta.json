@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a modern discussion forum for your community, with tags, mentions and notifications.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Flarum",
+    "url": "https://flarum.org"
+  },
+  "links": {
+    "github": "https://github.com/flarum/flarum",
+    "website": "https://flarum.org",
+    "docs": [
+      "https://docs.flarum.org/admin"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un forum di discussione moderno per la tua community, con tag, menzioni e notifiche."
+    },
+    "es": {
+      "shortDescription": "Ten un foro de debate moderno para tu comunidad, con etiquetas, menciones y notificaciones."
+    },
+    "de": {
+      "shortDescription": "Betreibe ein modernes Diskussionsforum für deine Community, mit Tags, Erwähnungen und Benachrichtigungen."
+    },
+    "fr": {
+      "shortDescription": "Lancez un forum de discussion moderne pour votre communauté, avec étiquettes, mentions et notifications."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um fórum de discussão moderno para sua comunidade, com tags, menções e notificações."
+    }
+  }
+}

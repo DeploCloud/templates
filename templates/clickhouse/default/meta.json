@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Run lightning-fast analytics queries over huge amounts of data, right from a SQL console in your browser.",
+  "category": "database",
+  "developedBy": {
+    "label": "ClickHouse",
+    "url": "https://clickhouse.com"
+  },
+  "links": {
+    "github": "https://github.com/ClickHouse/ClickHouse",
+    "website": "https://clickhouse.com",
+    "docs": ["https://clickhouse.com/docs/sql-reference"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esegui query di analisi velocissime su enormi quantità di dati, direttamente da una console SQL nel browser."
+    },
+    "es": {
+      "shortDescription": "Ejecuta consultas de análisis rapidísimas sobre enormes cantidades de datos, directamente desde una consola SQL en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Führe blitzschnelle Analyse-Abfragen über riesige Datenmengen aus, direkt aus einer SQL-Konsole in deinem Browser."
+    },
+    "fr": {
+      "shortDescription": "Lancez des requêtes analytiques ultra-rapides sur d'énormes quantités de données, directement depuis une console SQL dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Execute consultas de análise rapidíssimas sobre enormes quantidades de dados, direto de um console SQL no seu navegador."
+    }
+  }
+}

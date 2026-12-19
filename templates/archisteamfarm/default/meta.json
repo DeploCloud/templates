@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect Steam trading cards from all your accounts automatically, managed from a web page.",
+  "category": "automation",
+  "developedBy": {
+    "label": "JustArchiNET",
+    "url": "https://github.com/JustArchiNET"
+  },
+  "links": {
+    "github": "https://github.com/JustArchiNET/ArchiSteamFarm",
+    "docs": [
+      "https://github.com/JustArchiNET/ArchiSteamFarm/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli in automatico le carte collezionabili di Steam da tutti i tuoi account e gestisci tutto da una pagina web."
+    },
+    "es": {
+      "shortDescription": "Consigue automáticamente los cromos de Steam de todas tus cuentas y gestiónalo todo desde una página web."
+    },
+    "de": {
+      "shortDescription": "Sammle automatisch die Steam-Sammelkarten all deiner Konten und verwalte alles über eine Webseite."
+    },
+    "fr": {
+      "shortDescription": "Récupérez automatiquement les cartes à échanger Steam de tous vos comptes, depuis une simple page web."
+    },
+    "pt-BR": {
+      "shortDescription": "Colete automaticamente as cartas colecionáveis da Steam de todas as suas contas, com tudo gerenciado por uma página web."
+    }
+  }
+}

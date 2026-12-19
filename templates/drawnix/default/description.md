@@ -1,0 +1,1 @@
+Drawnix is a whiteboard for mind maps, flowcharts and freehand drawing, and it can turn Mermaid diagrams and Markdown outlines into boards. Open the address and start drawing: there is no account to create. Each board is saved in the browser you draw it in, so save it as a .drawnix file or export it as an image to keep it or move it to another device.

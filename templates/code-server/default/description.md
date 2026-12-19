@@ -1,0 +1,1 @@
+Code Server puts a full VS Code editor in your browser, so you can write, run and debug code from any computer or tablet. Your projects, extensions and settings are kept between updates, and the built-in terminal lets you install the tools your work needs. Sign in with the password from the App's Variables.

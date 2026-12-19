@@ -1,0 +1,48 @@
+[config]
+
+[[config.domains]]
+serviceName = "effectcraft"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "effectcraft-start.sh"
+content = """
+#!/bin/sh
+set -e
+v=0.26.0
+sum=90a61a506926a33ea283c4949bbb3eb0856373e91dae989dd5ce2b213e663c9a
+site=/usr/share/nginx/html
+if [ ! -f "$site/.effectcraft-$v" ]; then
+  rm -rf /tmp/effectcraft /tmp/effectcraft.zip
+  wget -q -O /tmp/effectcraft.zip "https://github.com/storytold/effectcraft/releases/download/v$v/effectcraft-web-$v.zip"
+  [ "$(sha256sum /tmp/effectcraft.zip | cut -d ' ' -f 1)" = "$sum" ]
+  unzip -q /tmp/effectcraft.zip -d /tmp/effectcraft
+  rm -rf "$site"/* "$site"/.effectcraft-*
+  cp -a "/tmp/effectcraft/effectcraft-web-$v/." "$site/"
+  touch "$site/.effectcraft-$v"
+  rm -rf /tmp/effectcraft /tmp/effectcraft.zip
+fi
+exec nginx -g "daemon off;"
+"""
+
+[[config.mounts]]
+filePath = "effectcraft.conf"
+content = """
+server {
+    listen 80 default_server;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    gzip on;
+    gzip_proxied any;
+    gzip_types application/wasm application/javascript text/javascript text/css application/json application/manifest+json;
+
+    location / {
+        add_header Cache-Control "no-cache";
+        add_header X-Content-Type-Options "nosniff" always;
+        try_files $uri $uri/ =404;
+    }
+}
+"""

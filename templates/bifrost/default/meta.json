@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach every AI provider through one fast address, with failover, keys, budgets and a log of every request.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Maxim AI",
+    "url": "https://www.getmaxim.ai/"
+  },
+  "links": {
+    "github": "https://github.com/maximhq/bifrost",
+    "website": "https://www.getmaxim.ai/bifrost",
+    "docs": [
+      "https://docs.getbifrost.ai/overview"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi ogni provider di AI da un unico indirizzo veloce, con failover, chiavi, budget e il registro di ogni richiesta."
+    },
+    "es": {
+      "shortDescription": "Accede a cualquier proveedor de IA desde una sola dirección rápida, con respaldo, claves, presupuestos y registro de cada solicitud."
+    },
+    "de": {
+      "shortDescription": "Erreiche jeden KI-Anbieter über eine schnelle Adresse, mit Ausfallschutz, Schlüsseln, Budgets und einem Protokoll jeder Anfrage."
+    },
+    "fr": {
+      "shortDescription": "Accédez à tous les fournisseurs d'IA depuis une seule adresse rapide, avec secours, clés, budgets et journal de chaque requête."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse qualquer provedor de IA por um só endereço rápido, com failover, chaves, orçamentos e registro de cada requisição."
+    }
+  }
+}

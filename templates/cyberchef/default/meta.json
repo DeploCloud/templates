@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Encode, decode, encrypt, hash and analyze data right in your browser, chaining steps into recipes you can reuse.",
+  "category": "security",
+  "developedBy": {
+    "label": "GCHQ",
+    "url": "https://github.com/gchq"
+  },
+  "links": {
+    "github": "https://github.com/gchq/CyberChef",
+    "website": "https://gchq.github.io/CyberChef/",
+    "docs": ["https://github.com/gchq/CyberChef/wiki"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Codifica, decodifica, cifra, calcola hash e analizza dati nel browser, concatenando passaggi in ricette riutilizzabili."
+    },
+    "es": {
+      "shortDescription": "Codifica, decodifica, cifra, calcula hashes y analiza datos en tu navegador, encadenando pasos en recetas reutilizables."
+    },
+    "de": {
+      "shortDescription": "Daten im Browser kodieren, dekodieren, verschlüsseln, hashen und analysieren und Schritte zu wiederverwendbaren Rezepten verketten."
+    },
+    "fr": {
+      "shortDescription": "Encodez, décodez, chiffrez, hachez et analysez des données dans votre navigateur, en enchaînant les étapes en recettes."
+    },
+    "pt-BR": {
+      "shortDescription": "Codifique, decodifique, criptografe, gere hashes e analise dados no navegador, encadeando passos em receitas reutilizáveis."
+    }
+  }
+}

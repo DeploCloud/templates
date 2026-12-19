@@ -1,0 +1,1 @@
+Grafana convierte tus métricas, logs y otros datos en dashboards y gráficos en tiempo real, y te avisa cuando algo supera un límite que tú defines. Conecta las fuentes de datos que ya usas, crea dashboards directamente en el navegador y compártelos con tu equipo. Inicia sesión como admin con la contraseña que encontrarás en las Variables de la App.

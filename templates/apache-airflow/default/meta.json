@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Schedule, run and monitor your data pipelines and recurring jobs, written as Python code.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://www.apache.org/"
+  },
+  "links": {
+    "github": "https://github.com/apache/airflow",
+    "website": "https://airflow.apache.org/",
+    "docs": ["https://airflow.apache.org/docs/apache-airflow/stable/index.html"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica, esegui e monitora pipeline di dati e attività ricorrenti, scritte come codice Python."
+    },
+    "es": {
+      "shortDescription": "Programa, ejecuta y supervisa tus pipelines de datos y tareas recurrentes, escritos como código Python."
+    },
+    "de": {
+      "shortDescription": "Plane, starte und überwache deine Datenpipelines und wiederkehrenden Jobs, geschrieben als Python-Code."
+    },
+    "fr": {
+      "shortDescription": "Planifiez, exécutez et surveillez vos pipelines de données et tâches récurrentes, écrits en code Python."
+    },
+    "pt-BR": {
+      "shortDescription": "Agende, execute e monitore seus pipelines de dados e tarefas recorrentes, escritos como código Python."
+    }
+  }
+}

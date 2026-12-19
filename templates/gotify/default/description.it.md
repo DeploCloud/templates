@@ -1,0 +1,1 @@
+Gotify porta le notifiche dei tuoi script, delle tue app e dei tuoi servizi direttamente nel browser e sul telefono. Crea un'applicazione nella sua pagina web per ottenere un token, invia un messaggio con una semplice richiesta web e guardalo arrivare all'istante qui e nell'app Gotify per Android. Accedi come admin con la password che trovi nelle Variabili dell'App.

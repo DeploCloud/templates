@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Back up your cloud drives and file servers with encrypted, versioned copies kept on the storage you choose.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Duplicati",
+    "url": "https://duplicati.com"
+  },
+  "links": {
+    "github": "https://github.com/duplicati/duplicati",
+    "website": "https://duplicati.com",
+    "docs": [
+      "https://docs.duplicati.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai il backup di cloud drive e file server con copie cifrate e con più versioni, sullo spazio che scegli tu."
+    },
+    "es": {
+      "shortDescription": "Haz copias de seguridad cifradas y con versiones de tus unidades en la nube y servidores de archivos donde elijas."
+    },
+    "de": {
+      "shortDescription": "Sichere deine Cloud-Speicher und Dateiserver mit verschlüsselten, versionierten Kopien auf dem Speicher deiner Wahl."
+    },
+    "fr": {
+      "shortDescription": "Sauvegardez vos espaces cloud et serveurs de fichiers en copies chiffrées et versionnées, sur le stockage de votre choix."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça backup dos seus drives na nuvem e servidores de arquivos com cópias criptografadas e versionadas onde quiser."
+    }
+  }
+}

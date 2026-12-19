@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn any website into clean markdown or structured data for your AI apps, through one simple API.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Firecrawl",
+    "url": "https://github.com/firecrawl"
+  },
+  "links": {
+    "github": "https://github.com/firecrawl/firecrawl",
+    "website": "https://firecrawl.dev",
+    "docs": ["https://docs.firecrawl.dev/introduction"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma qualsiasi sito web in markdown pulito o dati strutturati per le tue app di AI, con una semplice API."
+    },
+    "es": {
+      "shortDescription": "Convierte cualquier sitio web en markdown limpio o datos estructurados para tus apps de IA, con una API sencilla."
+    },
+    "de": {
+      "shortDescription": "Verwandle jede Website über eine einfache API in sauberes Markdown oder strukturierte Daten für deine KI-Apps."
+    },
+    "fr": {
+      "shortDescription": "Transformez n'importe quel site web en markdown propre ou en données structurées pour vos apps d'IA, via une API simple."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme qualquer site em markdown limpo ou dados estruturados para seus apps de IA, com uma API simples."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+O ERPNext reúne toda a sua empresa em um só lugar: contabilidade e faturamento, estoque, vendas, compras, projetos e RH. Entre como Administrator com a senha de administrador que está nas Variáveis da App, e um assistente de configuração pede sua empresa, seu país e sua moeda. A primeira inicialização leva vários minutos enquanto ele prepara seus dados.

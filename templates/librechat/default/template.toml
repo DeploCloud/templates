@@ -1,0 +1,29 @@
+[variables]
+mongo_user = "librechat"
+mongo_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "librechat"
+port = 3080
+host = "${domain}"
+
+[config.env]
+HOST = "0.0.0.0"
+PORT = "3080"
+MONGO_USER = "${mongo_user}"
+MONGO_PASSWORD = "${mongo_password}"
+MONGO_URI = "mongodb://${mongo_user}:${mongo_password}@librechat-mongodb:27017/LibreChat?authSource=admin"
+DOMAIN_CLIENT = "https://${domain}"
+DOMAIN_SERVER = "https://${domain}"
+JWT_SECRET = "${hash:64}"
+JWT_REFRESH_SECRET = "${hash:64}"
+CREDS_KEY = "${hash:64}"
+CREDS_IV = "${hash:32}"
+ALLOW_REGISTRATION = "true"
+ALLOW_EMAIL_LOGIN = "true"
+ALLOW_UNVERIFIED_EMAIL_LOGIN = "true"
+OPENAI_API_KEY = "user_provided"
+ANTHROPIC_API_KEY = "user_provided"
+GOOGLE_KEY = "user_provided"

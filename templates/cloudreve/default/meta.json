@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store, share and sync your files in a private cloud drive you open from any browser.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Cloudreve",
+    "url": "https://github.com/cloudreve"
+  },
+  "links": {
+    "github": "https://github.com/cloudreve/cloudreve",
+    "website": "https://cloudreve.org",
+    "docs": [
+      "https://docs.cloudreve.org/en/usage/concept"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia, condividi e sincronizza i tuoi file in un cloud drive privato che apri da qualsiasi browser."
+    },
+    "es": {
+      "shortDescription": "Guarda, comparte y sincroniza tus archivos en una unidad en la nube privada que abres desde cualquier navegador."
+    },
+    "de": {
+      "shortDescription": "Speichere, teile und synchronisiere deine Dateien in einem privaten Cloud-Speicher, den du in jedem Browser öffnest."
+    },
+    "fr": {
+      "shortDescription": "Stockez, partagez et synchronisez vos fichiers dans un espace en ligne privé que vous ouvrez depuis n'importe quel navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde, compartilhe e sincronize seus arquivos em um drive na nuvem privado que você abre em qualquer navegador."
+    }
+  }
+}

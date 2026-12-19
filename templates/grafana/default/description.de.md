@@ -1,0 +1,1 @@
+Grafana verwandelt deine Metriken, Logs und andere Daten in Live-Dashboards und Diagramme und warnt dich, wenn etwas einen von dir festgelegten Grenzwert überschreitet. Verbinde die Datenquellen, die du schon nutzt, erstelle Dashboards direkt im Browser und teile sie mit deinem Team. Melde dich als admin mit dem Passwort aus den Variablen der App an.

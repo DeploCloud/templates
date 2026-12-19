@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize and edit your photos and raw files in the browser, with tone, color grading, masks, presets and export.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/lightcraft",
+    "website": "https://getartcraft.com/apps/lightcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza e modifica foto e file raw nel browser, con toni, color grading, maschere, preset ed esportazione."
+    },
+    "es": {
+      "shortDescription": "Organiza y edita tus fotos y archivos raw en el navegador, con tono, gradación de color, máscaras, ajustes y exportación."
+    },
+    "de": {
+      "shortDescription": "Verwalte und bearbeite deine Fotos und Raw-Dateien im Browser, mit Tonwerten, Color Grading, Masken, Presets und Export."
+    },
+    "fr": {
+      "shortDescription": "Organisez et retouchez vos photos et fichiers raw dans le navigateur, avec tons, étalonnage, masques, préréglages et export."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize e edite suas fotos e arquivos raw no navegador, com tons, color grading, máscaras, predefinições e exportação."
+    }
+  }
+}

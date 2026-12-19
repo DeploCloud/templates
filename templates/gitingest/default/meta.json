@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn any Git repository into one text digest you can paste into an AI chat, with its file tree and token count.",
+  "category": "development",
+  "developedBy": {
+    "label": "Coderamp",
+    "url": "https://github.com/coderamp-labs"
+  },
+  "links": {
+    "github": "https://github.com/coderamp-labs/gitingest",
+    "website": "https://gitingest.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma qualsiasi repository Git in un unico testo da incollare in una chat con l'AI, con albero dei file e conteggio dei token."
+    },
+    "es": {
+      "shortDescription": "Convierte cualquier repositorio Git en un único texto para pegar en un chat de IA, con su árbol de archivos y número de tokens."
+    },
+    "de": {
+      "shortDescription": "Mach aus jedem Git-Repository einen einzigen Text für deinen KI-Chat, mit Dateistruktur und Token-Anzahl."
+    },
+    "fr": {
+      "shortDescription": "Transformez n'importe quel dépôt Git en un seul texte à coller dans un chat d'IA, avec son arborescence et son nombre de tokens."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme qualquer repositório Git em um único texto para colar em um chat de IA, com a árvore de arquivos e a contagem de tokens."
+    }
+  }
+}

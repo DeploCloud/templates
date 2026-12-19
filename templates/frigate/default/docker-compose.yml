@@ -1,0 +1,30 @@
+services:
+  frigate:
+    image: ghcr.io/blakeblackshear/frigate:0.18.4@sha256:8fb6d291e58e6ace8bf597a88090b54a4227f01f52573f3c7aec421e3de9821b
+    restart: unless-stopped
+    stop_grace_period: 30s
+    shm_size: "512mb"
+    # Seed config.yml once (TLS off behind the proxy), set the admin password, then hand over to s6.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        [ -f /config/config.yml ] || [ -f /config/config.yaml ] || cp /seed/config.yml /config/config.yml
+        python3 /seed/admin-password.py &
+        exec /init
+    expose:
+      - 8971
+    environment:
+      TZ: ${TZ}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - frigate-config:/config
+      - frigate-media:/media/frigate
+      - ./config.yml:/seed/config.yml:ro
+      - ./admin-password.py:/seed/admin-password.py:ro
+    tmpfs:
+      - /tmp/cache:size=1000000000
+
+volumes:
+  frigate-config: {}
+  frigate-media: {}

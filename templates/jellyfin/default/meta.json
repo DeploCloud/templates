@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Stream your movies, shows, music and photos to any screen from a library of your own.",
+  "category": "media",
+  "developedBy": {
+    "label": "Jellyfin",
+    "url": "https://github.com/jellyfin"
+  },
+  "links": {
+    "github": "https://github.com/jellyfin/jellyfin",
+    "website": "https://jellyfin.org/",
+    "docs": ["https://jellyfin.org/docs/general/post-install/setup-wizard/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda film, serie, musica e foto su qualsiasi schermo, da una libreria tutta tua."
+    },
+    "es": {
+      "shortDescription": "Disfruta de tus películas, series, música y fotos en cualquier pantalla desde una biblioteca propia."
+    },
+    "de": {
+      "shortDescription": "Streame deine Filme, Serien, Musik und Fotos aus deiner eigenen Bibliothek auf jeden Bildschirm."
+    },
+    "fr": {
+      "shortDescription": "Diffusez vos films, séries, musiques et photos sur tous vos écrans depuis votre propre bibliothèque."
+    },
+    "pt-BR": {
+      "shortDescription": "Assista a seus filmes, séries, músicas e fotos em qualquer tela, a partir de uma biblioteca só sua."
+    }
+  }
+}

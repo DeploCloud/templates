@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and organize your team's documentation in books, chapters and pages that are easy to browse and search.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "BookStack",
+    "url": "https://github.com/BookStackApp"
+  },
+  "links": {
+    "github": "https://github.com/BookStackApp/BookStack",
+    "website": "https://www.bookstackapp.com/",
+    "docs": ["https://www.bookstackapp.com/docs/user/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi e organizza la documentazione del tuo team in libri, capitoli e pagine facili da sfogliare e cercare."
+    },
+    "es": {
+      "shortDescription": "Escribe y organiza la documentación de tu equipo en libros, capítulos y páginas fáciles de explorar y buscar."
+    },
+    "de": {
+      "shortDescription": "Schreibe und ordne die Dokumentation deines Teams in Büchern, Kapiteln und Seiten, die leicht zu durchsuchen sind."
+    },
+    "fr": {
+      "shortDescription": "Rédigez et organisez la documentation de votre équipe en livres, chapitres et pages faciles à parcourir et à chercher."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e organize a documentação da sua equipe em livros, capítulos e páginas fáceis de navegar e pesquisar."
+    }
+  }
+}

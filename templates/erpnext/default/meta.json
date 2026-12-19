@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your company's accounting, invoicing, inventory, sales and purchasing in one business app.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Frappe",
+    "url": "https://github.com/frappe"
+  },
+  "links": {
+    "github": "https://github.com/frappe/erpnext",
+    "website": "https://erpnext.com/",
+    "docs": [
+      "https://docs.frappe.io/erpnext/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci contabilità, fatturazione, magazzino, vendite e acquisti della tua azienda in un'unica app gestionale."
+    },
+    "es": {
+      "shortDescription": "Lleva la contabilidad, la facturación, el inventario, las ventas y las compras de tu empresa en una sola app de gestión."
+    },
+    "de": {
+      "shortDescription": "Führe Buchhaltung, Rechnungen, Lager, Vertrieb und Einkauf deines Unternehmens in einer einzigen Business-App."
+    },
+    "fr": {
+      "shortDescription": "Gérez la comptabilité, la facturation, les stocks, les ventes et les achats de votre entreprise dans une seule app de gestion."
+    },
+    "pt-BR": {
+      "shortDescription": "Cuide da contabilidade, faturamento, estoque, vendas e compras da sua empresa em um único app de gestão."
+    }
+  }
+}

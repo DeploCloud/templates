@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your AI apps a place to keep their embeddings and find the closest matches fast, for semantic search over your own documents.",
+  "category": "database",
+  "developedBy": {
+    "label": "Chroma",
+    "url": "https://github.com/chroma-core"
+  },
+  "links": {
+    "github": "https://github.com/chroma-core/chroma",
+    "website": "https://www.trychroma.com/",
+    "docs": ["https://docs.trychroma.com/docs/overview/introduction"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue applicazioni AI un posto per gli embedding e trova subito le corrispondenze più vicine, per la ricerca semantica sui tuoi documenti."
+    },
+    "es": {
+      "shortDescription": "Da a tus aplicaciones de IA un lugar para sus embeddings y encuentra rápido los resultados más cercanos, para búsqueda semántica en tus documentos."
+    },
+    "de": {
+      "shortDescription": "Gib deinen KI-Anwendungen einen Ort für ihre Embeddings und finde schnell die ähnlichsten Treffer, für semantische Suche in deinen Dokumenten."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos applications d'IA un lieu pour leurs embeddings et trouvez vite les résultats proches, pour la recherche sémantique dans vos documents."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus aplicativos de IA um lugar para os embeddings e encontre rápido os resultados mais próximos, para busca semântica nos seus documentos."
+    }
+  }
+}

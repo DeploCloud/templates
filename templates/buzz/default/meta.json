@@ -1,0 +1,69 @@
+{
+  "name": "Default",
+  "shortDescription": "A private workspace where your team and its AI agents talk in channels and threads, share files and work on code together.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Block",
+    "url": "https://github.com/block"
+  },
+  "links": {
+    "github": "https://github.com/block/buzz",
+    "website": "https://buzz.xyz/",
+    "docs": ["https://github.com/block/buzz-app#readme"]
+  },
+  "inputs": [
+    {
+      "env": "RELAY_OWNER_PUBKEY",
+      "label": "Your Buzz public key",
+      "help": "In the Buzz app, open Settings, Buzz, Identity and copy your public key, the one that starts with npub.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Uno spazio di lavoro privato dove il tuo team e i suoi agenti AI parlano in canali e thread, condividono file e lavorano insieme sul codice.",
+      "inputs": {
+        "RELAY_OWNER_PUBKEY": {
+          "label": "La tua chiave pubblica di Buzz",
+          "help": "Nell'app Buzz apri Settings, Buzz, Identity e copia la tua chiave pubblica, quella che inizia con npub."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Un espacio de trabajo privado donde tu equipo y sus agentes de IA hablan en canales e hilos, comparten archivos y trabajan juntos en el código.",
+      "inputs": {
+        "RELAY_OWNER_PUBKEY": {
+          "label": "Tu clave pública de Buzz",
+          "help": "En la aplicación de Buzz, abre Settings, Buzz, Identity y copia tu clave pública, la que empieza por npub."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Ein privater Arbeitsbereich, in dem dein Team und seine KI-Agenten in Kanälen und Threads schreiben, Dateien teilen und gemeinsam am Code arbeiten.",
+      "inputs": {
+        "RELAY_OWNER_PUBKEY": {
+          "label": "Dein öffentlicher Buzz-Schlüssel",
+          "help": "Öffne in der Buzz-App Settings, Buzz, Identity und kopiere deinen öffentlichen Schlüssel, den, der mit npub beginnt."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Un espace de travail privé où votre équipe et ses agents IA échangent dans des canaux et des fils, partagent des fichiers et codent ensemble.",
+      "inputs": {
+        "RELAY_OWNER_PUBKEY": {
+          "label": "Votre clé publique Buzz",
+          "help": "Dans l'application Buzz, ouvrez Settings, Buzz, Identity et copiez votre clé publique, celle qui commence par npub."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Um espaço de trabalho privado onde sua equipe e seus agentes de IA conversam em canais e threads, compartilham arquivos e programam juntos.",
+      "inputs": {
+        "RELAY_OWNER_PUBKEY": {
+          "label": "Sua chave pública do Buzz",
+          "help": "No aplicativo Buzz, abra Settings, Buzz, Identity e copie sua chave pública, a que começa com npub."
+        }
+      }
+    }
+  }
+}

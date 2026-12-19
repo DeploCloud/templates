@@ -1,0 +1,68 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch your website around the clock and show its uptime and response times on a public status page.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "TwiN",
+    "url": "https://github.com/TwiN"
+  },
+  "links": {
+    "github": "https://github.com/TwiN/gatus",
+    "website": "https://gatus.io"
+  },
+  "inputs": [
+    {
+      "env": "SITE_URL",
+      "label": "Website to watch",
+      "help": "The full address of your site, with https:// in front, for example https://www.example.com.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni d'occhio il tuo sito giorno e notte e mostra disponibilità e tempi di risposta in una pagina di stato pubblica.",
+      "inputs": {
+        "SITE_URL": {
+          "label": "Sito da tenere d'occhio",
+          "help": "L'indirizzo completo del tuo sito, con https:// davanti, per esempio https://www.example.com."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Vigila tu sitio web día y noche y muestra su disponibilidad y sus tiempos de respuesta en una página de estado pública.",
+      "inputs": {
+        "SITE_URL": {
+          "label": "Sitio web que vigilar",
+          "help": "La dirección completa de tu sitio, con https:// delante, por ejemplo https://www.example.com."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Behalte deine Website rund um die Uhr im Blick und zeige Verfügbarkeit und Antwortzeiten auf einer öffentlichen Statusseite.",
+      "inputs": {
+        "SITE_URL": {
+          "label": "Zu überwachende Website",
+          "help": "Die vollständige Adresse deiner Website, mit https:// davor, zum Beispiel https://www.example.com."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Surveillez votre site jour et nuit et affichez sa disponibilité et ses temps de réponse sur une page de statut publique.",
+      "inputs": {
+        "SITE_URL": {
+          "label": "Site à surveiller",
+          "help": "L'adresse complète de votre site, avec https:// devant, par exemple https://www.example.com."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Monitore seu site 24 horas por dia e mostre a disponibilidade e os tempos de resposta em uma página de status pública.",
+      "inputs": {
+        "SITE_URL": {
+          "label": "Site a monitorar",
+          "help": "O endereço completo do seu site, com https:// na frente, por exemplo https://www.example.com."
+        }
+      }
+    }
+  }
+}

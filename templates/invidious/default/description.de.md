@@ -1,0 +1,1 @@
+Mit Invidious schaust du YouTube-Videos ohne Werbung, ohne Tracking und ohne Google-Konto. Abonniere Kanäle, erstelle Playlists, importiere deine bestehenden YouTube-Abos und speichere deine Einstellungen in einem eigenen Konto. Lege dieses Konto beim ersten Besuch über die Anmeldeseite an: Registrieren kann sich jeder, der die Adresse erreicht.

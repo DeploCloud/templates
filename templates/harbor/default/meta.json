@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A private registry for your app images, with projects, team access and a web portal to browse them.",
+  "category": "development",
+  "developedBy": {
+    "label": "Harbor",
+    "url": "https://goharbor.io"
+  },
+  "links": {
+    "github": "https://github.com/goharbor/harbor",
+    "website": "https://goharbor.io",
+    "docs": [
+      "https://goharbor.io/docs/2.16.0/working-with-projects/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un registry privato per le immagini delle tue app, con progetti, accessi per il team e un portale web per sfogliarle."
+    },
+    "es": {
+      "shortDescription": "Un registro privado para las imágenes de tus apps, con proyectos, acceso por equipo y un portal web para explorarlas."
+    },
+    "de": {
+      "shortDescription": "Eine private Registry für die Images deiner Apps, mit Projekten, Teamzugriff und einem Webportal zum Durchsuchen."
+    },
+    "fr": {
+      "shortDescription": "Un registre privé pour les images de vos applications, avec projets, accès d'équipe et un portail web pour les parcourir."
+    },
+    "pt-BR": {
+      "shortDescription": "Um registry privado para as imagens dos seus apps, com projetos, acesso para o time e um portal web para navegar por elas."
+    }
+  }
+}

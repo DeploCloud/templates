@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Play the music library on your Navidrome or Jellyfin server from a fast, modern player in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "jeffvli",
+    "url": "https://github.com/jeffvli"
+  },
+  "links": {
+    "github": "https://github.com/jeffvli/feishin",
+    "website": "https://feishin.vercel.app"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ascolta la libreria musicale del tuo server Navidrome o Jellyfin con un player veloce e moderno nel browser."
+    },
+    "es": {
+      "shortDescription": "Escucha la biblioteca musical de tu servidor Navidrome o Jellyfin con un reproductor rápido y moderno en el navegador."
+    },
+    "de": {
+      "shortDescription": "Spiele die Musikbibliothek deines Navidrome- oder Jellyfin-Servers mit einem schnellen, modernen Player im Browser ab."
+    },
+    "fr": {
+      "shortDescription": "Écoutez la bibliothèque musicale de votre serveur Navidrome ou Jellyfin avec un lecteur rapide et moderne dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Ouça a biblioteca de músicas do seu servidor Navidrome ou Jellyfin em um player rápido e moderno no navegador."
+    }
+  }
+}

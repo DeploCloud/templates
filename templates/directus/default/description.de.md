@@ -1,0 +1,1 @@
+Directus gibt dir eine einfache App, um deine Inhalte und Daten zu modellieren, zu bearbeiten und zu organisieren, mit sofort verfügbaren REST- und GraphQL-APIs für deine Websites und Apps. Lade Dateien und Bilder hoch, lege Rollen und Berechtigungen für dein Team fest und automatisiere Abläufe mit Flows. Beim ersten Aufruf legst du das Administratorkonto an.

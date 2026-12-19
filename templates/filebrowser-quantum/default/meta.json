@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Upload, browse and share your files from any browser, with instant search, previews and sharing links.",
+  "category": "storage",
+  "developedBy": {
+    "label": "gtsteffaniak",
+    "url": "https://github.com/gtsteffaniak"
+  },
+  "links": {
+    "github": "https://github.com/gtsteffaniak/filebrowser",
+    "website": "https://filebrowserquantum.com",
+    "docs": [
+      "https://filebrowserquantum.com/en/docs/user-guides/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Carica, sfoglia e condividi i tuoi file da qualsiasi browser, con ricerca istantanea, anteprime e link di condivisione."
+    },
+    "es": {
+      "shortDescription": "Sube, explora y comparte tus archivos desde cualquier navegador, con búsqueda instantánea, vistas previas y enlaces para compartir."
+    },
+    "de": {
+      "shortDescription": "Lade deine Dateien in jedem Browser hoch, durchsuche und teile sie, mit Sofortsuche, Vorschauen und Freigabelinks."
+    },
+    "fr": {
+      "shortDescription": "Envoyez, parcourez et partagez vos fichiers depuis n'importe quel navigateur, avec recherche instantanée, aperçus et liens de partage."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie, navegue e compartilhe seus arquivos em qualquer navegador, com busca instantânea, pré-visualizações e links de compartilhamento."
+    }
+  }
+}

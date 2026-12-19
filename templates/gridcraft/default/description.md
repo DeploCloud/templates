@@ -1,0 +1,1 @@
+GridCraft is a spreadsheet app that runs entirely in your browser. Write formulas, build charts and pivot tables, highlight cells with conditional formatting, open and save XLSX, CSV and TSV files, and export to PDF. Your workbooks stay on your own device, so save or export them before you close the tab. There is no account: open the address and start a new workbook.

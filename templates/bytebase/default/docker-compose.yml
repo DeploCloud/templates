@@ -1,0 +1,19 @@
+services:
+  bytebase:
+    image: bytebase/bytebase:3.25.1@sha256:511d84b0c34500c8d60067cd535d3dc913e4f7776ac7d653921963f6f36b532f
+    restart: unless-stopped
+    init: true
+    command: ["--port", "8080", "--data", "/var/opt/bytebase", "--external-url", "${BYTEBASE_EXTERNAL_URL}"]
+    expose:
+      - 8080
+    volumes:
+      - bytebase-data:/var/opt/bytebase
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8080/healthz || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  bytebase-data: {}

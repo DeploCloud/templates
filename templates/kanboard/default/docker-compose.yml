@@ -1,0 +1,35 @@
+services:
+  kanboard:
+    image: kanboard/kanboard:v1.2.59@sha256:1918aaf0ef25336b952ac3278298156aee4c82653a3f39570e134aff601c1d48
+    restart: unless-stopped
+    # Replace the built-in admin/admin password with the generated one, only while it is still admin
+    entrypoint:
+      - /bin/bash
+      - -c
+      - |
+        php /var/www/app/cli db:migrate || exit 1
+        php -r '
+          $$password = getenv("ADMIN_PASSWORD");
+          if (!$$password) { fwrite(STDERR, "ADMIN_PASSWORD is empty\n"); exit(1); }
+          $$db = new PDO("sqlite:/var/www/app/data/db.sqlite");
+          $$query = $$db->prepare("SELECT password FROM users WHERE username = ?");
+          $$query->execute(["admin"]);
+          $$hash = $$query->fetchColumn();
+          if ($$hash && password_verify("admin", $$hash)) {
+            $$db->prepare("UPDATE users SET password = ? WHERE username = ?")->execute([password_hash($$password, PASSWORD_BCRYPT), "admin"]);
+          }
+        ' || exit 1
+        exec /usr/local/bin/entrypoint.sh
+    expose:
+      - 80
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - kanboard-data:/var/www/app/data
+      - kanboard-plugins:/var/www/app/plugins
+      - kanboard-ssl:/etc/nginx/ssl
+
+volumes:
+  kanboard-data: {}
+  kanboard-plugins: {}
+  kanboard-ssl: {}

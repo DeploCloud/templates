@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Review, approve and roll out database changes as a team, with a shared SQL editor and access control.",
+  "category": "database",
+  "developedBy": {
+    "label": "Bytebase",
+    "url": "https://www.bytebase.com"
+  },
+  "links": {
+    "github": "https://github.com/bytebase/bytebase",
+    "website": "https://www.bytebase.com",
+    "docs": [
+      "https://docs.bytebase.com/introduction/what-is-bytebase"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Revisiona, approva e applica le modifiche ai database in team, con un editor SQL condiviso e il controllo degli accessi."
+    },
+    "es": {
+      "shortDescription": "Revisa, aprueba y aplica en equipo los cambios en tus bases de datos, con un editor SQL compartido y control de acceso."
+    },
+    "de": {
+      "shortDescription": "Prüfe, genehmige und rolle Datenbankänderungen im Team aus, mit gemeinsamem SQL-Editor und Zugriffskontrolle."
+    },
+    "fr": {
+      "shortDescription": "Relisez, approuvez et déployez en équipe les modifications de vos bases de données, avec un éditeur SQL partagé."
+    },
+    "pt-BR": {
+      "shortDescription": "Revise, aprove e aplique em equipe as mudanças nos bancos de dados, com um editor SQL compartilhado e controle de acesso."
+    }
+  }
+}

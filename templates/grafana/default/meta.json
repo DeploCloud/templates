@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your metrics and logs into live dashboards, and get alerted when something goes wrong.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Grafana Labs",
+    "url": "https://github.com/grafana"
+  },
+  "links": {
+    "github": "https://github.com/grafana/grafana",
+    "website": "https://grafana.com/",
+    "docs": ["https://grafana.com/docs/grafana/latest/getting-started/build-first-dashboard/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma metriche e log in dashboard in tempo reale e ricevi un avviso quando qualcosa va storto."
+    },
+    "es": {
+      "shortDescription": "Convierte tus métricas y logs en dashboards en tiempo real y recibe un aviso cuando algo falla."
+    },
+    "de": {
+      "shortDescription": "Verwandle deine Metriken und Logs in Live-Dashboards und werde benachrichtigt, wenn etwas schiefläuft."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos métriques et journaux en tableaux de bord en temps réel, et soyez alerté en cas de problème."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme suas métricas e logs em dashboards ao vivo e receba um alerta quando algo der errado."
+    }
+  }
+}

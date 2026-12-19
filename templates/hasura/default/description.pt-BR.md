@@ -1,0 +1,1 @@
+O Hasura transforma um banco de dados em APIs GraphQL e REST na hora, com permissões por função, gatilhos de eventos e um console web para criar tabelas e testar consultas. Ele já vem com o próprio banco de dados conectado, então você pode criar tabelas e consultá-las na mesma hora. Entre no console com o admin secret que está nas Variáveis da App.

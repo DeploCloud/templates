@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Sketch mind maps, flowcharts and freehand drawings on a whiteboard that opens right in your browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Plait Board",
+    "url": "https://github.com/plait-board"
+  },
+  "links": {
+    "github": "https://github.com/plait-board/drawnix",
+    "website": "https://drawnix.com/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna mappe mentali, diagrammi di flusso e schizzi a mano libera su una lavagna che si apre direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Dibuja mapas mentales, diagramas de flujo y bocetos a mano alzada en una pizarra que se abre directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Zeichne Mindmaps, Flussdiagramme und Freihandskizzen auf einem Whiteboard, das sich direkt in deinem Browser öffnet."
+    },
+    "fr": {
+      "shortDescription": "Dessinez cartes mentales, organigrammes et croquis à main levée sur un tableau blanc qui s'ouvre directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe mapas mentais, fluxogramas e rascunhos à mão livre em um quadro branco que abre direto no seu navegador."
+    }
+  }
+}

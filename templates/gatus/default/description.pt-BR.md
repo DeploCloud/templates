@@ -1,0 +1,1 @@
+O Gatus verifica seu site a cada minuto e mostra se ele está no ar em uma página de status clara, com os tempos de resposta e o histórico de disponibilidade. Antes de fazer deploy, informe o endereço do site que você quer monitorar. Não há conta para criar: a página de status abre na hora, e qualquer pessoa com o endereço dela pode vê-la.

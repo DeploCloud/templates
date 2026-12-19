@@ -1,0 +1,1 @@
+Gatus prüft deine Website jede Minute und zeigt auf einer übersichtlichen Statusseite, ob sie erreichbar ist, mit Antwortzeiten und dem Verlauf der Verfügbarkeit. Gib vor dem Deployment die Adresse der Website ein, die du überwachen willst. Du musst kein Konto anlegen: Die Statusseite öffnet sich sofort, und jeder, der ihre Adresse kennt, kann sie sehen.

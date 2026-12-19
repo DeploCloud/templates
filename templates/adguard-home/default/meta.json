@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Block ads and trackers on your browsers and phones with your own private secure DNS, and see every lookup.",
+  "category": "networking",
+  "developedBy": {
+    "label": "AdGuard",
+    "url": "https://adguard.com"
+  },
+  "links": {
+    "github": "https://github.com/AdguardTeam/AdGuardHome",
+    "website": "https://adguard.com/en/adguard-home/overview.html",
+    "docs": ["https://adguard-dns.io/kb/general/dns-filtering-syntax/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Blocca pubblicità e tracker su browser e telefoni con il tuo DNS sicuro e privato, e vedi ogni richiesta."
+    },
+    "es": {
+      "shortDescription": "Bloquea anuncios y rastreadores en tus navegadores y teléfonos con tu propio DNS seguro y privado, y ve cada consulta."
+    },
+    "de": {
+      "shortDescription": "Blockiere Werbung und Tracker in deinen Browsern und auf deinen Handys mit deinem eigenen sicheren DNS und sieh jede Abfrage."
+    },
+    "fr": {
+      "shortDescription": "Bloquez publicités et traqueurs sur vos navigateurs et téléphones avec votre propre DNS sécurisé et privé, et voyez chaque requête."
+    },
+    "pt-BR": {
+      "shortDescription": "Bloqueie anúncios e rastreadores nos seus navegadores e celulares com seu próprio DNS seguro e privado, e veja cada consulta."
+    }
+  }
+}

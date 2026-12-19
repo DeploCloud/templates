@@ -1,0 +1,1 @@
+O Grafana transforma suas métricas, logs e outros dados em dashboards e gráficos ao vivo, e avisa você quando algo ultrapassa um limite que você definiu. Conecte as fontes de dados que você já usa, crie dashboards direto no navegador e compartilhe com sua equipe. Entre como admin com a senha que está nas Variáveis da App.

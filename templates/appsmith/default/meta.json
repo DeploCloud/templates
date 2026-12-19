@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build internal tools, admin panels and dashboards on top of your databases and APIs, without coding a whole app.",
+  "category": "development",
+  "developedBy": {
+    "label": "Appsmith",
+    "url": "https://github.com/appsmithorg"
+  },
+  "links": {
+    "github": "https://github.com/appsmithorg/appsmith",
+    "website": "https://www.appsmith.com",
+    "docs": [
+      "https://docs.appsmith.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea strumenti interni, pannelli di amministrazione e dashboard sui tuoi database e API, senza scrivere un'intera app."
+    },
+    "es": {
+      "shortDescription": "Crea herramientas internas, paneles de administración y dashboards sobre tus bases de datos y APIs, sin programar una app entera."
+    },
+    "de": {
+      "shortDescription": "Baue interne Tools, Admin-Panels und Dashboards auf deinen Datenbanken und APIs, ohne eine ganze App zu programmieren."
+    },
+    "fr": {
+      "shortDescription": "Créez des outils internes, des panneaux d'administration et des tableaux de bord sur vos bases de données et API, sans coder toute une app."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie ferramentas internas, painéis de administração e dashboards sobre seus bancos de dados e APIs, sem programar um app inteiro."
+    }
+  }
+}

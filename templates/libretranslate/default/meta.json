@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Translate text and files between a dozen languages in your browser, with nothing sent to an outside service.",
+  "category": "ai",
+  "developedBy": {
+    "label": "LibreTranslate",
+    "url": "https://github.com/LibreTranslate"
+  },
+  "links": {
+    "github": "https://github.com/LibreTranslate/LibreTranslate",
+    "website": "https://libretranslate.com",
+    "docs": [
+      "https://docs.libretranslate.com/guides/api_usage/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Traduci testi e file in una dozzina di lingue dal browser, senza inviare nulla a un servizio esterno."
+    },
+    "es": {
+      "shortDescription": "Traduce textos y archivos entre una docena de idiomas desde tu navegador, sin enviar nada a un servicio externo."
+    },
+    "de": {
+      "shortDescription": "Übersetze Texte und Dateien in einem Dutzend Sprachen im Browser, ohne dass etwas an einen externen Dienst geht."
+    },
+    "fr": {
+      "shortDescription": "Traduisez textes et fichiers dans une douzaine de langues depuis votre navigateur, sans rien envoyer à un service extérieur."
+    },
+    "pt-BR": {
+      "shortDescription": "Traduza textos e arquivos entre uma dúzia de idiomas no navegador, sem enviar nada para um serviço externo."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Jackett cherche pour vous sur des centaines de sites torrent depuis un seul endroit. Ajoutez les sites que vous utilisez, interrogez-les tous à la fois depuis sa propre page et connectez des apps comme Sonarr, Radarr ou votre client torrent pour qu'elles trouvent seules les nouvelles sorties. Connectez-vous avec le mot de passe indiqué dans les Variables de l'App.

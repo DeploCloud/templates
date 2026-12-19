@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Send files of any size straight from your browser to someone else's, without uploading them anywhere.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Alex Kern",
+    "url": "https://kern.io"
+  },
+  "links": {
+    "github": "https://github.com/kern/filepizza",
+    "website": "https://file.pizza"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia file di qualsiasi dimensione direttamente dal tuo browser a quello di un'altra persona, senza caricarli da nessuna parte."
+    },
+    "es": {
+      "shortDescription": "Envía archivos de cualquier tamaño directamente desde tu navegador al de otra persona, sin subirlos a ningún sitio."
+    },
+    "de": {
+      "shortDescription": "Schick Dateien jeder Größe direkt aus deinem Browser zu jemand anderem, ohne sie irgendwo hochzuladen."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des fichiers de toute taille directement depuis votre navigateur vers celui d'un autre, sans les téléverser nulle part."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie arquivos de qualquer tamanho direto do seu navegador para o de outra pessoa, sem fazer upload em lugar nenhum."
+    }
+  }
+}

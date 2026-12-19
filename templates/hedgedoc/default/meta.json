@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Write notes, documents, diagrams and slides together in markdown, with everyone's edits showing up live.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "HedgeDoc",
+    "url": "https://github.com/hedgedoc"
+  },
+  "links": {
+    "github": "https://github.com/hedgedoc/hedgedoc",
+    "website": "https://hedgedoc.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi note, documenti, diagrammi e presentazioni insieme in markdown, con le modifiche di tutti visibili in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Escribe notas, documentos, diagramas y presentaciones a la vez en markdown, con los cambios de todos visibles en directo."
+    },
+    "de": {
+      "shortDescription": "Schreib Notizen, Dokumente, Diagramme und Präsentationen gemeinsam in Markdown und sieh alle Änderungen live."
+    },
+    "fr": {
+      "shortDescription": "Rédigez ensemble notes, documents, diagrammes et présentations en markdown, avec les modifications de chacun en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva notas, documentos, diagramas e apresentações em conjunto em markdown, com as edições de todos aparecendo ao vivo."
+    }
+  }
+}

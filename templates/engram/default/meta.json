@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your AI coding agents one shared memory, synced across your computers and your team, with a page to browse it.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Gentleman Programming",
+    "url": "https://github.com/Gentleman-Programming"
+  },
+  "links": {
+    "github": "https://github.com/Gentleman-Programming/engram",
+    "website": "https://engram.gentlemanprogramming.com/",
+    "docs": [
+      "https://github.com/Gentleman-Programming/engram/blob/main/DOCS.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai ai tuoi agenti AI di programmazione un'unica memoria condivisa, sincronizzata tra i tuoi computer e il team, da sfogliare nel browser."
+    },
+    "es": {
+      "shortDescription": "Dale a tus agentes de IA para programar una memoria compartida, sincronizada entre tus computadoras y tu equipo, y explórala en el navegador."
+    },
+    "de": {
+      "shortDescription": "Gib deinen KI-Programmieragenten ein gemeinsames Gedächtnis, synchron auf all deinen Computern und im Team, und stöbere im Browser darin."
+    },
+    "fr": {
+      "shortDescription": "Donnez à vos agents IA de programmation une mémoire partagée, synchronisée entre vos ordinateurs et votre équipe, à parcourir en ligne."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus agentes de IA para programação uma memória compartilhada, sincronizada entre seus computadores e sua equipe, para ver no navegador."
+    }
+  }
+}

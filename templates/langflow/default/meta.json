@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build AI agents and chatbots by connecting blocks on a visual canvas, then call them from your own apps.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Langflow",
+    "url": "https://www.langflow.org/"
+  },
+  "links": {
+    "github": "https://github.com/langflow-ai/langflow",
+    "website": "https://www.langflow.org/",
+    "docs": [
+      "https://docs.langflow.org/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea agenti AI e chatbot collegando blocchi su una tela visuale, poi richiamali dalle tue applicazioni."
+    },
+    "es": {
+      "shortDescription": "Crea agentes de IA y chatbots conectando bloques en un lienzo visual y llámalos desde tus propias aplicaciones."
+    },
+    "de": {
+      "shortDescription": "Baue KI-Agenten und Chatbots, indem du Bausteine auf einer visuellen Fläche verbindest, und nutze sie in deinen Anwendungen."
+    },
+    "fr": {
+      "shortDescription": "Créez des agents IA et des chatbots en reliant des blocs sur un canevas visuel, puis appelez-les depuis vos applications."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie agentes de IA e chatbots conectando blocos em uma tela visual e depois chame tudo a partir dos seus aplicativos."
+    }
+  }
+}

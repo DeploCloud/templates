@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Get a PostgreSQL database you manage from the browser: browse tables, edit rows, run SQL and import or export data.",
+  "category": "database",
+  "developedBy": {
+    "label": "Jakub Vrána",
+    "url": "https://github.com/vrana"
+  },
+  "links": {
+    "github": "https://github.com/vrana/adminer",
+    "website": "https://www.adminer.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un database PostgreSQL da gestire dal browser: sfoglia tabelle, modifica righe, esegui SQL e importa o esporta dati."
+    },
+    "es": {
+      "shortDescription": "Una base de datos PostgreSQL que administras desde el navegador: explora tablas, edita filas, ejecuta SQL e importa o exporta datos."
+    },
+    "de": {
+      "shortDescription": "Eine PostgreSQL-Datenbank, die du im Browser verwaltest: Tabellen durchsuchen, Zeilen bearbeiten, SQL ausführen, Daten übertragen."
+    },
+    "fr": {
+      "shortDescription": "Une base PostgreSQL que vous gérez depuis le navigateur : tables, lignes, requêtes SQL, import et export de données."
+    },
+    "pt-BR": {
+      "shortDescription": "Um banco de dados PostgreSQL que você gerencia pelo navegador: navegue nas tabelas, edite linhas, rode SQL e importe ou exporte dados."
+    }
+  }
+}

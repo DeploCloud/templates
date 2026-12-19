@@ -1,0 +1,1 @@
+FilmCraft es un editor de video que se abre en tu navegador, con línea de tiempo multipista, corrección de color, efectos y mezcla de audio. No hay que crear ninguna cuenta: abre la dirección y empieza a editar. Tus clips nunca salen de tu dispositivo: los abres desde tu computadora, y guardas los proyectos y exportas los videos terminados como descargas.

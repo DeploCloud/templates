@@ -1,0 +1,1 @@
+Hasura macht aus einer Datenbank sofort GraphQL- und REST-APIs, mit Berechtigungen pro Rolle, Event-Triggern und einer Web-Konsole, in der du Tabellen entwirfst und Abfragen ausprobierst. Es bringt seine eigene, bereits verbundene Datenbank mit, sodass du sofort Tabellen anlegen und abfragen kannst. Melde dich in der Konsole mit dem Admin Secret aus den Variablen der App an.

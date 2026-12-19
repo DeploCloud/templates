@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Back up your photos and videos with end-to-end encryption and share albums privately.",
+  "category": "media",
+  "developedBy": {
+    "label": "Ente",
+    "url": "https://ente.com"
+  },
+  "links": {
+    "github": "https://github.com/ente/ente",
+    "website": "https://ente.com",
+    "docs": ["https://ente.com/help/photos/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai il backup di foto e video con la crittografia end-to-end e condividi album in privato."
+    },
+    "es": {
+      "shortDescription": "Haz copias de seguridad de tus fotos y videos con cifrado de extremo a extremo y comparte álbumes en privado."
+    },
+    "de": {
+      "shortDescription": "Sichere deine Fotos und Videos mit Ende-zu-Ende-Verschlüsselung und teile Alben privat."
+    },
+    "fr": {
+      "shortDescription": "Sauvegardez vos photos et vidéos avec un chiffrement de bout en bout et partagez vos albums en privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça backup das suas fotos e vídeos com criptografia de ponta a ponta e compartilhe álbuns de forma privada."
+    }
+  }
+}

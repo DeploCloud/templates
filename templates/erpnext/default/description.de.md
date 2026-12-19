@@ -1,0 +1,1 @@
+ERPNext bündelt dein ganzes Unternehmen an einem Ort: Buchhaltung und Rechnungen, Lager, Vertrieb, Einkauf, Projekte und Personal. Melde dich als Administrator mit dem Admin-Passwort aus den Variablen der App an, und ein Einrichtungsassistent fragt nach deinem Unternehmen, Land und deiner Währung. Der erste Start dauert einige Minuten, während ERPNext seine Daten vorbereitet.

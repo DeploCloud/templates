@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Use your Codex, Claude Code, Gemini and other AI accounts from any app through one OpenAI-compatible API.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Router-For.ME",
+    "url": "https://github.com/router-for-me"
+  },
+  "links": {
+    "github": "https://github.com/router-for-me/CLIProxyAPI",
+    "docs": [
+      "https://help.router-for.me/management/webui.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Usa i tuoi account Codex, Claude Code, Gemini e altre AI da qualsiasi app con un'unica API compatibile con OpenAI."
+    },
+    "es": {
+      "shortDescription": "Usa tus cuentas de Codex, Claude Code, Gemini y otras IA desde cualquier app con una sola API compatible con OpenAI."
+    },
+    "de": {
+      "shortDescription": "Nutze deine Konten bei Codex, Claude Code, Gemini und anderen KI-Diensten in jeder App über eine OpenAI-kompatible API."
+    },
+    "fr": {
+      "shortDescription": "Utilisez vos comptes Codex, Claude Code, Gemini et d'autres IA depuis n'importe quelle app via une API compatible OpenAI."
+    },
+    "pt-BR": {
+      "shortDescription": "Use suas contas do Codex, Claude Code, Gemini e outras IAs em qualquer app com uma única API compatível com OpenAI."
+    }
+  }
+}

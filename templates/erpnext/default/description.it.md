@@ -1,0 +1,1 @@
+ERPNext gestisce tutta la tua azienda in un unico posto: contabilità e fatturazione, magazzino, vendite, acquisti, progetti e risorse umane. Accedi come Administrator con la password di amministratore che trovi nelle Variabili dell'App, e una procedura guidata ti chiede azienda, paese e valuta. Il primo avvio richiede diversi minuti, il tempo di preparare i suoi dati.

@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Set up agents that watch websites and feeds for you and send alerts or take action when something changes.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Huginn",
+    "url": "https://github.com/huginn"
+  },
+  "links": {
+    "github": "https://github.com/huginn/huginn",
+    "docs": [
+      "https://github.com/huginn/huginn/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea agenti che tengono d'occhio siti web e feed al posto tuo e inviano avvisi o agiscono quando qualcosa cambia."
+    },
+    "es": {
+      "shortDescription": "Crea agentes que vigilan sitios web y feeds por ti y envían alertas o actúan cuando algo cambia."
+    },
+    "de": {
+      "shortDescription": "Richte Agenten ein, die Websites und Feeds für dich beobachten und bei Änderungen benachrichtigen oder handeln."
+    },
+    "fr": {
+      "shortDescription": "Créez des agents qui surveillent pour vous des sites web et des flux, et qui alertent ou agissent quand quelque chose change."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie agentes que acompanham sites e feeds para você e enviam alertas ou agem quando algo muda."
+    }
+  }
+}

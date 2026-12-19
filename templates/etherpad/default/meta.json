@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Write documents together in real time, with everyone's edits showing up as they type.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "The Etherpad Foundation",
+    "url": "https://github.com/ether"
+  },
+  "links": {
+    "github": "https://github.com/ether/etherpad",
+    "website": "https://etherpad.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi documenti insieme in tempo reale e guarda le modifiche di tutti comparire mentre scrivono."
+    },
+    "es": {
+      "shortDescription": "Escribe documentos en equipo en tiempo real y mira cómo aparecen las ediciones de todos mientras escriben."
+    },
+    "de": {
+      "shortDescription": "Schreib mit anderen in Echtzeit an Dokumenten und sieh alle Änderungen schon beim Tippen."
+    },
+    "fr": {
+      "shortDescription": "Rédigez des documents à plusieurs en temps réel, avec les modifications de chacun visibles au fil de la frappe."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva documentos em conjunto em tempo real, com as edições de todos aparecendo enquanto digitam."
+    }
+  }
+}

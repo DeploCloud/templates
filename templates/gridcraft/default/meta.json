@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Work on spreadsheets in your browser with formulas, charts and pivot tables, and open and save XLSX and CSV files.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/gridcraft",
+    "website": "https://getartcraft.com/apps/gridcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Lavora su fogli di calcolo nel browser con formule, grafici e tabelle pivot, e apri e salva file XLSX e CSV."
+    },
+    "es": {
+      "shortDescription": "Trabaja con hojas de cálculo en tu navegador con fórmulas, gráficos y tablas dinámicas, y abre y guarda archivos XLSX y CSV."
+    },
+    "de": {
+      "shortDescription": "Arbeite im Browser mit Tabellen, Formeln, Diagrammen und Pivot-Tabellen, und öffne und speichere XLSX- und CSV-Dateien."
+    },
+    "fr": {
+      "shortDescription": "Travaillez sur des tableurs dans votre navigateur avec formules, graphiques et tableaux croisés, et ouvrez ou enregistrez des fichiers XLSX et CSV."
+    },
+    "pt-BR": {
+      "shortDescription": "Trabalhe com planilhas no navegador com fórmulas, gráficos e tabelas dinâmicas, e abra e salve arquivos XLSX e CSV."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Adminer gives you a PostgreSQL database and a simple page to manage it from your browser. Browse and edit tables, run SQL queries, and import or export your data in one place. Sign in as postgres with the password from the App's Variables.

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Test download, upload, ping and jitter from any browser, and keep a shareable record of every result.",
+  "category": "networking",
+  "developedBy": {
+    "label": "LibreSpeed",
+    "url": "https://github.com/librespeed"
+  },
+  "links": {
+    "github": "https://github.com/librespeed/speedtest",
+    "website": "https://librespeed.org"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Misura download, upload, ping e jitter da qualsiasi browser e conserva un risultato condivisibile per ogni test."
+    },
+    "es": {
+      "shortDescription": "Mide la descarga, la subida, el ping y el jitter desde cualquier navegador y guarda cada resultado para compartirlo."
+    },
+    "de": {
+      "shortDescription": "Miss Download, Upload, Ping und Jitter in jedem Browser und behalte von jedem Ergebnis einen teilbaren Eintrag."
+    },
+    "fr": {
+      "shortDescription": "Mesurez téléchargement, envoi, ping et gigue depuis n'importe quel navigateur, et gardez chaque résultat à partager."
+    },
+    "pt-BR": {
+      "shortDescription": "Meça download, upload, ping e jitter em qualquer navegador e guarde cada resultado com um link para compartilhar."
+    }
+  }
+}

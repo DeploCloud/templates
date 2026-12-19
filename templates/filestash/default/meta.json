@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, preview and share your files from any browser, and reach S3, SFTP, WebDAV and FTP storage in one place.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Mickael Kerjean",
+    "url": "https://github.com/mickael-kerjean"
+  },
+  "links": {
+    "github": "https://github.com/mickael-kerjean/filestash",
+    "website": "https://www.filestash.app/",
+    "docs": [
+      "https://www.filestash.app/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, visualizza e condividi i tuoi file da qualsiasi browser e raggiungi spazi S3, SFTP, WebDAV e FTP da un unico posto."
+    },
+    "es": {
+      "shortDescription": "Explora, previsualiza y comparte tus archivos desde cualquier navegador, y accede a S3, SFTP, WebDAV y FTP en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, öffne und teile deine Dateien in jedem Browser und erreiche S3-, SFTP-, WebDAV- und FTP-Speicher an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, prévisualisez et partagez vos fichiers depuis n'importe quel navigateur, et accédez à S3, SFTP, WebDAV et FTP au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, visualize e compartilhe seus arquivos em qualquer navegador e acesse S3, SFTP, WebDAV e FTP em um só lugar."
+    }
+  }
+}

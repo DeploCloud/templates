@@ -1,0 +1,1 @@
+Activepieces conecta las apps que ya usas y automatiza el trabajo entre ellas con flujos que creas de forma visual, sin escribir código. Elige entre cientos de integraciones, añade agentes de IA y pasos de aprobación, e inicia un flujo según una programación, desde un webhook o cuando ocurre algo en otra app. La primera cuenta que crees se convierte en la de administrador.

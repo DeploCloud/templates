@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Save links, notes, images and PDFs in one place, archived and searchable even after the page is gone.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Karakeep",
+    "url": "https://github.com/karakeep-app"
+  },
+  "links": {
+    "github": "https://github.com/karakeep-app/karakeep",
+    "website": "https://karakeep.com",
+    "docs": ["https://docs.karakeep.com/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva link, note, immagini e PDF in un unico posto, archiviati e ricercabili anche quando la pagina non esiste più."
+    },
+    "es": {
+      "shortDescription": "Guarda enlaces, notas, imágenes y PDF en un solo lugar, archivados y fáciles de buscar aunque la página ya no exista."
+    },
+    "de": {
+      "shortDescription": "Speichere Links, Notizen, Bilder und PDFs an einem Ort, archiviert und durchsuchbar, auch wenn die Seite längst weg ist."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez liens, notes, images et PDF au même endroit, archivés et consultables même quand la page a disparu."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve links, notas, imagens e PDFs em um só lugar, arquivados e pesquisáveis mesmo depois que a página sair do ar."
+    }
+  }
+}

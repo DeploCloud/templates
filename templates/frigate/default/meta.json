@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Record your security cameras and review only the moments when a person, car or animal shows up.",
+  "category": "security",
+  "developedBy": {
+    "label": "Frigate, Inc.",
+    "url": "https://frigate.video"
+  },
+  "links": {
+    "github": "https://github.com/blakeblackshear/frigate",
+    "website": "https://frigate.video",
+    "docs": [
+      "https://docs.frigate.video/configuration/cameras"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra le tue telecamere di sicurezza e rivedi solo i momenti in cui compare una persona, un'auto o un animale."
+    },
+    "es": {
+      "shortDescription": "Graba tus cámaras de seguridad y revisa solo los momentos en que aparece una persona, un auto o un animal."
+    },
+    "de": {
+      "shortDescription": "Zeichne deine Überwachungskameras auf und sieh dir nur die Momente an, in denen eine Person, ein Auto oder ein Tier auftaucht."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez vos caméras de sécurité et ne revoyez que les moments où apparaît une personne, une voiture ou un animal."
+    },
+    "pt-BR": {
+      "shortDescription": "Grave suas câmeras de segurança e reveja só os momentos em que aparece uma pessoa, um carro ou um animal."
+    }
+  }
+}

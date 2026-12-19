@@ -1,0 +1,40 @@
+services:
+  hedgedoc:
+    image: quay.io/hedgedoc/hedgedoc:1.12.3@sha256:32f8b20bf88a156b0b45a82943d532ee2b09586bb3b06b49e67d95489caa4335
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      CMD_DB_URL: postgres://hedgedoc:${DB_PASSWORD}@hedgedoc-db:5432/hedgedoc
+      CMD_DOMAIN: ${CMD_DOMAIN}
+      CMD_PROTOCOL_USESSL: "true"
+      CMD_URL_ADDPORT: "false"
+      CMD_SESSION_SECRET: ${CMD_SESSION_SECRET}
+      CMD_IMAGE_UPLOAD_TYPE: filesystem
+      CMD_ALLOW_ANONYMOUS: ${CMD_ALLOW_ANONYMOUS}
+      CMD_ALLOW_EMAIL_REGISTER: ${CMD_ALLOW_EMAIL_REGISTER}
+      CMD_ENABLE_STATS_API: "false"
+    volumes:
+      - hedgedoc-uploads:/hedgedoc/public/uploads
+    depends_on:
+      hedgedoc-db:
+        condition: service_healthy
+
+  hedgedoc-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hedgedoc
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: hedgedoc
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hedgedoc -d hedgedoc"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - hedgedoc-db:/var/lib/postgresql
+
+volumes:
+  hedgedoc-uploads: {}
+  hedgedoc-db: {}

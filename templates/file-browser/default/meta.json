@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your files in a private space you open from the browser: upload, preview, edit and share them with a link.",
+  "category": "storage",
+  "developedBy": {
+    "label": "File Browser",
+    "url": "https://github.com/filebrowser"
+  },
+  "links": {
+    "github": "https://github.com/filebrowser/filebrowser"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni i tuoi file in uno spazio privato che apri dal browser: caricali, visualizzali, modificali e condividili con un link."
+    },
+    "es": {
+      "shortDescription": "Guarda tus archivos en un espacio privado que abres desde el navegador: súbelos, previsualízalos, edítalos y compártelos con un enlace."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Dateien an einem privaten Ort auf, den du im Browser öffnest: hochladen, ansehen, bearbeiten und per Link teilen."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos fichiers dans un espace privé ouvert depuis le navigateur : importez, prévisualisez, modifiez et partagez-les par lien."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde seus arquivos em um espaço privado que você abre no navegador: envie, visualize, edite e compartilhe com um link."
+    }
+  }
+}

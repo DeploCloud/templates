@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Publish a fast, good-looking blog or online magazine, with members and newsletters built in.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Ghost",
+    "url": "https://github.com/TryGhost"
+  },
+  "links": {
+    "github": "https://github.com/TryGhost/Ghost",
+    "website": "https://ghost.org/",
+    "docs": [
+      "https://ghost.org/help/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pubblica un blog o una rivista online veloce e curata, con iscritti e newsletter già inclusi."
+    },
+    "es": {
+      "shortDescription": "Publica un blog o una revista en línea rápida y atractiva, con miembros y boletines integrados."
+    },
+    "de": {
+      "shortDescription": "Veröffentliche einen schnellen, schönen Blog oder ein Online-Magazin, mit Mitgliedern und Newslettern inklusive."
+    },
+    "fr": {
+      "shortDescription": "Publiez un blog ou un magazine en ligne rapide et élégant, avec membres et newsletters intégrés."
+    },
+    "pt-BR": {
+      "shortDescription": "Publique um blog ou uma revista online rápida e bonita, com membros e newsletters já integrados."
+    }
+  }
+}

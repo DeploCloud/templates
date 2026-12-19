@@ -1,0 +1,1 @@
+O Kanboard deixa seus projetos à vista em quadros kanban simples, para você sempre saber o que está em andamento e o que vem a seguir. Mova tarefas entre colunas, divida-as em subtarefas, registre o tempo, defina prazos e adicione raias quando um quadro crescer. Entre como admin com a senha que está nas Variáveis da App e depois adicione sua equipe em Gerenciamento de usuários.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Build and test your APIs in the browser, and share your request collections with your team.",
+  "category": "development",
+  "developedBy": {
+    "label": "Hoppscotch",
+    "url": "https://github.com/hoppscotch"
+  },
+  "links": {
+    "github": "https://github.com/hoppscotch/hoppscotch",
+    "website": "https://hoppscotch.com",
+    "docs": ["https://docs.hoppscotch.io/documentation/getting-started/introduction"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea e prova le tue API dal browser e condividi le tue raccolte di richieste con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Crea y prueba tus API en el navegador y comparte tus colecciones de peticiones con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Erstelle und teste deine APIs im Browser und teile deine Anfragesammlungen mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Concevez et testez vos API dans le navigateur, et partagez vos collections de requêtes avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie e teste suas APIs no navegador e compartilhe suas coleções de requisições com sua equipe."
+    }
+  }
+}

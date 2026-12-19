@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Search hundreds of torrent sites at once and feed the results to Sonarr, Radarr or your torrent client.",
+  "category": "media",
+  "developedBy": {
+    "label": "Jackett",
+    "url": "https://github.com/Jackett"
+  },
+  "links": {
+    "github": "https://github.com/Jackett/Jackett",
+    "docs": [
+      "https://github.com/Jackett/Jackett/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cerca su centinaia di siti torrent in una volta e passa i risultati a Sonarr, Radarr o al tuo client torrent."
+    },
+    "es": {
+      "shortDescription": "Busca en cientos de sitios de torrents a la vez y envía los resultados a Sonarr, Radarr o tu cliente de torrents."
+    },
+    "de": {
+      "shortDescription": "Durchsuche Hunderte Torrent-Seiten auf einmal und gib die Ergebnisse an Sonarr, Radarr oder deinen Torrent-Client weiter."
+    },
+    "fr": {
+      "shortDescription": "Cherchez sur des centaines de sites torrent à la fois et envoyez les résultats à Sonarr, Radarr ou votre client torrent."
+    },
+    "pt-BR": {
+      "shortDescription": "Pesquise em centenas de sites de torrent de uma vez e envie os resultados para o Sonarr, o Radarr ou seu cliente de torrent."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Koel streams your own music collection to any browser, on your phone or your desktop. Upload songs straight from the web page, then build playlists, search your whole library instantly and follow podcasts and internet radio stations. Sign in with the email admin@koel.dev and the ADMIN_PASSWORD from the App's Variables, then change both in Settings.

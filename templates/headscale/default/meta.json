@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Put your computers, phones and servers on one private network you control, reachable securely from anywhere.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Headscale",
+    "url": "https://headscale.net/"
+  },
+  "links": {
+    "github": "https://github.com/juanfont/headscale",
+    "website": "https://headscale.net/",
+    "docs": [
+      "https://headscale.net/stable/about/clients/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Metti computer, telefoni e server in un'unica rete privata che controlli tu, raggiungibile in sicurezza da ovunque."
+    },
+    "es": {
+      "shortDescription": "Conecta tus computadoras, teléfonos y servidores en una red privada que tú controlas, accesible de forma segura desde cualquier lugar."
+    },
+    "de": {
+      "shortDescription": "Bring deine Computer, Smartphones und Server in ein privates Netzwerk, das du kontrollierst, von überall sicher erreichbar."
+    },
+    "fr": {
+      "shortDescription": "Réunissez vos ordinateurs, téléphones et serveurs sur un réseau privé que vous contrôlez, accessible en toute sécurité de partout."
+    },
+    "pt-BR": {
+      "shortDescription": "Coloque seus computadores, celulares e servidores em uma rede privada que você controla, acessível com segurança de qualquer lugar."
+    }
+  }
+}

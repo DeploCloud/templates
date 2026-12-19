@@ -1,0 +1,1 @@
+O Grav transforma páginas simples em um site rápido, sem nenhum banco de dados para cuidar. Escreva e organize suas páginas no painel de administração, envie imagens e adicione temas e plugins para criar um blog, um portfólio ou um site de documentação. No primeiro acesso, você cria a conta de administrador.

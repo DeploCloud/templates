@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Describe a web app in plain words and watch an AI build, run and edit it right in your browser.",
+  "category": "ai",
+  "developedBy": {
+    "label": "StackBlitz Labs",
+    "url": "https://github.com/stackblitz-labs"
+  },
+  "links": {
+    "github": "https://github.com/stackblitz-labs/bolt.diy",
+    "docs": [
+      "https://stackblitz-labs.github.io/bolt.diy/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Descrivi una web app a parole e guarda un'AI costruirla, eseguirla e modificarla direttamente nel tuo browser."
+    },
+    "es": {
+      "shortDescription": "Describe una web app con tus palabras y mira cómo una IA la crea, la ejecuta y la edita directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Beschreibe eine Web-App in einfachen Worten und sieh zu, wie eine KI sie direkt in deinem Browser baut, ausführt und bearbeitet."
+    },
+    "fr": {
+      "shortDescription": "Décrivez une web app avec vos mots et regardez une IA la créer, l'exécuter et la modifier directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Descreva um web app com suas palavras e veja uma IA criar, executar e editar tudo direto no seu navegador."
+    }
+  }
+}

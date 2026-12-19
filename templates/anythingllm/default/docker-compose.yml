@@ -1,0 +1,19 @@
+services:
+  anythingllm:
+    image: mintplexlabs/anythingllm:1.21.0@sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86
+    restart: unless-stopped
+    # settings and keys live in server/.env, so keep it on the persistent storage
+    entrypoint:
+      - /bin/bash
+      - -c
+      - touch /app/server/storage/.env && ln -sf /app/server/storage/.env /app/server/.env && exec /bin/bash /usr/local/bin/docker-entrypoint.sh
+    expose:
+      - 3001
+    environment:
+      STORAGE_DIR: ${STORAGE_DIR}
+      ANYTHINGLLM_CHROMIUM_ARGS: ${ANYTHINGLLM_CHROMIUM_ARGS}
+    volumes:
+      - anythingllm-storage:/app/server/storage
+
+volumes:
+  anythingllm-storage: {}

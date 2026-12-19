@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your code in Git repositories with issues, pull requests and a wiki, in a fast, lightweight app.",
+  "category": "development",
+  "developedBy": {
+    "label": "Gogs",
+    "url": "https://github.com/gogs"
+  },
+  "links": {
+    "github": "https://github.com/gogs/gogs",
+    "website": "https://gogs.io"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni il tuo codice in repository Git con issue, pull request e wiki, in un'app veloce e leggera."
+    },
+    "es": {
+      "shortDescription": "Guarda tu código en repositorios Git con issues, pull requests y wiki, en una app rápida y ligera."
+    },
+    "de": {
+      "shortDescription": "Verwalte deinen Code in Git-Repositories mit Issues, Pull Requests und Wiki, in einer schnellen, schlanken App."
+    },
+    "fr": {
+      "shortDescription": "Hébergez votre code dans des dépôts Git avec tickets, pull requests et wiki, dans une app rapide et légère."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde seu código em repositórios Git com issues, pull requests e wiki, em um app rápido e leve."
+    }
+  }
+}

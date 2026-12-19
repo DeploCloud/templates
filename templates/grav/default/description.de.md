@@ -1,0 +1,1 @@
+Grav macht aus einfachen Seiten eine schnelle Website, ganz ohne Datenbank, um die du dich kümmern musst. Schreibe und ordne deine Seiten in seinem Admin-Bereich, lade Bilder hoch und füge Themes und Plugins hinzu, um einen Blog, ein Portfolio oder eine Dokumentationsseite aufzubauen. Beim ersten Aufruf legst du das Administratorkonto an.

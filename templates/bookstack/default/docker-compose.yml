@@ -1,0 +1,52 @@
+services:
+  bookstack:
+    image: solidnerd/bookstack:26.12.1@sha256:2b6469f1f969369edea26f8f161e6cfaf28dbb1c559ab7b41e2fd538d6ec4e5d
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - 8080
+    # swaps the built-in admin@admin.com / "password" login for the generated one (exit 2 = already done)
+    entrypoint:
+      - /bin/bash
+      - -c
+      - >-
+        php artisan migrate --force &&
+        { php artisan bookstack:create-admin --initial --email="$$ADMIN_EMAIL" --name=Admin --password="$$ADMIN_PASSWORD";
+        rc=$$?; [ $$rc -eq 0 ] || [ $$rc -eq 2 ]; } &&
+        exec /bin/docker-entrypoint.sh
+    environment:
+      APP_URL: ${APP_URL}
+      APP_KEY: ${APP_KEY}
+      DB_HOST: ${DB_HOST}
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - bookstack-uploads:/var/www/bookstack/public/uploads
+      - bookstack-storage-uploads:/var/www/bookstack/storage/uploads
+
+  db:
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_DATABASE}
+      MARIADB_USER: ${DB_USERNAME}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - bookstack-database:/var/lib/mysql
+
+volumes:
+  bookstack-database: {}
+  bookstack-uploads: {}
+  bookstack-storage-uploads: {}

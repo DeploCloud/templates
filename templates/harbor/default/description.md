@@ -1,0 +1,1 @@
+Harbor gives your team a private registry for the images your apps run from, organized into projects with access set per member. It can keep copies in sync with other registries and cache images from public ones so your builds fetch them faster. Sign in as admin with the password from the App's Variables, then change it from your profile in the portal.

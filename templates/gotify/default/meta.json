@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send notifications from your scripts and apps and get them instantly in your browser and on your phone.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Gotify",
+    "url": "https://github.com/gotify"
+  },
+  "links": {
+    "github": "https://github.com/gotify/server",
+    "website": "https://gotify.net",
+    "docs": [
+      "https://gotify.net/docs/pushmsg"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia notifiche dai tuoi script e dalle tue app e ricevile all'istante nel browser e sul telefono."
+    },
+    "es": {
+      "shortDescription": "Envía notificaciones desde tus scripts y tus apps y recíbelas al instante en el navegador y en tu teléfono."
+    },
+    "de": {
+      "shortDescription": "Sende Benachrichtigungen aus deinen Skripten und Apps und erhalte sie sofort im Browser und auf deinem Handy."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des notifications depuis vos scripts et vos apps et recevez-les instantanément dans votre navigateur et sur votre téléphone."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie notificações dos seus scripts e apps e receba tudo na hora no navegador e no celular."
+    }
+  }
+}

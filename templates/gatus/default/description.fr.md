@@ -1,0 +1,1 @@
+Gatus vérifie votre site chaque minute et indique s'il est en ligne sur une page de statut claire, avec les temps de réponse et l'historique de disponibilité. Avant de faire le deploy, saisissez l'adresse du site que vous voulez surveiller. Aucun compte à créer : la page de statut s'ouvre tout de suite, et toute personne qui connaît son adresse peut la consulter.

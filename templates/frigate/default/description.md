@@ -1,0 +1,1 @@
+Frigate records your security cameras and recognizes people, cars and animals, so you review the moments that matter instead of hours of footage. Sign in as admin with the password from the App's Variables, then add each camera with Add Camera under Settings. Your cameras need to be reachable from the server the app runs on, over the internet or the same local network.

@@ -1,0 +1,1 @@
+Hasura convierte una base de datos en API GraphQL y REST al instante, con permisos por rol, disparadores de eventos y una consola web para diseñar tablas y probar consultas. Viene con su propia base de datos ya conectada, así que puedes crear tablas y consultarlas enseguida. Inicia sesión en la consola con el admin secret que encontrarás en las Variables de la App.

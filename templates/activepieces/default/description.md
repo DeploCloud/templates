@@ -1,0 +1,1 @@
+Activepieces connects the apps you already use and automates the work between them with flows you build visually, no code needed. Choose from hundreds of integrations, add AI agents and approval steps, and start a flow on a schedule, from a webhook or when something happens in another app. The first account you create becomes the administrator.

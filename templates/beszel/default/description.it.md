@@ -1,0 +1,1 @@
+Beszel mostra l'uso di CPU, memoria, disco e rete delle tue macchine in un'unica dashboard, ne conserva lo storico e ti avvisa via email o chat quando qualcosa supera un limite che hai impostato. Per monitorare una macchina, aggiungila dalla dashboard ed esegui su quella macchina il breve comando di installazione che ti fornisce. Alla prima visita crei l'account amministratore.

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Design your website on a visual canvas, manage its content with your team and publish fast, clean pages.",
+  "category": "cms",
+  "developedBy": {
+    "label": "CoreBunch",
+    "url": "https://github.com/CoreBunch"
+  },
+  "links": {
+    "github": "https://github.com/CoreBunch/Instatic",
+    "website": "https://instatic.com/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Progetta il tuo sito su una tela visuale, gestisci i contenuti con il tuo team e pubblica pagine veloci e pulite."
+    },
+    "es": {
+      "shortDescription": "Diseña tu sitio web en un lienzo visual, gestiona su contenido con tu equipo y publica páginas rápidas y limpias."
+    },
+    "de": {
+      "shortDescription": "Gestalte deine Website auf einer visuellen Arbeitsfläche, pflege Inhalte mit deinem Team und veröffentliche schnelle, saubere Seiten."
+    },
+    "fr": {
+      "shortDescription": "Concevez votre site sur une toile visuelle, gérez son contenu avec votre équipe et publiez des pages rapides et propres."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie seu site em uma tela visual, gerencie o conteúdo com sua equipe e publique páginas rápidas e limpas."
+    }
+  }
+}

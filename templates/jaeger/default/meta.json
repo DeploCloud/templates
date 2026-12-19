@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow each request across your services and see where the time goes and where errors start.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "The Jaeger Authors",
+    "url": "https://github.com/jaegertracing"
+  },
+  "links": {
+    "github": "https://github.com/jaegertracing/jaeger",
+    "website": "https://www.jaegertracing.io/",
+    "docs": [
+      "https://www.jaegertracing.io/docs/latest/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui ogni richiesta attraverso i tuoi servizi e scopri dove si perde tempo e dove nascono gli errori."
+    },
+    "es": {
+      "shortDescription": "Sigue cada solicitud a través de tus servicios y descubre dónde se va el tiempo y dónde empiezan los errores."
+    },
+    "de": {
+      "shortDescription": "Verfolge jede Anfrage durch deine Dienste und sieh, wo die Zeit verloren geht und wo Fehler entstehen."
+    },
+    "fr": {
+      "shortDescription": "Suivez chaque requête à travers vos services et voyez où le temps passe et où les erreurs apparaissent."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe cada requisição pelos seus serviços e veja onde o tempo é gasto e onde os erros começam."
+    }
+  }
+}

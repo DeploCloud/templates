@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share a booking page where people pick a free slot in your calendar, with no back-and-forth emails.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Cal.com",
+    "url": "https://cal.com/"
+  },
+  "links": {
+    "github": "https://github.com/calcom/cal.com",
+    "website": "https://cal.com/",
+    "docs": [
+      "https://cal.com/help"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi una pagina di prenotazione dove le persone scelgono uno slot libero nel tuo calendario, senza scambi di email."
+    },
+    "es": {
+      "shortDescription": "Comparte una página de reservas donde la gente elige un horario libre en tu calendario, sin correos de ida y vuelta."
+    },
+    "de": {
+      "shortDescription": "Teile eine Buchungsseite, auf der andere einen freien Termin in deinem Kalender wählen, ganz ohne E-Mail-Hin-und-Her."
+    },
+    "fr": {
+      "shortDescription": "Partagez une page de réservation où chacun choisit un créneau libre dans votre agenda, sans allers-retours par e-mail."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe uma página de agendamento onde as pessoas escolhem um horário livre na sua agenda, sem troca de e-mails."
+    }
+  }
+}

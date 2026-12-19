@@ -1,0 +1,1 @@
+Adminer vous fournit une base de données PostgreSQL et une page simple pour la gérer depuis votre navigateur. Parcourez et modifiez les tables, lancez des requêtes SQL, importez ou exportez vos données, le tout au même endroit. Connectez-vous en tant que postgres avec le mot de passe indiqué dans les Variables de l'App.

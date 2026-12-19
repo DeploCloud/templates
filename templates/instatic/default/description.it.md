@@ -1,0 +1,1 @@
+Instatic ti fa progettare il tuo sito su una tela visuale, gestire pagine, articoli e media, e pubblicare pagine veloci e pulite all'indirizzo dell'App. Invita il tuo team a scrivere e modificare, aggiungi moduli e plugin, e collega un assistente AI con la chiave del tuo fornitore se ti serve. Alla prima visita crei il sito e l'account del proprietario.

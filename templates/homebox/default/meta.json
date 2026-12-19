@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep track of everything you own, where it is stored, and its warranties and receipts.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "SysAdmins Media",
+    "url": "https://github.com/sysadminsmedia"
+  },
+  "links": {
+    "github": "https://github.com/sysadminsmedia/homebox",
+    "website": "https://homebox.software",
+    "docs": [
+      "https://homebox.software/en/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di tutto ciò che possiedi, di dove si trova e delle sue garanzie e ricevute."
+    },
+    "es": {
+      "shortDescription": "Lleva el control de todo lo que tienes, dónde está guardado y sus garantías y recibos."
+    },
+    "de": {
+      "shortDescription": "Behalte den Überblick über alles, was du besitzt, wo es lagert und welche Garantien und Belege dazugehören."
+    },
+    "fr": {
+      "shortDescription": "Gardez la trace de tout ce que vous possédez, de son emplacement, de ses garanties et de ses reçus."
+    },
+    "pt-BR": {
+      "shortDescription": "Controle tudo o que você tem, onde cada coisa está guardada e suas garantias e notas fiscais."
+    }
+  }
+}

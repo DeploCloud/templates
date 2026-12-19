@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "One sign-in for all your apps, with two-factor login, social logins and user management.",
+  "category": "security",
+  "developedBy": {
+    "label": "Keycloak",
+    "url": "https://github.com/keycloak"
+  },
+  "links": {
+    "github": "https://github.com/keycloak/keycloak",
+    "website": "https://www.keycloak.org/",
+    "docs": [
+      "https://www.keycloak.org/docs/latest/server_admin/index.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un unico accesso per tutte le tue app, con verifica in due passaggi, login social e gestione degli utenti."
+    },
+    "es": {
+      "shortDescription": "Un único inicio de sesión para todas tus apps, con verificación en dos pasos, acceso con redes sociales y gestión de usuarios."
+    },
+    "de": {
+      "shortDescription": "Eine Anmeldung für alle deine Apps, mit Zwei-Faktor-Login, Social Logins und Benutzerverwaltung."
+    },
+    "fr": {
+      "shortDescription": "Une connexion unique pour toutes vos applications, avec double authentification, connexion via les réseaux sociaux et gestion des utilisateurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Um login único para todos os seus aplicativos, com verificação em duas etapas, login social e gestão de usuários."
+    }
+  }
+}

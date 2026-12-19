@@ -1,0 +1,1 @@
+Grafana trasforma metriche, log e altri dati in dashboard e grafici in tempo reale, e ti avvisa quando qualcosa supera una soglia che hai impostato. Collega le fonti di dati che usi già, crea dashboard direttamente nel browser e condividile con il tuo team. Accedi come admin con la password che trovi nelle Variabili dell'App.

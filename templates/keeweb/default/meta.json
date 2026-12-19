@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open and edit your KeePass password vaults right in the browser, encrypted and kept wherever you choose.",
+  "category": "security",
+  "developedBy": {
+    "label": "KeeWeb",
+    "url": "https://github.com/keeweb"
+  },
+  "links": {
+    "github": "https://github.com/keeweb/keeweb",
+    "website": "https://keeweb.info",
+    "docs": [
+      "https://github.com/keeweb/keeweb/wiki/FAQ"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri e modifica le tue casseforti di password KeePass direttamente nel browser, cifrate e conservate dove preferisci."
+    },
+    "es": {
+      "shortDescription": "Abre y edita tus bóvedas de contraseñas de KeePass directamente en el navegador, cifradas y guardadas donde elijas."
+    },
+    "de": {
+      "shortDescription": "Öffne und bearbeite deine KeePass-Passworttresore direkt im Browser, verschlüsselt und dort gespeichert, wo du willst."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez et modifiez vos coffres de mots de passe KeePass directement dans le navigateur, chiffrés et conservés où vous voulez."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra e edite seus cofres de senhas do KeePass direto no navegador, criptografados e guardados onde você quiser."
+    }
+  }
+}

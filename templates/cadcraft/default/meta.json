@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Draw 2D plans and 3D models in your browser, open and save DXF and DWG files, and export to PDF.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/cadcraft",
+    "website": "https://getartcraft.com/apps/cadcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna piante 2D e modelli 3D nel browser, apri e salva file DXF e DWG ed esporta in PDF."
+    },
+    "es": {
+      "shortDescription": "Dibuja planos 2D y modelos 3D en tu navegador, abre y guarda archivos DXF y DWG y exporta a PDF."
+    },
+    "de": {
+      "shortDescription": "Zeichne 2D-Pläne und 3D-Modelle im Browser, öffne und speichere DXF- und DWG-Dateien und exportiere als PDF."
+    },
+    "fr": {
+      "shortDescription": "Dessinez des plans 2D et des modèles 3D dans votre navigateur, ouvrez et enregistrez des DXF et DWG, exportez en PDF."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe plantas 2D e modelos 3D no navegador, abra e salve arquivos DXF e DWG e exporte para PDF."
+    }
+  }
+}

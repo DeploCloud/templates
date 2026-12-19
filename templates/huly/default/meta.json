@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan projects, track issues, write documents and chat with your team, all in one workspace.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Hardcore Engineering",
+    "url": "https://github.com/hcengineering"
+  },
+  "links": {
+    "github": "https://github.com/hcengineering/platform",
+    "website": "https://huly.io",
+    "docs": ["https://docs.huly.io/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica progetti, tieni traccia delle issue, scrivi documenti e chatta con il tuo team, tutto in un unico spazio di lavoro."
+    },
+    "es": {
+      "shortDescription": "Planifica proyectos, haz seguimiento de incidencias, escribe documentos y chatea con tu equipo, todo en un mismo espacio de trabajo."
+    },
+    "de": {
+      "shortDescription": "Plane Projekte, verfolge Issues, schreibe Dokumente und chatte mit deinem Team, alles in einem einzigen Workspace."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos projets, suivez les tickets, rédigez des documents et discutez avec votre équipe, le tout dans un seul espace de travail."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje projetos, acompanhe issues, escreva documentos e converse com sua equipe, tudo em um só espaço de trabalho."
+    }
+  }
+}

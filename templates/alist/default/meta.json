@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, share and stream files from all your cloud drives in one web page, with WebDAV access.",
+  "category": "storage",
+  "developedBy": {
+    "label": "AlistGo",
+    "url": "https://github.com/AlistGo"
+  },
+  "links": {
+    "github": "https://github.com/AlistGo/alist",
+    "website": "https://alistgo.com",
+    "docs": ["https://alistgo.com/guide/drivers/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, condividi e riproduci in streaming i file di tutti i tuoi cloud drive in un'unica pagina web, con accesso WebDAV."
+    },
+    "es": {
+      "shortDescription": "Explora, comparte y reproduce en streaming los archivos de todas tus unidades en la nube en una sola página web, con acceso WebDAV."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, teile und streame Dateien aus all deinen Cloud-Laufwerken auf einer einzigen Webseite, mit WebDAV-Zugriff."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, partagez et lisez en streaming les fichiers de tous vos espaces cloud sur une seule page web, avec accès WebDAV."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, compartilhe e assista por streaming aos arquivos de todos os seus drives na nuvem em uma única página web, com acesso WebDAV."
+    }
+  }
+}

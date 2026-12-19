@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Host your team's Git repositories with pull requests, code review and registries for the packages you build.",
+  "category": "development",
+  "developedBy": {
+    "label": "Harness",
+    "url": "https://github.com/harness"
+  },
+  "links": {
+    "github": "https://github.com/harness/harness",
+    "website": "https://www.harness.io/open-source",
+    "docs": ["https://developer.harness.io/docs/open-source"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ospita i repository Git del tuo team con pull request, revisione del codice e registri per i pacchetti che crei."
+    },
+    "es": {
+      "shortDescription": "Aloja los repositorios Git de tu equipo con pull requests, revisión de código y registros para los paquetes que generas."
+    },
+    "de": {
+      "shortDescription": "Hoste die Git-Repositories deines Teams mit Pull Requests, Code-Review und Registries für die Pakete, die du baust."
+    },
+    "fr": {
+      "shortDescription": "Hébergez les dépôts Git de votre équipe avec pull requests, revue de code et registres pour les paquets que vous construisez."
+    },
+    "pt-BR": {
+      "shortDescription": "Hospede os repositórios Git do seu time com pull requests, revisão de código e registros para os pacotes que você gera."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch the CPU, memory, disk and network of your servers live on one dashboard, with history charts and alerts.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Komari Monitor",
+    "url": "https://github.com/komari-monitor"
+  },
+  "links": {
+    "github": "https://github.com/komari-monitor/komari",
+    "website": "https://www.komari.wiki/en/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui CPU, memoria, disco e rete dei tuoi server in tempo reale in un'unica dashboard, con grafici storici e avvisi."
+    },
+    "es": {
+      "shortDescription": "Sigue en directo la CPU, la memoria, el disco y la red de tus servidores en un solo panel, con historial en gráficos y avisos."
+    },
+    "de": {
+      "shortDescription": "Behalte CPU, Arbeitsspeicher, Festplatte und Netzwerk deiner Server live in einem Dashboard im Blick, mit Verlauf und Warnungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez en direct le processeur, la mémoire, le disque et le réseau de vos serveurs sur un seul tableau de bord, avec historique et alertes."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe ao vivo CPU, memória, disco e rede dos seus servidores em um único painel, com gráficos de histórico e alertas."
+    }
+  }
+}

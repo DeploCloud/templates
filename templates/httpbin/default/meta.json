@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Test the code that calls websites and APIs: see what your requests send and get back any response you need.",
+  "category": "development",
+  "developedBy": {
+    "label": "Python Software Foundation",
+    "url": "https://github.com/psf"
+  },
+  "links": {
+    "github": "https://github.com/psf/httpbin",
+    "website": "https://httpbin.org"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Metti alla prova il codice che chiama siti e API: vedi cosa inviano le tue richieste e ricevi qualsiasi risposta ti serva."
+    },
+    "es": {
+      "shortDescription": "Prueba el código que llama a webs y APIs: mira lo que envían tus peticiones y recibe cualquier respuesta que necesites."
+    },
+    "de": {
+      "shortDescription": "Teste den Code, der Websites und APIs aufruft: sieh, was deine Anfragen senden, und erhalte jede Antwort, die du brauchst."
+    },
+    "fr": {
+      "shortDescription": "Testez le code qui appelle des sites et des API : voyez ce qu'envoient vos requêtes et obtenez n'importe quelle réponse."
+    },
+    "pt-BR": {
+      "shortDescription": "Teste o código que chama sites e APIs: veja o que suas requisições enviam e receba qualquer resposta de que precisar."
+    }
+  }
+}

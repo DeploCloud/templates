@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Save videos and audio from social and video sites with the cobalt web app, through a download service only you can use.",
+  "category": "media",
+  "developedBy": {
+    "label": "imput",
+    "url": "https://github.com/imputnet"
+  },
+  "links": {
+    "github": "https://github.com/imputnet/cobalt",
+    "website": "https://cobalt.tools",
+    "docs": ["https://github.com/imputnet/cobalt/blob/main/docs/api.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva video e audio da social e siti video con la web app di cobalt, tramite un servizio di download che puoi usare solo tu."
+    },
+    "es": {
+      "shortDescription": "Guarda videos y audio de redes sociales y sitios de video con la web app de cobalt, mediante un servicio de descargas solo para ti."
+    },
+    "de": {
+      "shortDescription": "Speichere Videos und Audio von Social-Media- und Videoseiten mit der Web-App von cobalt, über einen Download-Dienst nur für dich."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez vidéos et audio des réseaux sociaux et sites vidéo avec l'application web cobalt, via un service de téléchargement rien qu'à vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve vídeos e áudios de redes sociais e sites de vídeo com o app web do cobalt, por um serviço de download que só você usa."
+    }
+  }
+}

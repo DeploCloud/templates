@@ -1,0 +1,1 @@
+Casdoor gives your apps one shared sign-in: manage users, organizations and roles from a web console, and connect any app that supports OAuth 2.0, OpenID Connect, SAML, CAS or LDAP for single sign-on. People can sign in with a password, a two-factor code or, once you add them, accounts such as Google and GitHub. Sign in as admin with the password from the App's Variables.

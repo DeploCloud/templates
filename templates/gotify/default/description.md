@@ -1,0 +1,1 @@
+Gotify delivers notifications from your scripts, apps and services straight to your browser and your phone. Create an application in its web page to get a token, send a message with one simple web request, and watch it arrive instantly here and in the Gotify Android app. Sign in as admin with the password from the App's Variables.

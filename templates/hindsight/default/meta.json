@@ -1,0 +1,71 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your AI agents a long-term memory that learns from every conversation and recalls it when needed.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Hindsight AI",
+    "url": "https://hindsight.ai/"
+  },
+  "links": {
+    "github": "https://github.com/hindsightai/hindsight",
+    "website": "https://hindsight.ai/",
+    "docs": [
+      "https://hindsight.ai/oss/"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "HINDSIGHT_API_LLM_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com under API keys; Hindsight uses it to turn what your agents save into facts.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Dai ai tuoi agenti IA una memoria a lungo termine che impara da ogni conversazione e la richiama quando serve.",
+      "inputs": {
+        "HINDSIGHT_API_LLM_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com nella sezione API keys; Hindsight la usa per trasformare in fatti ciò che i tuoi agenti salvano."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Dale a tus agentes de IA una memoria a largo plazo que aprende de cada conversación y la recuerda cuando hace falta.",
+      "inputs": {
+        "HINDSIGHT_API_LLM_API_KEY": {
+          "label": "Clave de API de OpenAI",
+          "help": "Crea una en platform.openai.com, en la sección API keys; Hindsight la usa para convertir en hechos lo que guardan tus agentes."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Gib deinen KI-Agenten ein Langzeitgedächtnis, das aus jedem Gespräch lernt und es bei Bedarf wieder abruft.",
+      "inputs": {
+        "HINDSIGHT_API_LLM_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys; Hindsight macht damit aus dem, was deine Agenten speichern, Fakten."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Donnez à vos agents IA une mémoire à long terme qui apprend de chaque conversation et s'en souvient au bon moment.",
+      "inputs": {
+        "HINDSIGHT_API_LLM_API_KEY": {
+          "label": "Clé d'API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, rubrique API keys ; Hindsight s'en sert pour transformer en faits ce que vos agents enregistrent."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus agentes de IA uma memória de longo prazo que aprende com cada conversa e a recupera quando precisa.",
+      "inputs": {
+        "HINDSIGHT_API_LLM_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys; o Hindsight a usa para transformar em fatos o que seus agentes salvam."
+        }
+      }
+    }
+  }
+}

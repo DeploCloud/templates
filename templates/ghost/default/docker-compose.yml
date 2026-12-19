@@ -1,0 +1,46 @@
+services:
+  ghost:
+    image: ghost:6.84.2-alpine@sha256:9ee4a35ad3f199c3eadbf177d2c4bf377833020541aa2831eba46ca5d5b63382
+    restart: unless-stopped
+    expose:
+      - 2368
+    environment:
+      NODE_ENV: production
+      # Sign-in codes go out by email and no mail is set up, so a new device would be locked out.
+      security__staffDeviceVerification: "false"
+      database__client: mysql
+      database__connection__host: ghost-db
+      database__connection__user: ghost
+      database__connection__password: ${GHOST_DB_PASSWORD}
+      database__connection__database: ghost
+      url: https://${GHOST_HOST}
+    volumes:
+      - ghost-content:/var/lib/ghost/content
+    depends_on:
+      ghost-db:
+        condition: service_healthy
+
+  ghost-db:
+    image: mysql:8.4.13@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${GHOST_DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ghost
+      MYSQL_USER: ghost
+      MYSQL_PASSWORD: ${GHOST_DB_PASSWORD}
+    volumes:
+      - ghost-db:/var/lib/mysql
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"',
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  ghost-content: {}
+  ghost-db: {}

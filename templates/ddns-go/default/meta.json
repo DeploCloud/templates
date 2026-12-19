@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your domain names pointed at your current IP address, updated automatically at Cloudflare, GoDaddy and many more.",
+  "category": "networking",
+  "developedBy": {
+    "label": "jeessy2",
+    "url": "https://github.com/jeessy2"
+  },
+  "links": {
+    "github": "https://github.com/jeessy2/ddns-go"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni i tuoi nomi di dominio puntati al tuo indirizzo IP attuale, aggiornati da soli su Cloudflare, GoDaddy e molti altri."
+    },
+    "es": {
+      "shortDescription": "Mantén tus nombres de dominio apuntando a tu dirección IP actual, actualizados solos en Cloudflare, GoDaddy y muchos más."
+    },
+    "de": {
+      "shortDescription": "Lass deine Domains immer auf deine aktuelle IP-Adresse zeigen, automatisch aktualisiert bei Cloudflare, GoDaddy und vielen mehr."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos noms de domaine pointés vers votre adresse IP actuelle, mis à jour automatiquement chez Cloudflare, GoDaddy et bien d'autres."
+    },
+    "pt-BR": {
+      "shortDescription": "Mantenha seus nomes de domínio apontando para o seu IP atual, atualizados sozinhos na Cloudflare, GoDaddy e muitos outros."
+    }
+  }
+}

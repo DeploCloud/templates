@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with the Hermes AI agent from your browser or phone, with saved sessions, a file workspace and scheduled tasks.",
+  "category": "ai",
+  "developedBy": {
+    "label": "nesquena",
+    "url": "https://github.com/nesquena"
+  },
+  "links": {
+    "github": "https://github.com/nesquena/hermes-webui",
+    "website": "https://get-hermes.ai",
+    "docs": [
+      "https://github.com/nesquena/hermes-webui/blob/master/docs/onboarding.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con l'agente AI Hermes dal browser o dal telefono, con sessioni salvate, uno spazio per i file e attività programmate."
+    },
+    "es": {
+      "shortDescription": "Chatea con el agente de IA Hermes desde el navegador o el teléfono, con sesiones guardadas, espacio para archivos y tareas programadas."
+    },
+    "de": {
+      "shortDescription": "Chatte im Browser oder auf dem Smartphone mit dem KI-Agenten Hermes, mit gespeicherten Sitzungen, Dateiablage und geplanten Aufgaben."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec l'agent IA Hermes depuis votre navigateur ou votre téléphone, avec sessions enregistrées, espace de fichiers et tâches planifiées."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com o agente de IA Hermes pelo navegador ou celular, com sessões salvas, espaço para arquivos e tarefas agendadas."
+    }
+  }
+}

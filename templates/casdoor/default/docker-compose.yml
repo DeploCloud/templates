@@ -1,0 +1,40 @@
+services:
+  casdoor:
+    image: casbin/casdoor:4.37.0@sha256:b4b23adefe0e32cc15367a9ff4a0eb4d7eb5871659ba1bf4770d840a702edaea
+    restart: unless-stopped
+    # /files (Local File System storage) starts as a root-owned volume; the image gives uid 1000 sudo to fix it
+    entrypoint: ["/bin/sh", "-c", "sudo -n chown casdoor:casdoor /files; exec /server"]
+    expose:
+      - 8000
+    environment:
+      driverName: mysql
+      dataSourceName: "casdoor:${DB_PASSWORD}@tcp(casdoor-db:3306)/"
+      dbName: casdoor
+      origin: "${CASDOOR_ORIGIN}"
+      initAdminPassword: "${CASDOOR_ADMIN_PASSWORD}"
+    volumes:
+      - casdoor-files:/files
+    depends_on:
+      casdoor-db:
+        condition: service_healthy
+
+  casdoor-db:
+    image: mysql:8.4.13@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "${DB_ROOT_PASSWORD}"
+      MYSQL_DATABASE: casdoor
+      MYSQL_USER: casdoor
+      MYSQL_PASSWORD: "${DB_PASSWORD}"
+    volumes:
+      - casdoor-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}" --silent']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  casdoor-files: {}
+  casdoor-db: {}

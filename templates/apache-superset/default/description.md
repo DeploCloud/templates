@@ -1,0 +1,1 @@
+Apache Superset turns your data into charts and interactive dashboards that your whole team can explore. Connect your databases, write queries in the built-in SQL editor and share dashboards with filters and drill-downs. Sign in as admin with the password from the App's Variables. The first start takes a few minutes while it prepares its data.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Automate data pipelines, scheduled jobs and business processes with workflows you edit and run from your browser.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Kestra",
+    "url": "https://github.com/kestra-io"
+  },
+  "links": {
+    "github": "https://github.com/kestra-io/kestra",
+    "website": "https://kestra.io",
+    "docs": [
+      "https://kestra.io/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Automatizza pipeline di dati, job pianificati e processi aziendali con workflow che modifichi ed esegui dal browser."
+    },
+    "es": {
+      "shortDescription": "Automatiza pipelines de datos, tareas programadas y procesos de negocio con flujos que editas y ejecutas desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Automatisiere Datenpipelines, geplante Jobs und Geschäftsprozesse mit Workflows, die du im Browser bearbeitest und ausführst."
+    },
+    "fr": {
+      "shortDescription": "Automatisez pipelines de données, tâches planifiées et processus métier avec des workflows modifiés et lancés depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Automatize pipelines de dados, tarefas agendadas e processos de negócio com fluxos que você edita e executa no navegador."
+    }
+  }
+}

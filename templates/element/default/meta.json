@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat, call and share files with end-to-end encryption on the Matrix network, right from your browser.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Element",
+    "url": "https://element.io"
+  },
+  "links": {
+    "github": "https://github.com/element-hq/element-web",
+    "website": "https://element.io",
+    "docs": [
+      "https://element.io/help"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta, chiama e condividi file con crittografia end-to-end sulla rete Matrix, direttamente dal browser."
+    },
+    "es": {
+      "shortDescription": "Chatea, llama y comparte archivos con cifrado de extremo a extremo en la red Matrix, directamente desde tu navegador."
+    },
+    "de": {
+      "shortDescription": "Chatte, telefoniere und teile Dateien mit Ende-zu-Ende-Verschlüsselung im Matrix-Netzwerk, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Discutez, appelez et partagez des fichiers chiffrés de bout en bout sur le réseau Matrix, directement depuis votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse, ligue e compartilhe arquivos com criptografia de ponta a ponta na rede Matrix, direto do navegador."
+    }
+  }
+}

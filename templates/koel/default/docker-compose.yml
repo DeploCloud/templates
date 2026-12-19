@@ -1,0 +1,70 @@
+services:
+  koel:
+    image: phanan/koel:10.0.0@sha256:2d65b7fabe6181aac8a5352c83a981e3183a219c25eb3e8f8ef1973e7c067901
+    restart: unless-stopped
+    expose:
+      - 80
+    # swaps the built-in first admin password for ADMIN_PASSWORD, then starts the web server
+    command:
+      - sh
+      - -c
+      - |
+        su -s /bin/sh -c php www-data <<'PHP' && exec apache2-foreground
+        <?php
+        require '/var/www/html/vendor/autoload.php';
+        $$app = require '/var/www/html/bootstrap/app.php';
+        $$app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+        $$password = getenv('ADMIN_PASSWORD');
+        $$admin = App\Models\User::query()->where('email', 'admin@koel.dev')->first();
+        if ($$password && $$admin && Illuminate\Support\Facades\Hash::check('KoelIsCool', $$admin->password)) {
+            $$admin->password = $$password;
+            $$admin->save();
+        }
+        PHP
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      FORCE_HTTPS: "true"
+      DB_CONNECTION: pgsql
+      DB_HOST: koel-db
+      DB_PORT: "5432"
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      # an existing .env makes the entrypoint run koel:init, which seeds the admin account
+      - ./koel.env:/var/www/html/.env:ro
+      - koel-music:/music
+      - koel-images:/var/www/html/storage/app/public/images
+      - koel-search:/var/www/html/storage/search-indexes
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost/sw.js || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    depends_on:
+      koel-db:
+        condition: service_healthy
+
+  koel-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_DATABASE}
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - koel-db:/var/lib/postgresql
+
+volumes:
+  koel-music: {}
+  koel-images: {}
+  koel-search: {}
+  koel-db: {}

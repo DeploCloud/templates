@@ -1,0 +1,1 @@
+Grav trasforma semplici pagine in un sito web veloce, senza nessun database da gestire. Scrivi e organizza le tue pagine nel suo pannello di amministrazione, carica immagini e aggiungi temi e plugin per creare un blog, un portfolio o un sito di documentazione. Alla prima apertura crei l'account amministratore.

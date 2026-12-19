@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with GPT, Claude and Gemini models in one private place, using your own API keys.",
+  "category": "ai",
+  "developedBy": {
+    "label": "LibreChat",
+    "url": "https://www.librechat.ai/"
+  },
+  "links": {
+    "github": "https://github.com/LibreChat-AI/LibreChat",
+    "website": "https://www.librechat.ai/",
+    "docs": [
+      "https://www.librechat.ai/docs/user_guides"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i modelli GPT, Claude e Gemini in un unico posto privato, usando le tue chiavi API."
+    },
+    "es": {
+      "shortDescription": "Chatea con los modelos GPT, Claude y Gemini en un único lugar privado, con tus propias claves de API."
+    },
+    "de": {
+      "shortDescription": "Chatte mit den Modellen von GPT, Claude und Gemini an einem privaten Ort, mit deinen eigenen API-Schlüsseln."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec les modèles GPT, Claude et Gemini dans un seul espace privé, avec vos propres clés API."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com os modelos GPT, Claude e Gemini em um só lugar privado, usando suas próprias chaves de API."
+    }
+  }
+}

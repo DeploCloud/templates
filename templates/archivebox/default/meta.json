@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Save copies of the web pages you care about, with screenshots, PDFs and full-text search, before they change or disappear.",
+  "category": "storage",
+  "developedBy": {
+    "label": "ArchiveBox",
+    "url": "https://github.com/ArchiveBox"
+  },
+  "links": {
+    "github": "https://github.com/ArchiveBox/ArchiveBox",
+    "website": "https://archivebox.io",
+    "docs": ["https://github.com/ArchiveBox/ArchiveBox/wiki/Usage"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva copie delle pagine web che ti interessano, con screenshot, PDF e ricerca nel testo, prima che cambino o spariscano."
+    },
+    "es": {
+      "shortDescription": "Guarda copias de las páginas web que te importan, con capturas, PDF y búsqueda de texto, antes de que cambien o desaparezcan."
+    },
+    "de": {
+      "shortDescription": "Speichere Kopien der Webseiten, die dir wichtig sind, mit Screenshots, PDFs und Volltextsuche, bevor sie sich ändern oder verschwinden."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez des copies des pages web qui comptent pour vous, avec captures, PDF et recherche plein texte, avant qu'elles changent ou disparaissent."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve cópias das páginas da web que importam para você, com capturas, PDFs e busca no texto, antes que mudem ou desapareçam."
+    }
+  }
+}

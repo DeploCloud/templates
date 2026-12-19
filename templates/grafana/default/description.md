@@ -1,0 +1,1 @@
+Grafana turns your metrics, logs and other data into live dashboards and charts, and alerts you when something crosses a limit you set. Connect the data sources you already use, build dashboards right in the browser and share them with your team. Sign in as admin with the password from the App's Variables.

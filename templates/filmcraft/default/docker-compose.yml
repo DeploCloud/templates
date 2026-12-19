@@ -1,0 +1,15 @@
+services:
+  filmcraft:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    # serves the official static web release from the GitHub release, fetched once on first start
+    command: ["sh", "/filmcraft-start.sh"]
+    expose:
+      - 80
+    volumes:
+      - filmcraft-site:/usr/share/nginx/html
+      - ./filmcraft-start.sh:/filmcraft-start.sh:ro
+      - ./filmcraft.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  filmcraft-site: {}
