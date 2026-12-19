@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See who visits your websites and apps and what they do, with live dashboards, funnels and retention charts.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "OpenPanel",
+    "url": "https://github.com/Openpanel-dev"
+  },
+  "links": {
+    "github": "https://github.com/Openpanel-dev/openpanel",
+    "website": "https://openpanel.dev",
+    "docs": [
+      "https://openpanel.dev/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi visita i tuoi siti e le tue app e cosa fa, con dashboard in tempo reale, funnel e grafici di fidelizzazione."
+    },
+    "es": {
+      "shortDescription": "Descubre quién visita tus sitios web y apps y qué hace, con paneles en tiempo real, embudos y gráficos de retención."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer deine Websites und Apps besucht und was dort passiert, mit Live-Dashboards, Funnels und Retention-Diagrammen."
+    },
+    "fr": {
+      "shortDescription": "Voyez qui visite vos sites et vos applications et ce qu'ils y font, avec des tableaux de bord en direct, des entonnoirs et la rétention."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem visita seus sites e apps e o que faz neles, com painéis em tempo real, funis e gráficos de retenção."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Halo is a website builder for blogs, knowledge bases and company sites. Write and publish from its web dashboard, change the look with themes and add features with plugins. The first visit asks you to name your site and create the administrator account.

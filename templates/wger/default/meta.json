@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan workouts, log every set and track your nutrition and body weight, with companion apps for your phone.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "wger project",
+    "url": "https://github.com/wger-project"
+  },
+  "links": {
+    "github": "https://github.com/wger-project/wger",
+    "website": "https://wger.de"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica gli allenamenti, registra ogni serie e tieni traccia di alimentazione e peso, con app per il telefono."
+    },
+    "es": {
+      "shortDescription": "Planifica entrenamientos, registra cada serie y controla tu alimentación y tu peso, con apps para el móvil."
+    },
+    "de": {
+      "shortDescription": "Plane Workouts, erfasse jeden Satz und behalte Ernährung und Körpergewicht im Blick, mit Apps fürs Smartphone."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos entraînements, notez chaque série et suivez votre alimentation et votre poids, avec des apps mobiles."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje treinos, registre cada série e acompanhe sua alimentação e seu peso, com apps para o celular."
+    }
+  }
+}

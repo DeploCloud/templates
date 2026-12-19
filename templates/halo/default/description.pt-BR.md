@@ -1,0 +1,1 @@
+O Halo é um criador de sites para blogs, bases de conhecimento e sites de empresas. Escreva e publique pelo painel web, mude o visual com temas e adicione recursos com plugins. Na primeira visita, ele pede que você dê um nome ao seu site e crie a conta de administrador.

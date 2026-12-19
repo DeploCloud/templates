@@ -1,0 +1,1 @@
+Halo ist ein Website-Baukasten für Blogs, Wissensdatenbanken und Firmenwebsites. Schreibe und veröffentliche über das Web-Dashboard, ändere das Aussehen mit Themes und erweitere den Funktionsumfang mit Plugins. Beim ersten Aufruf gibst du deiner Website einen Namen und legst das Administratorkonto an.

@@ -1,0 +1,16 @@
+[variables]
+searxng_secret = "${password:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "local-deep-research"
+port = 5_000
+host = "${domain}"
+
+[config.env]
+OPENAI_API_KEY = ""
+LDR_LLM_PROVIDER = "openai"
+LDR_LLM_MODEL = "gpt-5-mini"
+SEARXNG_SECRET = "${searxng_secret}"

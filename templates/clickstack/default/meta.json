@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Search, chart and get alerts on your apps' logs, traces, metrics and session replays in one place.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "ClickHouse",
+    "url": "https://clickhouse.com"
+  },
+  "links": {
+    "github": "https://github.com/ClickHouse/ClickStack",
+    "website": "https://clickhouse.com/clickstack",
+    "docs": [
+      "https://clickhouse.com/docs/clickstack"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cerca, crea grafici e ricevi avvisi su log, tracce, metriche e sessioni registrate delle tue app, tutto in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Busca, crea gráficos y recibe alertas sobre los registros, trazas, métricas y sesiones grabadas de tus apps en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Durchsuche Logs, Traces, Metriken und Sitzungsaufzeichnungen deiner Apps an einem Ort, mit Diagrammen und Warnungen."
+    },
+    "fr": {
+      "shortDescription": "Recherchez, visualisez et recevez des alertes sur les journaux, traces, métriques et sessions de vos apps, au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Pesquise, monte gráficos e receba alertas sobre logs, traces, métricas e sessões gravadas dos seus apps em um só lugar."
+    }
+  }
+}

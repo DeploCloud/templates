@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Label and review data with your team to build better AI datasets, from text classification to chat ratings.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Argilla",
+    "url": "https://github.com/argilla-io"
+  },
+  "links": {
+    "github": "https://github.com/argilla-io/argilla",
+    "website": "https://argilla.io",
+    "docs": [
+      "https://docs.argilla.io/latest/how_to_guides/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Etichetta e revisiona dati con il tuo team per creare dataset di IA migliori, dalla classificazione di testi alla valutazione di chat."
+    },
+    "es": {
+      "shortDescription": "Etiqueta y revisa datos con tu equipo para crear mejores conjuntos de datos de IA, de la clasificación de textos a la valoración de chats."
+    },
+    "de": {
+      "shortDescription": "Beschrifte und prüfe Daten im Team für bessere KI-Datensätze, von Textklassifikation bis zur Bewertung von Chats."
+    },
+    "fr": {
+      "shortDescription": "Annotez et révisez des données en équipe pour créer de meilleurs jeux de données d'IA, du classement de textes à la notation de chats."
+    },
+    "pt-BR": {
+      "shortDescription": "Rotule e revise dados com sua equipe para criar conjuntos de dados de IA melhores, da classificação de textos à avaliação de chats."
+    }
+  }
+}

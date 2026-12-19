@@ -1,0 +1,1 @@
+Argilla helps your team label and review the data used to train and check AI models: import a dataset from Hugging Face, then annotators read each record, answer the questions you set and their answers are collected for export. Sign in as admin with the password from the App's Variables, then add your teammates.

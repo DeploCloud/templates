@@ -1,0 +1,1 @@
+erxes brings your customer work into one workspace: a shared inbox for chat, email and messages, sales pipelines with deals and quotes, and tasks and projects for the team. Contacts and companies are shared across every part, so everyone sees the full history of a customer. On the first visit you create the owner account.

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "See your news feeds, weather, calendar and project releases together on one fast, private start page.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Glance",
+    "url": "https://github.com/glanceapp"
+  },
+  "links": {
+    "github": "https://github.com/glanceapp/glance",
+    "docs": ["https://github.com/glanceapp/glance/blob/main/docs/configuration.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Feed di notizie, meteo, calendario e nuove release dei progetti insieme in un'unica pagina iniziale veloce e privata."
+    },
+    "es": {
+      "shortDescription": "Tus feeds de noticias, el tiempo, el calendario y las versiones de tus proyectos juntos en una página de inicio rápida y privada."
+    },
+    "de": {
+      "shortDescription": "Sieh deine News-Feeds, das Wetter, deinen Kalender und Projekt-Releases zusammen auf einer schnellen, privaten Startseite."
+    },
+    "fr": {
+      "shortDescription": "Retrouvez vos fils d'actualité, la météo, votre calendrier et les versions de vos projets sur une page d'accueil rapide et privée."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja seus feeds de notícias, a previsão do tempo, a agenda e as versões dos projetos juntos em uma página inicial rápida e privada."
+    }
+  }
+}

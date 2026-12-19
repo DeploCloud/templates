@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Copy your Postgres, MySQL or MongoDB data into ClickHouse or Postgres and keep it in sync as rows change.",
+  "category": "database",
+  "developedBy": {
+    "label": "PeerDB",
+    "url": "https://github.com/PeerDB-io"
+  },
+  "links": {
+    "github": "https://github.com/PeerDB-io/peerdb",
+    "website": "https://www.peerdb.io/",
+    "docs": [
+      "https://docs.peerdb.io/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Copia i dati di Postgres, MySQL o MongoDB in ClickHouse o Postgres e mantienili sincronizzati mentre le righe cambiano."
+    },
+    "es": {
+      "shortDescription": "Copia tus datos de Postgres, MySQL o MongoDB a ClickHouse o Postgres y mantenlos sincronizados a medida que cambian las filas."
+    },
+    "de": {
+      "shortDescription": "Kopiere deine Postgres-, MySQL- oder MongoDB-Daten nach ClickHouse oder Postgres und halte sie synchron, während sich Zeilen ändern."
+    },
+    "fr": {
+      "shortDescription": "Copiez vos données Postgres, MySQL ou MongoDB vers ClickHouse ou Postgres et gardez-les synchronisées à chaque changement."
+    },
+    "pt-BR": {
+      "shortDescription": "Copie seus dados do Postgres, MySQL ou MongoDB para o ClickHouse ou Postgres e mantenha tudo sincronizado conforme as linhas mudam."
+    }
+  }
+}

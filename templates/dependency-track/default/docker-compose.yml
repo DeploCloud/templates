@@ -1,0 +1,61 @@
+services:
+  dependency-track:
+    image: ghcr.io/dependencytrack/frontend:5.2.3@sha256:14520c3742eecb1cb20d76824468264db56c40ead217445ac57a558c68b2d2a3
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      API_BASE_URL: ${API_BASE_URL}
+    depends_on:
+      - dependency-track-apiserver
+
+  dependency-track-apiserver:
+    image: ghcr.io/dependencytrack/apiserver:5.2.3@sha256:d676e488cd25b4d4fc20c0354521ae0a647778da2c8bb81482b8959c32474535
+    restart: unless-stopped
+    mem_limit: 2g
+    expose:
+      - 8080
+    environment:
+      DT_DATASOURCE_URL: jdbc:postgresql://dependency-track-db:5432/${DB_NAME}
+      DT_DATASOURCE_USERNAME: ${DB_USER}
+      DT_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - dependency-track-data:/data
+    depends_on:
+      dependency-track-db:
+        condition: service_healthy
+
+  # Dependency-Track always starts with the public admin/admin sign-in: swap it for the generated password.
+  dependency-track-setup:
+    image: curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
+    restart: "no"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        api=http://dependency-track-apiserver:8080/api
+        until curl -fs -o /dev/null "$$api/version"; do sleep 5; done
+        code=$$(curl -s -o /dev/null -w '%{http_code}' -X POST --data-urlencode username=admin --data-urlencode password=admin --data-urlencode "newPassword=$$ADMIN_PASSWORD" --data-urlencode "confirmPassword=$$ADMIN_PASSWORD" "$$api/v1/user/forceChangePassword")
+        if [ "$$code" = 200 ]; then echo "default password replaced"; else echo "default password already replaced ($$code)"; fi
+    depends_on:
+      - dependency-track-apiserver
+
+  dependency-track-db:
+    image: postgres:18.7-alpine@sha256:ff64c9e3bdf8e2120107d3559de8db314e8305f7e38c5105903c6295876738ff
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - dependency-track-db:/var/lib/postgresql
+
+volumes:
+  dependency-track-data: {}
+  dependency-track-db: {}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow slow requests, errors and logs across your own apps, with dashboards and alerts built on OpenTelemetry.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Uptrace",
+    "url": "https://uptrace.dev"
+  },
+  "links": {
+    "github": "https://github.com/uptrace/uptrace",
+    "website": "https://uptrace.dev",
+    "docs": [
+      "https://uptrace.dev/get"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui richieste lente, errori e log delle tue app, con dashboard e avvisi basati su OpenTelemetry."
+    },
+    "es": {
+      "shortDescription": "Sigue peticiones lentas, errores y registros de tus apps, con paneles y alertas basados en OpenTelemetry."
+    },
+    "de": {
+      "shortDescription": "Verfolge langsame Anfragen, Fehler und Logs deiner Apps, mit Dashboards und Warnungen auf Basis von OpenTelemetry."
+    },
+    "fr": {
+      "shortDescription": "Suivez requêtes lentes, erreurs et journaux de vos apps, avec tableaux de bord et alertes basés sur OpenTelemetry."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe requisições lentas, erros e logs dos seus apps, com painéis e alertas baseados em OpenTelemetry."
+    }
+  }
+}

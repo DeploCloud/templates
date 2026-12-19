@@ -1,0 +1,1 @@
+Mage te permite crear pipelines de datos en un editor tipo notebook: escribe bloques en Python, SQL o R, trae datos de tus fuentes y luego programa las ejecuciones y sigue cómo van. Inicia sesión como admin@admin.com con la contraseña de las Variables de la App. El primer arranque tarda unos minutos mientras crea tu proyecto.

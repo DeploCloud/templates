@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store and search large amounts of data, then explore it with charts and dashboards in your browser.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "OpenSearch Project",
+    "url": "https://opensearch.org/"
+  },
+  "links": {
+    "github": "https://github.com/opensearch-project/OpenSearch",
+    "website": "https://opensearch.org/",
+    "docs": [
+      "https://docs.opensearch.org/latest/dashboards/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia e cerca grandi quantità di dati, poi esplorali con grafici e dashboard direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Guarda y busca grandes cantidades de datos y explóralos con gráficos y paneles en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Speichere und durchsuche große Datenmengen und erkunde sie mit Diagrammen und Dashboards im Browser."
+    },
+    "fr": {
+      "shortDescription": "Stockez et recherchez de grandes quantités de données, puis explorez-les avec des graphiques et des tableaux de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Armazene e pesquise grandes quantidades de dados e explore tudo com gráficos e painéis no navegador."
+    }
+  }
+}

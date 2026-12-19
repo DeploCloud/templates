@@ -1,0 +1,1 @@
+O Argilla ajuda sua equipe a rotular e revisar os dados usados para treinar e avaliar modelos de IA: importe um conjunto de dados do Hugging Face, depois os anotadores leem cada registro, respondem às perguntas que você define e as respostas são reunidas para exportação. Entre como admin com a senha das Variáveis do App e depois adicione seus colegas.

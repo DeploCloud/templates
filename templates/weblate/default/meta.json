@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Translate your software and documents with your team in the browser, synced with your Git repository.",
+  "category": "development",
+  "developedBy": {
+    "label": "Weblate",
+    "url": "https://weblate.org/"
+  },
+  "links": {
+    "github": "https://github.com/WeblateOrg/weblate",
+    "website": "https://weblate.org/",
+    "docs": [
+      "https://docs.weblate.org/en/latest/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Traduci software e documenti con il tuo team dal browser, sincronizzati con il tuo repository Git."
+    },
+    "es": {
+      "shortDescription": "Traduce tu software y tus documentos con tu equipo desde el navegador, sincronizados con tu repositorio Git."
+    },
+    "de": {
+      "shortDescription": "Übersetze Software und Dokumente gemeinsam mit deinem Team im Browser, synchron mit deinem Git-Repository."
+    },
+    "fr": {
+      "shortDescription": "Traduisez logiciels et documents avec votre équipe dans le navigateur, synchronisés avec votre dépôt Git."
+    },
+    "pt-BR": {
+      "shortDescription": "Traduza software e documentos com sua equipe pelo navegador, sincronizados com seu repositório Git."
+    }
+  }
+}

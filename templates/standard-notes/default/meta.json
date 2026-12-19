@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Private notes, end-to-end encrypted and synced to all your devices, with the web app ready to use.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Standard Notes",
+    "url": "https://standardnotes.com"
+  },
+  "links": {
+    "github": "https://github.com/standardnotes/app",
+    "website": "https://standardnotes.com",
+    "docs": [
+      "https://standardnotes.com/help"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Note private, cifrate end-to-end e sincronizzate su tutti i tuoi dispositivi, con l'app web pronta all'uso."
+    },
+    "es": {
+      "shortDescription": "Notas privadas, cifradas de extremo a extremo y sincronizadas en todos tus dispositivos, con la app web lista para usar."
+    },
+    "de": {
+      "shortDescription": "Private Notizen, Ende-zu-Ende-verschlüsselt und auf all deinen Geräten synchronisiert, mit einsatzbereiter Web-App."
+    },
+    "fr": {
+      "shortDescription": "Des notes privées, chiffrées de bout en bout et synchronisées sur tous vos appareils, avec l'application web prête à l'emploi."
+    },
+    "pt-BR": {
+      "shortDescription": "Notas privadas, com criptografia de ponta a ponta e sincronizadas em todos os seus dispositivos, com o app web pronto para usar."
+    }
+  }
+}

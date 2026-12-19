@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own social network where people post notes, react with emoji and follow others across the fediverse.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Misskey",
+    "url": "https://github.com/misskey-dev"
+  },
+  "links": {
+    "github": "https://github.com/misskey-dev/misskey",
+    "website": "https://misskey-hub.net/",
+    "docs": [
+      "https://misskey-hub.net/en/docs/for-users/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci il tuo social network, dove le persone pubblicano note, reagiscono con le emoji e seguono altri nel fediverso."
+    },
+    "es": {
+      "shortDescription": "Ten tu propia red social, donde la gente publica notas, reacciona con emojis y sigue a otros en todo el fediverso."
+    },
+    "de": {
+      "shortDescription": "Betreibe dein eigenes soziales Netzwerk, in dem Leute Notizen posten, mit Emojis reagieren und anderen im Fediverse folgen."
+    },
+    "fr": {
+      "shortDescription": "Lancez votre propre réseau social, où chacun publie des notes, réagit avec des emojis et suit d'autres personnes dans le fédivers."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha sua própria rede social, onde as pessoas publicam notas, reagem com emojis e seguem outras pessoas no fediverso."
+    }
+  }
+}

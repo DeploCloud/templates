@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Handle customer chats, sales deals and team projects in one workspace, with a shared history for every customer.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "erxes",
+    "url": "https://erxes.io"
+  },
+  "links": {
+    "github": "https://github.com/erxes/erxes",
+    "website": "https://erxes.io",
+    "docs": [
+      "https://erxes.io/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci chat con i clienti, trattative di vendita e progetti del team in un unico spazio, con lo storico di ogni cliente."
+    },
+    "es": {
+      "shortDescription": "Gestiona chats con clientes, oportunidades de venta y proyectos del equipo en un solo espacio, con el historial de cada cliente."
+    },
+    "de": {
+      "shortDescription": "Bearbeite Kundenchats, Vertriebsdeals und Teamprojekte in einem Arbeitsbereich, mit der ganzen Historie jedes Kunden."
+    },
+    "fr": {
+      "shortDescription": "Gérez chats clients, affaires commerciales et projets d'équipe dans un seul espace, avec l'historique de chaque client."
+    },
+    "pt-BR": {
+      "shortDescription": "Cuide de chats com clientes, negócios de vendas e projetos da equipe num só espaço, com o histórico de cada cliente."
+    }
+  }
+}

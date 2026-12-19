@@ -1,0 +1,1 @@
+ClickStack gathers the logs, traces, metrics and session replays of your apps in one place, so you can search them, build charts and get alerted when something goes wrong. Send data from any app with OpenTelemetry to the App's address, and it is kept for 30 days. On first visit you create the first account, which owns the team; after that, new people join by invitation.

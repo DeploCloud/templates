@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Your own AI agent that remembers you, runs scheduled tasks and uses tools, in the browser or from your messaging apps.",
+  "category": "ai",
+  "developedBy": {
+    "label": "ZeroClaw Labs",
+    "url": "https://github.com/zeroclaw-labs"
+  },
+  "links": {
+    "github": "https://github.com/zeroclaw-labs/zeroclaw",
+    "website": "https://www.zeroclaw.com/",
+    "docs": ["https://docs.zeroclaw.com/master/en/getting-started/quickstart.html"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Il tuo agente AI che si ricorda di te, esegue attività pianificate e usa strumenti, nel browser o dalle tue app di messaggistica."
+    },
+    "es": {
+      "shortDescription": "Tu propio agente de IA que te recuerda, ejecuta tareas programadas y usa herramientas, en el navegador o desde tus apps de mensajería."
+    },
+    "de": {
+      "shortDescription": "Dein eigener KI-Agent, der sich an dich erinnert, geplante Aufgaben ausführt und Tools nutzt, im Browser oder in deinen Messaging-Apps."
+    },
+    "fr": {
+      "shortDescription": "Votre propre agent IA qui se souvient de vous, exécute des tâches planifiées et utilise des outils, dans le navigateur ou vos messageries."
+    },
+    "pt-BR": {
+      "shortDescription": "Seu próprio agente de IA que lembra de você, executa tarefas agendadas e usa ferramentas, no navegador ou nos seus apps de mensagens."
+    }
+  }
+}

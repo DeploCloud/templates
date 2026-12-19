@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Subscribe to YouTube channels and playlists, keep a copy of every video and watch them in your own private library.",
+  "category": "media",
+  "developedBy": {
+    "label": "Tube Archivist",
+    "url": "https://github.com/tubearchivist"
+  },
+  "links": {
+    "github": "https://github.com/tubearchivist/tubearchivist",
+    "website": "https://www.tubearchivist.com",
+    "docs": [
+      "https://docs.tubearchivist.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Iscriviti a canali e playlist di YouTube, conserva una copia di ogni video e guardali nella tua libreria privata."
+    },
+    "es": {
+      "shortDescription": "Suscríbete a canales y listas de YouTube, guarda una copia de cada video y míralos en tu propia biblioteca privada."
+    },
+    "de": {
+      "shortDescription": "Abonniere YouTube-Kanäle und Playlists, behalte von jedem Video eine Kopie und schau sie in deiner privaten Bibliothek."
+    },
+    "fr": {
+      "shortDescription": "Abonnez-vous à des chaînes et playlists YouTube, gardez une copie de chaque vidéo et regardez-les dans votre bibliothèque."
+    },
+    "pt-BR": {
+      "shortDescription": "Inscreva-se em canais e playlists do YouTube, guarde uma cópia de cada vídeo e assista na sua biblioteca particular."
+    }
+  }
+}

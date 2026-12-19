@@ -1,0 +1,1 @@
+JuiceFS gives you your own S3-compatible storage for files, media and backups, with a web file manager to create buckets and upload or download files from the browser. Other apps and backup tools can use this address as their S3 storage. On the sign-in page, enter admin as the access key and the password from the App's Variables as the secret key; apps connect with the same pair.

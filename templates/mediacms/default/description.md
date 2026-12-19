@@ -1,0 +1,1 @@
+MediaCMS is your own video site: upload videos, audio and images, and they are converted to stream smoothly on any device, then organised into categories, tags and playlists that visitors can browse, search and comment on. Sign in as admin with the password from the App's Variables; new accounts are added by the admin.

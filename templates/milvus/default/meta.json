@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Store the embeddings of your AI apps and find the most similar ones in milliseconds, with a web console to explore them.",
+  "category": "database",
+  "developedBy": {
+    "label": "Milvus",
+    "url": "https://github.com/milvus-io"
+  },
+  "links": {
+    "github": "https://github.com/milvus-io/milvus",
+    "website": "https://milvus.io",
+    "docs": ["https://milvus.io/docs"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva gli embedding delle tue app di IA e trova i più simili in pochi millisecondi, con una console web per esplorarli."
+    },
+    "es": {
+      "shortDescription": "Guarda los embeddings de tus aplicaciones de IA y encuentra los más parecidos en milisegundos, con una consola web para explorarlos."
+    },
+    "de": {
+      "shortDescription": "Speichere die Embeddings deiner KI-Apps und finde die ähnlichsten in Millisekunden, mit einer Webkonsole zum Durchsuchen."
+    },
+    "fr": {
+      "shortDescription": "Stockez les embeddings de vos applications d'IA et retrouvez les plus proches en quelques millisecondes, avec une console web."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde os embeddings dos seus aplicativos de IA e encontre os mais parecidos em milissegundos, com um console web para explorá-los."
+    }
+  }
+}

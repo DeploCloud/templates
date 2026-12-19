@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Connect many payment processors through one API and manage payments, refunds and routing from one dashboard.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Juspay",
+    "url": "https://juspay.io/"
+  },
+  "links": {
+    "github": "https://github.com/juspay/hyperswitch",
+    "website": "https://hyperswitch.io/",
+    "docs": [
+      "https://docs.hyperswitch.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega molti processori di pagamento con un'unica API e gestisci pagamenti, rimborsi e instradamento da una sola dashboard."
+    },
+    "es": {
+      "shortDescription": "Conecta muchos procesadores de pago con una sola API y gestiona pagos, reembolsos y enrutamiento desde un único panel."
+    },
+    "de": {
+      "shortDescription": "Binde viele Zahlungsanbieter über eine API an und verwalte Zahlungen, Rückerstattungen und Routing in einem Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Connectez de nombreux prestataires de paiement via une seule API et gérez paiements, remboursements et routage depuis un tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte vários processadores de pagamento com uma única API e gerencie pagamentos, reembolsos e roteamento em um só painel."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Argilla aiuta il tuo team a etichettare e revisionare i dati usati per addestrare e verificare i modelli di IA: importa un dataset da Hugging Face, poi gli annotatori leggono ogni record, rispondono alle domande che imposti e le loro risposte vengono raccolte per l'esportazione. Accedi come admin con la password che trovi nelle Variabili dell'App, poi aggiungi i tuoi colleghi.

@@ -1,0 +1,1 @@
+Halo es un creador de sitios web para blogs, bases de conocimiento y webs de empresa. Escribe y publica desde su panel web, cambia el aspecto con temas y añade funciones con plugins. En la primera visita te pide que le pongas nombre a tu sitio y que crees la cuenta de administrador.

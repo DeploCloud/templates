@@ -1,0 +1,1 @@
+erxes bündelt deine Arbeit mit Kunden in einem Arbeitsbereich: ein gemeinsamer Posteingang für Chat, E-Mail und Nachrichten, Vertriebspipelines mit Deals und Angeboten sowie Aufgaben und Projekte fürs Team. Kontakte und Firmen sind überall dieselben, sodass alle die ganze Geschichte eines Kunden sehen. Beim ersten Besuch legst du das Inhaberkonto an.

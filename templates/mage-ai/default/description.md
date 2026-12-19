@@ -1,0 +1,1 @@
+Mage lets you build data pipelines in a notebook-style editor: write Python, SQL or R blocks, pull data from your sources, then schedule the runs and watch how they go. Sign in as admin@admin.com with the password from the App's Variables. The first start takes a few minutes while it creates your project.

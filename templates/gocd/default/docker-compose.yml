@@ -1,0 +1,55 @@
+services:
+  gocd:
+    image: gocd/gocd-server:v26.2.0@sha256:a82aa7f1ab23305bb44a94dd87f4f8223900c63029f16414b475e177d3c1f20e
+    restart: unless-stopped
+    volumes:
+      - gocd-data:/godata
+      - gocd-home:/home/go
+      - gocd-work:/go-working-dir
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8153/go/api/v1/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 300s
+
+  gocd-agent:
+    image: gocd/gocd-agent-wolfi:v26.2.0@sha256:cfd173a15f3fcf859a0dd8cb3092ea0d8efb1dd866fcff80d6a3826b7a5699aa
+    restart: unless-stopped
+    environment:
+      GO_SERVER_URL: http://gocd:8153/go
+    volumes:
+      - gocd-agent-data:/godata
+      - gocd-agent-home:/home/go
+      - gocd-agent-work:/go-working-dir
+    depends_on:
+      gocd:
+        condition: service_healthy
+
+  # GoCD starts with no sign-in and runs builds, so this gate asks for the password first.
+  # GoCD refuses Basic credentials while its own security is off, so the gate drops them.
+  gocd-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf '{\n\tadmin off\n\tservers {\n\t\ttrusted_proxies static private_ranges\n\t}\n}\n:8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy gocd:8153 {\n\t\theader_up -Authorization\n\t}\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      gocd:
+        condition: service_healthy
+
+volumes:
+  gocd-data: {}
+  gocd-home: {}
+  gocd-work: {}
+  gocd-agent-data: {}
+  gocd-agent-home: {}
+  gocd-agent-work: {}

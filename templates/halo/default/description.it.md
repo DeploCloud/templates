@@ -1,0 +1,1 @@
+Halo è un costruttore di siti web per blog, knowledge base e siti aziendali. Scrivi e pubblica dal suo pannello web, cambia l'aspetto con i temi e aggiungi funzioni con i plugin. Alla prima visita ti chiede di dare un nome al sito e di creare l'account amministratore.

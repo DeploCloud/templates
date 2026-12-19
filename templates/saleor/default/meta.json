@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run the back office of your online store: products, orders and customers, ready for any storefront.",
+  "category": "other",
+  "developedBy": {
+    "label": "Saleor Commerce",
+    "url": "https://saleor.io"
+  },
+  "links": {
+    "github": "https://github.com/saleor/saleor",
+    "website": "https://saleor.io",
+    "docs": [
+      "https://docs.saleor.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci prodotti, ordini e clienti del tuo negozio online e collegalo a qualsiasi vetrina web."
+    },
+    "es": {
+      "shortDescription": "Gestiona productos, pedidos y clientes de tu tienda online y conéctala a cualquier escaparate web."
+    },
+    "de": {
+      "shortDescription": "Verwalte Produkte, Bestellungen und Kunden deines Onlineshops und verbinde ihn mit jedem beliebigen Shop-Frontend."
+    },
+    "fr": {
+      "shortDescription": "Gérez les produits, les commandes et les clients de votre boutique en ligne, et connectez-la à n'importe quelle vitrine web."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie produtos, pedidos e clientes da sua loja virtual e conecte-a a qualquer vitrine web."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your web and mobile apps sign-in, a database, file storage and realtime updates from one backend.",
+  "category": "development",
+  "developedBy": {
+    "label": "Appwrite",
+    "url": "https://appwrite.io/"
+  },
+  "links": {
+    "github": "https://github.com/appwrite/appwrite",
+    "website": "https://appwrite.io/",
+    "docs": [
+      "https://appwrite.io/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue app web e mobile accesso utenti, database, archiviazione file e aggiornamenti in tempo reale da un unico backend."
+    },
+    "es": {
+      "shortDescription": "Dale a tus apps web y móviles inicio de sesión, base de datos, almacenamiento de archivos y tiempo real desde un solo backend."
+    },
+    "de": {
+      "shortDescription": "Gib deinen Web- und Mobile-Apps Anmeldung, eine Datenbank, Dateispeicher und Echtzeit-Updates aus einem einzigen Backend."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos applications web et mobiles connexion, base de données, stockage de fichiers et temps réel depuis un seul backend."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus apps web e mobile login, banco de dados, armazenamento de arquivos e atualizações em tempo real em um só backend."
+    }
+  }
+}

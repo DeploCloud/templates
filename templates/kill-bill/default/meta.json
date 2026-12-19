@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Bill your customers by subscription, with plans, invoices, payments and an admin page to manage them.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Kill Bill",
+    "url": "https://killbill.io"
+  },
+  "links": {
+    "github": "https://github.com/killbill/killbill",
+    "website": "https://killbill.io"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fattura i tuoi clienti in abbonamento, con piani, fatture, pagamenti e una pagina di amministrazione per gestirli."
+    },
+    "es": {
+      "shortDescription": "Cobra a tus clientes por suscripción, con planes, facturas, pagos y una página de administración para gestionarlos."
+    },
+    "de": {
+      "shortDescription": "Rechne deine Kunden per Abo ab, mit Tarifen, Rechnungen, Zahlungen und einer Admin-Seite zur Verwaltung."
+    },
+    "fr": {
+      "shortDescription": "Facturez vos clients par abonnement, avec offres, factures, paiements et une page d'administration pour tout gérer."
+    },
+    "pt-BR": {
+      "shortDescription": "Cobre seus clientes por assinatura, com planos, faturas, pagamentos e uma página de administração para gerenciá-los."
+    }
+  }
+}

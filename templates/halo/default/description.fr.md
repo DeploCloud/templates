@@ -1,0 +1,1 @@
+Halo est un outil de création de sites web pour les blogs, les bases de connaissances et les sites d'entreprise. Rédigez et publiez depuis son tableau de bord web, changez l'apparence avec des thèmes et ajoutez des fonctionnalités avec des extensions. Lors de la première visite, il vous demande de nommer votre site et de créer le compte administrateur.

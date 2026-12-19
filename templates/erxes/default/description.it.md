@@ -1,0 +1,1 @@
+erxes riunisce in un unico spazio di lavoro tutto ciò che riguarda i tuoi clienti: una casella condivisa per chat, email e messaggi, pipeline di vendita con trattative e preventivi, e attività e progetti per il team. Contatti e aziende sono condivisi tra tutte le sezioni, così ognuno vede la storia completa di un cliente. Alla prima visita crei l'account del proprietario.

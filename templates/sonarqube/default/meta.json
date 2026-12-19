@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Find bugs, security issues and messy code in your projects every time your build runs, with clear quality reports.",
+  "category": "development",
+  "developedBy": {
+    "label": "SonarSource",
+    "url": "https://www.sonarsource.com/"
+  },
+  "links": {
+    "github": "https://github.com/SonarSource/sonarqube",
+    "website": "https://www.sonarsource.com/products/sonarqube/",
+    "docs": [
+      "https://docs.sonarsource.com/sonarqube-community-build/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trova bug, problemi di sicurezza e codice disordinato nei tuoi progetti a ogni build, con report di qualità chiari."
+    },
+    "es": {
+      "shortDescription": "Encuentra errores, problemas de seguridad y código desordenado en tus proyectos en cada build, con informes de calidad claros."
+    },
+    "de": {
+      "shortDescription": "Finde Fehler, Sicherheitslücken und unsauberen Code in deinen Projekten bei jedem Build, mit klaren Qualitätsberichten."
+    },
+    "fr": {
+      "shortDescription": "Repérez bugs, failles de sécurité et code brouillon dans vos projets à chaque build, avec des rapports de qualité clairs."
+    },
+    "pt-BR": {
+      "shortDescription": "Encontre bugs, falhas de segurança e código bagunçado nos seus projetos a cada build, com relatórios de qualidade claros."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build a blog, a knowledge base or a company website, then shape it with themes and plugins.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Halo",
+    "url": "https://github.com/halo-dev"
+  },
+  "links": {
+    "github": "https://github.com/halo-dev/halo",
+    "website": "https://www.halo.run",
+    "docs": [
+      "https://docs.halo.run/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea un blog, una knowledge base o il sito della tua azienda, poi personalizzalo con temi e plugin."
+    },
+    "es": {
+      "shortDescription": "Crea un blog, una base de conocimiento o la web de tu empresa, y dale forma con temas y plugins."
+    },
+    "de": {
+      "shortDescription": "Erstelle einen Blog, eine Wissensdatenbank oder eine Firmenwebsite und gestalte sie mit Themes und Plugins."
+    },
+    "fr": {
+      "shortDescription": "Créez un blog, une base de connaissances ou un site d'entreprise, puis personnalisez-le avec des thèmes et des extensions."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie um blog, uma base de conhecimento ou o site da sua empresa e personalize tudo com temas e plugins."
+    }
+  }
+}

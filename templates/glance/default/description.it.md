@@ -1,0 +1,1 @@
+Glance riunisce i tuoi feed di notizie, il meteo, il calendario, Hacker News e le ultime release dei progetti che segui in un'unica pagina iniziale veloce. Parte con una home page già pronta che puoi usare da subito. Accedi come admin con la password che trovi nelle Variabili dell'App. Per aggiungere pagine e widget, modifica glance.yml nei File dell'App e rifai il deploy.

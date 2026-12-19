@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect feedback with link, website and in-app surveys, and follow the answers on live dashboards.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Formbricks",
+    "url": "https://formbricks.com"
+  },
+  "links": {
+    "github": "https://github.com/formbricks/formbricks",
+    "website": "https://formbricks.com",
+    "docs": [
+      "https://formbricks.com/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli feedback con sondaggi via link, sul sito o nella tua app, e segui le risposte su dashboard in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Recoge opiniones con encuestas por enlace, en tu web o dentro de tu app, y sigue las respuestas en paneles en tiempo real."
+    },
+    "de": {
+      "shortDescription": "Sammle Feedback mit Umfragen per Link, auf deiner Website oder in deiner App und verfolge die Antworten in Live-Dashboards."
+    },
+    "fr": {
+      "shortDescription": "Recueillez des avis avec des sondages par lien, sur votre site ou dans votre application, et suivez les réponses en temps réel."
+    },
+    "pt-BR": {
+      "shortDescription": "Colete feedback com pesquisas por link, no seu site ou no seu aplicativo e acompanhe as respostas em painéis em tempo real."
+    }
+  }
+}

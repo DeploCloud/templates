@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Add sign-in, user accounts and teams to the apps you build, and manage every user from one dashboard.",
+  "category": "security",
+  "developedBy": {
+    "label": "Hexclave",
+    "url": "https://github.com/hexclave"
+  },
+  "links": {
+    "github": "https://github.com/hexclave/hexclave",
+    "website": "https://hexclave.com",
+    "docs": [
+      "https://docs.hexclave.com/guides/getting-started/setup"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi accesso, account utente e team alle app che sviluppi, e gestisci tutti gli utenti da un'unica dashboard."
+    },
+    "es": {
+      "shortDescription": "Añade inicio de sesión, cuentas de usuario y equipos a las apps que creas, y gestiona a todos los usuarios desde un panel."
+    },
+    "de": {
+      "shortDescription": "Gib deinen eigenen Apps Anmeldung, Benutzerkonten und Teams und verwalte alle Nutzer in einem Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez connexion, comptes utilisateurs et équipes aux applications que vous créez, et gérez tous les utilisateurs depuis un tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione login, contas de usuário e equipes aos apps que você cria e gerencie todos os usuários em um único painel."
+    }
+  }
+}

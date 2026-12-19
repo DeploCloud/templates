@@ -1,0 +1,1 @@
+O MediaCMS é o seu próprio site de vídeos: envie vídeos, áudios e imagens, que são convertidos para tocar sem travar em qualquer dispositivo e organizados em categorias, tags e playlists que os visitantes podem navegar, pesquisar e comentar. Entre como admin com a senha das Variáveis do App; novas contas são criadas pelo administrador.

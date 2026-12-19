@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Bill your customers for what they use, with pricing plans, usage tracking, invoices and prepaid wallets.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Lago",
+    "url": "https://getlago.com/"
+  },
+  "links": {
+    "github": "https://github.com/getlago/lago",
+    "website": "https://getlago.com/",
+    "docs": [
+      "https://getlago.com/docs/guide/introduction/welcome-to-lago"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fattura ai tuoi clienti quello che usano, con piani tariffari, misurazione dei consumi, fatture e portafogli prepagati."
+    },
+    "es": {
+      "shortDescription": "Cobra a tus clientes por lo que usan, con planes de precios, seguimiento del uso, facturas y monederos de prepago."
+    },
+    "de": {
+      "shortDescription": "Rechne mit deinen Kunden nach Nutzung ab, mit Preisplänen, Verbrauchsmessung, Rechnungen und Prepaid-Guthaben."
+    },
+    "fr": {
+      "shortDescription": "Facturez vos clients selon leur usage, avec des offres tarifaires, le suivi de la consommation, des factures et des portefeuilles prépayés."
+    },
+    "pt-BR": {
+      "shortDescription": "Cobre seus clientes pelo que eles usam, com planos de preços, medição de uso, faturas e carteiras pré-pagas."
+    }
+  }
+}

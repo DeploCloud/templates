@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send quotes and invoices, get paid online and track expenses and time, with a portal for your clients.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Invoice Ninja",
+    "url": "https://invoiceninja.com"
+  },
+  "links": {
+    "github": "https://github.com/invoiceninja/invoiceninja",
+    "website": "https://invoiceninja.com",
+    "docs": [
+      "https://invoiceninja.github.io/docs/user-guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia preventivi e fatture, incassa online e tieni traccia di spese e ore, con un portale per i tuoi clienti."
+    },
+    "es": {
+      "shortDescription": "Envía presupuestos y facturas, cobra en línea y controla gastos y horas, con un portal para tus clientes."
+    },
+    "de": {
+      "shortDescription": "Verschicke Angebote und Rechnungen, werde online bezahlt und erfasse Ausgaben und Zeiten, mit einem Kundenportal."
+    },
+    "fr": {
+      "shortDescription": "Envoyez devis et factures, encaissez en ligne et suivez dépenses et temps, avec un portail pour vos clients."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie orçamentos e faturas, receba online e acompanhe despesas e horas, com um portal para seus clientes."
+    }
+  }
+}

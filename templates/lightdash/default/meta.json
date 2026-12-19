@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Explore your company data, build charts and share dashboards with your team, straight from your dbt metrics.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Lightdash",
+    "url": "https://github.com/lightdash"
+  },
+  "links": {
+    "github": "https://github.com/lightdash/lightdash",
+    "website": "https://www.lightdash.com",
+    "docs": [
+      "https://docs.lightdash.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esplora i dati aziendali, crea grafici e condividi dashboard con il tuo team, partendo dalle metriche di dbt."
+    },
+    "es": {
+      "shortDescription": "Explora los datos de tu empresa, crea gráficos y comparte paneles con tu equipo, directamente desde tus métricas de dbt."
+    },
+    "de": {
+      "shortDescription": "Erkunde Unternehmensdaten, erstelle Diagramme und teile Dashboards mit deinem Team, direkt aus deinen dbt-Metriken."
+    },
+    "fr": {
+      "shortDescription": "Explorez les données de votre entreprise, créez des graphiques et partagez des tableaux de bord, à partir de vos métriques dbt."
+    },
+    "pt-BR": {
+      "shortDescription": "Explore os dados da empresa, crie gráficos e compartilhe painéis com sua equipe, direto das suas métricas do dbt."
+    }
+  }
+}

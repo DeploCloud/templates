@@ -1,0 +1,97 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your apps a realtime database with sign-in, permissions and file storage, managed from your own dashboard.",
+  "category": "database",
+  "developedBy": {
+    "label": "Instant",
+    "url": "https://www.instantdb.com"
+  },
+  "links": {
+    "github": "https://github.com/instantdb/instant",
+    "website": "https://www.instantdb.com/",
+    "docs": [
+      "https://www.instantdb.com/docs"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "RESEND_TOKEN",
+      "label": "Resend API key",
+      "help": "Create one at resend.com, under API Keys, once your sending domain is verified there.",
+      "secret": true
+    },
+    {
+      "env": "EMAIL_SENDER",
+      "label": "Sender email address",
+      "help": "An address on the domain you verified in Resend, such as login@example.com: sign-in codes come from it.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue app un database in tempo reale con accesso, permessi e archiviazione dei file, gestito dalla tua dashboard.",
+      "inputs": {
+        "RESEND_TOKEN": {
+          "label": "Chiave API di Resend",
+          "help": "Creane una su resend.com, nella sezione API Keys, dopo aver verificato lì il tuo dominio di invio."
+        },
+        "EMAIL_SENDER": {
+          "label": "Indirizzo email del mittente",
+          "help": "Un indirizzo del dominio che hai verificato su Resend, come login@example.com: i codici di accesso partono da lì."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Dale a tus apps una base de datos en tiempo real con inicio de sesión, permisos y archivos, gestionada desde tu propio panel.",
+      "inputs": {
+        "RESEND_TOKEN": {
+          "label": "Clave API de Resend",
+          "help": "Crea una en resend.com, en API Keys, cuando tu dominio de envío esté verificado allí."
+        },
+        "EMAIL_SENDER": {
+          "label": "Email del remitente",
+          "help": "Una dirección del dominio que verificaste en Resend, como login@example.com: los códigos de acceso salen desde ella."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Gib deinen Apps eine Echtzeit-Datenbank mit Anmeldung, Berechtigungen und Dateispeicher, verwaltet im eigenen Dashboard.",
+      "inputs": {
+        "RESEND_TOKEN": {
+          "label": "Resend-API-Schlüssel",
+          "help": "Erstelle einen auf resend.com unter API Keys, sobald deine Absender-Domain dort verifiziert ist."
+        },
+        "EMAIL_SENDER": {
+          "label": "Absender-E-Mail-Adresse",
+          "help": "Eine Adresse auf der Domain, die du in Resend verifiziert hast, etwa login@example.com: Anmeldecodes kommen von ihr."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos apps une base de données en temps réel avec connexion, permissions et fichiers, gérée depuis votre tableau de bord.",
+      "inputs": {
+        "RESEND_TOKEN": {
+          "label": "Clé API Resend",
+          "help": "Créez-en une sur resend.com, dans API Keys, une fois votre domaine d'envoi vérifié chez Resend."
+        },
+        "EMAIL_SENDER": {
+          "label": "Adresse e-mail de l'expéditeur",
+          "help": "Une adresse du domaine que vous avez vérifié dans Resend, par exemple login@example.com : les codes de connexion partent de celle-ci."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus apps um banco de dados em tempo real com login, permissões e arquivos, gerenciado no seu próprio painel.",
+      "inputs": {
+        "RESEND_TOKEN": {
+          "label": "Chave de API do Resend",
+          "help": "Crie uma em resend.com, em API Keys, depois que seu domínio de envio estiver verificado lá."
+        },
+        "EMAIL_SENDER": {
+          "label": "E-mail do remetente",
+          "help": "Um endereço do domínio que você verificou no Resend, como login@example.com: os códigos de acesso saem dele."
+        }
+      }
+    }
+  }
+}

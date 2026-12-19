@@ -1,0 +1,63 @@
+services:
+  local-deep-research:
+    image: localdeepresearch/local-deep-research:2.0.8@sha256:66e45c8b2a30157f7df11a41506550acac3c27f3d385a0e4aca53dd315966eda
+    restart: unless-stopped
+    stop_grace_period: 60s
+    expose:
+      - 5000
+    environment:
+      LDR_WEB_HOST: 0.0.0.0
+      LDR_WEB_PORT: 5000
+      LDR_DATA_DIR: /data
+      TRUST_PROXY_HEADERS: "true"
+      LDR_LLM_PROVIDER: ${LDR_LLM_PROVIDER}
+      LDR_LLM_MODEL: ${LDR_LLM_MODEL}
+      LDR_LLM_OPENAI_API_KEY: ${OPENAI_API_KEY}
+      LDR_SEARCH_ENGINE_WEB_SEARXNG_DEFAULT_PARAMS_INSTANCE_URL: http://local-deep-research-searxng:8080
+    volumes:
+      - ldr-data:/data
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      local-deep-research-searxng:
+        condition: service_healthy
+
+  # closes sign-ups as soon as the first account exists, read live from LDR's server_config.json
+  local-deep-research-signup-lock:
+    image: busybox:1.38.0@sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
+    restart: unless-stopped
+    command:
+      - sh
+      - -c
+      - |
+        while true; do
+          if [ ! -f /data/server_config.json ] && ls /data/encrypted_databases/ldr_user_*.db >/dev/null 2>&1; then
+            echo '{"allow_registrations": false}' > /data/server_config.json.tmp
+            mv /data/server_config.json.tmp /data/server_config.json
+          fi
+          sleep 2
+        done
+    volumes:
+      - ldr-data:/data
+
+  local-deep-research-searxng:
+    image: searxng/searxng:2026.11.18-b867c56a5@sha256:6012a064924a032969a2e7989d66971803f126a237a2fb6c62f10ae3d82093e1
+    restart: unless-stopped
+    environment:
+      SEARXNG_SECRET: ${SEARXNG_SECRET}
+    volumes:
+      - searxng-config:/etc/searxng
+      - searxng-cache:/var/cache/searxng
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/healthz"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  ldr-data: {}
+  searxng-config: {}
+  searxng-cache: {}

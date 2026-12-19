@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build, test and release your code through visual pipelines you follow step by step, with a build agent included.",
+  "category": "development",
+  "developedBy": {
+    "label": "GoCD",
+    "url": "https://www.gocd.org/"
+  },
+  "links": {
+    "github": "https://github.com/gocd/gocd",
+    "website": "https://www.gocd.org/",
+    "docs": [
+      "https://docs.gocd.org/current/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Compila, testa e rilascia il tuo codice con pipeline visive da seguire passo passo, con un agente di build incluso."
+    },
+    "es": {
+      "shortDescription": "Compila, prueba y publica tu código con pipelines visuales que sigues paso a paso, con un agente de build incluido."
+    },
+    "de": {
+      "shortDescription": "Baue, teste und veröffentliche deinen Code mit visuellen Pipelines, die du Schritt für Schritt verfolgst, inklusive Build-Agent."
+    },
+    "fr": {
+      "shortDescription": "Compilez, testez et publiez votre code avec des pipelines visuels suivis étape par étape, agent de build inclus."
+    },
+    "pt-BR": {
+      "shortDescription": "Compile, teste e publique seu código com pipelines visuais que você acompanha passo a passo, com um agente de build incluso."
+    }
+  }
+}

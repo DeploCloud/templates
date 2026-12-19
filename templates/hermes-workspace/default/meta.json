@@ -1,0 +1,71 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with an AI agent that remembers you, works on files, runs scheduled tasks and learns new skills, all from your browser.",
+  "category": "ai",
+  "developedBy": {
+    "label": "outsourc-e",
+    "url": "https://github.com/outsourc-e"
+  },
+  "links": {
+    "github": "https://github.com/outsourc-e/hermes-workspace",
+    "website": "https://hermes-workspace.com",
+    "docs": [
+      "https://hermes-agent.nousresearch.com/docs"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "OPENROUTER_API_KEY",
+      "label": "OpenRouter API key",
+      "help": "Create one at openrouter.ai, under Settings and then Keys.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con un agente IA che si ricorda di te, lavora sui file, esegue attività pianificate e impara nuove abilità, dal browser.",
+      "inputs": {
+        "OPENROUTER_API_KEY": {
+          "label": "Chiave API di OpenRouter",
+          "help": "Creane una su openrouter.ai, in Settings e poi Keys."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Chatea con un agente de IA que te recuerda, trabaja con archivos, ejecuta tareas programadas y aprende habilidades, desde el navegador.",
+      "inputs": {
+        "OPENROUTER_API_KEY": {
+          "label": "Clave de API de OpenRouter",
+          "help": "Crea una en openrouter.ai, en Settings y luego Keys."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Chatte mit einem KI-Agenten, der sich an dich erinnert, mit Dateien arbeitet, geplante Aufgaben ausführt und Neues lernt.",
+      "inputs": {
+        "OPENROUTER_API_KEY": {
+          "label": "OpenRouter-API-Schlüssel",
+          "help": "Erstelle einen auf openrouter.ai unter Settings und dann Keys."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Discutez avec un agent IA qui se souvient de vous, travaille sur des fichiers, lance des tâches planifiées et apprend, depuis le navigateur.",
+      "inputs": {
+        "OPENROUTER_API_KEY": {
+          "label": "Clé API OpenRouter",
+          "help": "Créez-en une sur openrouter.ai, dans Settings puis Keys."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com um agente de IA que lembra de você, trabalha com arquivos, roda tarefas agendadas e aprende habilidades, no navegador.",
+      "inputs": {
+        "OPENROUTER_API_KEY": {
+          "label": "Chave de API da OpenRouter",
+          "help": "Crie uma em openrouter.ai, em Settings e depois Keys."
+        }
+      }
+    }
+  }
+}

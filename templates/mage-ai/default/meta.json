@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build, schedule and monitor data pipelines in Python, SQL or R from a notebook-style editor.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Mage",
+    "url": "https://github.com/mage-ai"
+  },
+  "links": {
+    "github": "https://github.com/mage-ai/mage-ai",
+    "website": "https://www.mage.ai",
+    "docs": [
+      "https://docs.mage.ai/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea, pianifica e monitora pipeline di dati in Python, SQL o R da un editor in stile notebook."
+    },
+    "es": {
+      "shortDescription": "Crea, programa y supervisa pipelines de datos en Python, SQL o R desde un editor tipo notebook."
+    },
+    "de": {
+      "shortDescription": "Baue, plane und überwache Datenpipelines in Python, SQL oder R in einem Editor im Notebook-Stil."
+    },
+    "fr": {
+      "shortDescription": "Créez, planifiez et suivez des pipelines de données en Python, SQL ou R depuis un éditeur façon notebook."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie, agende e acompanhe pipelines de dados em Python, SQL ou R em um editor no estilo notebook."
+    }
+  }
+}

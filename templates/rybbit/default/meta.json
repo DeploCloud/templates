@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See who visits your websites and what they do there, with live dashboards, funnels and session replays.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Rybbit",
+    "url": "https://github.com/rybbit-io"
+  },
+  "links": {
+    "github": "https://github.com/rybbit-io/rybbit",
+    "website": "https://rybbit.com/",
+    "docs": [
+      "https://rybbit.com/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi visita i tuoi siti e cosa ci fa, con dashboard in tempo reale, funnel e registrazioni delle sessioni."
+    },
+    "es": {
+      "shortDescription": "Descubre quién visita tus sitios web y qué hace en ellos, con paneles en tiempo real, embudos y grabaciones de sesiones."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer deine Websites besucht und was dort passiert, mit Live-Dashboards, Funnels und Sitzungsaufzeichnungen."
+    },
+    "fr": {
+      "shortDescription": "Découvrez qui visite vos sites et ce qu'il y fait, avec des tableaux de bord en direct, des entonnoirs et des replays de sessions."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem visita seus sites e o que faz neles, com painéis ao vivo, funis e gravações de sessões."
+    }
+  }
+}

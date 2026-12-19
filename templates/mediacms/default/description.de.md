@@ -1,0 +1,1 @@
+MediaCMS ist deine eigene Videoseite: Lade Videos, Audio und Bilder hoch, die für flüssiges Abspielen auf jedem Gerät umgewandelt und in Kategorien, Tags und Playlists geordnet werden, die Besucher durchstöbern, durchsuchen und kommentieren können. Melde dich als admin mit dem Passwort aus den Variablen der App an; neue Konten legt der Administrator an.

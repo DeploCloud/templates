@@ -1,0 +1,1 @@
+Mage ti permette di costruire pipeline di dati in un editor in stile notebook: scrivi blocchi in Python, SQL o R, prendi i dati dalle tue fonti, poi pianifica le esecuzioni e guarda come vanno. Accedi come admin@admin.com con la password che trovi nelle Variabili dell'App. Il primo avvio richiede qualche minuto mentre crea il tuo progetto.

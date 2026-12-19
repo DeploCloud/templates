@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep files in your own S3-compatible storage and manage them from a web file manager.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Juicedata",
+    "url": "https://github.com/juicedata"
+  },
+  "links": {
+    "github": "https://github.com/juicedata/juicefs",
+    "website": "https://juicefs.com",
+    "docs": [
+      "https://juicefs.com/docs/community/guide/gateway"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni i tuoi file in uno spazio compatibile con S3 tutto tuo e gestiscili da un file manager web."
+    },
+    "es": {
+      "shortDescription": "Guarda tus archivos en tu propio almacenamiento compatible con S3 y gestiónalos desde un gestor de archivos web."
+    },
+    "de": {
+      "shortDescription": "Bewahre Dateien in deinem eigenen S3-kompatiblen Speicher auf und verwalte sie in einem Web-Dateimanager."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos fichiers dans votre propre stockage compatible S3 et gérez-les depuis un gestionnaire de fichiers web."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde arquivos no seu próprio armazenamento compatível com S3 e gerencie tudo em um gerenciador de arquivos web."
+    }
+  }
+}

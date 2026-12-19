@@ -1,0 +1,1 @@
+Tube Archivist keeps your own copy of the YouTube channels and playlists you follow. Subscribe once and it fetches new videos on a schedule, then lets you search, organize and watch everything in its player, with your progress remembered. Sign in as admin with the password from the App's Variables. The first start takes a few minutes while it prepares its search.

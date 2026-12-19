@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own video site to upload, stream and organise videos into categories and playlists for your viewers.",
+  "category": "media",
+  "developedBy": {
+    "label": "MediaCMS",
+    "url": "https://github.com/mediacms-io"
+  },
+  "links": {
+    "github": "https://github.com/mediacms-io/mediacms",
+    "website": "https://mediacms.io",
+    "docs": [
+      "https://github.com/mediacms-io/mediacms/blob/main/docs/user_docs.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci il tuo sito di video per caricare, trasmettere e organizzare i video in categorie e playlist per chi guarda."
+    },
+    "es": {
+      "shortDescription": "Ten tu propio sitio de videos para subir, reproducir y organizar videos en categorías y listas para tu público."
+    },
+    "de": {
+      "shortDescription": "Betreibe deine eigene Videoseite, um Videos hochzuladen, zu streamen und in Kategorien und Playlists zu ordnen."
+    },
+    "fr": {
+      "shortDescription": "Gérez votre propre site vidéo pour mettre en ligne, diffuser et classer vos vidéos en catégories et playlists."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha seu próprio site de vídeos para enviar, transmitir e organizar vídeos em categorias e playlists para o público."
+    }
+  }
+}

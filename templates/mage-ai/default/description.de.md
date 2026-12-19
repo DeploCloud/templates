@@ -1,0 +1,1 @@
+Mit Mage baust du Datenpipelines in einem Editor im Notebook-Stil: Schreib Blöcke in Python, SQL oder R, hol Daten aus deinen Quellen, plane dann die Ausführungen und behalte sie im Blick. Melde dich als admin@admin.com mit dem Passwort aus den Variablen der App an. Der erste Start dauert ein paar Minuten, während dein Projekt angelegt wird.

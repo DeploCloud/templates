@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Build AI agents and automated workflows on a visual canvas, then run, schedule and monitor them with your team.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Sim",
+    "url": "https://github.com/simstudioai"
+  },
+  "links": {
+    "github": "https://github.com/simstudioai/sim",
+    "website": "https://www.sim.ai",
+    "docs": ["https://docs.sim.ai"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea agenti AI e workflow automatici su una tela visuale, poi eseguili, pianificali e monitorali con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Crea agentes de IA y flujos automáticos en un lienzo visual, y luego ejecútalos, prográmalos y supervísalos con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Baue KI-Agenten und automatisierte Workflows auf einer visuellen Arbeitsfläche, führe sie aus, plane und überwache sie im Team."
+    },
+    "fr": {
+      "shortDescription": "Créez des agents IA et des workflows automatisés sur un canevas visuel, puis exécutez-les, planifiez-les et suivez-les en équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie agentes de IA e fluxos automatizados em uma tela visual, depois execute, agende e monitore tudo com sua equipe."
+    }
+  }
+}

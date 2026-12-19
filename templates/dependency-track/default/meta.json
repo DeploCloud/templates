@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Find vulnerable, outdated and badly licensed components in the software you build, and stay alerted as new issues appear.",
+  "category": "security",
+  "developedBy": {
+    "label": "OWASP Dependency-Track",
+    "url": "https://github.com/DependencyTrack"
+  },
+  "links": {
+    "github": "https://github.com/DependencyTrack/dependency-track",
+    "website": "https://dependencytrack.org/",
+    "docs": [
+      "https://dependencytrack.github.io/docs/next/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trova componenti vulnerabili, obsoleti o con licenze problematiche nel software che sviluppi e ricevi avvisi sui nuovi problemi."
+    },
+    "es": {
+      "shortDescription": "Encuentra componentes vulnerables, obsoletos o con licencias problemáticas en el software que creas y recibe avisos de nuevos fallos."
+    },
+    "de": {
+      "shortDescription": "Finde verwundbare, veraltete und falsch lizenzierte Komponenten in deiner Software und werde bei neuen Problemen gewarnt."
+    },
+    "fr": {
+      "shortDescription": "Repérez les composants vulnérables, obsolètes ou mal licenciés de vos logiciels, et soyez alerté des nouveaux problèmes."
+    },
+    "pt-BR": {
+      "shortDescription": "Encontre componentes vulneráveis, desatualizados ou com licenças problemáticas no software que você cria e receba alertas."
+    }
+  }
+}

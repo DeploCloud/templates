@@ -1,0 +1,70 @@
+{
+  "name": "Default",
+  "shortDescription": "Ask a question and get a researched report with sources, built from web searches and academic papers.",
+  "category": "ai",
+  "developedBy": {
+    "label": "LearningCircuit",
+    "url": "https://github.com/LearningCircuit"
+  },
+  "links": {
+    "github": "https://github.com/LearningCircuit/local-deep-research",
+    "docs": [
+      "https://github.com/LearningCircuit/local-deep-research/blob/main/docs/features.md"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "OPENAI_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com, under API keys.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Fai una domanda e ricevi un report documentato con le fonti, costruito da ricerche sul web e articoli accademici.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com, nella sezione API keys."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Haz una pregunta y recibe un informe investigado con fuentes, elaborado a partir de búsquedas web y artículos académicos.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clave API de OpenAI",
+          "help": "Crea una en platform.openai.com, en el apartado API keys."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Stell eine Frage und erhalte einen recherchierten Bericht mit Quellen aus Websuchen und wissenschaftlichen Artikeln.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Posez une question et recevez un rapport documenté avec ses sources, issu de recherches web et d'articles scientifiques.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clé API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, dans la section API keys."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Faça uma pergunta e receba um relatório pesquisado com fontes, montado a partir de buscas na web e artigos acadêmicos.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys."
+        }
+      }
+    }
+  }
+}
