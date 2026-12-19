@@ -173,6 +173,12 @@ argument. JSON output is an array of issues with `path`, `field`, and
 and `2` if validation cannot complete.
 The [third-party notices](bin/THIRD_PARTY_NOTICES.txt) are bundled with the executables.
 
+## Storefront covers
+
+`storefront/<template>.webp` is the 2400x1200 banner cover for the template's
+story on the Templates page: a generated background with the app's real UI in a
+browser window, and no text.
+
 ## License
 
 **[MIT](LICENSE)** © 2026 DeploCloud.
