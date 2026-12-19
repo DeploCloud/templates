@@ -1,0 +1,1 @@
+Radarr guarda a lista dos filmes que você quer, acompanha quando eles saem e busca cada um na qualidade que você prefere. Conecte nas configurações os indexadores e o cliente de download que você usa, e ele escolhe a melhor versão, renomeia e guarda na pasta dos seus filmes. No primeiro acesso, você escolhe o nome de usuário e a senha que o protegem.

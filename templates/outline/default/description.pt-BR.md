@@ -1,0 +1,1 @@
+O Outline é uma wiki compartilhada onde sua equipe escreve, organiza e encontra seus documentos, com edição colaborativa em tempo real e busca rápida. Na primeira visita, entre como admin@example.com com a senha que está nas Variáveis da App. Essa conta se torna a administradora do espaço de trabalho.

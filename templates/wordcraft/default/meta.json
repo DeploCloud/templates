@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and edit Word documents in your browser, with styles, tables, track changes and PDF export.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/wordcraft",
+    "website": "https://getartcraft.com/apps/wordcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi e modifica documenti Word nel browser, con stili, tabelle, revisioni ed esportazione in PDF."
+    },
+    "es": {
+      "shortDescription": "Escribe y edita documentos de Word en tu navegador, con estilos, tablas, control de cambios y exportación a PDF."
+    },
+    "de": {
+      "shortDescription": "Schreibe und bearbeite Word-Dokumente im Browser, mit Formatvorlagen, Tabellen, Änderungsverfolgung und PDF-Export."
+    },
+    "fr": {
+      "shortDescription": "Rédigez et modifiez des documents Word dans votre navigateur, avec styles, tableaux, suivi des modifications et export PDF."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e edite documentos do Word no navegador, com estilos, tabelas, controle de alterações e exportação para PDF."
+    }
+  }
+}

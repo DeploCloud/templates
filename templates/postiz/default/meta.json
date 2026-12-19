@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan, schedule and publish posts to all your social channels from one calendar, together with your team.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Gitroom",
+    "url": "https://github.com/gitroomhq"
+  },
+  "links": {
+    "github": "https://github.com/gitroomhq/postiz-app",
+    "website": "https://postiz.com",
+    "docs": [
+      "https://docs.postiz.com/general/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica, programma e pubblica post su tutti i tuoi canali social da un unico calendario, insieme al tuo team."
+    },
+    "es": {
+      "shortDescription": "Planifica, programa y publica posts en todas tus redes sociales desde un único calendario, junto con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Plane, terminiere und veröffentliche Beiträge für all deine Social-Media-Kanäle aus einem Kalender, gemeinsam mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Planifiez, programmez et publiez vos posts sur tous vos réseaux sociaux depuis un seul calendrier, avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje, agende e publique posts em todas as suas redes sociais a partir de um único calendário, junto com o seu time."
+    }
+  }
+}

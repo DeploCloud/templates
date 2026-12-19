@@ -1,0 +1,1 @@
+LiteLLM puts the AI models you use, from OpenAI, Anthropic, Google and over a hundred other providers, behind one OpenAI-compatible address. Give each person or app its own key, set budgets and rate limits, and see what every request costs in one dashboard. Sign in as admin with the password from the App's Variables, then add your AI providers and their keys from the dashboard.

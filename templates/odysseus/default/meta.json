@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with AI, run agents and deep research, and keep your documents, email, notes and calendar in one private workspace.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Odysseus",
+    "url": "https://github.com/odysseus-dev"
+  },
+  "links": {
+    "github": "https://github.com/odysseus-dev/odysseus",
+    "website": "https://odysseus-dev.github.io/odysseus/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con l'AI, avvia agenti e ricerche approfondite e tieni documenti, email, note e calendario in un unico spazio privato."
+    },
+    "es": {
+      "shortDescription": "Chatea con IA, lanza agentes e investigaciones a fondo y ten tus documentos, correo, notas y calendario en un espacio privado."
+    },
+    "de": {
+      "shortDescription": "Chatte mit KI, starte Agenten und gründliche Recherchen und halte Dokumente, E-Mails, Notizen und Kalender an einem privaten Ort."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec l'IA, lancez des agents et des recherches approfondies, et gardez documents, e-mails, notes et agenda dans un espace privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com IA, rode agentes e pesquisas aprofundadas e mantenha documentos, e-mails, notas e agenda em um espaço privado."
+    }
+  }
+}

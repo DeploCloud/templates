@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Share files with a short download link: drop a file on the page and send the link to anyone.",
+  "category": "storage",
+  "developedBy": {
+    "label": "dutchcoders",
+    "url": "https://github.com/dutchcoders"
+  },
+  "links": {
+    "github": "https://github.com/dutchcoders/transfer.sh"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi file con un link di download breve: trascina un file sulla pagina e invia il link a chi vuoi."
+    },
+    "es": {
+      "shortDescription": "Comparte archivos con un enlace de descarga corto: arrastra un archivo a la página y envía el enlace a quien quieras."
+    },
+    "de": {
+      "shortDescription": "Teile Dateien über einen kurzen Download-Link: Zieh eine Datei auf die Seite und schick den Link an wen du willst."
+    },
+    "fr": {
+      "shortDescription": "Partagez des fichiers avec un lien de téléchargement court : déposez un fichier sur la page et envoyez le lien à qui vous voulez."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe arquivos com um link de download curto: arraste um arquivo para a página e envie o link para quem quiser."
+    }
+  }
+}

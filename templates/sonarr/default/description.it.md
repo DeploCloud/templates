@@ -1,0 +1,1 @@
+Sonarr tiene traccia delle serie TV che segui, mostra i prossimi episodi in un calendario e recupera ogni nuovo episodio appena va in onda. Collega nelle impostazioni gli indexer e il client di download che usi, e lui sceglie la release migliore e la archivia nella cartella delle tue serie. Alla prima apertura scegli il nome utente e la password che lo proteggono.

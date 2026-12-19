@@ -1,0 +1,1 @@
+O Unleash permite que sua equipe ative e desative recursos nos seus apps sem publicar uma nova versão, libere-os aos poucos para uma parte dos seus usuários e faça experimentos A/B. Gerencie flags e projetos pelo painel e depois conecte seus apps com os SDKs do Unleash usando os tokens de API que você cria lá. Entre como admin com a senha que está nas Variáveis do App.

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse and try out any API from its OpenAPI definition, in interactive documentation right in your browser.",
+  "category": "development",
+  "developedBy": {
+    "label": "SmartBear",
+    "url": "https://github.com/swagger-api"
+  },
+  "links": {
+    "github": "https://github.com/swagger-api/swagger-ui",
+    "website": "https://swagger.io/open-source/swagger-ui/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esplora e prova qualsiasi API a partire dalla sua definizione OpenAPI, con documentazione interattiva direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Explora y prueba cualquier API a partir de su definición OpenAPI, con documentación interactiva directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Erkunde und teste jede API anhand ihrer OpenAPI-Definition, in einer interaktiven Dokumentation direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Parcourez et testez n'importe quelle API depuis sa définition OpenAPI, grâce à une documentation interactive dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Explore e teste qualquer API a partir da definição OpenAPI dela, em uma documentação interativa direto no navegador."
+    }
+  }
+}

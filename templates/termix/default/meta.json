@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach all your servers from the browser with SSH terminals, a file manager, live metrics and tunnels in one place.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Termix",
+    "url": "https://github.com/Termix-SSH"
+  },
+  "links": {
+    "github": "https://github.com/Termix-SSH/Termix",
+    "website": "https://termix.site/",
+    "docs": [
+      "https://docs.termix.site/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi tutti i tuoi server dal browser con terminali SSH, file manager, metriche in tempo reale e tunnel in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Accede a todos tus servidores desde el navegador con terminales SSH, gestor de archivos, métricas en vivo y túneles en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Erreiche alle deine Server im Browser, mit SSH-Terminals, Dateimanager, Live-Metriken und Tunneln an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Accédez à tous vos serveurs depuis le navigateur avec terminaux SSH, gestionnaire de fichiers, métriques en direct et tunnels."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse todos os seus servidores pelo navegador com terminais SSH, gerenciador de arquivos, métricas ao vivo e túneis em um só lugar."
+    }
+  }
+}

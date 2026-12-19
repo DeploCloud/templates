@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Create and manage MariaDB databases from your browser: browse tables, edit rows, run SQL and import or export dumps.",
+  "category": "database",
+  "developedBy": {
+    "label": "phpMyAdmin",
+    "url": "https://www.phpmyadmin.net/"
+  },
+  "links": {
+    "github": "https://github.com/phpmyadmin/phpmyadmin",
+    "website": "https://www.phpmyadmin.net/",
+    "docs": [
+      "https://docs.phpmyadmin.net/en/latest/user.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea e gestisci database MariaDB dal browser: sfoglia tabelle, modifica righe, esegui SQL e importa o esporta dump."
+    },
+    "es": {
+      "shortDescription": "Crea y administra bases de datos MariaDB desde el navegador: explora tablas, edita filas, ejecuta SQL e importa o exporta volcados."
+    },
+    "de": {
+      "shortDescription": "Erstelle und verwalte MariaDB-Datenbanken im Browser: Tabellen durchsuchen, Zeilen bearbeiten, SQL ausführen, Dumps übertragen."
+    },
+    "fr": {
+      "shortDescription": "Créez et gérez des bases MariaDB dans votre navigateur : tables, lignes, requêtes SQL, import et export de dumps."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie e gerencie bancos de dados MariaDB no navegador: navegue nas tabelas, edite linhas, rode SQL e importe ou exporte dumps."
+    }
+  }
+}

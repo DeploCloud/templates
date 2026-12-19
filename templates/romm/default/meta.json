@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize your retro game collection with covers and details, and play classic consoles right in the browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "RomM",
+    "url": "https://github.com/rommapp"
+  },
+  "links": {
+    "github": "https://github.com/rommapp/romm",
+    "website": "https://romm.app",
+    "docs": [
+      "https://docs.romm.app/latest/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza la tua collezione di giochi retro con copertine e dettagli e gioca alle console classiche nel browser."
+    },
+    "es": {
+      "shortDescription": "Organiza tu colección de juegos retro con portadas y detalles, y juega a consolas clásicas en el navegador."
+    },
+    "de": {
+      "shortDescription": "Ordne deine Retro-Spielesammlung mit Covern und Details und spiele klassische Konsolen direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Organisez votre collection de jeux rétro avec jaquettes et détails, et jouez aux consoles classiques dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize sua coleção de jogos retrô com capas e detalhes e jogue consoles clássicos direto no navegador."
+    }
+  }
+}

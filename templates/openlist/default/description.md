@@ -1,0 +1,1 @@
+OpenList gathers your cloud drives and storage accounts into one web page where you can browse, preview, search and share your files. Add storages such as Google Drive, OneDrive, Dropbox or an S3 bucket from the admin page, then open your files in the browser or connect them to your devices over WebDAV. Sign in as admin with the password from the App's Variables.

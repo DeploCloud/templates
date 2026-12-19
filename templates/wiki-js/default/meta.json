@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and organize your team's knowledge in a wiki with visual and Markdown editors and live collaboration.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Requarks",
+    "url": "https://github.com/requarks"
+  },
+  "links": {
+    "github": "https://github.com/requarks/wiki",
+    "website": "https://js.wiki",
+    "docs": [
+      "https://docs.js.wiki/guide/basics"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi e organizza le conoscenze del tuo team in un wiki con editor visuale e Markdown e collaborazione in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Escribe y organiza el conocimiento de tu equipo en una wiki con editor visual y Markdown y colaboración en tiempo real."
+    },
+    "de": {
+      "shortDescription": "Schreib und ordne das Wissen deines Teams in einem Wiki mit visuellem und Markdown-Editor und Zusammenarbeit in Echtzeit."
+    },
+    "fr": {
+      "shortDescription": "Rédigez et organisez les connaissances de votre équipe dans un wiki avec éditeurs visuel et Markdown et collaboration en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e organize o conhecimento da sua equipe em uma wiki com editores visual e Markdown e colaboração em tempo real."
+    }
+  }
+}

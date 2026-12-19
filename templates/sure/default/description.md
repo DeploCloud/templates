@@ -1,0 +1,1 @@
+Sure brings all your money into one place: track your accounts, net worth, budgets and spending, and import transactions from your bank's exports. On first visit you create your account, and the first one becomes the administrator. Sign-ups stay open until you switch them to invite-only or closed in Settings.

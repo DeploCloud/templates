@@ -1,0 +1,59 @@
+[variables]
+secret_key = "${hash:64}"
+utils_secret = "${secret:32}"
+client_secret = "${secret:32}"
+postgres_password = "${password:32}"
+
+[config.env]
+OUTLINE_URL = "https://${domain}"
+OUTLINE_ADMIN_EMAIL = "${email}"
+OUTLINE_ADMIN_PASSWORD = "${password:16}"
+OUTLINE_SECRET_KEY = "${secret_key}"
+OUTLINE_UTILS_SECRET = "${utils_secret}"
+OUTLINE_OIDC_CLIENT_SECRET = "${client_secret}"
+OUTLINE_POSTGRES_PASSWORD = "${postgres_password}"
+
+[[config.domains]]
+serviceName = "outline"
+port = 3_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "dex"
+port = 5_556
+host = "${domain}"
+path = "/dex"
+
+[[config.mounts]]
+filePath = "dex/config.yaml"
+content = """issuer: https://${domain}/dex
+
+web:
+  http: 0.0.0.0:5556
+
+frontend:
+  issuer: Outline
+
+storage:
+  type: memory
+
+enablePasswordDB: true
+
+oauth2:
+  skipApprovalScreen: true
+
+staticPasswords:
+  - email: '{{ env.Getenv "OUTLINE_ADMIN_EMAIL" }}'
+    hash: '{{ crypto.Bcrypt (env.Getenv "OUTLINE_ADMIN_PASSWORD") }}'
+    emailVerified: true
+    username: admin
+    userID: "1"
+
+staticClients:
+  - id: outline
+    name: Outline
+    secretEnv: OUTLINE_OIDC_CLIENT_SECRET
+    redirectURIs:
+      - https://${domain}/auth/oidc.callback
+"""

@@ -1,0 +1,1 @@
+Sonarr keeps track of the TV series you follow, shows upcoming episodes in a calendar and fetches each new episode as it airs. Connect the indexers and the download client you use in its settings, and it picks the best release and files it in your series folder. On first visit you choose the username and password that protect it.

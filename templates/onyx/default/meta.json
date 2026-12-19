@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with the AI models you choose in one private workspace, with file uploads, projects and custom agents.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Onyx",
+    "url": "https://onyx.app"
+  },
+  "links": {
+    "github": "https://github.com/onyx-dot-app/onyx",
+    "website": "https://onyx.app",
+    "docs": ["https://docs.onyx.app/welcome"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i modelli di AI che scegli in uno spazio di lavoro privato, con caricamento di file, progetti e agenti su misura."
+    },
+    "es": {
+      "shortDescription": "Chatea con los modelos de IA que elijas en un espacio de trabajo privado, con subida de archivos, proyectos y agentes a medida."
+    },
+    "de": {
+      "shortDescription": "Chatte mit den KI-Modellen deiner Wahl in einem privaten Arbeitsbereich, mit Datei-Uploads, Projekten und eigenen Agenten."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec les modèles d'IA de votre choix dans un espace de travail privé, avec import de fichiers, projets et agents sur mesure."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com os modelos de IA que você escolher em um espaço de trabalho privado, com envio de arquivos, projetos e agentes próprios."
+    }
+  }
+}

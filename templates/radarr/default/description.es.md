@@ -1,0 +1,1 @@
+Radarr guarda la lista de las películas que quieres, vigila cuándo salen y obtiene cada una en la calidad que prefieras. Conecta en sus ajustes los indexadores y el cliente de descargas que uses, y elegirá la mejor versión, le cambiará el nombre y la guardará en la carpeta de tus películas. La primera vez que lo abras, eliges el nombre de usuario y la contraseña que lo protegen.

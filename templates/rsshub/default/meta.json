@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow websites, social accounts and video channels in your feed reader, even when they offer no RSS feed.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "DIYgod",
+    "url": "https://github.com/DIYgod"
+  },
+  "links": {
+    "github": "https://github.com/DIYgod/RSSHub",
+    "website": "https://docs.rsshub.app/",
+    "docs": ["https://docs.rsshub.app/guide/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui siti web, account social e canali video nel tuo lettore di feed, anche quando non offrono un feed RSS."
+    },
+    "es": {
+      "shortDescription": "Sigue sitios web, cuentas sociales y canales de video en tu lector de feeds, aunque no ofrezcan un feed RSS."
+    },
+    "de": {
+      "shortDescription": "Folge Websites, Social-Media-Konten und Videokanälen in deinem Feedreader, auch wenn sie keinen RSS-Feed anbieten."
+    },
+    "fr": {
+      "shortDescription": "Suivez des sites web, des réseaux sociaux et des chaînes vidéo dans votre lecteur de flux, même sans flux RSS."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe sites, contas em redes sociais e canais de vídeo no seu leitor de feeds, mesmo quando não oferecem feed RSS."
+    }
+  }
+}

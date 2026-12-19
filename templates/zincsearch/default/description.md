@@ -1,0 +1,1 @@
+ZincSearch indexes your documents, logs or product records and finds them in milliseconds, with full-text queries, filters and aggregations. Your apps send it data through its API, and you search it, manage indexes and add users from its web page. Sign in as admin with the password from the App's Variables.

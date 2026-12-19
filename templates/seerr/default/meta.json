@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Let friends and family discover movies and shows and request them for your Jellyfin, Plex or Emby library.",
+  "category": "media",
+  "developedBy": {
+    "label": "Seerr Team",
+    "url": "https://github.com/seerr-team"
+  },
+  "links": {
+    "github": "https://github.com/seerr-team/seerr",
+    "website": "https://seerr.dev/",
+    "docs": [
+      "https://docs.seerr.dev/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Permetti ad amici e familiari di scoprire film e serie TV e di richiederli per la tua libreria Jellyfin, Plex o Emby."
+    },
+    "es": {
+      "shortDescription": "Deja que tus amigos y tu familia descubran películas y series y las pidan para tu biblioteca de Jellyfin, Plex o Emby."
+    },
+    "de": {
+      "shortDescription": "Lass Freunde und Familie Filme und Serien entdecken und für deine Jellyfin-, Plex- oder Emby-Bibliothek anfragen."
+    },
+    "fr": {
+      "shortDescription": "Laissez vos proches découvrir des films et des séries et les demander pour votre bibliothèque Jellyfin, Plex ou Emby."
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe amigos e família descobrirem filmes e séries e pedirem o que quiserem para sua biblioteca do Jellyfin, Plex ou Emby."
+    }
+  }
+}

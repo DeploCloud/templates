@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "qbittorrent"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+WEBUI_PASSWORD = "${password:16}"

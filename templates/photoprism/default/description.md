@@ -1,0 +1,1 @@
+PhotoPrism keeps your photos and videos in a private library that tags them, recognizes faces and places them on a map, so you can find any picture by searching for what is in it. Upload from the browser, organize albums and share them with a link. Sign in as admin with the password from the App's Variables. Indexing a large library takes a while the first time.

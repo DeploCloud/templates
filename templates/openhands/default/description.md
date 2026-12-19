@@ -1,0 +1,1 @@
+OpenHands is an AI coding agent that works for you in the browser: describe a task in plain words and it writes code, runs commands, browses the web and fixes bugs in its own workspace. Your projects, settings and conversations are kept between updates. On first visit, sign in with the key from the App's Variables, then a short setup asks which AI provider to use and for its key.

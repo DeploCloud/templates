@@ -1,0 +1,1 @@
+linkding tiene i tuoi segnalibri in un unico posto: salva i link con tag e note, ritrovali con una ricerca veloce e condividili con altre persone. Aggiungi le pagine con un clic dall'estensione del browser o dal bookmarklet, e importa i segnalibri che hai già nel browser. Accedi come admin con la password che trovi nelle Variabili dell'App.

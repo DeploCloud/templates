@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a blog or content site from a friendly editor and serve every article to your website or app through an API.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Strapi",
+    "url": "https://strapi.io/"
+  },
+  "links": {
+    "github": "https://github.com/strapi/strapi",
+    "website": "https://strapi.io/",
+    "docs": [
+      "https://docs.strapi.io/cms/features/content-manager"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un blog o un sito di contenuti da un editor semplice e distribuisci ogni articolo al tuo sito o alla tua app tramite un'API."
+    },
+    "es": {
+      "shortDescription": "Lleva un blog o un sitio de contenidos desde un editor sencillo y sirve cada artículo a tu web o app mediante una API."
+    },
+    "de": {
+      "shortDescription": "Betreibe einen Blog oder eine Content-Website mit einem einfachen Editor und liefere jeden Artikel per API an deine Website oder App."
+    },
+    "fr": {
+      "shortDescription": "Gérez un blog ou un site de contenu depuis un éditeur convivial et diffusez chaque article vers votre site ou application via une API."
+    },
+    "pt-BR": {
+      "shortDescription": "Mantenha um blog ou site de conteúdo com um editor amigável e entregue cada artigo ao seu site ou app por meio de uma API."
+    }
+  }
+}

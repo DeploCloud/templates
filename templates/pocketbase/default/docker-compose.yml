@@ -1,0 +1,43 @@
+services:
+  pocketbase:
+    image: alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+    restart: unless-stopped
+    expose:
+      - 8090
+    environment:
+      PB_ADMIN_EMAIL: ${ADMIN_EMAIL}
+      PB_ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    # No official image: fetch the official release binary once, checked against its published sha256.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        case "$$(uname -m)" in
+          aarch64) arch=arm64; sum=d22c66ceb67ca92b7d767f36d826e848a276bcfa3c197ead20bf87c42208984f ;;
+          *) arch=amd64; sum=0e1f609158ed945f809f8a02ae012aa0427129c66ebb63c1aee76f2c0309373f ;;
+        esac
+        bin=/pb/bin/pocketbase-0.40.6
+        if [ ! -x "$$bin" ]; then
+          mkdir -p /pb/bin /tmp/pb
+          wget -q -O /tmp/pb/pb.zip "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_linux_$$arch.zip"
+          echo "$$sum  /tmp/pb/pb.zip" | sha256sum -c -
+          unzip -o -q /tmp/pb/pb.zip pocketbase -d /tmp/pb
+          chmod +x /tmp/pb/pocketbase
+          mv /tmp/pb/pocketbase "$$bin"
+        fi
+        mkdir -p /pb/pb_public
+        [ -f /pb/pb_public/index.html ] || echo '<!doctype html><meta http-equiv="refresh" content="0;url=/_/">' > /pb/pb_public/index.html
+        "$$bin" superuser upsert "$$PB_ADMIN_EMAIL" "$$PB_ADMIN_PASSWORD" --dir=/pb/pb_data
+        exec "$$bin" serve --http=0.0.0.0:8090 --dir=/pb/pb_data --publicDir=/pb/pb_public
+    volumes:
+      - pocketbase-data:/pb
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8090/api/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+
+volumes:
+  pocketbase-data: {}

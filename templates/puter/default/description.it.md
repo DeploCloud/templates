@@ -1,0 +1,1 @@
+Puter ti mette un desktop completo nel browser, con i tuoi file e le tue cartelle e app integrate per guardare foto e PDF e ascoltare musica e video. Carica i tuoi file una volta e ritrovali da qualsiasi computer o telefono. Accedi come admin con la password che trovi nelle Variabili dell'App. Le registrazioni sono chiuse, così il desktop resta solo tuo.

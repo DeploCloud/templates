@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Add fast full-text search to your website or app, and explore your data from a simple web page.",
+  "category": "database",
+  "developedBy": {
+    "label": "ZincSearch",
+    "url": "https://github.com/zincsearch"
+  },
+  "links": {
+    "github": "https://github.com/zincsearch/zincsearch",
+    "docs": [
+      "https://zincsearch-docs.zinc.dev/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi una ricerca full-text veloce al tuo sito o alla tua app ed esplora i tuoi dati da una semplice pagina web."
+    },
+    "es": {
+      "shortDescription": "Añade una búsqueda de texto completo rápida a tu web o tu app y explora tus datos desde una página web sencilla."
+    },
+    "de": {
+      "shortDescription": "Füge deiner Website oder App eine schnelle Volltextsuche hinzu und erkunde deine Daten auf einer einfachen Webseite."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez une recherche plein texte rapide à votre site ou à votre app, et explorez vos données depuis une page web simple."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione uma busca de texto completo rápida ao seu site ou app e explore seus dados em uma página web simples."
+    }
+  }
+}

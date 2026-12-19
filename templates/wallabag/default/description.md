@@ -1,0 +1,1 @@
+Wallabag saves the web pages you want to read later as clean articles, without ads or clutter. Tag them, highlight passages and read them in the browser, the mobile apps or the browser extensions. Sign in with the username wallabag and the password from the App's Variables, and change the password later in wallabag's own settings if you like.

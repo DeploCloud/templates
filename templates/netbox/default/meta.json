@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep track of your network in one place: IP addresses, racks, devices, cables and circuits.",
+  "category": "networking",
+  "developedBy": {
+    "label": "NetBox Community",
+    "url": "https://github.com/netbox-community"
+  },
+  "links": {
+    "github": "https://github.com/netbox-community/netbox",
+    "website": "https://netboxlabs.com/products/netbox/",
+    "docs": [
+      "https://netboxlabs.com/docs/netbox/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia della tua rete in un unico posto: indirizzi IP, rack, dispositivi, cavi e circuiti."
+    },
+    "es": {
+      "shortDescription": "Lleva el control de tu red en un solo lugar: direcciones IP, racks, dispositivos, cables y circuitos."
+    },
+    "de": {
+      "shortDescription": "Behalte dein Netzwerk an einem Ort im Blick: IP-Adressen, Racks, Geräte, Kabel und Leitungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez tout votre réseau au même endroit : adresses IP, baies, équipements, câbles et circuits."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe toda a sua rede em um só lugar: endereços IP, racks, dispositivos, cabos e circuitos."
+    }
+  }
+}

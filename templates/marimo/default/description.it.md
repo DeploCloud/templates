@@ -1,0 +1,1 @@
+marimo è un notebook Python che mantiene il tuo lavoro coerente: modifichi una cella e tutto ciò che dipende da lei si aggiorna da solo. Esplora i dati con pandas, grafici e SQL, già pronti all'uso, e trasforma un notebook in un'app interattiva. Se a un notebook manca un pacchetto, marimo ti propone di installarlo. Accedi con la password che trovi nelle Variabili dell'App.

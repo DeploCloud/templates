@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your accounts, net worth, budgets and spending in a private personal finance app.",
+  "category": "finance",
+  "developedBy": {
+    "label": "we-promise",
+    "url": "https://github.com/we-promise"
+  },
+  "links": {
+    "github": "https://github.com/we-promise/sure",
+    "website": "https://sure.am"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di conti, patrimonio netto, budget e spese in un'app di finanza personale tutta tua."
+    },
+    "es": {
+      "shortDescription": "Controla tus cuentas, tu patrimonio neto, tus presupuestos y tus gastos en una app de finanzas personales privada."
+    },
+    "de": {
+      "shortDescription": "Behalte Konten, Nettovermögen, Budgets und Ausgaben in deiner eigenen privaten Finanz-App im Blick."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos comptes, votre patrimoine net, vos budgets et vos dépenses dans une app de finances personnelles privée."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas contas, seu patrimônio líquido, seus orçamentos e seus gastos em um app de finanças pessoais privado."
+    }
+  }
+}

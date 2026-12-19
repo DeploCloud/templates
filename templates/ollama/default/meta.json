@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run open AI models privately on your own machine and chat with them from your browser.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Ollama",
+    "url": "https://ollama.com/"
+  },
+  "links": {
+    "github": "https://github.com/ollama/ollama",
+    "website": "https://ollama.com/",
+    "docs": [
+      "https://docs.ollama.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esegui in privato modelli di IA aperti sulla tua macchina e chatta con loro dal browser."
+    },
+    "es": {
+      "shortDescription": "Ejecuta en privado modelos de IA abiertos en tu propia máquina y chatea con ellos desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Führe offene KI-Modelle privat auf deinem eigenen Rechner aus und chatte mit ihnen im Browser."
+    },
+    "fr": {
+      "shortDescription": "Exécutez en privé des modèles d'IA ouverts sur votre propre machine et discutez avec eux depuis votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Rode modelos de IA abertos com privacidade na sua própria máquina e converse com eles pelo navegador."
+    }
+  }
+}

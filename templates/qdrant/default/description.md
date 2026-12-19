@@ -1,0 +1,1 @@
+Qdrant stores the embeddings behind your AI features and finds the closest matches in milliseconds, for semantic search, recommendations and chat over your own documents. Your apps connect to the App's address with the API key from the App's Variables. To browse collections and try queries, open /dashboard at the same address and enter that key.

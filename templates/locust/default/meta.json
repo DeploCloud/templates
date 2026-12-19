@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Find out how much traffic your website can take, with live charts of response times and errors.",
+  "category": "development",
+  "developedBy": {
+    "label": "Locust",
+    "url": "https://github.com/locustio"
+  },
+  "links": {
+    "github": "https://github.com/locustio/locust",
+    "website": "https://locust.io",
+    "docs": ["https://docs.locust.io/en/stable/quickstart.html"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri quanto traffico regge il tuo sito, con grafici dal vivo dei tempi di risposta e degli errori."
+    },
+    "es": {
+      "shortDescription": "Descubre cuánto tráfico aguanta tu sitio web, con gráficos en directo de los tiempos de respuesta y los errores."
+    },
+    "de": {
+      "shortDescription": "Finde heraus, wie viel Traffic deine Website verkraftet, mit Live-Diagrammen zu Antwortzeiten und Fehlern."
+    },
+    "fr": {
+      "shortDescription": "Découvrez combien de trafic votre site web peut supporter, avec des graphiques en direct des temps de réponse et des erreurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Descubra quanto tráfego seu site aguenta, com gráficos ao vivo dos tempos de resposta e dos erros."
+    }
+  }
+}

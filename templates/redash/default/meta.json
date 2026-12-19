@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Query your databases, turn the results into charts and share live dashboards with your team.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Redash",
+    "url": "https://github.com/getredash"
+  },
+  "links": {
+    "github": "https://github.com/getredash/redash",
+    "website": "https://redash.io/",
+    "docs": [
+      "https://redash.io/help/user-guide/getting-started"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Interroga i tuoi database, trasforma i risultati in grafici e condividi dashboard sempre aggiornate con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Consulta tus bases de datos, convierte los resultados en gráficos y comparte paneles en vivo con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Frage deine Datenbanken ab, mach aus den Ergebnissen Diagramme und teile Live-Dashboards mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Interrogez vos bases de données, transformez les résultats en graphiques et partagez des tableaux de bord en direct avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Consulte seus bancos de dados, transforme os resultados em gráficos e compartilhe dashboards ao vivo com sua equipe."
+    }
+  }
+}

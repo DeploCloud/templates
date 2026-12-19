@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep files, media and backups in your own S3 storage, with a web dashboard for buckets and access keys.",
+  "category": "storage",
+  "developedBy": {
+    "label": "SeaweedFS",
+    "url": "https://github.com/seaweedfs"
+  },
+  "links": {
+    "github": "https://github.com/seaweedfs/seaweedfs",
+    "website": "https://seaweedfs.com/",
+    "docs": ["https://github.com/seaweedfs/seaweedfs/wiki/Admin-UI"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Conserva file, media e backup in uno spazio di archiviazione S3 tutto tuo, con una dashboard web per bucket e chiavi di accesso."
+    },
+    "es": {
+      "shortDescription": "Guarda archivos, multimedia y copias de seguridad en tu propio almacenamiento S3, con un panel web para buckets y claves de acceso."
+    },
+    "de": {
+      "shortDescription": "Bewahre Dateien, Medien und Backups in deinem eigenen S3-Speicher auf, mit einem Web-Dashboard für Buckets und Zugriffsschlüssel."
+    },
+    "fr": {
+      "shortDescription": "Conservez fichiers, médias et sauvegardes dans votre propre stockage S3, avec un tableau de bord web pour les buckets et les clés d'accès."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde arquivos, mídias e backups no seu próprio armazenamento S3, com um painel web para buckets e chaves de acesso."
+    }
+  }
+}

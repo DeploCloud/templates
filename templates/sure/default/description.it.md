@@ -1,0 +1,1 @@
+Sure riunisce tutto il tuo denaro in un unico posto: tieni traccia di conti, patrimonio netto, budget e spese, e importa i movimenti dagli export della tua banca. Alla prima visita crei il tuo account, e il primo diventa l'amministratore. Le registrazioni restano aperte finché nelle Impostazioni non scegli solo su invito oppure chiuse.

@@ -1,0 +1,1 @@
+MeshCentral lets you reach and control your computers from any browser, wherever they are. Install its small agent on each Windows, Linux or Mac machine from the web page, then open a remote desktop, a terminal or a file browser on it with one click. On first visit you create the administrator account, and after that only you can add other people.

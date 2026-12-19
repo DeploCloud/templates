@@ -1,0 +1,1 @@
+O qBittorrent baixa torrents para você o tempo todo, a partir de uma página web que você pode abrir de qualquer lugar. Adicione um arquivo torrent ou um link magnet, acompanhe o progresso de cada download e defina limites de velocidade, categorias e feeds RSS que buscam os novos lançamentos sozinhos. Entre como admin com a senha que está nas Variáveis da App.

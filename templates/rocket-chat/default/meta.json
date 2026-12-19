@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with your team in channels, direct messages and threads, share files and start video calls.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Rocket.Chat",
+    "url": "https://github.com/RocketChat"
+  },
+  "links": {
+    "github": "https://github.com/RocketChat/Rocket.Chat",
+    "website": "https://www.rocket.chat/",
+    "docs": ["https://docs.rocket.chat/docs/user-guides"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con il tuo team in canali, messaggi diretti e thread, condividi file e avvia videochiamate."
+    },
+    "es": {
+      "shortDescription": "Chatea con tu equipo en canales, mensajes directos e hilos, comparte archivos e inicia videollamadas."
+    },
+    "de": {
+      "shortDescription": "Chatte mit deinem Team in Kanälen, Direktnachrichten und Threads, teile Dateien und starte Videoanrufe."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec votre équipe dans des canaux, messages directs et fils, partagez des fichiers et lancez des appels vidéo."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com seu time em canais, mensagens diretas e threads, compartilhe arquivos e faça chamadas de vídeo."
+    }
+  }
+}

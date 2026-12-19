@@ -1,0 +1,1 @@
+Mealie keeps all your recipes in one place: import them from almost any cooking website with a link, or type in your own. Plan meals for the week, turn them into a shopping list and share everything with your household. On first visit the sign-in page fills in a starter account for you, and a short setup then lets you choose your own email and password.

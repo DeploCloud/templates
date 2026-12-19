@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Publish and share your team's private npm packages, with the public npm registry cached right beside them.",
+  "category": "development",
+  "developedBy": {
+    "label": "Verdaccio",
+    "url": "https://github.com/verdaccio"
+  },
+  "links": {
+    "github": "https://github.com/verdaccio/verdaccio",
+    "website": "https://www.verdaccio.org/",
+    "docs": [
+      "https://verdaccio.org/docs/cli-registry"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pubblica e condividi i pacchetti npm privati del tuo team, con una copia del registro npm pubblico sempre accanto."
+    },
+    "es": {
+      "shortDescription": "Publica y comparte los paquetes npm privados de tu equipo, con una copia del registro público de npm justo al lado."
+    },
+    "de": {
+      "shortDescription": "Veröffentliche und teile die privaten npm-Pakete deines Teams, mit einer Kopie der öffentlichen npm-Registry direkt daneben."
+    },
+    "fr": {
+      "shortDescription": "Publiez et partagez les paquets npm privés de votre équipe, avec une copie du registre npm public juste à côté."
+    },
+    "pt-BR": {
+      "shortDescription": "Publique e compartilhe os pacotes npm privados da sua equipe, com uma cópia do registro público do npm logo ao lado."
+    }
+  }
+}

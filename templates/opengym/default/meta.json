@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan your gym routines, log every workout and follow your strength and body weight over time.",
+  "category": "other",
+  "developedBy": {
+    "label": "Duarte Santos",
+    "url": "https://github.com/DuarteSantos8"
+  },
+  "links": {
+    "github": "https://github.com/DuarteSantos8/openGym",
+    "website": "https://opengym.ch",
+    "docs": ["https://github.com/DuarteSantos8/openGym/blob/main/docs/FAQ.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica le schede in palestra, registra ogni allenamento e segui nel tempo la tua forza e il tuo peso corporeo."
+    },
+    "es": {
+      "shortDescription": "Planifica tus rutinas de gimnasio, registra cada entrenamiento y sigue tu fuerza y tu peso corporal con el tiempo."
+    },
+    "de": {
+      "shortDescription": "Plane deine Trainingspläne fürs Gym, halte jedes Workout fest und verfolge Kraft und Körpergewicht im Lauf der Zeit."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos séances de musculation, enregistrez chaque entraînement et suivez l'évolution de votre force et de votre poids."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje seus treinos de academia, registre cada sessão e acompanhe sua força e seu peso corporal ao longo do tempo."
+    }
+  }
+}

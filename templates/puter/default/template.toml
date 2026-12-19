@@ -1,0 +1,134 @@
+[variables]
+jwt_secret = "${hash:64}"
+url_secret = "${hash:64}"
+s3_secret = "${password:40}"
+admin_password = "${password:16}"
+api_domain = "api.${domain}"
+s3_domain = "s3.${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "puter"
+port = 4_100
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "puter"
+port = 4_100
+host = "${api_domain}"
+
+[[config.domains]]
+serviceName = "puter-s3"
+port = 9_000
+host = "${s3_domain}"
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"
+S3_ACCESS_KEY = "puter"
+S3_SECRET_KEY = "${s3_secret}"
+
+[[config.mounts]]
+filePath = "config.json"
+content = """{
+    "domain": "${domain}",
+    "protocol": "https",
+    "pub_port": 443,
+    "env": "prod",
+    "static_hosting_domain": "site.${domain}",
+    "static_hosting_domain_alt": "host.${domain}",
+    "private_app_hosting_domain": "app.${domain}",
+    "private_app_hosting_domain_alt": "dev.${domain}",
+    "jwt_secret_v2": "${jwt_secret}",
+    "url_signature_secret": "${url_secret}",
+    "disable_user_signup": true,
+    "database": {
+        "engine": "sqlite",
+        "path": "/var/puter/puter-database.sqlite"
+    },
+    "dynamo": {
+        "path": "/var/puter/puter-ddb"
+    },
+    "s3": {
+        "s3Config": {
+            "endpoint": "http://puter-s3:9000",
+            "publicEndpoint": "https://${s3_domain}",
+            "accessKeyId": "puter",
+            "secretAccessKey": "${s3_secret}",
+            "region": "us-east-1",
+            "forcePathStyle": true
+        }
+    },
+    "s3_bucket": "puter-local",
+    "s3_region": "us-east-1",
+    "providers": {
+        "ollama": { "enabled": false }
+    },
+    "meteringEnforcement": {
+        "subscriptions": false
+    },
+    "unlimitedMetering": true,
+    "trust_proxy": 1
+}
+"""
+
+# Puter makes the admin with a random password on its first start: swap in ADMIN_PASSWORD, then start it again
+[[config.mounts]]
+filePath = "start.sh"
+content = """set -e
+cd /opt/puter
+run="node -r ./dist/src/backend/telemetry.js ./dist/src/backend/index.js"
+if ! node /etc/puter/admin.js; then
+  $run &
+  pid=$!
+  tries=0
+  until node /etc/puter/admin.js peek; do
+    kill -0 "$pid"
+    tries=$((tries + 1))
+    [ "$tries" -lt 300 ] || break
+    sleep 2
+  done
+  kill "$pid"
+  wait "$pid" || true
+  node /etc/puter/admin.js || true
+fi
+exec $run
+"""
+
+[[config.mounts]]
+filePath = "admin.js"
+content = """const req = require('node:module').createRequire('/opt/puter/package.json');
+const fs = require('node:fs');
+
+const DB = '/var/puter/puter-database.sqlite';
+const peek = process.argv[2] === 'peek';
+const password = process.env.ADMIN_PASSWORD || '';
+
+if (!fs.existsSync(DB)) process.exit(1);
+let db;
+let row;
+try {
+    db = new (req('better-sqlite3'))(DB, { readonly: peek, timeout: 10000 });
+    row = db.prepare('SELECT id, password, metadata FROM user WHERE username = ?').get('admin');
+} catch {
+    process.exit(1);
+}
+if (!row) process.exit(1);
+
+const meta = JSON.parse(row.metadata || '{}') || {};
+const tmp = typeof meta.tmp_password === 'string' ? meta.tmp_password : '';
+if (peek) process.exit(tmp ? 0 : 1);
+if (!tmp || !password) process.exit(0);
+
+// Only while the random first-start password is still in place: a password changed in Puter stays.
+const bcrypt = req('bcrypt');
+if (!row.password || !bcrypt.compareSync(tmp, row.password)) process.exit(0);
+meta.tmp_password = null;
+db.prepare('UPDATE user SET password = ?, metadata = ? WHERE id = ?').run(
+    bcrypt.hashSync(password, 10),
+    JSON.stringify(meta),
+    row.id,
+);
+console.log('[admin] password set from ADMIN_PASSWORD');
+"""

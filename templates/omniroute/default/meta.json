@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "One address for all your AI tools that reaches many AI providers and switches when one runs out of quota.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Cheaper Inference",
+    "url": "https://github.com/cheaper-inference"
+  },
+  "links": {
+    "github": "https://github.com/cheaper-inference/OmniRoute",
+    "website": "https://omniroute.online",
+    "docs": ["https://github.com/cheaper-inference/OmniRoute/blob/main/docs/guides/USER_GUIDE.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un unico indirizzo per tutti i tuoi strumenti di AI che raggiunge molti provider e cambia quando uno esaurisce la quota."
+    },
+    "es": {
+      "shortDescription": "Una sola dirección para todas tus herramientas de IA que llega a muchos proveedores y cambia cuando uno agota su cuota."
+    },
+    "de": {
+      "shortDescription": "Eine Adresse für alle deine KI-Tools, die viele KI-Anbieter erreicht und wechselt, wenn bei einem das Kontingent aufgebraucht ist."
+    },
+    "fr": {
+      "shortDescription": "Une seule adresse pour tous vos outils d'IA, qui accède à de nombreux fournisseurs et bascule quand l'un d'eux épuise son quota."
+    },
+    "pt-BR": {
+      "shortDescription": "Um único endereço para todas as suas ferramentas de IA que alcança vários provedores e muda quando um esgota a cota."
+    }
+  }
+}

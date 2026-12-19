@@ -1,0 +1,1 @@
+O Planka dá à sua equipe quadros Kanban para planejar o trabalho juntos: projetos, quadros, listas e cartões com prazos, etiquetas, checklists, anexos e comentários, atualizados ao vivo para todos. Entre como admin com a senha das Variáveis da App e depois adicione as contas da sua equipe nas configurações de administração.

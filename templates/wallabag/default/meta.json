@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Save articles from anywhere and read them later in a clean, distraction-free view on any device.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "wallabag",
+    "url": "https://github.com/wallabag"
+  },
+  "links": {
+    "github": "https://github.com/wallabag/wallabag",
+    "website": "https://wallabag.org",
+    "docs": [
+      "https://doc.wallabag.org/user/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva articoli da qualsiasi sito e leggili più tardi in una vista pulita e senza distrazioni, su ogni dispositivo."
+    },
+    "es": {
+      "shortDescription": "Guarda artículos de cualquier sitio y léelos más tarde en una vista limpia y sin distracciones, en cualquier dispositivo."
+    },
+    "de": {
+      "shortDescription": "Speichere Artikel von überall und lies sie später in einer aufgeräumten, ablenkungsfreien Ansicht auf jedem Gerät."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez des articles où que vous soyez et lisez-les plus tard dans une vue épurée et sans distraction, sur tous vos appareils."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve artigos de qualquer lugar e leia depois em uma visualização limpa e sem distrações, em qualquer dispositivo."
+    }
+  }
+}

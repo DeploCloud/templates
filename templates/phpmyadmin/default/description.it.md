@@ -1,0 +1,1 @@
+phpMyAdmin ti permette di gestire database MariaDB e MySQL dal browser. Sfoglia e modifica le tabelle, esegui query SQL, gestisci gli utenti e importa o esporta i tuoi dati. Include già un suo database MariaDB pronto all'uso. Accedi come root con la password che trovi nelle Variabili dell'App.

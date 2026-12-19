@@ -1,0 +1,69 @@
+{
+  "name": "Default",
+  "shortDescription": "Research keywords, track your rankings, audit your sites and study competitors' backlinks and AI visibility in one place.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "EveryApp",
+    "url": "https://github.com/every-app"
+  },
+  "links": {
+    "github": "https://github.com/every-app/open-seo",
+    "website": "https://openseo.so",
+    "docs": ["https://openseo.so/docs"]
+  },
+  "inputs": [
+    {
+      "env": "DATAFORSEO_API_KEY",
+      "label": "DataForSEO API key",
+      "help": "Copy the Base64 credential from app.dataforseo.com, on the API Access page.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Cerca parole chiave, monitora i posizionamenti, analizza i tuoi siti e studia backlink e visibilità IA dei concorrenti, tutto in un unico posto.",
+      "inputs": {
+        "DATAFORSEO_API_KEY": {
+          "label": "Chiave API di DataForSEO",
+          "help": "Copia la credenziale Base64 da app.dataforseo.com, nella pagina API Access."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Investiga palabras clave, sigue tus posiciones, audita tus sitios y estudia los backlinks y la visibilidad en IA de tu competencia en un solo lugar.",
+      "inputs": {
+        "DATAFORSEO_API_KEY": {
+          "label": "Clave de API de DataForSEO",
+          "help": "Copia la credencial en Base64 de app.dataforseo.com, en la página API Access."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Recherchiere Keywords, verfolge deine Rankings, prüfe deine Websites und analysiere Backlinks und KI-Sichtbarkeit der Konkurrenz an einem Ort.",
+      "inputs": {
+        "DATAFORSEO_API_KEY": {
+          "label": "DataForSEO-API-Schlüssel",
+          "help": "Kopiere die Base64-Zugangsdaten von app.dataforseo.com auf der Seite API Access."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Recherchez des mots-clés, suivez vos positions, auditez vos sites et étudiez les backlinks et la visibilité IA de vos concurrents au même endroit.",
+      "inputs": {
+        "DATAFORSEO_API_KEY": {
+          "label": "Clé d'API DataForSEO",
+          "help": "Copiez l'identifiant Base64 depuis app.dataforseo.com, sur la page API Access."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Pesquise palavras-chave, acompanhe suas posições, audite seus sites e estude os backlinks e a visibilidade em IA dos concorrentes em um só lugar.",
+      "inputs": {
+        "DATAFORSEO_API_KEY": {
+          "label": "Chave de API do DataForSEO",
+          "help": "Copie a credencial em Base64 em app.dataforseo.com, na página API Access."
+        }
+      }
+    }
+  }
+}

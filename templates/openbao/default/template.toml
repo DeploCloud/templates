@@ -1,0 +1,16 @@
+[variables]
+admin_password = "${password:16}"
+static_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "openbao"
+port = 8_200
+host = "${domain}"
+
+[config.env]
+BAO_API_ADDR = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"
+BAO_STATIC_KEY = "${static_key}"

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with a lightweight AI assistant in your browser and let it answer you in Telegram, Discord or Slack.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Sipeed",
+    "url": "https://github.com/sipeed"
+  },
+  "links": {
+    "github": "https://github.com/sipeed/picoclaw",
+    "website": "https://picoclaw.io",
+    "docs": ["https://docs.picoclaw.io/docs/providers/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta nel browser con un assistente AI leggero e fatti rispondere su Telegram, Discord o Slack."
+    },
+    "es": {
+      "shortDescription": "Chatea en el navegador con un asistente de IA ligero y deja que te responda en Telegram, Discord o Slack."
+    },
+    "de": {
+      "shortDescription": "Chatte im Browser mit einem schlanken KI-Assistenten und lass dir in Telegram, Discord oder Slack antworten."
+    },
+    "fr": {
+      "shortDescription": "Discutez dans le navigateur avec un assistant IA léger et laissez-le vous répondre sur Telegram, Discord ou Slack."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse no navegador com um assistente de IA leve e receba as respostas dele no Telegram, Discord ou Slack."
+    }
+  }
+}

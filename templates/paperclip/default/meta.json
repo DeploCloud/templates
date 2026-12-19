@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a company of AI agents with an org chart, goals, a task board, budgets and approvals you sign off on.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Paperclip",
+    "url": "https://github.com/paperclipai"
+  },
+  "links": {
+    "github": "https://github.com/paperclipai/paperclip",
+    "website": "https://paperclip.ing",
+    "docs": ["https://docs.paperclip.ing/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un'azienda di agenti AI con organigramma, obiettivi, bacheca delle attività, budget e approvazioni che firmi tu."
+    },
+    "es": {
+      "shortDescription": "Dirige una empresa de agentes de IA con organigrama, objetivos, tablero de tareas, presupuestos y aprobaciones que tú firmas."
+    },
+    "de": {
+      "shortDescription": "Führe ein Unternehmen aus KI-Agenten mit Organigramm, Zielen, Aufgabenboard, Budgets und Freigaben, die du absegnest."
+    },
+    "fr": {
+      "shortDescription": "Dirigez une entreprise d'agents IA avec organigramme, objectifs, tableau de tâches, budgets et validations que vous approuvez."
+    },
+    "pt-BR": {
+      "shortDescription": "Comande uma empresa de agentes de IA com organograma, metas, quadro de tarefas, orçamentos e aprovações que você assina."
+    }
+  }
+}

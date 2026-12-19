@@ -1,0 +1,1 @@
+Radarr tiene la lista dei film che vuoi, controlla quando escono e recupera ognuno nella qualità che preferisci. Collega nelle impostazioni gli indexer e il client di download che usi, e lui sceglie la release migliore, la rinomina e la archivia nella cartella dei tuoi film. Alla prima apertura scegli il nome utente e la password che lo proteggono.

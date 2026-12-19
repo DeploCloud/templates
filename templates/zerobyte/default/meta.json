@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Back up your Linux machines on a schedule, encrypted, to storage you choose, and restore any file from the browser.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Nicolas Meienberger",
+    "url": "https://github.com/nicotsx"
+  },
+  "links": {
+    "github": "https://github.com/nicotsx/zerobyte",
+    "website": "https://zerobyte.app/",
+    "docs": [
+      "https://zerobyte.app/docs/guides/remote-agents"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai il backup cifrato e pianificato delle tue macchine Linux nello spazio che scegli e ripristina qualsiasi file dal browser."
+    },
+    "es": {
+      "shortDescription": "Haz copias de seguridad cifradas y programadas de tus máquinas Linux donde elijas y restaura cualquier archivo desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Sichere deine Linux-Rechner verschlüsselt und nach Zeitplan in einem Speicher deiner Wahl und stelle jede Datei im Browser wieder her."
+    },
+    "fr": {
+      "shortDescription": "Sauvegardez vos machines Linux de façon chiffrée et planifiée vers le stockage de votre choix, et restaurez tout fichier depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça backup criptografado e agendado das suas máquinas Linux no armazenamento que escolher e restaure qualquer arquivo pelo navegador."
+    }
+  }
+}

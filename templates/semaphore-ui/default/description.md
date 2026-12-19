@@ -1,0 +1,1 @@
+Semaphore UI gives your team one web page for running Ansible playbooks, Terraform and OpenTofu code, and shell or Python scripts against your servers. Keep your inventories, keys and repositories in projects, run tasks on demand or on a schedule, and read the full log of every run. Sign in as admin with the password from the App's Variables.

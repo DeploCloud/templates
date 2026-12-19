@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Manage all your torrent and Usenet indexers in one place and share them with Sonarr, Radarr and your other apps.",
+  "category": "media",
+  "developedBy": {
+    "label": "Prowlarr",
+    "url": "https://github.com/Prowlarr"
+  },
+  "links": {
+    "github": "https://github.com/Prowlarr/Prowlarr",
+    "website": "https://prowlarr.com/",
+    "docs": [
+      "https://wiki.servarr.com/prowlarr"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci tutti i tuoi indexer torrent e Usenet in un unico posto e condividili con Sonarr, Radarr e le altre tue app."
+    },
+    "es": {
+      "shortDescription": "Gestiona todos tus indexadores de torrents y Usenet en un solo lugar y compártelos con Sonarr, Radarr y tus otras apps."
+    },
+    "de": {
+      "shortDescription": "Verwalte alle deine Torrent- und Usenet-Indexer an einem Ort und teile sie mit Sonarr, Radarr und deinen anderen Apps."
+    },
+    "fr": {
+      "shortDescription": "Gérez tous vos indexeurs torrent et Usenet au même endroit et partagez-les avec Sonarr, Radarr et vos autres apps."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie todos os seus indexadores de torrent e Usenet em um só lugar e compartilhe com o Sonarr, o Radarr e seus outros apps."
+    }
+  }
+}

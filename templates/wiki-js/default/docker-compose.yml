@@ -1,0 +1,50 @@
+services:
+  wiki-js:
+    image: ghcr.io/requarks/wiki:3.10.1@sha256:3ba365742121fe3bd16a711cc2e622ff2789fc0c9b3d565832cd301f8edce638
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DB_HOST: wiki-js-db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASS: ${DB_PASS}
+      DB_SSL: "false"
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASS: ${ADMIN_PASS}
+    volumes:
+      - wiki-js-data:/wiki/data
+      - wiki-js-content:/wiki/data/content
+      - wiki-js-repo:/wiki/data/repo
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:3000/_live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5m
+    depends_on:
+      wiki-js-db:
+        condition: service_healthy
+
+  wiki-js-db:
+    image: postgres:18.7@sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASS}
+    volumes:
+      - wiki-js-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  wiki-js-data: {}
+  wiki-js-content: {}
+  wiki-js-repo: {}
+  wiki-js-db: {}

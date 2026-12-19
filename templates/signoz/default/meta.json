@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See your apps' traces, metrics and logs in one place, with dashboards and alerts for errors and slow requests.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "SigNoz",
+    "url": "https://signoz.io/"
+  },
+  "links": {
+    "github": "https://github.com/SigNoz/signoz",
+    "website": "https://signoz.io/",
+    "docs": [
+      "https://signoz.io/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Vedi tracce, metriche e log delle tue app in un solo posto, con dashboard e avvisi per errori e richieste lente."
+    },
+    "es": {
+      "shortDescription": "Ve las trazas, métricas y logs de tus apps en un solo lugar, con paneles y alertas para errores y peticiones lentas."
+    },
+    "de": {
+      "shortDescription": "Sieh Traces, Metriken und Logs deiner Apps an einem Ort, mit Dashboards und Warnungen für Fehler und langsame Anfragen."
+    },
+    "fr": {
+      "shortDescription": "Consultez les traces, métriques et logs de vos apps au même endroit, avec tableaux de bord et alertes sur erreurs et requêtes lentes."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja traces, métricas e logs dos seus apps em um só lugar, com dashboards e alertas para erros e requisições lentas."
+    }
+  }
+}

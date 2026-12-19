@@ -1,0 +1,1 @@
+O linkding guarda seus favoritos em um só lugar: salve links com tags e notas, encontre-os de novo com uma busca rápida e compartilhe com outras pessoas. Adicione páginas com um clique pela extensão do navegador ou pelo bookmarklet, e importe os favoritos que você já tem no navegador. Entre como admin com a senha que está nas Variáveis da App.

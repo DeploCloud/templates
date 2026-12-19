@@ -1,0 +1,11 @@
+[config]
+
+[[config.domains]]
+serviceName = "mealie"
+port = 9000
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}"
+ALLOW_SIGNUP = "false"
+TZ = "${timezone}"

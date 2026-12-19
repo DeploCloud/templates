@@ -1,0 +1,1 @@
+SigNoz reúne en un solo lugar las trazas, las métricas y los logs de tus apps, con paneles y alertas que te señalan los errores y las peticiones lentas. Envía datos de OpenTelemetry por HTTP a la dirección de esta App y aparecen en cuestión de segundos. En la primera visita creas la cuenta de administrador. El primer arranque tarda unos minutos mientras SigNoz prepara sus datos.

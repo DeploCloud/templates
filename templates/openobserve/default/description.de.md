@@ -1,0 +1,1 @@
+OpenObserve sammelt die Logs, Metriken und Traces deiner Apps an einem Ort, damit du sie durchsuchen, in Dashboards darstellen und dich benachrichtigen lassen kannst, wenn etwas schiefgeht. Schicke Daten aus deinen Apps per OpenTelemetry oder mit jedem HTTP-Client und frage sie mit SQL oder PromQL ab. Melde dich als admin@example.com mit dem Passwort aus den Variablen der App an.

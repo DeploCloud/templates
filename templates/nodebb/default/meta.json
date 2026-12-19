@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a modern forum for your community, with real-time discussions, chat and notifications.",
+  "category": "communication",
+  "developedBy": {
+    "label": "NodeBB",
+    "url": "https://nodebb.org/"
+  },
+  "links": {
+    "github": "https://github.com/NodeBB/NodeBB",
+    "website": "https://nodebb.org/",
+    "docs": [
+      "https://docs.nodebb.org/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un forum moderno per la tua community, con discussioni in tempo reale, chat e notifiche."
+    },
+    "es": {
+      "shortDescription": "Ten un foro moderno para tu comunidad, con debates en tiempo real, chat y notificaciones."
+    },
+    "de": {
+      "shortDescription": "Betreibe ein modernes Forum für deine Community, mit Diskussionen in Echtzeit, Chat und Benachrichtigungen."
+    },
+    "fr": {
+      "shortDescription": "Animez un forum moderne pour votre communauté, avec des discussions en temps réel, un chat et des notifications."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um fórum moderno para sua comunidade, com discussões em tempo real, chat e notificações."
+    }
+  }
+}

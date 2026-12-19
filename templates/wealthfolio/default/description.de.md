@@ -1,0 +1,1 @@
+Wealthfolio behält deine Investments und dein Nettovermögen in einem privaten Dashboard im Blick. Lege deine Konten an, erfasse Trades von Hand oder importiere sie aus einer CSV-Datei und verfolge Rendite, Dividenden, Ziele und Ruhestandspläne über die Zeit. Es gibt ein einziges Passwort und keine Benutzerkonten: Melde dich mit dem Passwort aus den Variablen der App an.

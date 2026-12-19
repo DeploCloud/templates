@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan your team's work on shared Kanban boards with cards, checklists, attachments and live updates.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "PLANKA Software GmbH",
+    "url": "https://github.com/plankanban"
+  },
+  "links": {
+    "github": "https://github.com/plankanban/planka",
+    "website": "https://planka.app",
+    "docs": [
+      "https://docs.planka.cloud/docs/about-planka"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica il lavoro del tuo team su bacheche Kanban condivise, con schede, checklist, allegati e aggiornamenti in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Planifica el trabajo de tu equipo en tableros Kanban compartidos, con tarjetas, listas de tareas, adjuntos y cambios en vivo."
+    },
+    "de": {
+      "shortDescription": "Plane die Arbeit deines Teams auf gemeinsamen Kanban-Boards mit Karten, Checklisten, Anhängen und Live-Updates."
+    },
+    "fr": {
+      "shortDescription": "Planifiez le travail de votre équipe sur des tableaux Kanban partagés, avec cartes, checklists, pièces jointes et suivi en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje o trabalho da sua equipe em quadros Kanban compartilhados, com cartões, checklists, anexos e atualizações ao vivo."
+    }
+  }
+}

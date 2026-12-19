@@ -1,0 +1,16 @@
+services:
+  syncthing:
+    image: syncthing/syncthing:2.2.0@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078
+    restart: unless-stopped
+    entrypoint: ["/bin/entrypoint.sh", "/bin/sh", "-c"]
+    command:
+      - printf '%s\n' "$$GUI_PASSWORD" | /bin/syncthing generate --gui-user=admin --gui-password=- && exec /bin/syncthing serve
+    expose:
+      - 8384
+    environment:
+      GUI_PASSWORD: ${GUI_PASSWORD}
+    volumes:
+      - syncthing-data:/var/syncthing
+
+volumes:
+  syncthing-data: {}

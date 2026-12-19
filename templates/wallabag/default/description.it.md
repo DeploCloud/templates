@@ -1,0 +1,1 @@
+Wallabag salva le pagine web che vuoi leggere più tardi come articoli puliti, senza pubblicità né distrazioni. Aggiungi tag, evidenzia i passaggi e leggili dal browser, dalle app per smartphone o dalle estensioni del browser. Accedi con il nome utente wallabag e la password che trovi nelle Variabili dell'App, e se vuoi cambia la password più tardi nelle impostazioni di wallabag.

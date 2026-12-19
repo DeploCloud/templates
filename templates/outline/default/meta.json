@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write, organize and search your team's documents together in one fast, shared wiki.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Outline",
+    "url": "https://www.getoutline.com/"
+  },
+  "links": {
+    "github": "https://github.com/outline/outline",
+    "website": "https://www.getoutline.com/",
+    "docs": ["https://docs.getoutline.com/s/guide"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi, organizza e cerca insieme i documenti del tuo team in un'unica wiki condivisa e veloce."
+    },
+    "es": {
+      "shortDescription": "Escribe, organiza y busca juntos los documentos de tu equipo en una sola wiki compartida y rápida."
+    },
+    "de": {
+      "shortDescription": "Schreibe, ordne und durchsuche die Dokumente deines Teams gemeinsam in einem schnellen, geteilten Wiki."
+    },
+    "fr": {
+      "shortDescription": "Rédigez, organisez et recherchez ensemble les documents de votre équipe dans un wiki partagé et rapide."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva, organize e pesquise juntos os documentos da sua equipe em uma única wiki compartilhada e rápida."
+    }
+  }
+}

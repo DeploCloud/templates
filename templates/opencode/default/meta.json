@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "An AI coding agent in your browser that reads, writes and runs code with the AI model you choose.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Anomaly",
+    "url": "https://anoma.ly"
+  },
+  "links": {
+    "github": "https://github.com/anomalyco/opencode",
+    "website": "https://opencode.ai",
+    "docs": ["https://opencode.ai/docs/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un agente di programmazione con AI nel browser che legge, scrive ed esegue codice con il modello di AI che scegli tu."
+    },
+    "es": {
+      "shortDescription": "Un agente de programación con IA en tu navegador que lee, escribe y ejecuta código con el modelo de IA que elijas."
+    },
+    "de": {
+      "shortDescription": "Ein KI-Coding-Agent im Browser, der Code liest, schreibt und ausführt, mit dem KI-Modell deiner Wahl."
+    },
+    "fr": {
+      "shortDescription": "Un agent de programmation IA dans votre navigateur qui lit, écrit et exécute du code avec le modèle d'IA de votre choix."
+    },
+    "pt-BR": {
+      "shortDescription": "Um agente de programação com IA no seu navegador que lê, escreve e executa código com o modelo de IA que você escolher."
+    }
+  }
+}

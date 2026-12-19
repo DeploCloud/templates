@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "One sign-in for all your apps with passkeys instead of passwords: Face ID, Touch ID, Windows Hello or a security key.",
+  "category": "security",
+  "developedBy": {
+    "label": "Pocket ID",
+    "url": "https://github.com/pocket-id"
+  },
+  "links": {
+    "github": "https://github.com/pocket-id/pocket-id",
+    "website": "https://pocket-id.org",
+    "docs": [
+      "https://pocket-id.org/docs/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un unico accesso per tutte le tue app con le passkey al posto delle password: Face ID, Touch ID, Windows Hello o una chiave di sicurezza."
+    },
+    "es": {
+      "shortDescription": "Un solo inicio de sesión para todas tus apps con llaves de acceso en vez de contraseñas: Face ID, Touch ID, Windows Hello o una llave de seguridad."
+    },
+    "de": {
+      "shortDescription": "Eine Anmeldung für alle deine Apps mit Passkeys statt Passwörtern: Face ID, Touch ID, Windows Hello oder ein Sicherheitsschlüssel."
+    },
+    "fr": {
+      "shortDescription": "Une seule connexion pour toutes vos apps, avec des clés d'accès au lieu de mots de passe : Face ID, Touch ID, Windows Hello ou clé de sécurité."
+    },
+    "pt-BR": {
+      "shortDescription": "Um único login para todos os seus apps com chaves de acesso em vez de senhas: Face ID, Touch ID, Windows Hello ou chave de segurança."
+    }
+  }
+}

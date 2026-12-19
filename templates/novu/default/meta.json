@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Send email, SMS, push, chat and in-app notifications to your users from one dashboard and API.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Novu",
+    "url": "https://www.novu.co/"
+  },
+  "links": {
+    "github": "https://github.com/novuhq/novu",
+    "website": "https://www.novu.co/",
+    "docs": ["https://docs.novu.co/platform/overview"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia ai tuoi utenti notifiche via email, SMS, push, chat e dentro l'app da un'unica dashboard e API."
+    },
+    "es": {
+      "shortDescription": "Envía a tus usuarios notificaciones por correo, SMS, push, chat y dentro de la app desde un solo dashboard y una API."
+    },
+    "de": {
+      "shortDescription": "Sende deinen Nutzern Benachrichtigungen per E-Mail, SMS, Push, Chat und in der App, aus einem Dashboard und einer API."
+    },
+    "fr": {
+      "shortDescription": "Envoyez à vos utilisateurs des notifications par e-mail, SMS, push, chat et dans l'application depuis un seul tableau de bord et une API."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie aos seus usuários notificações por e-mail, SMS, push, chat e dentro do aplicativo a partir de um único dashboard e API."
+    }
+  }
+}

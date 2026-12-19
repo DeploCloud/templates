@@ -1,0 +1,12 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "paperclip"
+port = 3100
+host = "${domain}"
+
+[config.env]
+PAPERCLIP_PUBLIC_URL = "https://${domain}"
+BETTER_AUTH_SECRET = "${hash:64}"
+PAPERCLIP_TOOL_ACTION_SIGNING_SECRET = "${hash:64}"

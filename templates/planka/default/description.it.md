@@ -1,0 +1,1 @@
+Planka dà al tuo team bacheche Kanban per pianificare il lavoro insieme: progetti, bacheche, liste e schede con scadenze, etichette, checklist, allegati e commenti, aggiornati in tempo reale per tutti. Accedi come admin con la password che trovi nelle Variabili dell'App, poi aggiungi gli account del tuo team dalle impostazioni di amministrazione.

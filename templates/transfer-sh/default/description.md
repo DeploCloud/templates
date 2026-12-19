@@ -1,0 +1,1 @@
+transfer.sh lets you share files with a short download link. Drop a file on its page, or send it from the command line, and you get a link anyone can open to download it, no account needed. Only you can upload: your browser asks you to sign in as admin with the password from the App's Variables. Files are deleted automatically after 14 days.

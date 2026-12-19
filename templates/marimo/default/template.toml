@@ -1,0 +1,16 @@
+[variables]
+token_password = "${password:24}"
+session_secret = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "marimo"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+MARIMO_TOKEN_PASSWORD = "${token_password}"
+MARIMO_PUBLIC_ORIGIN = "https://${domain}"
+MARIMO_SERVER_SESSION_SECRET = "${session_secret}"

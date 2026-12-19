@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Merge, split, sign, compress and convert PDFs in your browser, without sending your files to an outside service.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Stirling PDF",
+    "url": "https://github.com/Stirling-Tools"
+  },
+  "links": {
+    "github": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "website": "https://www.stirling.com/",
+    "docs": ["https://docs.stirlingpdf.com/Tools/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Unisci, dividi, firma, comprimi e converti PDF nel browser, senza inviare i tuoi file a un servizio esterno."
+    },
+    "es": {
+      "shortDescription": "Une, divide, firma, comprime y convierte PDF en el navegador, sin enviar tus archivos a un servicio externo."
+    },
+    "de": {
+      "shortDescription": "PDFs im Browser zusammenführen, aufteilen, signieren, komprimieren und umwandeln, ohne deine Dateien an einen externen Dienst zu senden."
+    },
+    "fr": {
+      "shortDescription": "Fusionnez, divisez, signez, compressez et convertissez vos PDF dans le navigateur, sans envoyer vos fichiers à un service externe."
+    },
+    "pt-BR": {
+      "shortDescription": "Junte, divida, assine, comprima e converta PDFs no navegador, sem enviar seus arquivos para um serviço externo."
+    }
+  }
+}

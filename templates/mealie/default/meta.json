@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect your recipes in one place, plan the week's meals and build the shopping list from them.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Mealie",
+    "url": "https://mealie.io/"
+  },
+  "links": {
+    "github": "https://github.com/mealie-recipes/mealie",
+    "website": "https://mealie.io/",
+    "docs": [
+      "https://docs.mealie.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli le tue ricette in un unico posto, pianifica i pasti della settimana e crea da lì la lista della spesa."
+    },
+    "es": {
+      "shortDescription": "Reúne tus recetas en un solo lugar, planifica las comidas de la semana y crea con ellas la lista de la compra."
+    },
+    "de": {
+      "shortDescription": "Sammle deine Rezepte an einem Ort, plane die Mahlzeiten der Woche und erstelle daraus die Einkaufsliste."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez vos recettes au même endroit, planifiez les repas de la semaine et créez la liste de courses à partir d'eux."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna suas receitas em um só lugar, planeje as refeições da semana e monte a lista de compras a partir delas."
+    }
+  }
+}

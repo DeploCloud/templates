@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize your team's data in shared tables that feel like a spreadsheet and work like a database.",
+  "category": "database",
+  "developedBy": {
+    "label": "Teable",
+    "url": "https://teable.ai"
+  },
+  "links": {
+    "github": "https://github.com/teableio/teable",
+    "website": "https://teable.ai",
+    "docs": [
+      "https://help.teable.ai/en"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza i dati del tuo team in tabelle condivise che sembrano un foglio di calcolo e funzionano come un database."
+    },
+    "es": {
+      "shortDescription": "Organiza los datos de tu equipo en tablas compartidas que parecen una hoja de cálculo y funcionan como una base de datos."
+    },
+    "de": {
+      "shortDescription": "Organisiere die Daten deines Teams in gemeinsamen Tabellen: einfach wie eine Tabellenkalkulation, stark wie eine Datenbank."
+    },
+    "fr": {
+      "shortDescription": "Organisez les données de votre équipe dans des tables partagées, simples comme un tableur et solides comme une base de données."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize os dados da sua equipe em tabelas compartilhadas que parecem uma planilha e funcionam como um banco de dados."
+    }
+  }
+}

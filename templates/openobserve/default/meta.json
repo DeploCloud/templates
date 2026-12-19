@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Collect logs, metrics and traces in one place, then search them, chart them and get alerts.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "OpenObserve",
+    "url": "https://github.com/openobserve"
+  },
+  "links": {
+    "github": "https://github.com/openobserve/openobserve",
+    "website": "https://openobserve.ai/",
+    "docs": [
+      "https://openobserve.ai/docs/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli log, metriche e tracce in un unico posto, poi cercali, visualizzali in grafici e ricevi avvisi."
+    },
+    "es": {
+      "shortDescription": "Reúne logs, métricas y trazas en un solo lugar, y luego búscalos, conviértelos en gráficos y recibe alertas."
+    },
+    "de": {
+      "shortDescription": "Sammle Logs, Metriken und Traces an einem Ort, durchsuche sie, stelle sie in Diagrammen dar und erhalte Alarme."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez journaux, métriques et traces au même endroit, puis recherchez-les, visualisez-les et recevez des alertes."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna logs, métricas e traces em um só lugar, depois pesquise, monte gráficos e receba alertas."
+    }
+  }
+}

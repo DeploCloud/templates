@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See who visits your websites and where they come from, with privacy-friendly analytics and no cookies.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Umami",
+    "url": "https://github.com/umami-software"
+  },
+  "links": {
+    "github": "https://github.com/umami-software/umami",
+    "website": "https://umami.is",
+    "docs": [
+      "https://umami.is/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi visita i tuoi siti e da dove arriva, con statistiche rispettose della privacy e senza cookie."
+    },
+    "es": {
+      "shortDescription": "Descubre quién visita tus sitios web y de dónde viene, con analítica respetuosa con la privacidad y sin cookies."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer deine Websites besucht und woher die Besucher kommen, mit datenschutzfreundlicher Analyse ohne Cookies."
+    },
+    "fr": {
+      "shortDescription": "Découvrez qui visite vos sites web et d'où viennent vos visiteurs, avec des statistiques respectueuses de la vie privée et sans cookies."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem visita seus sites e de onde vem, com análises que respeitam a privacidade e sem cookies."
+    }
+  }
+}

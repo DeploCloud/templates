@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Edit photos in your browser with layers, masks, brushes, text and PSD files, with nothing to install.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/photocraft",
+    "website": "https://getartcraft.com/apps/photocraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Modifica le foto nel browser con livelli, maschere, pennelli, testo e file PSD, senza installare nulla."
+    },
+    "es": {
+      "shortDescription": "Edita fotos en tu navegador con capas, máscaras, pinceles, texto y archivos PSD, sin instalar nada."
+    },
+    "de": {
+      "shortDescription": "Bearbeite Fotos im Browser mit Ebenen, Masken, Pinseln, Text und PSD-Dateien, ganz ohne Installation."
+    },
+    "fr": {
+      "shortDescription": "Retouchez vos photos dans le navigateur avec calques, masques, pinceaux, texte et fichiers PSD, sans rien installer."
+    },
+    "pt-BR": {
+      "shortDescription": "Edite fotos no navegador com camadas, máscaras, pincéis, texto e arquivos PSD, sem precisar instalar nada."
+    }
+  }
+}

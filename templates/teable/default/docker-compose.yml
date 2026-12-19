@@ -1,0 +1,59 @@
+services:
+  teable:
+    image: ghcr.io/teableio/teable:release.2026-12-15T09-06-48Z.4352@sha256:f83e60106b92320a6f69ac437be8ae1a3f39c4013e754b2ab2e644838f7345fa
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - teable-data:/app/.assets
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN}
+      SECRET_KEY: ${SECRET_KEY}
+      PRISMA_DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@teable-db:5432/${POSTGRES_DB}
+      BACKEND_CACHE_REDIS_URI: redis://default:${REDIS_PASSWORD}@teable-redis:6379/0
+      NEXT_ENV_IMAGES_ALL_REMOTE: "true"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 120s
+    depends_on:
+      teable-db:
+        condition: service_healthy
+      teable-redis:
+        condition: service_healthy
+
+  teable-db:
+    image: postgres:15.20@sha256:3b20550d48c2ef3e63b1ad306b2189e13cea84344278a91d40ad1ece79ccea81
+    restart: unless-stopped
+    volumes:
+      - teable-db:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  teable-redis:
+    image: redis:7.4.12@sha256:6b645a37f49b0546582468706b32e71a8b7fbb5ba4583d0f9e27a8004716b738
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    volumes:
+      - teable-redis:/data
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  teable-data: {}
+  teable-db: {}
+  teable-redis: {}

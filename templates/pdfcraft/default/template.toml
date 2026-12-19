@@ -1,0 +1,53 @@
+[config]
+
+[[config.domains]]
+serviceName = "pdfcraft"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "pdfcraft-start.sh"
+content = """
+#!/bin/sh
+set -e
+v=0.23.2
+sum=b5e754838b000e4ad1633cfe9f73b268a3a1dc905ffcfbfdbadd530c9358dedb
+site=/usr/share/nginx/html
+if [ ! -f "$site/.pdfcraft-$v" ]; then
+  rm -rf /tmp/pdfcraft /tmp/pdfcraft.zip
+  wget -q -O /tmp/pdfcraft.zip "https://github.com/storytold/pdfcraft/releases/download/v$v/pdfcraft-web-$v.zip"
+  [ "$(sha256sum /tmp/pdfcraft.zip | cut -d ' ' -f 1)" = "$sum" ]
+  unzip -q /tmp/pdfcraft.zip -d /tmp/pdfcraft
+  rm -rf "$site"/*
+  cp -a "/tmp/pdfcraft/pdfcraft-web-$v/." "$site/"
+  touch "$site/.pdfcraft-$v"
+  rm -rf /tmp/pdfcraft /tmp/pdfcraft.zip
+fi
+exec nginx -g "daemon off;"
+"""
+
+[[config.mounts]]
+filePath = "pdfcraft.conf"
+content = """
+server {
+    listen 80 default_server;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    gzip on;
+    gzip_types application/wasm application/javascript text/javascript text/css application/json;
+    add_header Cross-Origin-Opener-Policy "same-origin" always;
+
+    location ~* [.](wasm|js)$ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        add_header Cross-Origin-Opener-Policy "same-origin" always;
+    }
+
+    location / {
+        add_header Cache-Control "no-cache";
+        add_header Cross-Origin-Opener-Policy "same-origin" always;
+        try_files $uri $uri/ =404;
+    }
+}
+"""

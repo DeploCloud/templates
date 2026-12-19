@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Read and answer WhatsApp chats in your browser, and let your own apps send and receive messages through an API.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Yudhi Armyndharis",
+    "url": "https://github.com/rmyndharis"
+  },
+  "links": {
+    "github": "https://github.com/rmyndharis/OpenWA",
+    "website": "https://www.open-wa.org",
+    "docs": [
+      "https://docs.open-wa.org/getting-started/first-session"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi e rispondi alle chat di WhatsApp dal browser e lascia che le tue app inviino e ricevano messaggi tramite un'API."
+    },
+    "es": {
+      "shortDescription": "Lee y responde chats de WhatsApp desde el navegador y deja que tus apps envíen y reciban mensajes mediante una API."
+    },
+    "de": {
+      "shortDescription": "Lies und beantworte WhatsApp-Chats im Browser und lass deine eigenen Apps über eine API Nachrichten senden und empfangen."
+    },
+    "fr": {
+      "shortDescription": "Lisez et répondez à vos discussions WhatsApp dans le navigateur, et laissez vos apps envoyer et recevoir des messages via une API."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia e responda conversas do WhatsApp no navegador e deixe seus apps enviarem e receberem mensagens por uma API."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[config]
+env = {}
+mounts = []
+
+[[config.domains]]
+serviceName = "nextchat"
+port = 3_000
+host = "${domain}"

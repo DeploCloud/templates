@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a video site of your own: upload videos, sort them into channels and playlists, and let anyone watch and subscribe.",
+  "category": "media",
+  "developedBy": {
+    "label": "Framasoft",
+    "url": "https://framasoft.org/"
+  },
+  "links": {
+    "github": "https://github.com/Chocobozzz/PeerTube",
+    "website": "https://joinpeertube.org/",
+    "docs": [
+      "https://docs.joinpeertube.org/admin/configuration"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un sito di video tutto tuo: carica video, organizzali in canali e playlist e lascia che chiunque li guardi e si iscriva."
+    },
+    "es": {
+      "shortDescription": "Ten tu propio sitio de videos: sube videos, organízalos en canales y listas, y deja que cualquiera los vea y se suscriba."
+    },
+    "de": {
+      "shortDescription": "Betreibe deine eigene Videoseite: lade Videos hoch, ordne sie in Kanälen und Playlists und lass alle zuschauen und abonnieren."
+    },
+    "fr": {
+      "shortDescription": "Gérez votre propre site de vidéos : publiez vos vidéos, rangez-les en chaînes et listes, et laissez chacun regarder et s'abonner."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um site de vídeos só seu: envie vídeos, organize em canais e playlists e deixe qualquer pessoa assistir e se inscrever."
+    }
+  }
+}

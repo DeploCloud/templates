@@ -1,0 +1,1 @@
+qBittorrent descarga torrents por ti a todas horas desde una página web que puedes abrir en cualquier lugar. Añade un archivo torrent o un enlace magnet, sigue el progreso de cada descarga y configura límites de velocidad, categorías y feeds RSS que traen los nuevos lanzamientos por su cuenta. Inicia sesión como admin con la contraseña que encontrarás en las Variables de la App.

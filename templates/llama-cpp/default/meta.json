@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with an AI model that runs privately on your own machine, from a chat page or any OpenAI compatible app.",
+  "category": "ai",
+  "developedBy": {
+    "label": "ggml-org",
+    "url": "https://github.com/ggml-org"
+  },
+  "links": {
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "website": "https://llama.app",
+    "docs": [
+      "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con un modello di IA che gira in privato sulla tua macchina, da una pagina di chat o da qualsiasi app compatibile con OpenAI."
+    },
+    "es": {
+      "shortDescription": "Chatea con un modelo de IA que funciona en privado en tu máquina, desde una página de chat o cualquier app compatible con OpenAI."
+    },
+    "de": {
+      "shortDescription": "Chatte mit einem KI-Modell, das privat auf deinem eigenen Rechner läuft, über eine Chat-Seite oder jede OpenAI-kompatible App."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec un modèle d'IA qui tourne en privé sur votre machine, depuis une page de chat ou toute application compatible OpenAI."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com um modelo de IA que roda de forma privada na sua máquina, em uma página de chat ou qualquer app compatível com OpenAI."
+    }
+  }
+}

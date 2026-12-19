@@ -1,0 +1,1 @@
+O Sure reúne todo o seu dinheiro em um só lugar: acompanhe suas contas, seu patrimônio líquido, seus orçamentos e seus gastos, e importe transações a partir das exportações do seu banco. No primeiro acesso você cria sua conta, e a primeira se torna a do administrador. Os cadastros ficam abertos até você mudá-los para somente por convite ou fechados nas Configurações.

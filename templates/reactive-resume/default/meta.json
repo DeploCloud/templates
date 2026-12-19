@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Build polished resumes and cover letters, export them as PDF, share a public link and track your job applications.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Amruth Pillai",
+    "url": "https://github.com/amruthpillai"
+  },
+  "links": {
+    "github": "https://github.com/reactive-resume/reactive-resume",
+    "website": "https://rxresu.me",
+    "docs": ["https://docs.rxresu.me/getting-started"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea curriculum e lettere di presentazione curati, esportali in PDF, condividi un link pubblico e segui le tue candidature."
+    },
+    "es": {
+      "shortDescription": "Crea currículums y cartas de presentación impecables, expórtalos en PDF, comparte un enlace público y sigue tus solicitudes de empleo."
+    },
+    "de": {
+      "shortDescription": "Erstelle gepflegte Lebensläufe und Anschreiben, exportiere sie als PDF, teile einen öffentlichen Link und behalte deine Bewerbungen im Blick."
+    },
+    "fr": {
+      "shortDescription": "Créez des CV et des lettres de motivation soignés, exportez-les en PDF, partagez un lien public et suivez vos candidatures."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie currículos e cartas de apresentação caprichados, exporte em PDF, compartilhe um link público e acompanhe suas candidaturas."
+    }
+  }
+}

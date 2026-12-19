@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Send push notifications to your phone or desktop from any script or app with a single web request.",
+  "category": "communication",
+  "developedBy": {
+    "label": "ntfy",
+    "url": "https://ntfy.sh/"
+  },
+  "links": {
+    "github": "https://github.com/binwiederhier/ntfy",
+    "website": "https://ntfy.sh/",
+    "docs": ["https://docs.ntfy.sh/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia notifiche push al telefono o al computer da qualsiasi script o app con una sola richiesta web."
+    },
+    "es": {
+      "shortDescription": "Envía notificaciones push a tu teléfono o a tu computadora desde cualquier script o app con una sola solicitud web."
+    },
+    "de": {
+      "shortDescription": "Schick Push-Benachrichtigungen auf dein Handy oder deinen Desktop, aus jedem Skript oder jeder App mit einer einzigen Webanfrage."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des notifications push sur votre téléphone ou votre ordinateur depuis n'importe quel script ou application, en une seule requête web."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie notificações push para o celular ou o computador a partir de qualquer script ou app com uma única requisição web."
+    }
+  }
+}

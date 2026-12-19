@@ -1,0 +1,80 @@
+services:
+  listmonk:
+    image: listmonk/listmonk:v6.2.0@sha256:f535d59e14991337a9f2d570273685378ae86b0d7698c3e00da444e3bc205286
+    restart: unless-stopped
+    command: [./listmonk, --config, ""]
+    expose:
+      - 9000
+    environment:
+      LISTMONK_app__address: "0.0.0.0:9000"
+      LISTMONK_db__host: listmonk-db
+      LISTMONK_db__port: "5432"
+      LISTMONK_db__user: listmonk
+      LISTMONK_db__password: ${DB_PASSWORD}
+      LISTMONK_db__database: listmonk
+      LISTMONK_db__ssl_mode: disable
+      LISTMONK_db__max_open: "25"
+      LISTMONK_db__max_idle: "25"
+      LISTMONK_db__max_lifetime: 300s
+      TZ: ${TZ}
+    volumes:
+      - listmonk-uploads:/listmonk/uploads
+    depends_on:
+      listmonk-db:
+        condition: service_healthy
+      listmonk-root-url:
+        condition: service_completed_successfully
+
+  # Creates the database on the first start and migrates it after an update.
+  listmonk-install:
+    image: listmonk/listmonk:v6.2.0@sha256:f535d59e14991337a9f2d570273685378ae86b0d7698c3e00da444e3bc205286
+    restart: "no"
+    command: [sh, -c, "./listmonk --install --idempotent --yes --config '' && ./listmonk --upgrade --yes --config ''"]
+    environment:
+      # --install panics (exit 2) at the end when app.address is unset.
+      LISTMONK_app__address: "0.0.0.0:9000"
+      LISTMONK_db__host: listmonk-db
+      LISTMONK_db__port: "5432"
+      LISTMONK_db__user: listmonk
+      LISTMONK_db__password: ${DB_PASSWORD}
+      LISTMONK_db__database: listmonk
+      LISTMONK_db__ssl_mode: disable
+      TZ: ${TZ}
+    depends_on:
+      listmonk-db:
+        condition: service_healthy
+
+  # Points links in sent emails at the App's address while Root URL is still the localhost default.
+  listmonk-root-url:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: "no"
+    environment:
+      PGPASSWORD: ${DB_PASSWORD}
+      ROOT_URL: ${ROOT_URL}
+    command:
+      - sh
+      - -ec
+      - |
+        psql -h listmonk-db -U listmonk -d listmonk -v ON_ERROR_STOP=1 -c "UPDATE settings SET value = to_jsonb('$$ROOT_URL'::text) WHERE key = 'app.root_url' AND value #>> '{}' = 'http://localhost:9000'"
+    depends_on:
+      listmonk-install:
+        condition: service_completed_successfully
+
+  listmonk-db:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: listmonk
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: listmonk
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U listmonk -d listmonk"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    volumes:
+      - listmonk-db:/var/lib/postgresql/data
+
+volumes:
+  listmonk-uploads: {}
+  listmonk-db: {}

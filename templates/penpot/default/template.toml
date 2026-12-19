@@ -1,0 +1,17 @@
+[variables]
+db_password = "${password:32}"
+secret_key = "${base64:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "penpot-frontend"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+PENPOT_PUBLIC_URI = "https://${domain}"
+PENPOT_SECRET_KEY = "${secret_key}"
+PENPOT_DB_PASSWORD = "${db_password}"
+PENPOT_FLAGS = "disable-email-verification enable-log-emails enable-prepl-server enable-mcp disable-admin-console"

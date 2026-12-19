@@ -1,0 +1,1 @@
+Trilium Notes gathers everything you write into one personal knowledge base, organized in a tree you can nest as deep as you like. Write rich text, code and to-do lists, link notes to each other, search them all at once, and keep the same notes in sync with the desktop app. On first visit you start a new knowledge base and choose the password that protects it.

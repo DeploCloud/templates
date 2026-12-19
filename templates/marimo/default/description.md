@@ -1,0 +1,1 @@
+marimo is a Python notebook that keeps your work consistent: change a cell and everything that depends on it updates by itself. Explore data with pandas, charts and SQL, which come ready to use, and turn a notebook into an interactive app. If a notebook needs a package that is missing, marimo offers to install it for you. Sign in with the password from the App's Variables.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write notes as linked outlines, keep a daily journal and see how your ideas connect, with your files kept on your own computer.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Logseq",
+    "url": "https://github.com/logseq"
+  },
+  "links": {
+    "github": "https://github.com/logseq/logseq",
+    "website": "https://logseq.com",
+    "docs": ["https://docs.logseq.com"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi note come schemi collegati, tieni un diario quotidiano e scopri come si legano le tue idee, con i file sul tuo computer."
+    },
+    "es": {
+      "shortDescription": "Escribe notas como esquemas enlazados, lleva un diario y descubre cómo se conectan tus ideas, con tus archivos en tu computadora."
+    },
+    "de": {
+      "shortDescription": "Schreib Notizen als verknüpfte Gliederungen, führ ein Journal und sieh, wie deine Ideen zusammenhängen, mit Dateien auf deinem Computer."
+    },
+    "fr": {
+      "shortDescription": "Rédigez des notes en listes liées, tenez un journal et voyez comment vos idées se relient, avec vos fichiers sur votre ordinateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva notas em tópicos conectados, mantenha um diário e veja como suas ideias se ligam, com os arquivos no seu próprio computador."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Sure reúne todo tu dinero en un solo lugar: controla tus cuentas, tu patrimonio neto, tus presupuestos y tus gastos, e importa movimientos desde las exportaciones de tu banco. En la primera visita creas tu cuenta, y la primera se convierte en la del administrador. Los registros siguen abiertos hasta que los cambies a solo por invitación o cerrados en Ajustes.

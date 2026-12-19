@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Query all your databases and business apps together in one SQL editor, and build knowledge bases you can search by meaning.",
+  "category": "ai",
+  "developedBy": {
+    "label": "MindsDB",
+    "url": "https://github.com/mindsdb"
+  },
+  "links": {
+    "github": "https://github.com/mindsdb/mindshub",
+    "website": "https://mindshub.ai",
+    "docs": [
+      "https://mindsdb.github.io/engine/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Interroga insieme tutti i tuoi database e le app aziendali da un unico editor SQL e crea knowledge base in cui cercare per significato."
+    },
+    "es": {
+      "shortDescription": "Consulta juntas tus bases de datos y aplicaciones de negocio desde un único editor SQL y crea bases de conocimiento con búsqueda por significado."
+    },
+    "de": {
+      "shortDescription": "Frage alle deine Datenbanken und Geschäftsanwendungen gemeinsam in einem SQL-Editor ab und baue Wissensdatenbanken mit Suche nach Bedeutung."
+    },
+    "fr": {
+      "shortDescription": "Interrogez ensemble vos bases de données et applications métier dans un seul éditeur SQL, et créez des bases de connaissances par le sens."
+    },
+    "pt-BR": {
+      "shortDescription": "Consulte juntos seus bancos de dados e aplicativos de negócio em um editor SQL e crie bases de conhecimento com busca por significado."
+    }
+  }
+}

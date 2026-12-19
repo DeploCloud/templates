@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with AI models from OpenAI, Anthropic, Google and more on a private page of your own, using your own keys.",
+  "category": "ai",
+  "developedBy": {
+    "label": "NextChat",
+    "url": "https://github.com/ChatGPTNextWeb"
+  },
+  "links": {
+    "github": "https://github.com/ChatGPTNextWeb/NextChat",
+    "website": "https://nextchat.club"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i modelli di IA di OpenAI, Anthropic, Google e altri su una pagina privata tutta tua, con le tue chiavi."
+    },
+    "es": {
+      "shortDescription": "Chatea con modelos de IA de OpenAI, Anthropic, Google y más en una página privada propia, con tus propias claves."
+    },
+    "de": {
+      "shortDescription": "Chatte mit KI-Modellen von OpenAI, Anthropic, Google und mehr auf deiner eigenen privaten Seite, mit deinen eigenen Schlüsseln."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec les modèles d'IA d'OpenAI, Anthropic, Google et d'autres sur une page privée bien à vous, avec vos propres clés."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com modelos de IA da OpenAI, Anthropic, Google e outros em uma página privada só sua, usando suas próprias chaves."
+    }
+  }
+}

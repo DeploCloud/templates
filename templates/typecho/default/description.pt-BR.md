@@ -1,0 +1,1 @@
+O Typecho é um blog leve em que você escreve posts e páginas em Markdown, organiza tudo com categorias e tags e deixa os leitores comentarem. Mude o visual com temas e adicione recursos com plugins. O blog fica pronto assim que inicia: abra o endereço para vê-lo e depois entre em /admin/ como admin com a senha das Variáveis do App.

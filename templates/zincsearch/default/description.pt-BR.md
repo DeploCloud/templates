@@ -1,0 +1,1 @@
+O ZincSearch indexa seus documentos, logs ou fichas de produtos e os encontra em milissegundos, com buscas de texto completo, filtros e agregações. Seus apps enviam os dados pela API dele, e na página web dele você faz buscas, gerencia os índices e adiciona usuários. Entre como admin com a senha que está nas Variáveis da App.

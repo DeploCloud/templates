@@ -1,0 +1,1 @@
+Miniflux gathers the news from your favorite sites, blogs and podcasts into one fast, distraction-free reader. Subscribe to any RSS or Atom feed, read in the browser with keyboard shortcuts, save what matters for later, and sync with the feed reader apps on your phone and desktop. Sign in as admin with the password from the App's Variables.

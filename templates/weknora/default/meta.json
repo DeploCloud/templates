@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Upload your documents and ask questions about them, with answers that cite their sources.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Tencent",
+    "url": "https://github.com/Tencent"
+  },
+  "links": {
+    "github": "https://github.com/Tencent/WeKnora",
+    "website": "https://weknora.weixin.qq.com",
+    "docs": ["https://weknora.weixin.qq.com/en/docs/01-getting-started/03-quickstart"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Carica i tuoi documenti e fai domande sul loro contenuto, con risposte che citano le fonti."
+    },
+    "es": {
+      "shortDescription": "Sube tus documentos y haz preguntas sobre ellos, con respuestas que citan sus fuentes."
+    },
+    "de": {
+      "shortDescription": "Lade deine Dokumente hoch und stelle Fragen dazu, mit Antworten, die ihre Quellen nennen."
+    },
+    "fr": {
+      "shortDescription": "Importez vos documents et posez des questions à leur sujet, avec des réponses qui citent leurs sources."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie seus documentos e faça perguntas sobre eles, com respostas que citam as fontes."
+    }
+  }
+}

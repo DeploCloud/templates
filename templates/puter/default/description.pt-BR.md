@@ -1,0 +1,1 @@
+O Puter coloca um desktop completo no seu navegador, com seus próprios arquivos e pastas e apps integrados para ver fotos e PDFs e tocar músicas e vídeos. Envie seus arquivos uma vez e acesse de qualquer computador ou celular. Entre como admin com a senha que está nas Variáveis do App. Os cadastros estão fechados, então o desktop fica só para você.

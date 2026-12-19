@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "See your IP address and location, test for WebRTC and DNS leaks, and check your speed and which sites you can reach.",
+  "category": "networking",
+  "developedBy": {
+    "label": "jason5ng32",
+    "url": "https://github.com/jason5ng32"
+  },
+  "links": {
+    "github": "https://github.com/jason5ng32/MyIP",
+    "website": "https://ipcheck.ing"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri il tuo indirizzo IP e la sua posizione, verifica le fughe WebRTC e DNS e controlla la velocità e quali siti raggiungi."
+    },
+    "es": {
+      "shortDescription": "Consulta tu dirección IP y su ubicación, comprueba fugas de WebRTC y DNS, y mide tu velocidad y qué sitios puedes abrir."
+    },
+    "de": {
+      "shortDescription": "Sieh deine IP-Adresse und ihren Standort, teste auf WebRTC- und DNS-Lecks und prüfe deine Geschwindigkeit und erreichbare Websites."
+    },
+    "fr": {
+      "shortDescription": "Voyez votre adresse IP et sa localisation, testez les fuites WebRTC et DNS, et vérifiez votre débit et les sites que vous joignez."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja seu endereço IP e a localização dele, teste vazamentos de WebRTC e DNS e confira sua velocidade e quais sites você acessa."
+    }
+  }
+}

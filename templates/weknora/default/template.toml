@@ -1,0 +1,28 @@
+[variables]
+db_password = "${password:32}"
+redis_password = "${password:32}"
+# WeKnora requires a digit in every password.
+admin_password = "${password:15}7"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "weknora"
+port = 80
+host = "${domain}"
+
+[config.env]
+DOMAIN = "${domain}"
+TZ = "UTC"
+DEFAULT_LOCALE = "en-US"
+MAX_FILE_SIZE_MB = "50"
+ADMIN_EMAIL = "${email}"
+ADMIN_PASSWORD = "${admin_password}"
+DB_USER = "weknora"
+DB_NAME = "weknora"
+DB_PASSWORD = "${db_password}"
+REDIS_PASSWORD = "${redis_password}"
+JWT_SECRET = "${hash:64}"
+SYSTEM_AES_KEY = "${hash:32}"
+SYSTEM_SIGNING_KEY = "${hash:64}"

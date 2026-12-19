@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn features on and off in your apps without a new release, and roll them out gradually to your users.",
+  "category": "development",
+  "developedBy": {
+    "label": "Unleash",
+    "url": "https://www.getunleash.io"
+  },
+  "links": {
+    "github": "https://github.com/Unleash/unleash",
+    "website": "https://www.getunleash.io",
+    "docs": [
+      "https://docs.getunleash.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Attiva e disattiva funzionalità nelle tue app senza un nuovo rilascio e distribuiscile gradualmente ai tuoi utenti."
+    },
+    "es": {
+      "shortDescription": "Activa y desactiva funciones en tus apps sin publicar una nueva versión y lánzalas poco a poco a tus usuarios."
+    },
+    "de": {
+      "shortDescription": "Schalte Funktionen in deinen Apps ohne neues Release ein und aus und rolle sie schrittweise für deine Nutzer aus."
+    },
+    "fr": {
+      "shortDescription": "Activez et désactivez des fonctionnalités dans vos apps sans nouvelle version, et déployez-les progressivement auprès de vos utilisateurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Ative e desative recursos nos seus apps sem uma nova versão e libere-os aos poucos para os seus usuários."
+    }
+  }
+}

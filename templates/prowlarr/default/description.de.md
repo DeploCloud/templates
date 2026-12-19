@@ -1,0 +1,1 @@
+Prowlarr verwaltet alle deine Torrent- und Usenet-Indexer an einem Ort und gibt sie an Sonarr, Radarr, Lidarr und deine anderen Apps weiter, sodass du jede Seite nur einmal einrichtest. Du kannst auch auf seiner eigenen Seite alle Indexer gleichzeitig durchsuchen. Beim ersten Aufruf legst du den Benutzernamen und das Passwort fest, die es schützen.

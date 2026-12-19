@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your AI apps fast semantic search over their embeddings, with a dashboard to browse collections.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Qdrant",
+    "url": "https://github.com/qdrant"
+  },
+  "links": {
+    "github": "https://github.com/qdrant/qdrant",
+    "website": "https://qdrant.tech/",
+    "docs": ["https://qdrant.tech/documentation/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue applicazioni di IA una ricerca semantica veloce sui loro embedding, con una dashboard per sfogliare le collezioni."
+    },
+    "es": {
+      "shortDescription": "Da a tus aplicaciones de IA una búsqueda semántica rápida sobre sus embeddings, con un panel para explorar las colecciones."
+    },
+    "de": {
+      "shortDescription": "Gib deinen KI-Anwendungen eine schnelle semantische Suche über ihre Embeddings, mit einem Dashboard zum Durchsuchen der Collections."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos applications d'IA une recherche sémantique rapide sur leurs embeddings, avec un tableau de bord pour parcourir les collections."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus aplicativos de IA uma busca semântica rápida sobre os embeddings, com um painel para navegar pelas coleções."
+    }
+  }
+}

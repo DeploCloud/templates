@@ -1,0 +1,30 @@
+services:
+  vectorcraft:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    expose:
+      - 80
+    # Serves the official web build attached to the VectorCraft release, fetched and checked once.
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        v=0.26.0
+        if [ "$$(cat /usr/share/nginx/.vectorcraft-version 2>/dev/null)" != "$$v" ]; then
+          cd /tmp
+          curl -fsSL -o web.zip "https://github.com/storytold/vectorcraft/releases/download/v$$v/vectorcraft-web-$$v.zip"
+          echo "e02b4f871be322cf8b634d0313b03250b70da66842007a679680e0968c0fbadd  web.zip" | sha256sum -c -
+          rm -rf "vectorcraft-web-$$v" && unzip -q web.zip && rm web.zip
+          rm -rf /usr/share/nginx/html && mv "vectorcraft-web-$$v" /usr/share/nginx/html
+          echo "$$v" > /usr/share/nginx/.vectorcraft-version
+        fi
+        exec nginx -g "daemon off;"
+    volumes:
+      - ./vectorcraft-nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 180s

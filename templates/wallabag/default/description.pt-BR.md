@@ -1,0 +1,1 @@
+O Wallabag salva as páginas da web que você quer ler depois como artigos limpos, sem anúncios nem distrações. Adicione tags, destaque trechos e leia tudo no navegador, nos apps para celular ou nas extensões do navegador. Entre com o usuário wallabag e a senha que está nas Variáveis da App e, se quiser, troque a senha depois nas configurações do wallabag.

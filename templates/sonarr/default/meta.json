@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow your favorite TV series, see upcoming episodes in a calendar and grab new ones as soon as they air.",
+  "category": "media",
+  "developedBy": {
+    "label": "Sonarr",
+    "url": "https://github.com/Sonarr"
+  },
+  "links": {
+    "github": "https://github.com/Sonarr/Sonarr",
+    "website": "https://sonarr.tv/",
+    "docs": [
+      "https://wiki.servarr.com/sonarr"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui le tue serie TV preferite, guarda i prossimi episodi in un calendario e scarica quelli nuovi appena escono."
+    },
+    "es": {
+      "shortDescription": "Sigue tus series favoritas, mira los próximos episodios en un calendario y consigue los nuevos en cuanto se estrenan."
+    },
+    "de": {
+      "shortDescription": "Verfolge deine Lieblingsserien, sieh kommende Folgen im Kalender und hol dir neue, sobald sie ausgestrahlt werden."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos séries préférées, voyez les prochains épisodes dans un calendrier et récupérez les nouveaux dès leur diffusion."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas séries favoritas, veja os próximos episódios em um calendário e baixe os novos assim que forem ao ar."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+services:
+  nocobase:
+    image: nocobase/nocobase:2.2.62-full@sha256:0de62db86940ce4e91cf9112eb0ff5efabc2a4f776acef4c53908382b1b1fdd1
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_PUBLIC_ORIGIN: ${APP_PUBLIC_ORIGIN}
+      DB_DIALECT: postgres
+      DB_HOST: nocobase-db
+      DB_PORT: 5432
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      TZ: ${TZ}
+      INIT_APP_LANG: ${INIT_APP_LANG}
+      INIT_ROOT_USERNAME: ${INIT_ROOT_USERNAME}
+      INIT_ROOT_EMAIL: ${INIT_ROOT_EMAIL}
+      INIT_ROOT_PASSWORD: ${INIT_ROOT_PASSWORD}
+      INIT_ROOT_NICKNAME: ${INIT_ROOT_NICKNAME}
+    volumes:
+      - nocobase-storage:/app/nocobase/storage
+    depends_on:
+      nocobase-db:
+        condition: service_healthy
+
+  nocobase-db:
+    image: postgres:16.16@sha256:a58e0deb74f7f4e9241cabc21dc18b9ba9d1e6d311fe099edbfd52fc8692c811
+    restart: unless-stopped
+    command: postgres -c wal_level=logical
+    environment:
+      POSTGRES_DB: ${DB_DATABASE}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - nocobase-db:/var/lib/postgresql/data
+
+volumes:
+  nocobase-storage: {}
+  nocobase-db: {}

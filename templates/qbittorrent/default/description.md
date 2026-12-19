@@ -1,0 +1,1 @@
+qBittorrent downloads torrents for you around the clock from a web page you can open anywhere. Add a torrent file or a magnet link, follow the progress of every download, and set speed limits, categories and RSS feeds that fetch new releases on their own. Sign in as admin with the password from the App's Variables.

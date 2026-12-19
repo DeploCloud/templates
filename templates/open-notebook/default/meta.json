@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Gather PDFs, web pages, audio and video into notebooks, chat with them and turn them into podcasts with your own AI.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Luis Novo",
+    "url": "https://github.com/lfnovo"
+  },
+  "links": {
+    "github": "https://github.com/lfnovo/open-notebook",
+    "website": "https://www.open-notebook.ai",
+    "docs": ["https://github.com/lfnovo/open-notebook/blob/main/docs/3-USER-GUIDE/index.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli PDF, pagine web, audio e video in quaderni, chatta con le tue fonti e trasformale in podcast con la tua AI."
+    },
+    "es": {
+      "shortDescription": "Reúne PDF, páginas web, audio y video en cuadernos, chatea con ellos y conviértelos en podcasts con tu propia IA."
+    },
+    "de": {
+      "shortDescription": "Sammle PDFs, Webseiten, Audio und Video in Notizbüchern, chatte mit ihnen und mach daraus Podcasts mit deiner eigenen KI."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez PDF, pages web, audio et vidéo dans des carnets, discutez avec eux et transformez-les en podcasts avec votre propre IA."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna PDFs, páginas da web, áudio e vídeo em cadernos, converse com eles e transforme tudo em podcasts com sua própria IA."
+    }
+  }
+}

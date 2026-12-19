@@ -1,0 +1,1 @@
+Listmonk sends newsletters and email campaigns to your subscribers from one dashboard. Collect subscribers with sign-up forms or import them, design campaigns with reusable templates, and follow opens and clicks in the built-in reports. On first visit you create the administrator account, then add the sending details of your email provider in Settings before your first campaign.

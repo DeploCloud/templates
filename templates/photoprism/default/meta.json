@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, search and organize your photo library, with pictures tagged and grouped by place and face for you.",
+  "category": "media",
+  "developedBy": {
+    "label": "PhotoPrism",
+    "url": "https://github.com/photoprism"
+  },
+  "links": {
+    "github": "https://github.com/photoprism/photoprism",
+    "website": "https://www.photoprism.app/",
+    "docs": ["https://docs.photoprism.app/user-guide/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, cerca e organizza la tua libreria di foto, con le immagini taggate e raggruppate per luogo e volto in automatico."
+    },
+    "es": {
+      "shortDescription": "Explora, busca y organiza tu biblioteca de fotos, con las imágenes etiquetadas y agrupadas por lugar y cara automáticamente."
+    },
+    "de": {
+      "shortDescription": "Durchsuche und ordne deine Fotobibliothek, in der Bilder automatisch verschlagwortet und nach Ort und Gesicht gruppiert werden."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, recherchez et organisez votre photothèque, avec des images étiquetées et regroupées par lieu et par visage pour vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, busque e organize sua biblioteca de fotos, com as imagens marcadas e agrupadas por lugar e rosto automaticamente."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Sure bringt all dein Geld an einen Ort: Behalte Konten, Nettovermögen, Budgets und Ausgaben im Blick und importiere Buchungen aus den Exporten deiner Bank. Beim ersten Besuch legst du dein Konto an, und das erste wird zum Administrator. Registrierungen bleiben offen, bis du sie in den Einstellungen auf nur mit Einladung oder geschlossen umstellst.

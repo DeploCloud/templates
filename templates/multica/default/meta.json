@@ -1,0 +1,121 @@
+{
+  "name": "Default",
+  "shortDescription": "One board where your team and AI coding agents pick up issues, discuss them and ship the work together.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Multica",
+    "url": "https://github.com/multica-ai"
+  },
+  "links": {
+    "github": "https://github.com/multica-ai/multica",
+    "website": "https://multica.ai",
+    "docs": ["https://multica.ai/docs"]
+  },
+  "inputs": [
+    {
+      "env": "SMTP_HOST",
+      "label": "Outgoing mail server",
+      "help": "Your email provider's outgoing (SMTP) server, for example smtp.gmail.com.",
+      "secret": false
+    },
+    {
+      "env": "SMTP_USERNAME",
+      "label": "Mail username",
+      "help": "The username for that mail server, usually your full email address: sign-in codes are sent from it.",
+      "secret": false
+    },
+    {
+      "env": "SMTP_PASSWORD",
+      "label": "Mail password",
+      "help": "The password for that mail account (for Gmail, an app password).",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Una bacheca dove il tuo team e gli agenti di programmazione AI prendono le attività, ne discutono e portano a termine il lavoro insieme.",
+      "inputs": {
+        "SMTP_HOST": {
+          "label": "Server di posta in uscita",
+          "help": "Il server di posta in uscita (SMTP) del tuo provider email, per esempio smtp.gmail.com."
+        },
+        "SMTP_USERNAME": {
+          "label": "Nome utente della posta",
+          "help": "Il nome utente per quel server di posta, di solito il tuo indirizzo email completo: i codici di accesso partono da lì."
+        },
+        "SMTP_PASSWORD": {
+          "label": "Password della posta",
+          "help": "La password di quell'account di posta (per Gmail, una password per le app)."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Un tablero donde tu equipo y los agentes de programación con IA toman tareas, las comentan y sacan el trabajo adelante juntos.",
+      "inputs": {
+        "SMTP_HOST": {
+          "label": "Servidor de correo saliente",
+          "help": "El servidor de correo saliente (SMTP) de tu proveedor de correo, por ejemplo smtp.gmail.com."
+        },
+        "SMTP_USERNAME": {
+          "label": "Usuario del correo",
+          "help": "El usuario de ese servidor de correo, normalmente tu dirección de correo completa: desde ella se envían los códigos de acceso."
+        },
+        "SMTP_PASSWORD": {
+          "label": "Contraseña del correo",
+          "help": "La contraseña de esa cuenta de correo (para Gmail, una contraseña de aplicación)."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Ein Board, auf dem dein Team und KI-Coding-Agenten Aufgaben übernehmen, besprechen und die Arbeit gemeinsam erledigen.",
+      "inputs": {
+        "SMTP_HOST": {
+          "label": "Postausgangsserver",
+          "help": "Der Postausgangsserver (SMTP) deines E-Mail-Anbieters, zum Beispiel smtp.gmail.com."
+        },
+        "SMTP_USERNAME": {
+          "label": "E-Mail-Benutzername",
+          "help": "Der Benutzername für diesen Mailserver, meist deine vollständige E-Mail-Adresse: Von ihr werden die Anmeldecodes verschickt."
+        },
+        "SMTP_PASSWORD": {
+          "label": "E-Mail-Passwort",
+          "help": "Das Passwort für dieses E-Mail-Konto (bei Gmail ein App-Passwort)."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Un tableau où votre équipe et des agents de code IA prennent des tickets, en discutent et livrent le travail ensemble.",
+      "inputs": {
+        "SMTP_HOST": {
+          "label": "Serveur de courrier sortant",
+          "help": "Le serveur de courrier sortant (SMTP) de votre fournisseur de messagerie, par exemple smtp.gmail.com."
+        },
+        "SMTP_USERNAME": {
+          "label": "Identifiant de messagerie",
+          "help": "L'identifiant de ce serveur de messagerie, en général votre adresse e-mail complète : les codes de connexion sont envoyés depuis celle-ci."
+        },
+        "SMTP_PASSWORD": {
+          "label": "Mot de passe de messagerie",
+          "help": "Le mot de passe de ce compte de messagerie (pour Gmail, un mot de passe d'application)."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Um quadro onde sua equipe e agentes de programação com IA assumem tarefas, discutem e entregam o trabalho juntos.",
+      "inputs": {
+        "SMTP_HOST": {
+          "label": "Servidor de e-mail de saída",
+          "help": "O servidor de saída (SMTP) do seu provedor de e-mail, por exemplo smtp.gmail.com."
+        },
+        "SMTP_USERNAME": {
+          "label": "Usuário do e-mail",
+          "help": "O usuário desse servidor de e-mail, geralmente seu endereço de e-mail completo: os códigos de acesso são enviados por ele."
+        },
+        "SMTP_PASSWORD": {
+          "label": "Senha do e-mail",
+          "help": "A senha dessa conta de e-mail (no Gmail, uma senha de app)."
+        }
+      }
+    }
+  }
+}

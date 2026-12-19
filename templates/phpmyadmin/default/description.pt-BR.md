@@ -1,0 +1,1 @@
+O phpMyAdmin permite gerenciar bancos de dados MariaDB e MySQL pelo navegador. Navegue e edite tabelas, rode consultas SQL, gerencie usuários e importe ou exporte seus dados. Ele já vem com seu próprio banco de dados MariaDB, pronto para usar. Entre como root com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+Wealthfolio tiene traccia dei tuoi investimenti e del tuo patrimonio netto in un'unica dashboard privata. Aggiungi i tuoi conti, registra le operazioni a mano o importale da un file CSV e segui nel tempo rendimento, dividendi, obiettivi e piani per la pensione. C'è una sola password e nessun account utente: accedi con la password che trovi nelle Variabili dell'App.

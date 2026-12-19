@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Download torrents around the clock and manage them from a web page you can open anywhere.",
+  "category": "media",
+  "developedBy": {
+    "label": "qBittorrent",
+    "url": "https://github.com/qbittorrent"
+  },
+  "links": {
+    "github": "https://github.com/qbittorrent/qBittorrent",
+    "website": "https://www.qbittorrent.org/",
+    "docs": [
+      "https://github.com/qbittorrent/qBittorrent/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scarica torrent giorno e notte e gestiscili da una pagina web che puoi aprire ovunque."
+    },
+    "es": {
+      "shortDescription": "Descarga torrents a todas horas y gestiónalos desde una página web que puedes abrir en cualquier lugar."
+    },
+    "de": {
+      "shortDescription": "Lade rund um die Uhr Torrents herunter und verwalte sie über eine Webseite, die du überall öffnen kannst."
+    },
+    "fr": {
+      "shortDescription": "Téléchargez des torrents jour et nuit et gérez-les depuis une page web accessible n'importe où."
+    },
+    "pt-BR": {
+      "shortDescription": "Baixe torrents o tempo todo e gerencie tudo por uma página web que você abre de qualquer lugar."
+    }
+  }
+}

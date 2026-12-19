@@ -1,0 +1,13 @@
+[variables]
+backend_api_key = "${password:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "openhands"
+port = 8000
+host = "${domain}"
+
+[config.env]
+LOCAL_BACKEND_API_KEY = "${backend_api_key}"
+AUTOMATION_BASE_URL = "https://${domain}"

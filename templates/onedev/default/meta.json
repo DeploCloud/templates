@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Host your Git code with pull requests, code review, issue boards and a package registry, all in one place.",
+  "category": "development",
+  "developedBy": {
+    "label": "OneDev",
+    "url": "https://github.com/theonedev"
+  },
+  "links": {
+    "github": "https://github.com/theonedev/onedev",
+    "website": "https://onedev.io",
+    "docs": [
+      "https://docs.onedev.io/category/tutorials"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ospita il tuo codice Git con pull request, revisione del codice, bacheche delle issue e un registro di pacchetti, tutto in un posto."
+    },
+    "es": {
+      "shortDescription": "Aloja tu código Git con pull requests, revisión de código, tableros de incidencias y un registro de paquetes, todo en un lugar."
+    },
+    "de": {
+      "shortDescription": "Hoste deinen Git-Code mit Pull-Requests, Code-Review, Issue-Boards und einer Paket-Registry, alles an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Hébergez votre code Git avec pull requests, revue de code, tableaux de tickets et registre de paquets, le tout au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Hospede seu código Git com pull requests, revisão de código, quadros de issues e um registro de pacotes, tudo em um só lugar."
+    }
+  }
+}

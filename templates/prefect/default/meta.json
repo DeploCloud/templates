@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Schedule your Python data pipelines and follow every run, with its logs, retries and alerts, from one dashboard.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Prefect",
+    "url": "https://www.prefect.io/"
+  },
+  "links": {
+    "github": "https://github.com/PrefectHQ/prefect",
+    "website": "https://www.prefect.io/",
+    "docs": [
+      "https://www.prefect.io/docs/v3/get-started"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica le tue pipeline di dati in Python e segui ogni esecuzione, con log, nuovi tentativi e avvisi, da un'unica dashboard."
+    },
+    "es": {
+      "shortDescription": "Programa tus pipelines de datos en Python y sigue cada ejecución, con sus registros, reintentos y alertas, desde un único panel."
+    },
+    "de": {
+      "shortDescription": "Plane deine Python-Datenpipelines und verfolge jeden Lauf mit Logs, Wiederholungen und Benachrichtigungen in einem Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos pipelines de données Python et suivez chaque exécution, avec journaux, relances et alertes, depuis un seul tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Agende seus pipelines de dados em Python e acompanhe cada execução, com logs, novas tentativas e alertas, em um único painel."
+    }
+  }
+}

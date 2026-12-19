@@ -1,0 +1,15 @@
+[variables]
+admin_email = "${email}"
+admin_password = "${password:32}"
+
+[config]
+mounts = []
+
+[config.env]
+ADMIN_EMAIL = "${admin_email}"
+ADMIN_PASSWORD = "${admin_password}"
+
+[[config.domains]]
+serviceName = "pocketbase"
+port = 8_090
+host = "${domain}"

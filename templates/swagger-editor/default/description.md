@@ -1,0 +1,1 @@
+Swagger Editor lets you write and check OpenAPI and AsyncAPI definitions in your browser, flagging mistakes as you type and showing live, interactive documentation next to your text. Your work is kept in your own browser, so use the File menu to save it as YAML or JSON when you want a copy. There is no account to create: open the address and start editing.

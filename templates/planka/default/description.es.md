@@ -1,0 +1,1 @@
+Planka le da a tu equipo tableros Kanban para planificar el trabajo juntos: proyectos, tableros, listas y tarjetas con fechas de vencimiento, etiquetas, listas de tareas, adjuntos y comentarios, actualizados en vivo para todos. Inicia sesión como admin con la contraseña de las Variables de la App y luego agrega las cuentas de tu equipo desde los ajustes de administración.

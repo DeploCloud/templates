@@ -1,0 +1,1 @@
+Pocket ID dà alle tue app un unico accesso condiviso che usa le passkey al posto delle password. Aggiungi le persone del tuo team, collega qualsiasi app che supporti OpenID Connect e tutti accedono con Face ID, Touch ID, Windows Hello o una chiave di sicurezza. Aprilo subito dopo il deploy: alla prima apertura crei l'account amministratore e aggiungi la tua passkey.

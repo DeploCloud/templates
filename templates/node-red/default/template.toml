@@ -1,0 +1,34 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+
+[config.env]
+TZ = "Etc/UTC"
+NODE_RED_ADMIN_PASSWORD = "${admin_password}"
+
+[[config.domains]]
+serviceName = "node-red"
+port = 1_880
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "settings.js"
+content = """// The editor signs in as admin with NODE_RED_ADMIN_PASSWORD.
+const crypto = require("crypto");
+const digest = (value) => crypto.createHash("sha256").update(String(value)).digest();
+const admin = { username: "admin", permissions: "*" };
+
+module.exports = {
+  flowFile: "flows.json",
+  adminAuth: {
+    type: "credentials",
+    users: async (username) => (username === admin.username ? admin : null),
+    authenticate: async (username, password) => {
+      const expected = process.env.NODE_RED_ADMIN_PASSWORD;
+      if (!expected || username !== admin.username) return null;
+      return crypto.timingSafeEqual(digest(password), digest(expected)) ? admin : null;
+    },
+  },
+};
+"""

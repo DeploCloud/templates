@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build the business apps your team needs, like a CRM or an approval flow, from tables, forms and workflows without code.",
+  "category": "development",
+  "developedBy": {
+    "label": "NocoBase",
+    "url": "https://github.com/nocobase"
+  },
+  "links": {
+    "github": "https://github.com/nocobase/nocobase",
+    "website": "https://www.nocobase.com/",
+    "docs": [
+      "https://docs.nocobase.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea le app gestionali che servono al tuo team, come un CRM o un flusso di approvazione, con tabelle, moduli e workflow senza codice."
+    },
+    "es": {
+      "shortDescription": "Crea las apps de negocio que necesita tu equipo, como un CRM o un flujo de aprobación, con tablas, formularios y flujos sin código."
+    },
+    "de": {
+      "shortDescription": "Baue die Business-Apps, die dein Team braucht, etwa ein CRM oder einen Freigabeprozess, aus Tabellen, Formularen und Workflows ohne Code."
+    },
+    "fr": {
+      "shortDescription": "Créez les apps métier dont votre équipe a besoin, comme un CRM ou un circuit de validation, avec tableaux, formulaires et workflows sans code."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie os apps de negócio de que sua equipe precisa, como um CRM ou um fluxo de aprovação, com tabelas, formulários e workflows sem código."
+    }
+  }
+}

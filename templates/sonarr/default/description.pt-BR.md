@@ -1,0 +1,1 @@
+Sonarr acompanha as séries que você segue, mostra os próximos episódios em um calendário e busca cada episódio novo assim que ele vai ao ar. Conecte nas configurações os indexadores e o cliente de download que você usa, e ele escolhe a melhor versão e guarda na pasta das suas séries. No primeiro acesso, você escolhe o nome de usuário e a senha que o protegem.

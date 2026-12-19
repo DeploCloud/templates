@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Draw logos, icons and illustrations in your browser, with pen and shape tools, layers, type and SVG or PDF export.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/vectorcraft",
+    "website": "https://getartcraft.com/apps/vectorcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna loghi, icone e illustrazioni nel browser, con strumenti penna e forme, livelli, testo ed esportazione in SVG o PDF."
+    },
+    "es": {
+      "shortDescription": "Dibuja logotipos, iconos e ilustraciones en tu navegador, con herramientas de pluma y formas, capas, texto y exportación a SVG o PDF."
+    },
+    "de": {
+      "shortDescription": "Zeichne Logos, Icons und Illustrationen im Browser, mit Zeichenstift- und Formwerkzeugen, Ebenen, Text und SVG- oder PDF-Export."
+    },
+    "fr": {
+      "shortDescription": "Dessinez logos, icônes et illustrations dans votre navigateur, avec outils plume et formes, calques, texte et export SVG ou PDF."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe logotipos, ícones e ilustrações no navegador, com ferramentas de caneta e formas, camadas, texto e exportação para SVG ou PDF."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Wealthfolio keeps track of your investments and net worth in one private dashboard. Add your accounts, record trades by hand or import them from a CSV file, and follow performance, dividends, goals and retirement plans over time. There is a single password and no user accounts: sign in with the password from the App's Variables.

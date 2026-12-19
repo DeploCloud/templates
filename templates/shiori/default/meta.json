@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Save the pages you want to keep, with a clean readable copy and an offline archive of each one.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "go-shiori",
+    "url": "https://github.com/go-shiori"
+  },
+  "links": {
+    "github": "https://github.com/go-shiori/shiori",
+    "docs": [
+      "https://github.com/go-shiori/shiori/blob/master/docs/Usage.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva le pagine che vuoi tenere, con una copia pulita e leggibile e un archivio offline di ognuna."
+    },
+    "es": {
+      "shortDescription": "Guarda las páginas que quieres conservar, con una copia limpia y legible y un archivo sin conexión de cada una."
+    },
+    "de": {
+      "shortDescription": "Speichere die Seiten, die du behalten willst, jeweils als saubere, lesbare Kopie mit Offline-Archiv."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez les pages à conserver, avec une copie propre et lisible et une archive hors ligne de chacune."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve as páginas que você quer guardar, com uma cópia limpa e legível e um arquivo offline de cada uma."
+    }
+  }
+}

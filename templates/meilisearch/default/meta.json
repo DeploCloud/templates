@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Add instant, typo-tolerant search to your website or app, with results that appear as you type.",
+  "category": "database",
+  "developedBy": {
+    "label": "Meilisearch",
+    "url": "https://github.com/meilisearch"
+  },
+  "links": {
+    "github": "https://github.com/meilisearch/meilisearch",
+    "website": "https://www.meilisearch.com/",
+    "docs": [
+      "https://www.meilisearch.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi al tuo sito o alla tua app una ricerca istantanea che tollera gli errori di battitura, con risultati mentre scrivi."
+    },
+    "es": {
+      "shortDescription": "Añade a tu sitio web o app una búsqueda instantánea que tolera erratas, con resultados que aparecen mientras escribes."
+    },
+    "de": {
+      "shortDescription": "Ergänze deine Website oder App um eine sofortige, fehlertolerante Suche mit Ergebnissen, die schon beim Tippen erscheinen."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez à votre site web ou à votre app une recherche instantanée qui tolère les fautes de frappe, avec des résultats dès la saisie."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione ao seu site ou app uma busca instantânea que tolera erros de digitação, com resultados que aparecem enquanto você digita."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Umami shows how many people visit your websites, which pages they read and where they come from, in a clean dashboard that needs no cookies and collects no personal data. Add a website in Settings, paste the short tracking code into your pages and watch visits arrive in real time. Sign in as admin with the password from the App's Variables, then invite your team from Settings.

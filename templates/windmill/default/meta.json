@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your scripts into scheduled jobs, workflows and internal tools your team can run from the browser.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Windmill Labs",
+    "url": "https://github.com/windmill-labs"
+  },
+  "links": {
+    "github": "https://github.com/windmill-labs/windmill",
+    "website": "https://www.windmill.dev/",
+    "docs": ["https://www.windmill.dev/docs/intro"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma i tuoi script in job pianificati, workflow e strumenti interni che il tuo team può usare dal browser."
+    },
+    "es": {
+      "shortDescription": "Convierte tus scripts en tareas programadas, flujos de trabajo y herramientas internas que tu equipo usa desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Mach aus deinen Skripten geplante Jobs, Workflows und interne Tools, die dein Team im Browser nutzen kann."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos scripts en tâches planifiées, workflows et outils internes que votre équipe utilise depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme seus scripts em tarefas agendadas, fluxos de trabalho e ferramentas internas que sua equipe usa pelo navegador."
+    }
+  }
+}

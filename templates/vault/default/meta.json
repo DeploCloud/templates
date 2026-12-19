@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your team's passwords, API keys and certificates in one locked vault, with access you control.",
+  "category": "security",
+  "developedBy": {
+    "label": "HashiCorp",
+    "url": "https://github.com/hashicorp"
+  },
+  "links": {
+    "github": "https://github.com/hashicorp/vault",
+    "website": "https://developer.hashicorp.com/vault",
+    "docs": ["https://developer.hashicorp.com/vault/docs"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Custodisci password, chiavi API e certificati del tuo team in un unico archivio blindato, con accessi decisi da te."
+    },
+    "es": {
+      "shortDescription": "Guarda las contraseñas, claves de API y certificados de tu equipo en un único almacén bajo llave, con el acceso que tú decides."
+    },
+    "de": {
+      "shortDescription": "Bewahre Passwörter, API-Schlüssel und Zertifikate deines Teams in einem verschlossenen Tresor auf, mit Zugriff, den du steuerst."
+    },
+    "fr": {
+      "shortDescription": "Gardez les mots de passe, clés d'API et certificats de votre équipe dans un coffre verrouillé, avec des accès que vous contrôlez."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde as senhas, chaves de API e certificados da sua equipe em um único cofre trancado, com o acesso que você controla."
+    }
+  }
+}

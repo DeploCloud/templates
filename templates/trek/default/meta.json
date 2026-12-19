@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan trips together with day plans on a map, bookings, budgets and packing lists, synced live.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "TREK",
+    "url": "https://github.com/liketrek"
+  },
+  "links": {
+    "github": "https://github.com/liketrek/TREK",
+    "docs": [
+      "https://github.com/liketrek/TREK/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica i viaggi insieme con programmi giornalieri su mappa, prenotazioni, budget e liste, sincronizzati dal vivo."
+    },
+    "es": {
+      "shortDescription": "Planifica viajes en grupo con planes diarios en un mapa, reservas, presupuestos y listas, sincronizados al instante."
+    },
+    "de": {
+      "shortDescription": "Plane Reisen gemeinsam mit Tagesplänen auf der Karte, Buchungen, Budgets und Packlisten, live synchronisiert."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos voyages à plusieurs avec programmes sur carte, réservations, budgets et listes, synchronisés en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje viagens em grupo com roteiros diários no mapa, reservas, orçamentos e listas, sincronizados ao vivo."
+    }
+  }
+}

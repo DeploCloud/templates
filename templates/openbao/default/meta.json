@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep passwords, API keys and certificates in one encrypted vault and control who and what can read them.",
+  "category": "security",
+  "developedBy": {
+    "label": "OpenBao",
+    "url": "https://openbao.org/"
+  },
+  "links": {
+    "github": "https://github.com/openbao/openbao",
+    "website": "https://openbao.org/",
+    "docs": [
+      "https://openbao.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Custodisci password, chiavi API e certificati in un'unica cassaforte cifrata e decidi chi e cosa può leggerli."
+    },
+    "es": {
+      "shortDescription": "Guarda contraseñas, claves API y certificados en una única bóveda cifrada y controla quién y qué puede leerlos."
+    },
+    "de": {
+      "shortDescription": "Bewahre Passwörter, API-Schlüssel und Zertifikate in einem verschlüsselten Tresor auf und bestimme, wer sie lesen darf."
+    },
+    "fr": {
+      "shortDescription": "Gardez mots de passe, clés API et certificats dans un coffre chiffré unique et contrôlez qui peut les lire."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde senhas, chaves de API e certificados em um único cofre criptografado e controle quem e o que pode lê-los."
+    }
+  }
+}

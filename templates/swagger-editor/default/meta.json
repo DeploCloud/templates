@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write OpenAPI and AsyncAPI definitions in your browser and see live, interactive documentation as you type.",
+  "category": "development",
+  "developedBy": {
+    "label": "SmartBear",
+    "url": "https://github.com/swagger-api"
+  },
+  "links": {
+    "github": "https://github.com/swagger-api/swagger-editor",
+    "website": "https://swagger.io/open-source/swagger-editor/",
+    "docs": [
+      "https://swagger.io/docs/open-source-tools/swagger-editor/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi definizioni OpenAPI e AsyncAPI nel browser e guarda la documentazione interattiva aggiornarsi mentre digiti."
+    },
+    "es": {
+      "shortDescription": "Escribe definiciones OpenAPI y AsyncAPI en el navegador y ve la documentación interactiva en directo mientras escribes."
+    },
+    "de": {
+      "shortDescription": "Schreibe OpenAPI- und AsyncAPI-Definitionen im Browser und sieh beim Tippen eine interaktive Live-Dokumentation."
+    },
+    "fr": {
+      "shortDescription": "Rédigez des définitions OpenAPI et AsyncAPI dans votre navigateur et voyez la documentation interactive se mettre à jour en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva definições OpenAPI e AsyncAPI no navegador e veja a documentação interativa ao vivo enquanto digita."
+    }
+  }
+}

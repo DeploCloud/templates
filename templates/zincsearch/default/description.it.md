@@ -1,0 +1,1 @@
+ZincSearch indicizza i tuoi documenti, log o schede prodotto e li ritrova in pochi millisecondi, con ricerche full-text, filtri e aggregazioni. Le tue app gli inviano i dati tramite la sua API, mentre dalla sua pagina web fai ricerche, gestisci gli indici e aggiungi utenti. Accedi come admin con la password che trovi nelle Variabili dell'App.

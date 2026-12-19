@@ -1,0 +1,1 @@
+O Wealthfolio acompanha seus investimentos e seu patrimônio líquido em um único painel privado. Adicione suas contas, registre operações à mão ou importe-as de um arquivo CSV e acompanhe ao longo do tempo o desempenho, os dividendos, as metas e os planos de aposentadoria. Há uma única senha e nenhuma conta de usuário: entre com a senha que está nas Variáveis da App.

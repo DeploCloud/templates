@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run Ansible playbooks, Terraform and scripts on your servers from a web page, with schedules, history and team access.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Semaphore UI",
+    "url": "https://github.com/semaphoreui"
+  },
+  "links": {
+    "github": "https://github.com/semaphoreui/semaphore",
+    "website": "https://semaphoreui.com",
+    "docs": [
+      "https://semaphoreui.com/docs/user-guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esegui playbook Ansible, Terraform e script sui tuoi server da una pagina web, con pianificazioni, cronologia e accesso per il team."
+    },
+    "es": {
+      "shortDescription": "Ejecuta playbooks de Ansible, Terraform y scripts en tus servidores desde una web, con programaciones, historial y acceso para tu equipo."
+    },
+    "de": {
+      "shortDescription": "Führe Ansible-Playbooks, Terraform und Skripte auf deinen Servern über eine Webseite aus, mit Zeitplänen, Verlauf und Teamzugriff."
+    },
+    "fr": {
+      "shortDescription": "Lancez des playbooks Ansible, du Terraform et des scripts sur vos serveurs depuis une page web, avec planification, historique et accès d'équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Rode playbooks do Ansible, Terraform e scripts nos seus servidores por uma página web, com agendamentos, histórico e acesso da equipe."
+    }
+  }
+}

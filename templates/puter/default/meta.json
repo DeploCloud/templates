@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Your own desktop in the browser, with your files, folders and built-in apps ready on any device.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Puter Technologies",
+    "url": "https://github.com/HeyPuter"
+  },
+  "links": {
+    "github": "https://github.com/HeyPuter/puter",
+    "website": "https://puter.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Il tuo desktop nel browser, con file, cartelle e app integrate pronti su qualsiasi dispositivo."
+    },
+    "es": {
+      "shortDescription": "Tu propio escritorio en el navegador, con tus archivos, carpetas y apps integradas listos en cualquier dispositivo."
+    },
+    "de": {
+      "shortDescription": "Dein eigener Desktop im Browser, mit deinen Dateien, Ordnern und integrierten Apps auf jedem Gerät bereit."
+    },
+    "fr": {
+      "shortDescription": "Votre propre bureau dans le navigateur, avec vos fichiers, dossiers et applications intégrées sur tous vos appareils."
+    },
+    "pt-BR": {
+      "shortDescription": "Seu próprio desktop no navegador, com seus arquivos, pastas e apps integrados prontos em qualquer dispositivo."
+    }
+  }
+}

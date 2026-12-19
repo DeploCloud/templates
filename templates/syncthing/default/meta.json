@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your folders in sync across your computers and phones, with an always-on copy online.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Syncthing",
+    "url": "https://github.com/syncthing"
+  },
+  "links": {
+    "github": "https://github.com/syncthing/syncthing",
+    "website": "https://syncthing.net/",
+    "docs": ["https://docs.syncthing.net/intro/getting-started.html"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Mantieni le tue cartelle sincronizzate tra computer e telefoni, con una copia online sempre accesa."
+    },
+    "es": {
+      "shortDescription": "Mantén tus carpetas sincronizadas entre tus equipos y teléfonos, con una copia en línea siempre encendida."
+    },
+    "de": {
+      "shortDescription": "Halte deine Ordner auf Computern und Handys synchron, mit einer ständig erreichbaren Kopie online."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos dossiers synchronisés entre vos ordinateurs et vos téléphones, avec une copie en ligne toujours disponible."
+    },
+    "pt-BR": {
+      "shortDescription": "Mantenha suas pastas sincronizadas entre computadores e celulares, com uma cópia online sempre ligada."
+    }
+  }
+}

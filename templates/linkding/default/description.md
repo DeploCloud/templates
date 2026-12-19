@@ -1,0 +1,1 @@
+linkding keeps your bookmarks in one place: save links with tags and notes, find them again with a fast search, and share them with others. Add pages in one click with the browser extension or the bookmarklet, and bring in the bookmarks you already have from your browser. Sign in as admin with the password from the App's Variables.

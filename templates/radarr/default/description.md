@@ -1,0 +1,1 @@
+Radarr keeps a list of the movies you want, watches for them to come out and fetches each one in the quality you prefer. Connect the indexers and the download client you use in its settings, and it picks the best release, renames it and files it in your movies folder. On first visit you choose the username and password that protect it.

@@ -1,0 +1,1 @@
+Puter puts a complete desktop in your browser, with your own files and folders and built-in apps to view photos and PDFs and play music and videos. Upload your files once and reach them from any computer or phone. Sign in as admin with the password from the App's Variables. Sign-ups are closed, so the desktop stays yours alone.

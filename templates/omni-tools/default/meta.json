@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Handy everyday tools for images, video, PDF, text, dates and data files, all working right in your browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "iib0011",
+    "url": "https://github.com/iib0011"
+  },
+  "links": {
+    "github": "https://github.com/iib0011/omni-tools",
+    "website": "https://omnitools.app"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Strumenti pratici di tutti i giorni per immagini, video, PDF, testo, date e file di dati, tutti direttamente nel tuo browser."
+    },
+    "es": {
+      "shortDescription": "Herramientas prácticas para imágenes, video, PDF, textos, fechas y archivos de datos, que funcionan en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Praktische Alltagswerkzeuge für Bilder, Videos, PDFs, Text, Datumsangaben und Datendateien, direkt in deinem Browser."
+    },
+    "fr": {
+      "shortDescription": "Des outils pratiques pour images, vidéos, PDF, texte, dates et fichiers de données, qui fonctionnent dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Ferramentas práticas para imagens, vídeos, PDFs, textos, datas e arquivos de dados, direto no seu navegador."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Omni Tools puts dozens of everyday utilities in one place: resize and convert images, edit video and audio, merge or split PDFs, format text, calculate dates and convert data between JSON, CSV and XML. Every file is processed in your own browser, so nothing you open is uploaded or stored. There is no account to create: open the address and pick a tool.

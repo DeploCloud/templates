@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build internal tools, dashboards and admin panels on top of your databases and APIs by dragging and dropping.",
+  "category": "development",
+  "developedBy": {
+    "label": "ToolJet",
+    "url": "https://github.com/ToolJet"
+  },
+  "links": {
+    "github": "https://github.com/ToolJet/ToolJet",
+    "website": "https://tooljet.com",
+    "docs": [
+      "https://docs.tooljet.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea strumenti interni, dashboard e pannelli di amministrazione sui tuoi database e sulle tue API, con il drag and drop."
+    },
+    "es": {
+      "shortDescription": "Crea herramientas internas, paneles y vistas de administración sobre tus bases de datos y APIs arrastrando y soltando."
+    },
+    "de": {
+      "shortDescription": "Baue interne Tools, Dashboards und Admin-Oberflächen auf deinen Datenbanken und APIs per Drag and Drop."
+    },
+    "fr": {
+      "shortDescription": "Créez des outils internes, des tableaux de bord et des interfaces d'administration sur vos bases de données et API par glisser-déposer."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie ferramentas internas, dashboards e painéis de administração sobre seus bancos de dados e APIs arrastando e soltando."
+    }
+  }
+}

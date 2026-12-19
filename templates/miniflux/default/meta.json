@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow your favorite sites and blogs in one fast, distraction-free reader, on the web or in your phone's feed app.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Miniflux",
+    "url": "https://github.com/miniflux"
+  },
+  "links": {
+    "github": "https://github.com/miniflux/v2",
+    "website": "https://miniflux.app/",
+    "docs": [
+      "https://miniflux.app/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui i tuoi siti e blog preferiti in un lettore veloce e senza distrazioni, sul web o nell'app di feed del telefono."
+    },
+    "es": {
+      "shortDescription": "Sigue tus sitios y blogs favoritos en un lector rápido y sin distracciones, en la web o en la app de feeds de tu teléfono."
+    },
+    "de": {
+      "shortDescription": "Verfolge deine liebsten Websites und Blogs in einem schnellen, ablenkungsfreien Reader, im Web oder in der Feed-App deines Smartphones."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos sites et blogs préférés dans un lecteur rapide et sans distraction, sur le web ou dans l'app de flux de votre téléphone."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe seus sites e blogs favoritos em um leitor rápido e sem distrações, na web ou no app de feeds do seu celular."
+    }
+  }
+}

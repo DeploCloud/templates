@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Remember the people in your life with notes, conversations, birthdays and reminders for friends and family.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Monica",
+    "url": "https://github.com/monicahq"
+  },
+  "links": {
+    "github": "https://github.com/monicahq/monica",
+    "website": "https://www.monicahq.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ricorda le persone della tua vita con note, conversazioni, compleanni e promemoria per amici e familiari."
+    },
+    "es": {
+      "shortDescription": "Recuerda a las personas de tu vida con notas, conversaciones, cumpleaños y recordatorios para amigos y familia."
+    },
+    "de": {
+      "shortDescription": "Behalte die Menschen in deinem Leben im Blick, mit Notizen, Gesprächen, Geburtstagen und Erinnerungen für Freunde und Familie."
+    },
+    "fr": {
+      "shortDescription": "Gardez en mémoire les personnes qui comptent pour vous avec des notes, des conversations, des anniversaires et des rappels."
+    },
+    "pt-BR": {
+      "shortDescription": "Lembre-se das pessoas da sua vida com anotações, conversas, aniversários e lembretes para amigos e família."
+    }
+  }
+}

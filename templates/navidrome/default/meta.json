@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Stream your own music collection to the browser and your phone, with playlists and favorites.",
+  "category": "media",
+  "developedBy": {
+    "label": "Navidrome",
+    "url": "https://github.com/navidrome"
+  },
+  "links": {
+    "github": "https://github.com/navidrome/navidrome",
+    "website": "https://www.navidrome.org/",
+    "docs": [
+      "https://www.navidrome.org/docs/usage/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ascolta in streaming la tua raccolta musicale nel browser e sul telefono, con playlist e preferiti."
+    },
+    "es": {
+      "shortDescription": "Escucha tu propia colección de música en el navegador y en tu teléfono, con listas de reproducción y favoritos."
+    },
+    "de": {
+      "shortDescription": "Streame deine eigene Musiksammlung in den Browser und aufs Smartphone, mit Playlists und Favoriten."
+    },
+    "fr": {
+      "shortDescription": "Écoutez votre propre collection musicale dans le navigateur et sur votre téléphone, avec playlists et favoris."
+    },
+    "pt-BR": {
+      "shortDescription": "Ouça sua própria coleção de músicas no navegador e no celular, com playlists e favoritos."
+    }
+  }
+}

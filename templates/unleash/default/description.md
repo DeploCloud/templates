@@ -1,0 +1,1 @@
+Unleash lets your team turn features on and off in your apps without shipping a new release, roll them out gradually to a share of your users, and run A/B experiments. Manage your flags and projects from the dashboard, then connect your apps with the Unleash SDKs using the API tokens you create there. Sign in as admin with the password from the App's Variables.

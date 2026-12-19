@@ -1,0 +1,1 @@
+Outline est un wiki partagé où votre équipe rédige, organise et retrouve ses documents, avec une édition collaborative en temps réel et une recherche rapide. Lors de votre première visite, connectez-vous avec l'adresse admin@example.com et le mot de passe indiqué dans les Variables de l'App. Ce compte devient l'administrateur de l'espace de travail.

@@ -1,0 +1,1 @@
+Shiori raccoglie i tuoi segnalibri in un unico posto e salva una copia pulita e leggibile di ogni pagina, insieme a un archivio offline che puoi aprire anche quando l'originale non c'è più. Organizzali con i tag e ritrovali con la ricerca. Accedi come shiori con la password che trovi nelle Variabili dell'App, poi aggiungi gli account per altre persone nelle impostazioni.

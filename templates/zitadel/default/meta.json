@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Add sign-in, single sign-on and passkeys to your apps, and manage users and organizations from one console.",
+  "category": "security",
+  "developedBy": {
+    "label": "ZITADEL",
+    "url": "https://zitadel.com"
+  },
+  "links": {
+    "github": "https://github.com/zitadel/zitadel",
+    "website": "https://zitadel.com",
+    "docs": [
+      "https://zitadel.com/docs/guides/manage/console/console-overview"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi accesso, single sign-on e passkey alle tue app, e gestisci utenti e organizzazioni da un'unica console."
+    },
+    "es": {
+      "shortDescription": "Añade inicio de sesión, single sign-on y passkeys a tus apps, y gestiona usuarios y organizaciones desde una sola consola."
+    },
+    "de": {
+      "shortDescription": "Ergänze deine Apps um Anmeldung, Single Sign-on und Passkeys und verwalte Benutzer und Organisationen in einer Konsole."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez connexion, authentification unique et passkeys à vos apps, et gérez utilisateurs et organisations depuis une console."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione login, single sign-on e passkeys aos seus apps e gerencie usuários e organizações em um único console."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Monica ajuda você a se lembrar das pessoas da sua vida. Faça anotações sobre amigos, família e contatos, registre suas conversas e atividades, e crie lembretes para nunca esquecer um aniversário ou uma data importante. Você também pode acompanhar presentes, dívidas e tarefas de cada pessoa. Na primeira visita você cria sua conta, e depois disso novos cadastros ficam fechados.

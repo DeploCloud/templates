@@ -1,0 +1,1 @@
+Radarr führt eine Liste der Filme, die du willst, achtet auf ihr Erscheinen und holt jeden in der Qualität, die du bevorzugst. Verbinde in den Einstellungen die Indexer und den Download-Client, die du nutzt, dann wählt es die beste Version, benennt sie um und legt sie im Ordner deiner Filme ab. Beim ersten Aufruf legst du den Benutzernamen und das Passwort fest, die es schützen.

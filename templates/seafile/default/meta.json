@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync and share your files across computers and phones, in libraries you can encrypt and share by link.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Seafile",
+    "url": "https://www.seafile.com/"
+  },
+  "links": {
+    "github": "https://github.com/haiwen/seafile",
+    "website": "https://www.seafile.com/",
+    "docs": [
+      "https://help.seafile.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sincronizza e condividi i tuoi file tra computer e telefoni, in librerie che puoi cifrare e condividere tramite link."
+    },
+    "es": {
+      "shortDescription": "Sincroniza y comparte tus archivos entre computadoras y teléfonos, en bibliotecas que puedes cifrar y compartir por enlace."
+    },
+    "de": {
+      "shortDescription": "Synchronisiere und teile deine Dateien auf Computern und Smartphones, in Bibliotheken, die du verschlüsseln und per Link teilen kannst."
+    },
+    "fr": {
+      "shortDescription": "Synchronisez et partagez vos fichiers entre ordinateurs et téléphones, dans des bibliothèques que vous pouvez chiffrer et partager par lien."
+    },
+    "pt-BR": {
+      "shortDescription": "Sincronize e compartilhe seus arquivos entre computadores e celulares, em bibliotecas que você pode criptografar e compartilhar por link."
+    }
+  }
+}

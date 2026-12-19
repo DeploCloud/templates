@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "One database for your apps' documents, graphs and tables, queried in real time and browsed from SurrealDB Studio.",
+  "category": "database",
+  "developedBy": {
+    "label": "SurrealDB",
+    "url": "https://surrealdb.com"
+  },
+  "links": {
+    "github": "https://github.com/surrealdb/surrealdb",
+    "website": "https://surrealdb.com",
+    "docs": ["https://surrealdb.com/docs/reference/studio"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un unico database per documenti, grafi e tabelle delle tue app, interrogato in tempo reale ed esplorabile da SurrealDB Studio."
+    },
+    "es": {
+      "shortDescription": "Una sola base de datos para los documentos, grafos y tablas de tus apps, consultada en tiempo real y explorable desde SurrealDB Studio."
+    },
+    "de": {
+      "shortDescription": "Eine Datenbank für Dokumente, Graphen und Tabellen deiner Apps, in Echtzeit abgefragt und in SurrealDB Studio durchsucht."
+    },
+    "fr": {
+      "shortDescription": "Une seule base de données pour les documents, graphes et tables de vos apps, interrogée en temps réel et explorée dans SurrealDB Studio."
+    },
+    "pt-BR": {
+      "shortDescription": "Um só banco de dados para documentos, grafos e tabelas dos seus apps, consultado em tempo real e explorado pelo SurrealDB Studio."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Build a personal knowledge base of linked, nested notes that you can also sync with the desktop app.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "TriliumNext",
+    "url": "https://github.com/TriliumNext"
+  },
+  "links": {
+    "github": "https://github.com/TriliumNext/Trilium",
+    "website": "https://triliumnotes.org",
+    "docs": ["https://docs.triliumnotes.org/user-guide"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea una base di conoscenza personale di note collegate e annidate, che puoi sincronizzare anche con l'app desktop."
+    },
+    "es": {
+      "shortDescription": "Crea una base de conocimiento personal con notas enlazadas y anidadas que también puedes sincronizar con la app de escritorio."
+    },
+    "de": {
+      "shortDescription": "Bau dir eine persönliche Wissensdatenbank aus verknüpften, verschachtelten Notizen auf, die du auch mit der Desktop-App synchronisierst."
+    },
+    "fr": {
+      "shortDescription": "Créez une base de connaissances personnelle de notes liées et imbriquées, que vous pouvez aussi synchroniser avec l'application de bureau."
+    },
+    "pt-BR": {
+      "shortDescription": "Monte uma base de conhecimento pessoal com notas vinculadas e aninhadas que você também pode sincronizar com o app para desktop."
+    }
+  }
+}

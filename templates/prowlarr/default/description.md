@@ -1,0 +1,1 @@
+Prowlarr keeps all your torrent and Usenet indexers in one place and hands them to Sonarr, Radarr, Lidarr and your other apps, so you set up each site only once. You can also search every indexer at the same time from its own page. On first visit you choose the username and password that protect it.

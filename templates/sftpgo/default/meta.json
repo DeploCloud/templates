@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your team private file storage with uploads, downloads and share links in the browser, on disk or in a bucket.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Nicola Murino",
+    "url": "https://github.com/drakkan"
+  },
+  "links": {
+    "github": "https://github.com/drakkan/sftpgo",
+    "website": "https://sftpgo.com",
+    "docs": [
+      "https://docs.sftpgo.com/latest/initial-configuration/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai al tuo team uno spazio privato per caricare, scaricare e condividere file dal browser, su disco o in un bucket."
+    },
+    "es": {
+      "shortDescription": "Dale a tu equipo un espacio privado para subir, descargar y compartir archivos desde el navegador, en disco o en un bucket."
+    },
+    "de": {
+      "shortDescription": "Gib deinem Team einen privaten Dateispeicher zum Hochladen, Herunterladen und Teilen im Browser, auf Festplatte oder im Bucket."
+    },
+    "fr": {
+      "shortDescription": "Offrez à votre équipe un espace privé pour envoyer, télécharger et partager des fichiers dans le navigateur, sur disque ou bucket."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê à sua equipe um espaço privado para enviar, baixar e compartilhar arquivos pelo navegador, em disco ou em um bucket."
+    }
+  }
+}

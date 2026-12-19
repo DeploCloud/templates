@@ -1,0 +1,1 @@
+qBittorrent scarica i torrent per te giorno e notte, da una pagina web che puoi aprire ovunque. Aggiungi un file torrent o un link magnet, segui l'avanzamento di ogni download e imposta limiti di velocità, categorie e feed RSS che scaricano da soli le nuove uscite. Accedi come admin con la password che trovi nelle Variabili dell'App.

@@ -1,0 +1,21 @@
+services:
+  opencode:
+    image: ghcr.io/anomalyco/opencode:2.6.4@sha256:a7cd119cf3188e9ef6644515f45feed443798af5eca1e2b6c5f78c07147f6779
+    restart: unless-stopped
+    command: ["serve", "--hostname", "0.0.0.0", "--port", "4096"]
+    working_dir: /workspace
+    expose:
+      - 4096
+    environment:
+      OPENCODE_PASSWORD: ${OPENCODE_PASSWORD}
+    volumes:
+      - opencode-data:/root/.local/share/opencode
+      - opencode-config:/root/.config/opencode
+      - opencode-state:/root/.local/state/opencode
+      - opencode-workspace:/workspace
+
+volumes:
+  opencode-data: {}
+  opencode-config: {}
+  opencode-state: {}
+  opencode-workspace: {}

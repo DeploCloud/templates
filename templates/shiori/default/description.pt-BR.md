@@ -1,0 +1,1 @@
+O Shiori reúne seus favoritos em um só lugar e salva uma cópia limpa e legível de cada página, junto com um arquivo offline que você pode abrir mesmo depois que o original sumir. Organize tudo com tags e encontre de novo com a busca. Entre como shiori com a senha que está nas Variáveis da App e depois adicione contas para outras pessoas nas configurações.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send newsletters and email campaigns to your subscribers, with sign-up forms, templates and open and click reports.",
+  "category": "email",
+  "developedBy": {
+    "label": "Kailash Nadh",
+    "url": "https://github.com/knadh"
+  },
+  "links": {
+    "github": "https://github.com/knadh/listmonk",
+    "website": "https://listmonk.app",
+    "docs": [
+      "https://listmonk.app/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia newsletter e campagne email ai tuoi iscritti, con moduli di iscrizione, template e report su aperture e clic."
+    },
+    "es": {
+      "shortDescription": "Envía boletines y campañas de correo a tus suscriptores, con formularios de suscripción, plantillas e informes de aperturas y clics."
+    },
+    "de": {
+      "shortDescription": "Versende Newsletter und E-Mail-Kampagnen an deine Abonnenten, mit Anmeldeformularen, Vorlagen und Berichten zu Öffnungen und Klicks."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des newsletters et des campagnes e-mail à vos abonnés, avec formulaires d'inscription, modèles et rapports d'ouvertures et de clics."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie newsletters e campanhas de e-mail para seus inscritos, com formulários de inscrição, modelos e relatórios de aberturas e cliques."
+    }
+  }
+}

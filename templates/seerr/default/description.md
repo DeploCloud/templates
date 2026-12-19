@@ -1,0 +1,1 @@
+Seerr lets your family and friends discover movies and shows and request the ones they want for your Jellyfin, Plex or Emby library. Browse trending titles, approve requests and send them on to Sonarr and Radarr, which download them for you. On first visit, sign in with your Jellyfin, Plex or Emby account: it becomes the owner, so you need a media server this App can reach.

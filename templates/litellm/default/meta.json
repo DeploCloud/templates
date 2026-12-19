@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach every AI model through one address, with keys, budgets and cost tracking for your whole team.",
+  "category": "ai",
+  "developedBy": {
+    "label": "LiteLLM",
+    "url": "https://www.litellm.ai/"
+  },
+  "links": {
+    "github": "https://github.com/BerriAI/litellm",
+    "website": "https://www.litellm.ai/",
+    "docs": [
+      "https://docs.litellm.ai/docs/proxy/ui"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi ogni modello di AI da un unico indirizzo, con chiavi, budget e controllo dei costi per tutto il team."
+    },
+    "es": {
+      "shortDescription": "Accede a cualquier modelo de IA desde una sola dirección, con claves, presupuestos y control de costes para todo tu equipo."
+    },
+    "de": {
+      "shortDescription": "Erreiche jedes KI-Modell über eine Adresse, mit Schlüsseln, Budgets und Kostenübersicht für dein ganzes Team."
+    },
+    "fr": {
+      "shortDescription": "Accédez à tous les modèles d'IA depuis une seule adresse, avec clés, budgets et suivi des coûts pour toute votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse qualquer modelo de IA por um só endereço, com chaves, orçamentos e controle de custos para toda a sua equipe."
+    }
+  }
+}

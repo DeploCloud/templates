@@ -1,0 +1,1 @@
+Monica helps you remember the people in your life. Keep notes about friends, family and contacts, log your conversations and activities, and set reminders so you never forget a birthday or an important date. You can also track gifts, debts and tasks for each person. On first visit you create your account, and after that new sign-ups are closed.

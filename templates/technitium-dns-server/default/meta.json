@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own private DNS that blocks ads and trackers on every browser and phone you point at it.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Technitium",
+    "url": "https://technitium.com/"
+  },
+  "links": {
+    "github": "https://github.com/TechnitiumSoftware/DnsServer",
+    "website": "https://technitium.com/dns/",
+    "docs": [
+      "https://technitium.com/dns/help.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Usa un DNS privato tutto tuo che blocca pubblicità e tracker su ogni browser e telefono che ci colleghi."
+    },
+    "es": {
+      "shortDescription": "Usa tu propio DNS privado que bloquea anuncios y rastreadores en cada navegador y teléfono que conectes."
+    },
+    "de": {
+      "shortDescription": "Betreibe dein eigenes privates DNS, das Werbung und Tracker in jedem Browser und auf jedem Handy blockiert, das du verbindest."
+    },
+    "fr": {
+      "shortDescription": "Utilisez votre propre DNS privé qui bloque publicités et traqueurs sur chaque navigateur et téléphone que vous y connectez."
+    },
+    "pt-BR": {
+      "shortDescription": "Use seu próprio DNS privado que bloqueia anúncios e rastreadores em todo navegador e celular que você conectar."
+    }
+  }
+}

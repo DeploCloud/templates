@@ -1,0 +1,1 @@
+linkding hält deine Lesezeichen an einem Ort zusammen: Speichere Links mit Tags und Notizen, finde sie mit einer schnellen Suche wieder und teile sie mit anderen. Füge Seiten mit einem Klick über die Browsererweiterung oder das Bookmarklet hinzu und übernimm die Lesezeichen, die du schon in deinem Browser hast. Melde dich als admin mit dem Passwort aus den Variablen der App an.

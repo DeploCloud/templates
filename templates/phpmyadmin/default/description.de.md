@@ -1,0 +1,1 @@
+Mit phpMyAdmin verwaltest du MariaDB- und MySQL-Datenbanken im Browser. Durchsuche und bearbeite Tabellen, führe SQL-Abfragen aus, verwalte Benutzer und importiere oder exportiere deine Daten. Eine eigene MariaDB-Datenbank ist schon dabei und sofort einsatzbereit. Melde dich als root mit dem Passwort aus den Variablen der App an.

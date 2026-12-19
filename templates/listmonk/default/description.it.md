@@ -1,0 +1,1 @@
+Listmonk invia newsletter e campagne email ai tuoi iscritti da un'unica dashboard. Raccogli iscritti con i moduli di iscrizione o importali, crea campagne con template riutilizzabili e segui aperture e clic nei report integrati. Alla prima apertura crei l'account amministratore, poi inserisci in Settings i dati di invio del tuo provider email prima della prima campagna.

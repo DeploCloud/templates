@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Design interfaces and interactive prototypes with your team, all editing the same file live in the browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Penpot",
+    "url": "https://penpot.app"
+  },
+  "links": {
+    "github": "https://github.com/penpot/penpot",
+    "website": "https://penpot.app",
+    "docs": [
+      "https://help.penpot.app/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Progetta interfacce e prototipi interattivi con il tuo team, tutti sullo stesso file in tempo reale nel browser."
+    },
+    "es": {
+      "shortDescription": "Diseña interfaces y prototipos interactivos con tu equipo, todos editando el mismo archivo en vivo en el navegador."
+    },
+    "de": {
+      "shortDescription": "Gestalte Oberflächen und interaktive Prototypen mit deinem Team, alle live in derselben Datei im Browser."
+    },
+    "fr": {
+      "shortDescription": "Concevez interfaces et prototypes interactifs avec votre équipe, tous sur le même fichier en direct dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie interfaces e protótipos interativos com sua equipe, todos editando o mesmo arquivo ao vivo no navegador."
+    }
+  }
+}

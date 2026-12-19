@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach and control your computers from any browser, with remote desktop, a terminal and file transfer.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Ylian Saint-Hilaire",
+    "url": "https://github.com/Ylianst"
+  },
+  "links": {
+    "github": "https://github.com/Ylianst/MeshCentral",
+    "website": "https://meshcentral.com/",
+    "docs": [
+      "https://docs.meshcentral.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi e controlla i tuoi computer da qualsiasi browser, con desktop remoto, terminale e trasferimento file."
+    },
+    "es": {
+      "shortDescription": "Accede y controla tus computadoras desde cualquier navegador, con escritorio remoto, terminal y transferencia de archivos."
+    },
+    "de": {
+      "shortDescription": "Erreiche und steuere deine Computer aus jedem Browser, mit Remote-Desktop, Terminal und Dateiübertragung."
+    },
+    "fr": {
+      "shortDescription": "Accédez à vos ordinateurs et contrôlez-les depuis n'importe quel navigateur, avec bureau à distance, terminal et transfert de fichiers."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse e controle seus computadores de qualquer navegador, com área de trabalho remota, terminal e transferência de arquivos."
+    }
+  }
+}

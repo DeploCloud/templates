@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, preview and share the files of all your cloud drives in one place, and reach them from your devices over WebDAV.",
+  "category": "storage",
+  "developedBy": {
+    "label": "OpenList Team",
+    "url": "https://github.com/OpenListTeam"
+  },
+  "links": {
+    "github": "https://github.com/OpenListTeam/OpenList",
+    "docs": [
+      "https://doc.oplist.org/guide/drivers/common"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, visualizza in anteprima e condividi i file di tutti i tuoi cloud drive in un unico posto, e raggiungili dai tuoi dispositivi via WebDAV."
+    },
+    "es": {
+      "shortDescription": "Explora, previsualiza y comparte los archivos de todas tus nubes en un solo lugar, y accede a ellos desde tus dispositivos por WebDAV."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, öffne und teile die Dateien all deiner Cloud-Speicher an einem Ort und greife per WebDAV von deinen Geräten darauf zu."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, prévisualisez et partagez les fichiers de tous vos stockages cloud au même endroit, et accédez-y depuis vos appareils via WebDAV."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, visualize e compartilhe os arquivos de todos os seus drives na nuvem em um só lugar, e acesse-os dos seus dispositivos via WebDAV."
+    }
+  }
+}

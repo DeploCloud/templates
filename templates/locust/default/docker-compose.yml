@@ -1,0 +1,20 @@
+services:
+  locust:
+    image: locustio/locust:2.48.0@sha256:9dd87640cce4fb863828f2a0c743edc8165ad5e13a1690f7ba2a71fc4c9e1081
+    restart: unless-stopped
+    command: -f /mnt/locust/locustfile.py,/mnt/locust/web_login.py --web-login
+    expose:
+      - 8089
+    environment:
+      LOGIN_USERNAME: ${LOGIN_USERNAME}
+      LOGIN_PASSWORD: ${LOGIN_PASSWORD}
+      FLASK_SECRET_KEY: ${FLASK_SECRET_KEY}
+    volumes:
+      - ./locustfile.py:/mnt/locust/locustfile.py:ro
+      - ./web_login.py:/mnt/locust/web_login.py:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8089/login')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s

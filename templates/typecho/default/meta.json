@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run a fast, simple blog with Markdown writing, comments, themes and plugins.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Typecho",
+    "url": "https://github.com/typecho"
+  },
+  "links": {
+    "github": "https://github.com/typecho/typecho",
+    "website": "https://typecho.org/",
+    "docs": [
+      "https://docs.typecho.org/en/guide/content/admin-overview"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci un blog veloce e semplice, con scrittura in Markdown, commenti, temi e plugin."
+    },
+    "es": {
+      "shortDescription": "Ten un blog rápido y sencillo, con escritura en Markdown, comentarios, temas y plugins."
+    },
+    "de": {
+      "shortDescription": "Betreibe ein schnelles, einfaches Blog mit Markdown, Kommentaren, Themes und Plugins."
+    },
+    "fr": {
+      "shortDescription": "Tenez un blog rapide et simple, avec rédaction en Markdown, commentaires, thèmes et extensions."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um blog rápido e simples, com escrita em Markdown, comentários, temas e plugins."
+    }
+  }
+}

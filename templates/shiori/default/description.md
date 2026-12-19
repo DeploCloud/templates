@@ -1,0 +1,1 @@
+Shiori keeps your bookmarks in one place and saves a clean, readable copy of each page, along with an offline archive you can open even after the original is gone. Organize them with tags and find them again with search. Sign in as shiori with the password from the App's Variables, then add accounts for other people in Settings.

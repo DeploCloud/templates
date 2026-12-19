@@ -1,0 +1,1 @@
+NextChat gives you a fast, clean page for chatting with AI models from OpenAI, Anthropic, Google, DeepSeek and other providers, with reusable prompt presets and neatly formatted answers. Conversations and settings stay in each person's own browser. To start chatting, open Settings, turn on Custom Endpoint, pick your provider and paste the API key you got from them.

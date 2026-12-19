@@ -1,0 +1,1 @@
+Planka gives your team Kanban boards to plan work together: projects, boards, lists and cards with due dates, labels, checklists, attachments and comments, updated live for everyone. Sign in as admin with the password from the App's Variables, then add your team's accounts from the admin settings.

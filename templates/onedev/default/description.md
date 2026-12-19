@@ -1,0 +1,1 @@
+OneDev keeps your Git repositories, code reviews, issue boards and packages together on one site. Open pull requests, discuss changes line by line, plan work on boards and publish packages from the same place. Sign in as admin with the password from the App's Variables. Clone and push over HTTPS, and connect a build agent from the administration pages when you want to run builds.

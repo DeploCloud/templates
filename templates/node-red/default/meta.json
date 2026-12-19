@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Connect devices, APIs and online services by wiring visual flows together in your browser, no heavy coding needed.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Node-RED",
+    "url": "https://github.com/node-red"
+  },
+  "links": {
+    "github": "https://github.com/node-red/node-red",
+    "website": "https://nodered.org/",
+    "docs": ["https://nodered.org/docs/user-guide/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega dispositivi, API e servizi online unendo flussi visuali nel browser, senza dover scrivere molto codice."
+    },
+    "es": {
+      "shortDescription": "Conecta dispositivos, APIs y servicios online uniendo flujos visuales en el navegador, sin escribir mucho código."
+    },
+    "de": {
+      "shortDescription": "Verbinde Geräte, APIs und Online-Dienste, indem du visuelle Flows im Browser verknüpfst, ganz ohne viel Code."
+    },
+    "fr": {
+      "shortDescription": "Reliez appareils, API et services en ligne en assemblant des flux visuels dans votre navigateur, sans coder beaucoup."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte dispositivos, APIs e serviços online ligando fluxos visuais no navegador, sem precisar programar muito."
+    }
+  }
+}

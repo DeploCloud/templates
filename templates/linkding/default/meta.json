@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Save, tag and search your bookmarks in one private place, from any browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Sascha Ißbrücker",
+    "url": "https://github.com/sissbruecker"
+  },
+  "links": {
+    "github": "https://github.com/sissbruecker/linkding",
+    "website": "https://linkding.link/",
+    "docs": [
+      "https://linkding.link/how-to/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva, etichetta e cerca i tuoi segnalibri in un posto tutto tuo, da qualsiasi browser."
+    },
+    "es": {
+      "shortDescription": "Guarda, etiqueta y busca tus marcadores en un lugar privado, desde cualquier navegador."
+    },
+    "de": {
+      "shortDescription": "Speichere, verschlagworte und durchsuche deine Lesezeichen an einem privaten Ort, aus jedem Browser."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez, étiquetez et retrouvez vos favoris dans un espace privé, depuis n'importe quel navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve, marque e pesquise seus favoritos em um lugar só seu, de qualquer navegador."
+    }
+  }
+}

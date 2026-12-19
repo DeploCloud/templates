@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Read, annotate, fill in, combine and split PDFs right in your browser, with text recognition built in.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/pdfcraft",
+    "website": "https://getartcraft.com/apps/pdfcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi, annota, compila, unisci e dividi i PDF direttamente nel browser, con il riconoscimento del testo integrato."
+    },
+    "es": {
+      "shortDescription": "Lee, anota, rellena, combina y divide PDF directamente en tu navegador, con reconocimiento de texto integrado."
+    },
+    "de": {
+      "shortDescription": "Lies, kommentiere und fülle PDFs direkt im Browser aus, füge sie zusammen oder teile sie auf, mit eingebauter Texterkennung."
+    },
+    "fr": {
+      "shortDescription": "Lisez, annotez, remplissez, combinez et divisez vos PDF directement dans le navigateur, avec reconnaissance de texte intégrée."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia, anote, preencha, junte e divida PDFs direto no navegador, com reconhecimento de texto integrado."
+    }
+  }
+}

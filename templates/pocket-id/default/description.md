@@ -1,0 +1,1 @@
+Pocket ID gives your apps one shared sign-in that uses passkeys instead of passwords. Add the people on your team, connect any app that supports OpenID Connect, and everyone signs in with Face ID, Touch ID, Windows Hello or a security key. Open it right after deploying: on first visit you create the administrator account and add your passkey.

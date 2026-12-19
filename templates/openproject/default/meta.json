@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan projects with your team using tasks, Gantt charts, agile boards, wikis and time tracking.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "OpenProject",
+    "url": "https://github.com/opf"
+  },
+  "links": {
+    "github": "https://github.com/opf/openproject",
+    "website": "https://www.openproject.org/",
+    "docs": [
+      "https://www.openproject.org/docs/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica i progetti con il tuo team con attività, diagrammi di Gantt, board agili, wiki e registrazione del tempo."
+    },
+    "es": {
+      "shortDescription": "Planifica proyectos con tu equipo con tareas, diagramas de Gantt, tableros ágiles, wikis y registro de tiempo."
+    },
+    "de": {
+      "shortDescription": "Plane Projekte mit deinem Team mit Aufgaben, Gantt-Diagrammen, agilen Boards, Wikis und Zeiterfassung."
+    },
+    "fr": {
+      "shortDescription": "Planifiez vos projets en équipe avec des tâches, des diagrammes de Gantt, des tableaux agiles, des wikis et le suivi du temps."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje projetos com sua equipe usando tarefas, gráficos de Gantt, quadros ágeis, wikis e registro de horas."
+    }
+  }
+}

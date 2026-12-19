@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Convert images, audio, documents and videos between hundreds of formats, right in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "VERT",
+    "url": "https://github.com/VERT-sh"
+  },
+  "links": {
+    "github": "https://github.com/VERT-sh/VERT",
+    "website": "https://vert.sh",
+    "docs": [
+      "https://github.com/VERT-sh/VERT/blob/main/docs/FAQ.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Converti immagini, audio, documenti e video tra centinaia di formati, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Convierte imágenes, audio, documentos y videos entre cientos de formatos, directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Wandle Bilder, Audio, Dokumente und Videos zwischen Hunderten von Formaten um, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Convertissez images, audio, documents et vidéos entre des centaines de formats, directement dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Converta imagens, áudio, documentos e vídeos entre centenas de formatos, direto no navegador."
+    }
+  }
+}

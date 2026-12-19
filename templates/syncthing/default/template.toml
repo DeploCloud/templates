@@ -1,0 +1,13 @@
+[variables]
+password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "syncthing"
+port = 8_384
+host = "${domain}"
+
+[config.env]
+GUI_PASSWORD = "${password}"

@@ -1,0 +1,28 @@
+services:
+  verdaccio:
+    image: verdaccio/verdaccio:7.2.0@sha256:246ec50392b5c89f78fd1b8670d047d264ee1ea392963b1b970309e57ece8b5a
+    restart: unless-stopped
+    expose:
+      - 4873
+    # the admin account is rebuilt from the App's Variables on every start
+    command:
+      - /bin/sh
+      - -c
+      - >-
+        printf 'admin:{PLAIN}%s\n' "$$ADMIN_PASSWORD" > /verdaccio/conf/htpasswd &&
+        exec verdaccio --config /verdaccio/conf/config.yaml --listen http://0.0.0.0:4873
+    environment:
+      VERDACCIO_PUBLIC_URL: ${VERDACCIO_PUBLIC_URL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - verdaccio-storage:/verdaccio/storage
+      - ./config.yaml:/verdaccio/conf/config.yaml:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --tries=1 --spider http://127.0.0.1:4873/-/ping || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  verdaccio-storage: {}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your investments, dividends and net worth in a private dashboard that only you can open.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Wealthfolio",
+    "url": "https://wealthfolio.app"
+  },
+  "links": {
+    "github": "https://github.com/wealthfolio/wealthfolio",
+    "website": "https://wealthfolio.app/",
+    "docs": [
+      "https://wealthfolio.app/docs/guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di investimenti, dividendi e patrimonio netto in una dashboard privata che solo tu puoi aprire."
+    },
+    "es": {
+      "shortDescription": "Sigue tus inversiones, dividendos y patrimonio neto en un panel privado que solo tú puedes abrir."
+    },
+    "de": {
+      "shortDescription": "Behalte deine Investments, Dividenden und dein Nettovermögen in einem privaten Dashboard im Blick, das nur du öffnen kannst."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos investissements, vos dividendes et votre patrimoine net dans un tableau de bord privé que vous seul pouvez ouvrir."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe seus investimentos, dividendos e patrimônio líquido em um painel privado que só você pode abrir."
+    }
+  }
+}

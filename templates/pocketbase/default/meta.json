@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Get a ready backend for your apps: a database, user sign-in, file storage and an admin dashboard.",
+  "category": "database",
+  "developedBy": {
+    "label": "PocketBase",
+    "url": "https://github.com/pocketbase"
+  },
+  "links": {
+    "github": "https://github.com/pocketbase/pocketbase",
+    "website": "https://pocketbase.io/",
+    "docs": [
+      "https://pocketbase.io/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un backend pronto per le tue app: database, accesso degli utenti, archiviazione dei file e una dashboard di amministrazione."
+    },
+    "es": {
+      "shortDescription": "Un backend listo para tus apps: base de datos, inicio de sesión de usuarios, almacenamiento de archivos y un panel de administración."
+    },
+    "de": {
+      "shortDescription": "Ein fertiges Backend für deine Apps: Datenbank, Benutzeranmeldung, Dateispeicher und ein Admin-Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Un backend prêt à l'emploi pour vos applications : base de données, connexion des utilisateurs, stockage de fichiers et tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Um backend pronto para seus apps: banco de dados, login de usuários, armazenamento de arquivos e um painel de administração."
+    }
+  }
+}

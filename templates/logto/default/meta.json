@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Add sign-in, sign-up and user management to your apps, with social login, single sign-on and two-factor login.",
+  "category": "security",
+  "developedBy": {
+    "label": "Logto",
+    "url": "https://github.com/logto-io"
+  },
+  "links": {
+    "github": "https://github.com/logto-io/logto",
+    "website": "https://logto.io/",
+    "docs": [
+      "https://docs.logto.io/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi accesso, registrazione e gestione degli utenti alle tue app, con login social, single sign-on e verifica in due passaggi."
+    },
+    "es": {
+      "shortDescription": "Añade inicio de sesión, registro y gestión de usuarios a tus apps, con login social, single sign-on y verificación en dos pasos."
+    },
+    "de": {
+      "shortDescription": "Ergänze deine Apps um Anmeldung, Registrierung und Benutzerverwaltung, mit Social Login, Single Sign-on und Zwei-Faktor-Login."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez connexion, inscription et gestion des utilisateurs à vos apps, avec connexion sociale, authentification unique et double authentification."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione login, cadastro e gestão de usuários aos seus apps, com login social, single sign-on e verificação em duas etapas."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with the AI models you choose, build your own agents and keep knowledge bases of your files.",
+  "category": "ai",
+  "developedBy": {
+    "label": "LobeHub",
+    "url": "https://github.com/lobehub"
+  },
+  "links": {
+    "github": "https://github.com/lobehub/lobehub",
+    "website": "https://lobehub.com",
+    "docs": [
+      "https://lobehub.com/docs/usage/start"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con i modelli di IA che scegli, crea i tuoi agenti e tieni basi di conoscenza dei tuoi file."
+    },
+    "es": {
+      "shortDescription": "Chatea con los modelos de IA que elijas, crea tus propios agentes y mantén bases de conocimiento con tus archivos."
+    },
+    "de": {
+      "shortDescription": "Chatte mit den KI-Modellen deiner Wahl, baue eigene Agenten und lege Wissensdatenbanken aus deinen Dateien an."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec les modèles d'IA de votre choix, créez vos propres agents et constituez des bases de connaissances avec vos fichiers."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com os modelos de IA que você escolher, crie seus próprios agentes e monte bases de conhecimento com seus arquivos."
+    }
+  }
+}

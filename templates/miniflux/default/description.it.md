@@ -1,0 +1,1 @@
+Miniflux raccoglie le novità dei tuoi siti, blog e podcast preferiti in un unico lettore veloce e senza distrazioni. Iscriviti a qualsiasi feed RSS o Atom, leggi nel browser con le scorciatoie da tastiera, salva per dopo quello che conta e sincronizza le app per i feed sul telefono e sul computer. Accedi come admin con la password che trovi nelle Variabili dell'App.

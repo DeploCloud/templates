@@ -1,0 +1,1 @@
+TREK plans your trips together with the people you travel with. Build day plans on a map, keep bookings, budgets, packing lists and documents in one place, and see every change from your travel companions live. Sign in as admin@trek.local with the password from the App's Variables, then choose a new password and invite the others from the admin panel.

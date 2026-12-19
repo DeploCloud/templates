@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build your movie collection: add the films you want and get each one as soon as a good release shows up.",
+  "category": "media",
+  "developedBy": {
+    "label": "Radarr",
+    "url": "https://github.com/Radarr"
+  },
+  "links": {
+    "github": "https://github.com/Radarr/Radarr",
+    "website": "https://radarr.video/",
+    "docs": [
+      "https://wiki.servarr.com/radarr"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Costruisci la tua collezione di film: aggiungi quelli che vuoi e ricevi ognuno appena esce una buona release."
+    },
+    "es": {
+      "shortDescription": "Arma tu colección de películas: añade las que quieres y consigue cada una en cuanto aparezca una buena versión."
+    },
+    "de": {
+      "shortDescription": "Bau deine Filmsammlung auf: Füge die Filme hinzu, die du willst, und hol dir jeden, sobald eine gute Version erscheint."
+    },
+    "fr": {
+      "shortDescription": "Constituez votre collection de films : ajoutez ceux que vous voulez et récupérez chacun dès qu'une bonne version sort."
+    },
+    "pt-BR": {
+      "shortDescription": "Monte sua coleção de filmes: adicione os que você quer e baixe cada um assim que sair uma boa versão."
+    }
+  }
+}

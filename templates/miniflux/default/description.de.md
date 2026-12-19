@@ -1,0 +1,1 @@
+Miniflux sammelt die Neuigkeiten deiner liebsten Websites, Blogs und Podcasts in einem schnellen, ablenkungsfreien Reader. Abonniere jeden RSS- oder Atom-Feed, lies im Browser mit Tastenkürzeln, heb dir Wichtiges für später auf und synchronisiere mit den Feed-Apps auf deinem Smartphone und Computer. Melde dich als admin mit dem Passwort aus den Variablen der App an.

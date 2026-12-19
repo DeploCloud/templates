@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan and track your team's work on kanban boards with swimlanes, checklists, labels and attachments.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "WeKan",
+    "url": "https://github.com/wekan"
+  },
+  "links": {
+    "github": "https://github.com/wekan/wekan",
+    "website": "https://wekan.fi"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica e segui il lavoro del tuo team su bacheche kanban con corsie, checklist, etichette e allegati."
+    },
+    "es": {
+      "shortDescription": "Planifica y sigue el trabajo de tu equipo en tableros kanban con carriles, listas de control, etiquetas y adjuntos."
+    },
+    "de": {
+      "shortDescription": "Plane und verfolge die Arbeit deines Teams auf Kanban-Boards mit Swimlanes, Checklisten, Labels und Anhängen."
+    },
+    "fr": {
+      "shortDescription": "Planifiez et suivez le travail de votre équipe sur des tableaux kanban avec couloirs, checklists, étiquettes et pièces jointes."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje e acompanhe o trabalho da sua equipe em quadros kanban com raias, checklists, etiquetas e anexos."
+    }
+  }
+}

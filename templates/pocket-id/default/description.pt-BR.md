@@ -1,0 +1,1 @@
+O Pocket ID dá aos seus apps um login único e compartilhado que usa chaves de acesso em vez de senhas. Adicione as pessoas da sua equipe, conecte qualquer app compatível com OpenID Connect e todos entram com Face ID, Touch ID, Windows Hello ou uma chave de segurança. Abra logo depois do deploy: no primeiro acesso, você cria a conta de administrador e adiciona sua chave de acesso.

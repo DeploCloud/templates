@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Connect sensors and devices, collect their data and watch it on live dashboards with alarms.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "ThingsBoard",
+    "url": "https://github.com/thingsboard"
+  },
+  "links": {
+    "github": "https://github.com/thingsboard/thingsboard",
+    "website": "https://thingsboard.io/",
+    "docs": [
+      "https://thingsboard.io/docs/getting-started/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega sensori e dispositivi, raccogli i loro dati e seguili su dashboard in tempo reale con allarmi."
+    },
+    "es": {
+      "shortDescription": "Conecta sensores y dispositivos, recoge sus datos y síguelos en paneles en tiempo real con alarmas."
+    },
+    "de": {
+      "shortDescription": "Verbinde Sensoren und Geräte, sammle ihre Daten und verfolge sie auf Live-Dashboards mit Alarmen."
+    },
+    "fr": {
+      "shortDescription": "Connectez capteurs et appareils, collectez leurs données et suivez-les sur des tableaux de bord en direct avec alarmes."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte sensores e dispositivos, colete os dados e acompanhe tudo em dashboards ao vivo com alarmes."
+    }
+  }
+}

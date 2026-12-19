@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send your apps' email through an HTTP API or SMTP, and track every message, delivery and bounce in one place.",
+  "category": "email",
+  "developedBy": {
+    "label": "Postal",
+    "url": "https://github.com/postalserver"
+  },
+  "links": {
+    "github": "https://github.com/postalserver/postal",
+    "website": "https://docs.postalserver.io",
+    "docs": [
+      "https://docs.postalserver.io/developer/api/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia le email delle tue app tramite API HTTP o SMTP e segui ogni messaggio, consegna e rimbalzo in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Envía el correo de tus apps mediante una API HTTP o SMTP y sigue cada mensaje, entrega y rebote en un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Versende die E-Mails deiner Apps per HTTP-API oder SMTP und verfolge jede Nachricht, Zustellung und jeden Bounce an einem Ort."
+    },
+    "fr": {
+      "shortDescription": "Envoyez les e-mails de vos apps via une API HTTP ou SMTP, et suivez chaque message, remise et rebond au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie os e-mails dos seus apps por uma API HTTP ou SMTP e acompanhe cada mensagem, entrega e devolução em um só lugar."
+    }
+  }
+}

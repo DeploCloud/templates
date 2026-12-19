@@ -1,0 +1,84 @@
+x-openproject: &openproject
+  image: openproject/openproject:18.0.2-slim@sha256:b7c033ec2140c86cb069713729d0f3e8dc4ad343cedde0441621f315a2b2b8d6
+  restart: unless-stopped
+  environment:
+    OPENPROJECT_HTTPS: "true"
+    OPENPROJECT_HOST__NAME: ${OPENPROJECT_HOST__NAME}
+    # Lets the collaboration server reach the app directly at http://openproject:8080.
+    OPENPROJECT_ADDITIONAL__HOST__NAMES: openproject
+    OPENPROJECT_RAILS__CACHE__STORE: memcache
+    OPENPROJECT_CACHE__MEMCACHE__SERVER: openproject-cache:11211
+    OPENPROJECT_COLLABORATIVE__EDITING__HOCUSPOCUS__URL: ${OPENPROJECT_COLLABORATIVE__EDITING__HOCUSPOCUS__URL}
+    OPENPROJECT_COLLABORATIVE__EDITING__HOCUSPOCUS__SECRET: ${HOCUSPOCUS_SECRET}
+    OPENPROJECT_SEED__ADMIN__USER__PASSWORD: ${OPENPROJECT_SEED__ADMIN__USER__PASSWORD}
+    DATABASE_URL: ${DATABASE_URL}
+    SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+    RAILS_MIN_THREADS: "5"
+    RAILS_MAX_THREADS: "5"
+  volumes:
+    - openproject-assets:/var/openproject/assets
+  depends_on:
+    openproject-seeder:
+      condition: service_completed_successfully
+    openproject-cache:
+      condition: service_started
+
+services:
+  openproject:
+    <<: *openproject
+    command: ./docker/prod/web
+    expose:
+      - 8080
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health_checks/default"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 120s
+
+  openproject-worker:
+    <<: *openproject
+    command: ./docker/prod/worker
+
+  # Runs migrations and seeds on every deploy, then exits.
+  openproject-seeder:
+    <<: *openproject
+    command: ./docker/prod/seeder
+    restart: "no"
+    depends_on:
+      openproject-db:
+        condition: service_healthy
+
+  openproject-hocuspocus:
+    image: openproject/hocuspocus:18.0.2@sha256:408d869d65de726100331fdac9307f31e4fed8016dd1d79539d04acce563b644
+    restart: unless-stopped
+    expose:
+      - 1234
+    environment:
+      SECRET: ${HOCUSPOCUS_SECRET}
+      OPENPROJECT_URL: http://openproject:8080
+      OPENPROJECT_HTTPS: "true"
+
+  openproject-cache:
+    image: memcached:1.6.45-alpine@sha256:084fb554292d1447bc2c68b80c2331b98834514f56c866bc21a61be3c2ee376d
+    restart: unless-stopped
+
+  openproject-db:
+    # The official database image with pgvector, which OpenProject 18 expects.
+    image: openproject/postgres:18.7-pgvector-0.8.7@sha256:2942d71ba3c53d72c1f5f43e59a954c244bae0ce9e3d7dc50875c495fdc17536
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: openproject
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: openproject
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U openproject -d openproject"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - openproject-db:/var/lib/postgresql
+
+volumes:
+  openproject-assets: {}
+  openproject-db: {}
