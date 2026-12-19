@@ -302,7 +302,7 @@ set -e
 PASSWORD_HASH=$(printf '%s' "${DASHBOARD_PASSWORD}" | openssl sha1 -binary | openssl base64)
 DASHBOARD_BASIC_AUTH="${DASHBOARD_USERNAME}:{SHA}${PASSWORD_HASH}"
 
-echo "Generating Envoy configuration..."
+echo "Generating Envoy configuration"
 
 # Process the lds.yaml template with environment variables using sed
 # Using | as delimiter since JWT tokens contain /
@@ -325,7 +325,7 @@ else
 fi
 
 echo "Envoy configuration generated successfully"
-echo "Starting Envoy..."
+echo "Starting Envoy"
 
 # Start Envoy
 exec envoy -c /etc/envoy/envoy.yaml "$@"
@@ -1007,7 +1007,7 @@ resources:
                     users:
                       inline_string: '${DASHBOARD_BASIC_AUTH}'
 
-                # Copies ?apikey=... from the URL into the apikey header when clients omit the header.
+                # Copies ?apikey=<key> from the URL into the apikey header when clients omit the header.
                 - name: envoy.filters.http.lua
                   typed_config:
                     '@type': >-
@@ -1329,7 +1329,7 @@ resources:
                         headers:replace("x-api-key", apikey)
                       end
 
-                # Synthesizes an Authorization header (Bearer …) from apikey when callers don’t provide a real JWT header.
+                # Synthesizes an Authorization header (Bearer <token>) from apikey when callers do not provide a real JWT header.
                 - name: envoy.filters.http.lua
                   typed_config:
                     '@type': >-
