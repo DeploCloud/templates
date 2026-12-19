@@ -1,0 +1,27 @@
+services:
+  13ft:
+    image: ghcr.io/wasi-master/13ft:0.5.0@sha256:a43146f6b6e6d4b2b516baaa5773707e8ce4611a3d2c54c882377104ade89a0f
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      LOCALE: ${LOCALE}
+      GUNICORN_CMD_ARGS: ${GUNICORN_CMD_ARGS}
+
+  # 13ft has no sign-in of its own, so this gate asks for the password first.
+  13ft-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy 13ft:5000\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      - 13ft

@@ -1,0 +1,1 @@
+WiFi Card makes a printable card with a QR code that guests scan with their phone to join your Wi-Fi, without typing the password. Enter the network name and password, pick the security type, then print the card or save it. Everything happens in your browser, so the network details are never sent anywhere, and there is nothing to set up.

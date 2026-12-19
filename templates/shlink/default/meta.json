@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Shorten links on your own address and see who visits them, with custom codes, tags, QR codes and charts.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Shlink",
+    "url": "https://github.com/shlinkio"
+  },
+  "links": {
+    "github": "https://github.com/shlinkio/shlink",
+    "website": "https://shlink.io",
+    "docs": [
+      "https://shlink.io/documentation/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Accorcia i link sul tuo indirizzo e scopri chi li visita, con codici personalizzati, tag, codici QR e grafici."
+    },
+    "es": {
+      "shortDescription": "Acorta enlaces en tu propia dirección y mira quién los visita, con códigos propios, etiquetas, códigos QR y gráficos."
+    },
+    "de": {
+      "shortDescription": "Kürze Links auf deiner eigenen Adresse und sieh, wer sie besucht, mit eigenen Kürzeln, Tags, QR-Codes und Diagrammen."
+    },
+    "fr": {
+      "shortDescription": "Raccourcissez des liens sur votre propre adresse et voyez qui les visite, avec codes personnalisés, tags, QR codes et graphiques."
+    },
+    "pt-BR": {
+      "shortDescription": "Encurte links no seu próprio endereço e veja quem os visita, com códigos próprios, tags, QR codes e gráficos."
+    }
+  }
+}

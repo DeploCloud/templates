@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow YouTube channels and playlists and download every new video automatically, with your own quality rules.",
+  "category": "media",
+  "developedBy": {
+    "label": "Kieran Eglin",
+    "url": "https://github.com/kieraneglin"
+  },
+  "links": {
+    "github": "https://github.com/kieraneglin/pinchflat",
+    "docs": [
+      "https://github.com/kieraneglin/pinchflat/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui canali e playlist di YouTube e scarica in automatico ogni nuovo video, con le tue regole di qualità."
+    },
+    "es": {
+      "shortDescription": "Sigue canales y listas de YouTube y descarga automáticamente cada video nuevo, con tus propias reglas de calidad."
+    },
+    "de": {
+      "shortDescription": "Folge YouTube-Kanälen und Playlists und lade jedes neue Video automatisch herunter, nach deinen eigenen Qualitätsregeln."
+    },
+    "fr": {
+      "shortDescription": "Suivez des chaînes et playlists YouTube et téléchargez automatiquement chaque nouvelle vidéo, selon vos règles de qualité."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe canais e playlists do YouTube e baixe cada vídeo novo automaticamente, com suas próprias regras de qualidade."
+    }
+  }
+}

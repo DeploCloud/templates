@@ -1,0 +1,1 @@
+Libredesk gives your team one shared inbox for customer support: answer email and live chat from the same place, assign conversations, use canned replies and automations, and publish a help center for your customers. Sign in with the email System and the password from the App's Variables, then invite your teammates.

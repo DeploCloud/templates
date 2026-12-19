@@ -1,0 +1,16 @@
+services:
+  suwayomi:
+    image: ghcr.io/suwayomi/suwayomi-server:v2.4.2373@sha256:7e25953e143c890417d1e69426281c6e8e470cca208b1cbdca684e8236c2bb13
+    restart: unless-stopped
+    expose:
+      - 4567
+    environment:
+      TZ: ${TZ}
+      AUTH_MODE: ${AUTH_MODE}
+      AUTH_USERNAME: ${AUTH_USERNAME}
+      AUTH_PASSWORD: ${AUTH_PASSWORD}
+    volumes:
+      - suwayomi-data:/home/suwayomi/.local/share/Tachidesk
+
+volumes:
+  suwayomi-data: {}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Find any page you have read or file you have saved again, with a private search engine of your own.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Adam Tauber",
+    "url": "https://github.com/asciimoo"
+  },
+  "links": {
+    "github": "https://github.com/asciimoo/nogon",
+    "website": "https://nogon.eu/",
+    "docs": [
+      "https://nogon.eu/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ritrova qualsiasi pagina che hai letto o file che hai salvato, con un motore di ricerca privato tutto tuo."
+    },
+    "es": {
+      "shortDescription": "Vuelve a encontrar cualquier página que hayas leído o archivo que hayas guardado, con tu propio buscador privado."
+    },
+    "de": {
+      "shortDescription": "Finde jede gelesene Seite und jede gespeicherte Datei wieder, mit deiner eigenen privaten Suchmaschine."
+    },
+    "fr": {
+      "shortDescription": "Retrouvez chaque page lue ou fichier enregistré grâce à votre propre moteur de recherche privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Encontre de novo qualquer página que você leu ou arquivo que salvou, com um buscador privado só seu."
+    }
+  }
+}

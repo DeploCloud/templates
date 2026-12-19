@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Answer customer email and live chat from one shared team inbox, with automations and a help center.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Abhinav Raut",
+    "url": "https://github.com/abhinavxd"
+  },
+  "links": {
+    "github": "https://github.com/abhinavxd/libredesk",
+    "website": "https://libredesk.io",
+    "docs": [
+      "https://docs.libredesk.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Rispondi alle email e alla chat dal vivo dei clienti da un'unica casella condivisa del team, con automazioni e centro assistenza."
+    },
+    "es": {
+      "shortDescription": "Responde el correo y el chat en vivo de tus clientes desde una bandeja compartida del equipo, con automatizaciones y centro de ayuda."
+    },
+    "de": {
+      "shortDescription": "Beantworte Kunden-E-Mails und Live-Chats aus einem gemeinsamen Team-Postfach, mit Automatisierungen und Hilfe-Center."
+    },
+    "fr": {
+      "shortDescription": "Répondez aux e-mails et au chat en direct de vos clients depuis une boîte partagée d'équipe, avec automatisations et centre d'aide."
+    },
+    "pt-BR": {
+      "shortDescription": "Responda e-mails e chat ao vivo dos clientes em uma caixa de entrada compartilhada da equipe, com automações e central de ajuda."
+    }
+  }
+}

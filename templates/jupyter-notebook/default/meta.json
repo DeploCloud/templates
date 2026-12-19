@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and run Python code in notebooks right in your browser, mixing code, charts and notes.",
+  "category": "development",
+  "developedBy": {
+    "label": "Project Jupyter",
+    "url": "https://jupyter.org/"
+  },
+  "links": {
+    "github": "https://github.com/jupyter/notebook",
+    "website": "https://jupyter.org/",
+    "docs": [
+      "https://jupyter-notebook.readthedocs.io/en/stable/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi ed esegui codice Python in notebook direttamente nel browser, unendo codice, grafici e note."
+    },
+    "es": {
+      "shortDescription": "Escribe y ejecuta código Python en notebooks directamente en tu navegador, combinando código, gráficos y notas."
+    },
+    "de": {
+      "shortDescription": "Schreibe und starte Python-Code in Notebooks direkt im Browser und kombiniere Code, Diagramme und Notizen."
+    },
+    "fr": {
+      "shortDescription": "Écrivez et exécutez du code Python dans des notebooks, directement dans votre navigateur, avec code, graphiques et notes."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e execute código Python em notebooks direto no navegador, combinando código, gráficos e anotações."
+    }
+  }
+}

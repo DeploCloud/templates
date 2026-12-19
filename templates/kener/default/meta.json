@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Publish a status page that monitors your websites and services and keeps your users informed about incidents.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Raj Nandan Sharma",
+    "url": "https://github.com/rajnandan1"
+  },
+  "links": {
+    "github": "https://github.com/rajnandan1/kener",
+    "website": "https://kener.ing/",
+    "docs": [
+      "https://kener.ing/docs/v4/getting-started/basic-setup"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pubblica una pagina di stato che controlla i tuoi siti e servizi e tiene informati gli utenti sugli incidenti."
+    },
+    "es": {
+      "shortDescription": "Publica una página de estado que vigila tus webs y servicios y mantiene informados a tus usuarios sobre incidentes."
+    },
+    "de": {
+      "shortDescription": "Veröffentliche eine Statusseite, die deine Websites und Dienste überwacht und deine Nutzer über Störungen informiert."
+    },
+    "fr": {
+      "shortDescription": "Publiez une page de statut qui surveille vos sites et services et tient vos utilisateurs informés des incidents."
+    },
+    "pt-BR": {
+      "shortDescription": "Publique uma página de status que monitora seus sites e serviços e mantém seus usuários informados sobre incidentes."
+    }
+  }
+}

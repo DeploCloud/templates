@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Schedule and run your scripts and jobs as step-by-step workflows, and watch every run and its logs in your browser.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Dagu",
+    "url": "https://github.com/dagucloud"
+  },
+  "links": {
+    "github": "https://github.com/dagucloud/dagu",
+    "website": "https://dagu.sh",
+    "docs": [
+      "https://docs.dagu.sh/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica ed esegui script e job come flussi passo passo, e segui ogni esecuzione con i suoi log dal browser."
+    },
+    "es": {
+      "shortDescription": "Programa y ejecuta tus scripts y tareas como flujos paso a paso, y sigue cada ejecución y sus logs en el navegador."
+    },
+    "de": {
+      "shortDescription": "Plane deine Skripte und Jobs als Workflows Schritt für Schritt und verfolge jeden Lauf mit Logs im Browser."
+    },
+    "fr": {
+      "shortDescription": "Planifiez et lancez vos scripts et tâches en workflows étape par étape, et suivez chaque exécution et ses logs."
+    },
+    "pt-BR": {
+      "shortDescription": "Agende e rode seus scripts e tarefas como fluxos passo a passo, e acompanhe cada execução e seus logs no navegador."
+    }
+  }
+}

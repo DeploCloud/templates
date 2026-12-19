@@ -1,0 +1,68 @@
+{
+  "name": "Default",
+  "shortDescription": "Ask your databases questions in plain language and get the SQL query written and run for you.",
+  "category": "database",
+  "developedBy": {
+    "label": "Bytebase",
+    "url": "https://github.com/sqlchat"
+  },
+  "links": {
+    "github": "https://github.com/sqlchat/sqlchat",
+    "website": "https://sqlchat.ai"
+  },
+  "inputs": [
+    {
+      "env": "OPENAI_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com, under API keys.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Fai domande ai tuoi database in linguaggio naturale e ottieni la query SQL scritta ed eseguita per te.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com, nella sezione API keys."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Haz preguntas a tus bases de datos en lenguaje natural y obtén la consulta SQL escrita y ejecutada por ti.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clave de API de OpenAI",
+          "help": "Crea una en platform.openai.com, en la sección API keys."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Stell deinen Datenbanken Fragen in natürlicher Sprache und lass die SQL-Abfrage für dich schreiben und ausführen.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Posez vos questions à vos bases de données en langage naturel et obtenez la requête SQL écrite et exécutée pour vous.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clé API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, dans la rubrique API keys."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Faça perguntas aos seus bancos de dados em linguagem natural e receba a consulta SQL escrita e executada para você.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys."
+        }
+      }
+    }
+  }
+}

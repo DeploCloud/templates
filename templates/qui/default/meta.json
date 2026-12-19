@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Manage all your qBittorrent downloaders from one fast web page, with automations, cross-seeding and backups.",
+  "category": "media",
+  "developedBy": {
+    "label": "autobrr",
+    "url": "https://github.com/autobrr"
+  },
+  "links": {
+    "github": "https://github.com/autobrr/qui",
+    "website": "https://getqui.com",
+    "docs": [
+      "https://getqui.com/docs/intro"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci tutti i tuoi qBittorrent da un'unica pagina web veloce, con automazioni, cross-seeding e backup."
+    },
+    "es": {
+      "shortDescription": "Gestiona todos tus qBittorrent desde una sola página web rápida, con automatizaciones, cross-seeding y copias."
+    },
+    "de": {
+      "shortDescription": "Verwalte alle deine qBittorrent-Clients über eine schnelle Webseite, mit Automationen, Cross-Seeding und Backups."
+    },
+    "fr": {
+      "shortDescription": "Gérez tous vos qBittorrent depuis une seule page web rapide, avec automatisations, cross-seeding et sauvegardes."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie todos os seus qBittorrent numa única página web rápida, com automações, cross-seeding e backups."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+SQLChat lets you talk to your databases in plain language: ask a question, and it writes the SQL query and runs it against MySQL, PostgreSQL, SQL Server, TiDB or OceanBase. Bring an API key from OpenAI to power the answers. Your saved connections and chats stay in your own browser. Sign in as admin with the password from the App's Variables.

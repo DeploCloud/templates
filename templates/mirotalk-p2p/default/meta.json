@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Hold video meetings in the browser with screen sharing, chat, a whiteboard and recording, no app to install.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Miroslav Pejic",
+    "url": "https://github.com/miroslavpejic85"
+  },
+  "links": {
+    "github": "https://github.com/miroslavpejic85/mirotalk",
+    "website": "https://p2p.mirotalk.com",
+    "docs": [
+      "https://docs.mirotalk.com/mirotalk-p2p/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai videoriunioni nel browser con condivisione dello schermo, chat, lavagna e registrazione, senza installare nulla."
+    },
+    "es": {
+      "shortDescription": "Haz videollamadas en el navegador con pantalla compartida, chat, pizarra y grabación, sin instalar nada."
+    },
+    "de": {
+      "shortDescription": "Halte Videomeetings im Browser mit Bildschirmfreigabe, Chat, Whiteboard und Aufnahme, ohne etwas zu installieren."
+    },
+    "fr": {
+      "shortDescription": "Organisez des visioconférences dans le navigateur avec partage d'écran, chat, tableau blanc et enregistrement."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça videochamadas no navegador com compartilhamento de tela, chat, quadro branco e gravação, sem instalar nada."
+    }
+  }
+}

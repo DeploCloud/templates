@@ -1,0 +1,33 @@
+services:
+  mailcatcher:
+    image: sj26/mailcatcher:v0.11.0@sha256:572048324658d2198e0a96785cca4f0260f2c4cadb2cb057bd837b9ee0c60533
+    restart: unless-stopped
+    command: ["--ip", "0.0.0.0", "--no-quit", "--messages-limit", "${MAILCATCHER_MESSAGES_LIMIT}"]
+    expose:
+      - 1080
+      - 1025
+    healthcheck:
+      test: ["CMD", "ruby", "-rsocket", "-e", "TCPSocket.new('127.0.0.1', 1080).close"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  # MailCatcher has no sign-in of its own, so this gate asks for the password first.
+  mailcatcher-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy mailcatcher:1080\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      mailcatcher:
+        condition: service_healthy

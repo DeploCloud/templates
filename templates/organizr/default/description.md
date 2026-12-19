@@ -1,0 +1,1 @@
+Organizr gathers all your web apps into one dashboard: each one opens in its own tab behind a single sign-in, with a homepage of widgets and user groups that decide who sees what. On first visit a setup wizard creates your administrator account; keep the database location it suggests. The first start takes a minute while it downloads the latest version.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share text, files and short links that expire on their own, with QR codes and optional encryption.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Daniel Szabo",
+    "url": "https://github.com/szabodanika"
+  },
+  "links": {
+    "github": "https://github.com/szabodanika/microbin",
+    "website": "https://microbin.eu",
+    "docs": [
+      "https://microbin.eu/docs/intro"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi testi, file e link brevi che scadono da soli, con codici QR e cifratura facoltativa."
+    },
+    "es": {
+      "shortDescription": "Comparte textos, archivos y enlaces cortos que caducan solos, con códigos QR y cifrado opcional."
+    },
+    "de": {
+      "shortDescription": "Teile Texte, Dateien und Kurzlinks, die von selbst ablaufen, mit QR-Codes und optionaler Verschlüsselung."
+    },
+    "fr": {
+      "shortDescription": "Partagez textes, fichiers et liens courts qui expirent d'eux-mêmes, avec codes QR et chiffrement facultatif."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe textos, arquivos e links curtos que expiram sozinhos, com códigos QR e criptografia opcional."
+    }
+  }
+}

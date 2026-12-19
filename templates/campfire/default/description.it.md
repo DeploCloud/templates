@@ -1,0 +1,1 @@
+Campfire è una chat di gruppo semplice per il tuo team o la tua community: stanze aperte, stanze private e messaggi diretti, con condivisione di file, ricerca, @menzioni, notifiche push e bot. Inviti le persone con un link di accesso, così entra solo chi scegli tu. Alla prima apertura una breve configurazione crea l'account amministratore.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Draw flowcharts, sequence diagrams and timelines by writing simple text, with a live preview and shareable links.",
+  "category": "development",
+  "developedBy": {
+    "label": "Mermaid",
+    "url": "https://github.com/mermaid-js"
+  },
+  "links": {
+    "github": "https://github.com/mermaid-js/mermaid-live-editor",
+    "website": "https://mermaid.live",
+    "docs": [
+      "https://mermaid.js.org/intro/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna diagrammi di flusso, di sequenza e linee temporali scrivendo testo semplice, con anteprima dal vivo e link da condividere."
+    },
+    "es": {
+      "shortDescription": "Dibuja diagramas de flujo, de secuencia y cronogramas escribiendo texto sencillo, con vista previa en vivo y enlaces para compartir."
+    },
+    "de": {
+      "shortDescription": "Zeichne Flussdiagramme, Sequenzdiagramme und Zeitleisten mit einfachem Text, mit Live-Vorschau und teilbaren Links."
+    },
+    "fr": {
+      "shortDescription": "Dessinez organigrammes, diagrammes de séquence et frises chronologiques en écrivant du texte simple, avec aperçu en direct et liens à partager."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe fluxogramas, diagramas de sequência e linhas do tempo escrevendo texto simples, com prévia ao vivo e links para compartilhar."
+    }
+  }
+}

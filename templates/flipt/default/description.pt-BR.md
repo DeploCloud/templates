@@ -1,0 +1,1 @@
+O Flipt permite ligar e desligar recursos nos seus apps sem publicar código novo. Crie flags, direcione-as a grupos de usuários, libere-as para uma parte das pessoas e mantenha o histórico completo de cada mudança. Seus apps leem as flags pela API dele com o mesmo acesso. Entre como admin com a senha das Variáveis do App.

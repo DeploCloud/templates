@@ -1,0 +1,1 @@
+Pinchflat sigue tus canales y listas de reproducción favoritos de YouTube y descarga por su cuenta cada video nuevo, según las reglas de calidad y formato que definas para cada uno. Mira las descargas desde su biblioteca o suscríbete a ellas como a un podcast. Inicia sesión como admin con la contraseña de las Variables de la App.

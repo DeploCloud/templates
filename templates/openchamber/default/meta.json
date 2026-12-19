@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Work with AI coding agents from your browser: chat about your code, review their changes, use Git and a terminal.",
+  "category": "ai",
+  "developedBy": {
+    "label": "OpenChamber",
+    "url": "https://github.com/openchamber"
+  },
+  "links": {
+    "github": "https://github.com/openchamber/openchamber",
+    "website": "https://openchamber.dev/",
+    "docs": [
+      "https://docs.openchamber.dev/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Lavora con agenti AI di programmazione dal browser: parla del tuo codice, rivedi le modifiche, usa Git e un terminale."
+    },
+    "es": {
+      "shortDescription": "Trabaja con agentes de IA de programación desde el navegador: habla de tu código, revisa sus cambios, usa Git y una terminal."
+    },
+    "de": {
+      "shortDescription": "Arbeite im Browser mit KI-Agenten zum Programmieren: sprich über deinen Code, prüfe ihre Änderungen, nutze Git und ein Terminal."
+    },
+    "fr": {
+      "shortDescription": "Travaillez avec des agents d'IA de code dans le navigateur : parlez de votre code, relisez leurs modifications, utilisez Git et un terminal."
+    },
+    "pt-BR": {
+      "shortDescription": "Trabalhe com agentes de IA de programação no navegador: converse sobre seu código, revise as mudanças, use Git e um terminal."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+GeoServer publishes your maps and geographic data on the web, so other map apps and websites can show them. Connect your spatial databases or other map services, style the layers and share them through the open map standards that most GIS tools understand. It starts with a set of sample maps to explore. Sign in as admin with the password from the App's Variables.

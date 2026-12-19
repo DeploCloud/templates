@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See who watches what on your Plex server, with a full play history, statistics and notifications.",
+  "category": "media",
+  "developedBy": {
+    "label": "Tautulli",
+    "url": "https://tautulli.com"
+  },
+  "links": {
+    "github": "https://github.com/Tautulli/Tautulli",
+    "website": "https://tautulli.com",
+    "docs": [
+      "https://docs.tautulli.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi guarda cosa sul tuo server Plex, con lo storico completo delle visioni, statistiche e notifiche."
+    },
+    "es": {
+      "shortDescription": "Mira quién ve qué en tu servidor Plex, con el historial completo de reproducciones, estadísticas y notificaciones."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer was auf deinem Plex-Server schaut, mit vollständigem Wiedergabeverlauf, Statistiken und Benachrichtigungen."
+    },
+    "fr": {
+      "shortDescription": "Voyez qui regarde quoi sur votre serveur Plex, avec l'historique complet des lectures, des statistiques et des notifications."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem assiste o quê no seu servidor Plex, com histórico completo de reproduções, estatísticas e notificações."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+O Flame oferece uma página inicial limpa com todos os seus apps e favoritos em um só lugar. Adicione e organize tudo direto na página, pesquise na web a partir dela com seus próprios atalhos e escolha um tema e um widget de clima. Os visitantes veem cada item que você não marcar como oculto; para fazer alterações, entre em Settings com a senha das Variáveis do App.

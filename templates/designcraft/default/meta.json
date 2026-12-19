@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Lay out brochures, magazines and books in your browser, with master pages, styles, IDML import and PDF export.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/designcraft",
+    "website": "https://getartcraft.com/apps/designcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Impagina brochure, riviste e libri nel browser, con pagine mastro, stili, importazione IDML ed esportazione in PDF."
+    },
+    "es": {
+      "shortDescription": "Maqueta folletos, revistas y libros en tu navegador, con páginas maestras, estilos, importación IDML y exportación a PDF."
+    },
+    "de": {
+      "shortDescription": "Gestalte Broschüren, Magazine und Bücher im Browser, mit Musterseiten, Formaten, IDML-Import und PDF-Export."
+    },
+    "fr": {
+      "shortDescription": "Mettez en page brochures, magazines et livres dans votre navigateur, avec gabarits, styles, import IDML et export PDF."
+    },
+    "pt-BR": {
+      "shortDescription": "Diagrame folhetos, revistas e livros no navegador, com páginas-mestre, estilos, importação de IDML e exportação em PDF."
+    }
+  }
+}

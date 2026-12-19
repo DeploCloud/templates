@@ -1,0 +1,1 @@
+13ft abre un artículo como lo ve un buscador y te muestra una página limpia y fácil de leer, sin ventanas emergentes, anuncios ni otro desorden, y recurre a una copia archivada cuando el sitio lo bloquea. Pega un enlace en el cuadro, o añádelo tras la dirección de la App para abrirlo al instante. Inicia sesión como admin con la contraseña de las Variables de la App.

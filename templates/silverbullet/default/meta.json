@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A notebook and wiki for your notes and plans, with linked pages, tags and live queries.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "SilverBullet",
+    "url": "https://github.com/silverbulletmd"
+  },
+  "links": {
+    "github": "https://github.com/silverbulletmd/silverbullet",
+    "website": "https://silverbullet.md",
+    "docs": [
+      "https://docs.silverbullet.md/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un quaderno e wiki per le tue note e i tuoi piani, con pagine collegate, tag e query dal vivo."
+    },
+    "es": {
+      "shortDescription": "Un cuaderno y wiki para tus notas y planes, con páginas enlazadas, etiquetas y consultas en vivo."
+    },
+    "de": {
+      "shortDescription": "Ein Notizbuch und Wiki für deine Notizen und Pläne, mit verlinkten Seiten, Tags und Live-Abfragen."
+    },
+    "fr": {
+      "shortDescription": "Un carnet et wiki pour vos notes et vos projets, avec des pages liées, des tags et des requêtes en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Um caderno e wiki para suas notas e planos, com páginas ligadas, tags e consultas ao vivo."
+    }
+  }
+}

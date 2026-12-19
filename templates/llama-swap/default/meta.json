@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with small AI models that run privately on your machine, and switch between them in one place.",
+  "category": "ai",
+  "developedBy": {
+    "label": "mostlygeek",
+    "url": "https://github.com/mostlygeek"
+  },
+  "links": {
+    "github": "https://github.com/mostlygeek/llama-swap",
+    "website": "https://llama-swap.ai"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con piccoli modelli di AI che girano in privato sulla tua macchina e passa dall'uno all'altro in un solo posto."
+    },
+    "es": {
+      "shortDescription": "Chatea con pequeños modelos de IA que funcionan en privado en tu máquina y cambia entre ellos desde un solo lugar."
+    },
+    "de": {
+      "shortDescription": "Chatte mit kleinen KI-Modellen, die privat auf deinem Rechner laufen, und wechsle an einem Ort zwischen ihnen."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec de petits modèles d'IA qui tournent en privé sur votre machine, et passez de l'un à l'autre au même endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com pequenos modelos de IA que rodam de forma privada na sua máquina e alterne entre eles em um só lugar."
+    }
+  }
+}

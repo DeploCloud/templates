@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Create and present slides in your browser, with themes, charts and animations, and open or save PowerPoint files.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/deckcraft",
+    "website": "https://getartcraft.com/apps/deckcraft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea e presenta slide nel browser, con temi, grafici e animazioni, e apri o salva file PowerPoint."
+    },
+    "es": {
+      "shortDescription": "Crea y presenta diapositivas en tu navegador, con temas, gráficos y animaciones, y abre o guarda archivos de PowerPoint."
+    },
+    "de": {
+      "shortDescription": "Erstelle und präsentiere Folien im Browser, mit Designs, Diagrammen und Animationen, und öffne oder speichere PowerPoint-Dateien."
+    },
+    "fr": {
+      "shortDescription": "Créez et présentez des diapositives dans votre navigateur, avec thèmes, graphiques et animations, et ouvrez des fichiers PowerPoint."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie e apresente slides no navegador, com temas, gráficos e animações, e abra ou salve arquivos do PowerPoint."
+    }
+  }
+}

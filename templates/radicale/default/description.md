@@ -1,0 +1,1 @@
+Radicale keeps your calendars, task lists and contacts on your own address and syncs them with the apps you already use on your phone and computer, such as the calendar and contacts apps on iPhone, Thunderbird or DAVx5 on Android. Create calendars and address books in its web page, then add the address to your apps. Sign in as admin with the password from the App's Variables.

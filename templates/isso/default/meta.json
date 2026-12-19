@@ -1,0 +1,71 @@
+{
+  "name": "Default",
+  "shortDescription": "Add a comment section to your blog or website, with no ads or tracking and a page to moderate every comment.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Isso",
+    "url": "https://github.com/isso-comments"
+  },
+  "links": {
+    "github": "https://github.com/isso-comments/isso",
+    "website": "https://isso-comments.de",
+    "docs": [
+      "https://isso-comments.de/docs/guides/quickstart/"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "ISSO_HOST",
+      "label": "Your website's address",
+      "help": "The address of the site where the comments will appear, such as https://blog.example.com.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi una sezione commenti al tuo blog o sito, senza pubblicità né tracciamento e con una pagina per moderare ogni commento.",
+      "inputs": {
+        "ISSO_HOST": {
+          "label": "Indirizzo del tuo sito",
+          "help": "L'indirizzo del sito dove compariranno i commenti, per esempio https://blog.example.com."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Añade una sección de comentarios a tu blog o web, sin anuncios ni rastreo y con una página para moderar cada comentario.",
+      "inputs": {
+        "ISSO_HOST": {
+          "label": "Dirección de tu sitio web",
+          "help": "La dirección del sitio donde aparecerán los comentarios, por ejemplo https://blog.example.com."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Füge deinem Blog oder deiner Website einen Kommentarbereich hinzu, ohne Werbung und Tracking und mit Moderationsseite.",
+      "inputs": {
+        "ISSO_HOST": {
+          "label": "Adresse deiner Website",
+          "help": "Die Adresse der Website, auf der die Kommentare erscheinen, zum Beispiel https://blog.example.com."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Ajoutez un espace de commentaires à votre blog ou site, sans publicité ni pistage, avec une page pour modérer chaque commentaire.",
+      "inputs": {
+        "ISSO_HOST": {
+          "label": "Adresse de votre site web",
+          "help": "L'adresse du site où les commentaires apparaîtront, par exemple https://blog.example.com."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione uma seção de comentários ao seu blog ou site, sem anúncios nem rastreamento e com uma página para moderar tudo.",
+      "inputs": {
+        "ISSO_HOST": {
+          "label": "Endereço do seu site",
+          "help": "O endereço do site onde os comentários vão aparecer, por exemplo https://blog.example.com."
+        }
+      }
+    }
+  }
+}

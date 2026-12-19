@@ -1,0 +1,1 @@
+MiroTalk P2P gives you video meetings in the browser, with screen sharing, chat, a whiteboard, file sharing and recording. Calls go straight between the people in the room, so nobody needs an account or an app. Sign in as admin with the password from the App's Variables to start a meeting, then share its link: guests join freely while you are in the room.

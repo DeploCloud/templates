@@ -1,0 +1,1 @@
+Nexterm lets you reach all your servers from a browser tab: open SSH terminals, VNC and remote desktop sessions, and move files over SFTP. Save your servers in folders, share them with your team and keep passwords and keys encrypted in one place. On first visit you create the administrator account, and sign-ups close after that.

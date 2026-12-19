@@ -1,0 +1,29 @@
+[variables]
+db_password = "${password:32}"
+api_key = "${uuid}"
+admin_domain = "admin.${domain}"
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "shlink"
+port = 8_080
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "shlink-admin"
+port = 8_080
+host = "${admin_domain}"
+
+[config.env]
+DEFAULT_DOMAIN = "${domain}"
+ADMIN_URL = "https://${admin_domain}"
+DB_NAME = "shlink"
+DB_USER = "shlink"
+DB_PASSWORD = "${db_password}"
+INITIAL_API_KEY = "${api_key}"
+GEOLITE_LICENSE_KEY = ""
+ADMIN_PASSWORD = "${admin_password}"

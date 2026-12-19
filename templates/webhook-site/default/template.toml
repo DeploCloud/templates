@@ -1,0 +1,35 @@
+[variables]
+app_key = "${password:32}"
+admin_password = "${password:16}"
+
+[config]
+
+[[config.domains]]
+serviceName = "webhook-site-auth"
+port = 8_081
+host = "${domain}"
+
+[config.env]
+APP_ENV = "production"
+APP_DEBUG = "false"
+APP_KEY = "${app_key}"
+APP_URL = "https://${domain}"
+WEBHOOK_MAX_REQUESTS = "500"
+WEBHOOK_EXPIRY = "604800"
+ADMIN_PASSWORD = "${admin_password}"
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = """:8081 {
+	@capture path_regexp ^/[0-9a-f]+-[0-9a-f]+-[0-9a-f]+-[0-9a-f]+-[0-9a-f]+(/.*)?$
+	handle @capture {
+		reverse_proxy webhook-site:8080
+	}
+	handle {
+		basic_auth {
+			admin {$ADMIN_HASH}
+		}
+		reverse_proxy webhook-site:8080
+	}
+}
+"""

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A document database that syncs with apps on phones and browsers, with a web dashboard to manage your data.",
+  "category": "database",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://couchdb.apache.org/"
+  },
+  "links": {
+    "github": "https://github.com/apache/couchdb",
+    "website": "https://couchdb.apache.org/",
+    "docs": [
+      "https://docs.couchdb.org/en/stable/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un database a documenti che si sincronizza con le app su telefoni e browser, con una dashboard web per gestire i tuoi dati."
+    },
+    "es": {
+      "shortDescription": "Una base de datos de documentos que se sincroniza con apps en móviles y navegadores, con un panel web para gestionar tus datos."
+    },
+    "de": {
+      "shortDescription": "Eine Dokumentdatenbank, die sich mit Apps auf Handys und im Browser synchronisiert, mit einem Web-Dashboard für deine Daten."
+    },
+    "fr": {
+      "shortDescription": "Une base de documents qui se synchronise avec les applications sur téléphone et navigateur, avec un tableau de bord web pour vos données."
+    },
+    "pt-BR": {
+      "shortDescription": "Um banco de dados de documentos que sincroniza com apps em celulares e navegadores, com um painel web para gerenciar seus dados."
+    }
+  }
+}

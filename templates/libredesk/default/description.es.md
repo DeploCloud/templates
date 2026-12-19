@@ -1,0 +1,1 @@
+Libredesk da a tu equipo una única bandeja compartida para la atención al cliente: responde correos y chat en vivo desde el mismo lugar, asigna conversaciones, usa respuestas predefinidas y automatizaciones, y publica un centro de ayuda para tus clientes. Inicia sesión con el correo System y la contraseña de las Variables de la App, y luego invita a tus compañeros.

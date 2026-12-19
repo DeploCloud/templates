@@ -1,0 +1,1 @@
+O Libredesk dá à sua equipe uma única caixa de entrada compartilhada para o suporte ao cliente: responda e-mails e chat ao vivo no mesmo lugar, atribua conversas, use respostas prontas e automações e publique uma central de ajuda para seus clientes. Entre com o e-mail System e a senha das Variáveis do App, depois convide seus colegas.

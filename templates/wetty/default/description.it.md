@@ -1,0 +1,1 @@
+WeTTY ti dà un terminale Linux nella scheda del browser, su una piccola macchina privata tutta sua dove puoi installare strumenti, eseguire script e conservare i tuoi file tra una visita e l'altra. La pagina chiede una password prima di aprirsi: accedi con la password che trovi nelle Variabili dell'App, che vale anche per sudo.

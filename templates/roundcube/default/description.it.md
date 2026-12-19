@@ -1,0 +1,1 @@
+Roundcube ti permette di leggere e inviare la posta di una casella che hai già, da qualsiasi browser. Ha cartelle, ricerca, rubrica, firme e trascinamento, e i tuoi messaggi restano presso il tuo provider di posta. Procurati dal tuo provider gli indirizzi del server in entrata e in uscita, poi accedi con il tuo solito indirizzo email e la tua password.

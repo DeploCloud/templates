@@ -1,0 +1,1 @@
+Firefox is Mozilla's web browser, opened in a tab of the browser you already use. Browse from any device with one profile that follows you, keep a separate browser for work or research, and pick up where you left off: bookmarks, history, extensions and downloads stay between visits. Sign in as admin with the password from the App's Variables.

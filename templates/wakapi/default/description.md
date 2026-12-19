@@ -1,0 +1,1 @@
+Wakapi shows how you spend your coding time. Connect the WakaTime plugin of your code editor and it tracks the projects, languages and files you work on, then turns them into dashboards, weekly reports and leaderboards. The first account you create becomes the administrator, and the settings page shows the key to paste into your editor.

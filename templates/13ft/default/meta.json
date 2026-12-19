@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Read articles as clean, simple pages without pop-ups, ads and other clutter, from a link you paste.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Arian Mollik Wasi",
+    "url": "https://github.com/wasi-master"
+  },
+  "links": {
+    "github": "https://github.com/wasi-master/13ft"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi gli articoli come pagine pulite e semplici, senza pop-up, pubblicità e altro disordine, da un link che incolli."
+    },
+    "es": {
+      "shortDescription": "Lee artículos como páginas limpias y sencillas, sin ventanas emergentes, anuncios ni desorden, desde un enlace que pegas."
+    },
+    "de": {
+      "shortDescription": "Lies Artikel als saubere, schlichte Seiten ohne Pop-ups, Werbung und anderen Ballast, aus einem eingefügten Link."
+    },
+    "fr": {
+      "shortDescription": "Lisez les articles sous forme de pages propres et simples, sans pop-ups, publicités ni encombrement, depuis un lien collé."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia artigos como páginas limpas e simples, sem pop-ups, anúncios e outras distrações, a partir de um link que você cola."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+[variables]
+admin_password = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "isso-web"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+ISSO_HOST = ""
+ISSO_ADMIN_PASSWORD = "${admin_password}"
+
+[[config.mounts]]
+filePath = "isso.cfg"
+content = """[general]
+dbpath = /db/comments.db
+host = $ISSO_HOST
+
+[server]
+public-endpoint = https://${domain}
+
+[admin]
+enabled = true
+password = $ISSO_ADMIN_PASSWORD
+"""
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = """:8080 {
+	@home {
+		path /
+		not query uri=*
+	}
+	redir @home /admin/
+	reverse_proxy isso:8080
+}
+"""

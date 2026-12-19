@@ -1,0 +1,1 @@
+Flame ti dà una pagina iniziale ordinata con tutte le tue app e i tuoi segnalibri in un unico posto. Aggiungili e ordinali direttamente nella pagina, cerca sul web da lì con le tue scorciatoie e scegli un tema e un widget meteo. I visitatori vedono ogni voce che non segni come nascosta; per fare modifiche, accedi da Settings con la password che trovi nelle Variabili dell'App.

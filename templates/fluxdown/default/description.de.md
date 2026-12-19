@@ -1,0 +1,1 @@
+FluxDown lädt Dateien für dich aus Weblinks, FTP, Torrents, Magnet-Links und Videostreams herunter und arbeitet weiter, auch wenn dein Computer aus ist. Füge einen Download im Browser hinzu, verfolge seinen Fortschritt und speichere die fertige Datei mit Download File in ihrem Menü auf deinem Gerät. Melde dich mit dem Zugangsschlüssel aus den Variablen der App an.

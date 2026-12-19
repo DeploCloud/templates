@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run internet speed tests on a schedule and see download, upload and ping over time on clear charts.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Alex Justesen",
+    "url": "https://github.com/alexjustesen"
+  },
+  "links": {
+    "github": "https://github.com/alexjustesen/speedtest-tracker",
+    "website": "https://speedtest-tracker.dev/",
+    "docs": [
+      "https://docs.speedtest-tracker.dev/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esegui test di velocità di internet a intervalli regolari e segui download, upload e ping su grafici chiari."
+    },
+    "es": {
+      "shortDescription": "Haz pruebas de velocidad de internet de forma programada y sigue la descarga, la subida y el ping en gráficos claros."
+    },
+    "de": {
+      "shortDescription": "Führe Internet-Speedtests nach Zeitplan aus und verfolge Download, Upload und Ping in übersichtlichen Diagrammen."
+    },
+    "fr": {
+      "shortDescription": "Lancez des tests de débit internet selon un calendrier et suivez téléchargement, envoi et ping sur des graphiques clairs."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça testes de velocidade da internet de forma programada e acompanhe download, upload e ping em gráficos claros."
+    }
+  }
+}

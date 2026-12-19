@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "fluxer"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+FLUXER_DOMAIN = "${domain}"
+FLUXER_SETUP_TOKEN = "${hash:64}"

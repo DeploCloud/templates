@@ -1,0 +1,68 @@
+[variables]
+db_password = "${password:32}"
+redis_password = "${password:32}"
+
+[[config.domains]]
+serviceName = "mastodon"
+port = 3_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "mastodon-streaming"
+port = 4_000
+host = "${domain}"
+path = "/api/v1/streaming"
+
+[config.env]
+LOCAL_DOMAIN = "${domain}"
+DB_HOST = "mastodon-db"
+DB_PORT = "5432"
+DB_USER = "mastodon"
+DB_NAME = "mastodon_production"
+DB_PASS = "${db_password}"
+REDIS_HOST = "mastodon-redis"
+REDIS_PORT = "6379"
+REDIS_PASSWORD = "${redis_password}"
+SECRET_KEY_BASE = "${hash:128}"
+ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY = "${password:32}"
+ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT = "${password:32}"
+ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY = "${password:32}"
+VAPID_SEED = "${hash:64}"
+ADMIN_USERNAME = "${username}"
+ADMIN_EMAIL = "admin@${domain}"
+ADMIN_PASSWORD = "${password:16}"
+
+# Same steps as the development seed: runs once, on an instance with no users yet.
+[[config.mounts]]
+filePath = "create-owner.rb"
+content = """unless User.exists?
+  account = Account.new(username: ENV.fetch("ADMIN_USERNAME"))
+  account.save!(validate: false)
+
+  user = User.new(
+    email: ENV.fetch("ADMIN_EMAIL"),
+    password: ENV.fetch("ADMIN_PASSWORD"),
+    account: account,
+    role: UserRole.find_by!(name: "Owner"),
+    confirmed_at: Time.now.utc,
+    agreement: true,
+    bypass_registration_checks: true
+  )
+  user.save!(validate: false)
+  user.approve!
+end
+"""
+
+# Web push keys derived from VAPID_SEED, so the web app and the workers share one pair.
+[[config.mounts]]
+filePath = "vapid.rb"
+content = """require "openssl"
+
+group = OpenSSL::PKey::EC::Group.new("prime256v1")
+key = OpenSSL::BN.new(ENV.fetch("VAPID_SEED"), 16) % (group.order - 1) + 1
+encode = ->(bytes) { [bytes].pack("m0").tr("+/", "-_") }
+ENV["VAPID_PRIVATE_KEY"] = encode.(key.to_s(2).rjust(32, 0.chr))
+ENV["VAPID_PUBLIC_KEY"] = encode.(group.generator.mul(key).to_octet_string(:uncompressed))
+exec(*ARGV)
+"""

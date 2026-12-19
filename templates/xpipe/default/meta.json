@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach all your servers from a desktop in your browser, with the XPipe connection hub, terminals and editors ready.",
+  "category": "networking",
+  "developedBy": {
+    "label": "XPipe",
+    "url": "https://xpipe.io"
+  },
+  "links": {
+    "github": "https://github.com/xpipe-io/xpipe",
+    "website": "https://xpipe.io",
+    "docs": [
+      "https://docs.xpipe.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi tutti i tuoi server da un desktop nel browser, con l'hub di connessioni XPipe, terminali ed editor pronti."
+    },
+    "es": {
+      "shortDescription": "Llega a todos tus servidores desde un escritorio en el navegador, con el centro de conexiones XPipe, terminales y editores."
+    },
+    "de": {
+      "shortDescription": "Erreiche all deine Server von einem Desktop im Browser, mit dem XPipe-Verbindungs-Hub, Terminals und Editoren."
+    },
+    "fr": {
+      "shortDescription": "Accédez à tous vos serveurs depuis un bureau dans votre navigateur, avec le hub de connexions XPipe, des terminaux et des éditeurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse todos os seus servidores de um desktop no navegador, com a central de conexões do XPipe, terminais e editores prontos."
+    }
+  }
+}

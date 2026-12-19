@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Use the Firefox browser from any device in a tab, with your bookmarks, extensions and downloads kept between visits.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Mozilla",
+    "url": "https://www.mozilla.org/"
+  },
+  "links": {
+    "github": "https://github.com/mozilla-firefox/firefox",
+    "website": "https://www.firefox.com/",
+    "docs": [
+      "https://support.mozilla.org/products/firefox"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Usa il browser Firefox da qualsiasi dispositivo in una scheda, con segnalibri, estensioni e download salvati tra una visita e l'altra."
+    },
+    "es": {
+      "shortDescription": "Usa el navegador Firefox desde cualquier dispositivo en una pestaña, con marcadores, extensiones y descargas guardados entre visitas."
+    },
+    "de": {
+      "shortDescription": "Nutze den Firefox-Browser von jedem Gerät aus in einem Tab, Lesezeichen, Erweiterungen und Downloads bleiben zwischen Besuchen erhalten."
+    },
+    "fr": {
+      "shortDescription": "Utilisez le navigateur Firefox depuis n'importe quel appareil dans un onglet, avec favoris, extensions et téléchargements conservés."
+    },
+    "pt-BR": {
+      "shortDescription": "Use o navegador Firefox de qualquer dispositivo em uma aba, com favoritos, extensões e downloads salvos entre as visitas."
+    }
+  }
+}

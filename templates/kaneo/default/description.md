@@ -1,0 +1,1 @@
+Kaneo keeps your team's projects and tasks in one clean workspace. Plan work on a kanban board or a list, see deadlines on a calendar and a Gantt chart, and invite your team with a link to work together. On first visit, sign up: the first account becomes the administrator. Anyone who reaches the address can sign up too, until you close registration in the administration settings.

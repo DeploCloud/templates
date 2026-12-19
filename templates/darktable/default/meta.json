@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize and develop your raw photos in a full darktable studio that opens right in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "darktable project",
+    "url": "https://github.com/darktable-org"
+  },
+  "links": {
+    "github": "https://github.com/darktable-org/darktable",
+    "website": "https://www.darktable.org/",
+    "docs": [
+      "https://docs.darktable.org/usermanual/stable/en/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza e sviluppa le tue foto raw in uno studio darktable completo che si apre direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Organiza y revela tus fotos raw en un estudio darktable completo que se abre directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Organisiere und entwickle deine Raw-Fotos in einem kompletten darktable-Studio, das sich direkt im Browser öffnet."
+    },
+    "fr": {
+      "shortDescription": "Organisez et développez vos photos raw dans un studio darktable complet qui s'ouvre directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize e revele suas fotos raw em um estúdio darktable completo que abre direto no seu navegador."
+    }
+  }
+}

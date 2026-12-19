@@ -1,0 +1,29 @@
+services:
+  couchdb:
+    image: couchdb:3.5.3@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17
+    restart: unless-stopped
+    expose:
+      - 5984
+    environment:
+      COUCHDB_USER: ${COUCHDB_USER}
+      COUCHDB_PASSWORD: ${COUCHDB_PASSWORD}
+      COUCHDB_SECRET: ${COUCHDB_SECRET}
+    volumes:
+      - couchdb-data:/opt/couchdb/data
+      - couchdb-config:/opt/couchdb/etc/local.d
+      - ./single-node.ini:/opt/couchdb/etc/default.d/20-single-node.ini
+
+  # Sends a browser opening the address to the dashboard; programs reach the database as before.
+  couchdb-gateway:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - couchdb
+
+volumes:
+  couchdb-data: {}
+  couchdb-config: {}

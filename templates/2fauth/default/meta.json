@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep all your two-factor accounts in one place and get their sign-in codes from any browser or phone.",
+  "category": "security",
+  "developedBy": {
+    "label": "Bubka",
+    "url": "https://github.com/Bubka"
+  },
+  "links": {
+    "github": "https://github.com/Bubka/2FAuth",
+    "docs": [
+      "https://docs.2fauth.app/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni tutti i tuoi account a due fattori in un unico posto e ottieni i codici di accesso da qualsiasi browser o telefono."
+    },
+    "es": {
+      "shortDescription": "Guarda todas tus cuentas de doble factor en un solo lugar y obtén sus códigos de acceso desde cualquier navegador o teléfono."
+    },
+    "de": {
+      "shortDescription": "Bewahre alle deine Zwei-Faktor-Konten an einem Ort auf und hol dir ihre Anmeldecodes in jedem Browser oder auf dem Handy."
+    },
+    "fr": {
+      "shortDescription": "Gardez tous vos comptes à double authentification au même endroit et obtenez leurs codes depuis un navigateur ou un téléphone."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde todas as suas contas de dois fatores num só lugar e pegue os códigos de acesso em qualquer navegador ou celular."
+    }
+  }
+}

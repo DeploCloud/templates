@@ -1,0 +1,21 @@
+services:
+  ezbookkeeping:
+    image: mayswind/ezbookkeeping:2.2.0@sha256:3ffc7b62ac20ccafa6c09c4cd69ba197e257c0dc0adaa0655a0532264c41f982
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      EBK_SERVER_DOMAIN: ${EBK_SERVER_DOMAIN}
+      EBK_SERVER_ROOT_URL: ${EBK_SERVER_ROOT_URL}
+      EBK_SERVER_ENABLE_GZIP: "true"
+      EBK_DATABASE_TYPE: sqlite3
+      EBK_LOG_MODE: console
+      EBK_SECURITY_SECRET_KEY: ${EBK_SECURITY_SECRET_KEY}
+      EBK_USER_ENABLE_REGISTER: ${EBK_USER_ENABLE_REGISTER}
+    volumes:
+      - ezbookkeeping-data:/ezbookkeeping/data
+      - ezbookkeeping-storage:/ezbookkeeping/storage
+
+volumes:
+  ezbookkeeping-data: {}
+  ezbookkeeping-storage: {}

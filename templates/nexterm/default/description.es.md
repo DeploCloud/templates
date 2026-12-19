@@ -1,0 +1,1 @@
+Nexterm te permite llegar a todos tus servidores desde una pestaña del navegador: abre terminales SSH, sesiones VNC y de escritorio remoto, y mueve archivos por SFTP. Guarda tus servidores en carpetas, compártelos con tu equipo y mantén contraseñas y claves cifradas en un solo lugar. En la primera visita creas la cuenta de administrador, y después los registros se cierran.

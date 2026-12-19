@@ -1,0 +1,1 @@
+Pinchflat follows your favourite YouTube channels and playlists and downloads every new video on its own, following the quality and format rules you set for each one. Watch the downloads from its library or subscribe to them as a podcast feed. Sign in as admin with the password from the App's Variables.

@@ -1,0 +1,1 @@
+O Lidarr acompanha os artistas que você ama e busca os novos álbuns assim que saem. Conecte nas configurações os indexadores e o cliente de download que você usa: ele escolhe a melhor versão, nomeia os arquivos direito e guarda tudo na sua pasta de música. Na primeira visita, você escolhe o usuário e a senha que o protegem.

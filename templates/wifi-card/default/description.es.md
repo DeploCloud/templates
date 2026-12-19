@@ -1,0 +1,1 @@
+WiFi Card crea una tarjeta imprimible con un código QR que tus invitados escanean con el móvil para conectarse a tu Wi-Fi, sin escribir la contraseña. Escribe el nombre de la red y la contraseña, elige el tipo de seguridad y luego imprime la tarjeta o guárdala. Todo ocurre en tu navegador, así que los datos de la red nunca se envían a ningún sitio, y no hay nada que configurar.

@@ -1,0 +1,1 @@
+WeTTY gibt dir ein Linux-Terminal im Browser-Tab, auf einem kleinen eigenen privaten Rechner, auf dem du Tools installieren, Skripte ausführen und deine Dateien zwischen den Besuchen behalten kannst. Die Seite fragt vor dem Öffnen nach einem Passwort: Melde dich mit dem Passwort aus den Variablen der App an, das auch für sudo gilt.

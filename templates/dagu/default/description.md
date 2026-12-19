@@ -1,0 +1,1 @@
+Dagu runs your scripts and jobs as workflows: chain steps together, run them on a schedule or on demand, retry what fails and get notified. Write and edit workflows in the web editor, then follow every run with its steps, timing and logs. Steps can run commands, call web addresses or reach other machines over SSH. Sign in as admin with the password from the App's Variables.

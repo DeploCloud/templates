@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Map your homelab as an interactive network diagram and see live which machines and services are up.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Pouzor",
+    "url": "https://github.com/Pouzor"
+  },
+  "links": {
+    "github": "https://github.com/Pouzor/homelable",
+    "website": "https://homelable.net",
+    "docs": [
+      "https://github.com/Pouzor/homelable/blob/main/FEATURES.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Disegna il tuo homelab come un diagramma di rete interattivo e vedi dal vivo quali macchine e servizi sono attivi."
+    },
+    "es": {
+      "shortDescription": "Dibuja tu homelab como un diagrama de red interactivo y ve en vivo qué máquinas y servicios están activos."
+    },
+    "de": {
+      "shortDescription": "Zeichne dein Homelab als interaktives Netzwerkdiagramm und sieh live, welche Rechner und Dienste laufen."
+    },
+    "fr": {
+      "shortDescription": "Dessinez votre homelab sous forme de schéma réseau interactif et voyez en direct quelles machines et quels services tournent."
+    },
+    "pt-BR": {
+      "shortDescription": "Desenhe seu homelab como um diagrama de rede interativo e veja ao vivo quais máquinas e serviços estão no ar."
+    }
+  }
+}

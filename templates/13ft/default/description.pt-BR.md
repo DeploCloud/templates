@@ -1,0 +1,1 @@
+O 13ft abre um artigo do jeito que um buscador o vê e mostra uma página limpa e fácil de ler, sem pop-ups, anúncios e outras distrações, recorrendo a uma cópia arquivada quando o site bloqueia. Cole um link na caixa ou adicione-o depois do endereço do App para abrir na hora. Entre como admin com a senha das Variáveis do App.

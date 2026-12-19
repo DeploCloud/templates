@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "A start page with all your apps and bookmarks in one place, edited right in the browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Pawel Malak",
+    "url": "https://github.com/pawelmalak"
+  },
+  "links": {
+    "github": "https://github.com/pawelmalak/flame",
+    "docs": [
+      "https://github.com/pawelmalak/flame/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Una pagina iniziale con tutte le tue app e i tuoi segnalibri in un unico posto, da modificare nel browser."
+    },
+    "es": {
+      "shortDescription": "Una página de inicio con todas tus apps y marcadores en un solo lugar, que editas desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Eine Startseite mit all deinen Apps und Lesezeichen an einem Ort, direkt im Browser bearbeitet."
+    },
+    "fr": {
+      "shortDescription": "Une page d'accueil avec toutes vos applications et vos favoris au même endroit, modifiée directement dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma página inicial com todos os seus apps e favoritos em um só lugar, editada direto no navegador."
+    }
+  }
+}

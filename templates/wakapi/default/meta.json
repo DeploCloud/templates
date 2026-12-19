@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See where your coding time goes, with dashboards and reports fed by the WakaTime plugin of your code editor.",
+  "category": "development",
+  "developedBy": {
+    "label": "Ferdinand Mütsch",
+    "url": "https://github.com/muety"
+  },
+  "links": {
+    "github": "https://github.com/muety/wakapi",
+    "website": "https://wakapi.dev",
+    "docs": [
+      "https://github.com/muety/wakapi/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri dove va il tuo tempo di programmazione, con dashboard e report alimentati dal plugin WakaTime del tuo editor."
+    },
+    "es": {
+      "shortDescription": "Descubre a dónde va tu tiempo programando, con paneles e informes alimentados por el plugin de WakaTime de tu editor."
+    },
+    "de": {
+      "shortDescription": "Sieh, wohin deine Programmierzeit geht, mit Dashboards und Berichten aus dem WakaTime-Plugin deines Editors."
+    },
+    "fr": {
+      "shortDescription": "Voyez où passe votre temps de code, avec des tableaux de bord et des rapports alimentés par le plugin WakaTime de votre éditeur."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja para onde vai seu tempo programando, com painéis e relatórios alimentados pelo plugin do WakaTime do seu editor."
+    }
+  }
+}

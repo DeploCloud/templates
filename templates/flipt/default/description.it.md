@@ -1,0 +1,1 @@
+Flipt ti permette di accendere e spegnere funzioni nelle tue app senza pubblicare nuovo codice. Crea flag, indirizzale a gruppi di utenti, rilasciale a una parte delle persone e conserva la cronologia completa di ogni modifica. Le tue app leggono le flag tramite la sua API con lo stesso accesso. Accedi come admin con la password che trovi nelle Variabili dell'App.

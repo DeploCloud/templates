@@ -1,0 +1,1 @@
+Papra bewahrt deine wichtigen Dokumente in einem durchsuchbaren Archiv auf: Lade Belege, Verträge und Briefe hoch, sortiere sie mit Tags und finde jedes davon per Volltextsuche wieder. Beim ersten Besuch legst du dein Konto an, und das erste Konto wird zum Administrator.

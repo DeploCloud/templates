@@ -1,0 +1,1 @@
+O DbGate permite gerenciar seus bancos de dados pelo navegador: navegue e edite tabelas, rode consultas, compare estruturas e importe ou exporte dados. Funciona com PostgreSQL, MySQL, MariaDB, SQL Server, MongoDB, Redis, SQLite e outros. Entre como admin com a senha das Variáveis da App e depois adicione os dados de conexão de cada banco que você quer abrir.

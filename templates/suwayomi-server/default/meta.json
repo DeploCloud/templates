@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Read manga in your browser, follow your series and download new chapters as they come out.",
+  "category": "media",
+  "developedBy": {
+    "label": "Suwayomi",
+    "url": "https://github.com/Suwayomi"
+  },
+  "links": {
+    "github": "https://github.com/Suwayomi/Suwayomi-Server",
+    "website": "https://suwayomi.org",
+    "docs": [
+      "https://github.com/Suwayomi/Suwayomi-Server/wiki/Getting-Extensions"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi i manga nel browser, segui le tue serie e scarica i nuovi capitoli appena escono."
+    },
+    "es": {
+      "shortDescription": "Lee manga en el navegador, sigue tus series y descarga los capítulos nuevos en cuanto salen."
+    },
+    "de": {
+      "shortDescription": "Lies Manga im Browser, folge deinen Serien und lade neue Kapitel herunter, sobald sie erscheinen."
+    },
+    "fr": {
+      "shortDescription": "Lisez des mangas dans votre navigateur, suivez vos séries et téléchargez les nouveaux chapitres dès leur sortie."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia mangás no navegador, acompanhe suas séries e baixe os capítulos novos assim que saírem."
+    }
+  }
+}

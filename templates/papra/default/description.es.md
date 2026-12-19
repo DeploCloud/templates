@@ -1,0 +1,1 @@
+Papra guarda tus documentos importantes en un único archivo con búsqueda: sube recibos, contratos y cartas, ordénalos con etiquetas y vuelve a encontrar cualquiera con la búsqueda de texto completo. En la primera visita creas tu cuenta, y la primera cuenta pasa a ser la de administrador.

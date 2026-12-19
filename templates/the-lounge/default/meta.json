@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat on IRC from any browser and stay connected to your channels even while you are offline.",
+  "category": "communication",
+  "developedBy": {
+    "label": "The Lounge",
+    "url": "https://github.com/thelounge"
+  },
+  "links": {
+    "github": "https://github.com/thelounge/thelounge",
+    "website": "https://thelounge.chat",
+    "docs": [
+      "https://thelounge.chat/docs/usage"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta su IRC da qualsiasi browser e resta connesso ai tuoi canali anche quando sei offline."
+    },
+    "es": {
+      "shortDescription": "Chatea en IRC desde cualquier navegador y sigue conectado a tus canales incluso cuando no estás en línea."
+    },
+    "de": {
+      "shortDescription": "Chatte im IRC aus jedem Browser und bleib mit deinen Kanälen verbunden, auch wenn du offline bist."
+    },
+    "fr": {
+      "shortDescription": "Discutez sur IRC depuis n'importe quel navigateur et restez connecté à vos canaux même hors ligne."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse no IRC de qualquer navegador e continue conectado aos seus canais mesmo quando estiver offline."
+    }
+  }
+}

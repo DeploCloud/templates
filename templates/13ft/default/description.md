@@ -1,0 +1,1 @@
+13ft opens an article the way a search engine sees it and shows you a clean, readable page without pop-ups, ads and other clutter, falling back to an archived copy when the site blocks it. Paste a link into the box, or add it after the App's address to open it straight away. Sign in as admin with the password from the App's Variables.

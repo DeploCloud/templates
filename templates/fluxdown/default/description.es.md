@@ -1,0 +1,1 @@
+FluxDown descarga archivos por ti desde enlaces web, FTP, torrents, enlaces magnet y streams de vídeo, y sigue trabajando aunque tu ordenador esté apagado. Añade una descarga desde el navegador, sigue su progreso y guarda el archivo terminado en tu dispositivo con Download File en su menú. Inicia sesión con la clave de acceso de las Variables de la App.

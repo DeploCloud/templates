@@ -1,0 +1,97 @@
+{
+  "name": "Default",
+  "shortDescription": "Read and send the email of your existing mailbox from any browser, with folders, search and an address book.",
+  "category": "email",
+  "developedBy": {
+    "label": "Roundcube",
+    "url": "https://roundcube.net"
+  },
+  "links": {
+    "github": "https://github.com/roundcube/roundcubemail",
+    "website": "https://roundcube.net",
+    "docs": [
+      "https://docs.roundcube.net/doc/help/1.1/en_US/"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "MAIL_IMAP_SERVER",
+      "label": "Incoming mail server (IMAP)",
+      "help": "The IMAP address your email provider gives you, such as imap.example.com.",
+      "secret": false
+    },
+    {
+      "env": "MAIL_SMTP_SERVER",
+      "label": "Outgoing mail server (SMTP)",
+      "help": "The SMTP address your email provider gives you, such as smtp.example.com.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi e invia la posta della tua casella esistente da qualsiasi browser, con cartelle, ricerca e rubrica.",
+      "inputs": {
+        "MAIL_IMAP_SERVER": {
+          "label": "Server di posta in entrata (IMAP)",
+          "help": "L'indirizzo IMAP che ti dà il tuo provider di posta, ad esempio imap.example.com."
+        },
+        "MAIL_SMTP_SERVER": {
+          "label": "Server di posta in uscita (SMTP)",
+          "help": "L'indirizzo SMTP che ti dà il tuo provider di posta, ad esempio smtp.example.com."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Lee y envía el correo de tu buzón actual desde cualquier navegador, con carpetas, búsqueda y libreta de direcciones.",
+      "inputs": {
+        "MAIL_IMAP_SERVER": {
+          "label": "Servidor de correo entrante (IMAP)",
+          "help": "La dirección IMAP que te da tu proveedor de correo, como imap.example.com."
+        },
+        "MAIL_SMTP_SERVER": {
+          "label": "Servidor de correo saliente (SMTP)",
+          "help": "La dirección SMTP que te da tu proveedor de correo, como smtp.example.com."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Lies und sende die E-Mails deines bestehenden Postfachs in jedem Browser, mit Ordnern, Suche und Adressbuch.",
+      "inputs": {
+        "MAIL_IMAP_SERVER": {
+          "label": "Posteingangsserver (IMAP)",
+          "help": "Die IMAP-Adresse, die dir dein E-Mail-Anbieter nennt, etwa imap.example.com."
+        },
+        "MAIL_SMTP_SERVER": {
+          "label": "Postausgangsserver (SMTP)",
+          "help": "Die SMTP-Adresse, die dir dein E-Mail-Anbieter nennt, etwa smtp.example.com."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Lisez et envoyez les e-mails de votre boîte existante depuis n'importe quel navigateur, avec dossiers, recherche et carnet d'adresses.",
+      "inputs": {
+        "MAIL_IMAP_SERVER": {
+          "label": "Serveur de courrier entrant (IMAP)",
+          "help": "L'adresse IMAP fournie par votre fournisseur de messagerie, par exemple imap.example.com."
+        },
+        "MAIL_SMTP_SERVER": {
+          "label": "Serveur de courrier sortant (SMTP)",
+          "help": "L'adresse SMTP fournie par votre fournisseur de messagerie, par exemple smtp.example.com."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Leia e envie os e-mails da sua caixa de correio atual em qualquer navegador, com pastas, busca e catálogo de endereços.",
+      "inputs": {
+        "MAIL_IMAP_SERVER": {
+          "label": "Servidor de entrada de e-mails (IMAP)",
+          "help": "O endereço IMAP que seu provedor de e-mail informa, como imap.example.com."
+        },
+        "MAIL_SMTP_SERVER": {
+          "label": "Servidor de saída de e-mails (SMTP)",
+          "help": "O endereço SMTP que seu provedor de e-mail informa, como smtp.example.com."
+        }
+      }
+    }
+  }
+}

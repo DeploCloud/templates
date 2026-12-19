@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn speech into text live in your browser, without sending your audio to an outside service.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Quentin Fuxa",
+    "url": "https://github.com/QuentinFuxa"
+  },
+  "links": {
+    "github": "https://github.com/QuentinFuxa/WhisperLiveKit"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma la voce in testo dal vivo nel browser, senza inviare il tuo audio a un servizio esterno."
+    },
+    "es": {
+      "shortDescription": "Convierte la voz en texto en directo en tu navegador, sin enviar tu audio a un servicio externo."
+    },
+    "de": {
+      "shortDescription": "Wandle Sprache live im Browser in Text um, ohne dein Audio an einen externen Dienst zu schicken."
+    },
+    "fr": {
+      "shortDescription": "Transformez la parole en texte en direct dans votre navigateur, sans envoyer votre audio à un service externe."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme fala em texto ao vivo no navegador, sem enviar seu áudio para um serviço externo."
+    }
+  }
+}

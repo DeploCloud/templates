@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Download files, torrents and video streams in the background, then save them to your device.",
+  "category": "media",
+  "developedBy": {
+    "label": "zerx-lab",
+    "url": "https://github.com/zerx-lab"
+  },
+  "links": {
+    "github": "https://github.com/zerx-lab/FluxDown",
+    "website": "https://fluxdown.com",
+    "docs": [
+      "https://fluxdown.com/docs/en/headless-server/web-ui/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scarica file, torrent e stream video in background, poi salvali sul tuo dispositivo."
+    },
+    "es": {
+      "shortDescription": "Descarga archivos, torrents y streams de vídeo en segundo plano y luego guárdalos en tu dispositivo."
+    },
+    "de": {
+      "shortDescription": "Lade Dateien, Torrents und Videostreams im Hintergrund herunter und speichere sie dann auf deinem Gerät."
+    },
+    "fr": {
+      "shortDescription": "Téléchargez fichiers, torrents et flux vidéo en arrière-plan, puis enregistrez-les sur votre appareil."
+    },
+    "pt-BR": {
+      "shortDescription": "Baixe arquivos, torrents e streams de vídeo em segundo plano e depois salve no seu dispositivo."
+    }
+  }
+}

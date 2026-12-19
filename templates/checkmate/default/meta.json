@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch your websites and servers, get alerted when one goes down, and share status pages with your users.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "BlueWave Labs",
+    "url": "https://github.com/bluewave-labs"
+  },
+  "links": {
+    "github": "https://github.com/bluewave-labs/Checkmate",
+    "website": "https://checkmate.so/",
+    "docs": [
+      "https://checkmate.so/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni d'occhio i tuoi siti e server, ricevi un avviso quando uno smette di funzionare e condividi pagine di stato con i tuoi utenti."
+    },
+    "es": {
+      "shortDescription": "Vigila tus sitios web y servidores, recibe un aviso cuando uno deja de funcionar y comparte páginas de estado con tus usuarios."
+    },
+    "de": {
+      "shortDescription": "Überwache deine Websites und Server, werde benachrichtigt, wenn etwas ausfällt, und teile Statusseiten mit deinen Nutzern."
+    },
+    "fr": {
+      "shortDescription": "Surveillez vos sites et serveurs, soyez alerté dès que l'un d'eux tombe en panne et partagez des pages de statut avec vos utilisateurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Monitore seus sites e servidores, receba um alerta quando um deles cair e compartilhe páginas de status com seus usuários."
+    }
+  }
+}

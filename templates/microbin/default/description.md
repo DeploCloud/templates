@@ -1,0 +1,1 @@
+MicroBin lets you share text, files and short links that expire on their own or vanish after being read, with raw links, QR codes and optional encryption. Anyone with a link can open what you share, but only you can upload: type the password from the App's Variables in the upload form. The admin page at /admin signs in as admin with the same password.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with many AI models side by side, compare their answers and use voice and image tools in one private workspace.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Enrico Ros",
+    "url": "https://github.com/enricoros"
+  },
+  "links": {
+    "github": "https://github.com/enricoros/big-AGI",
+    "website": "https://big-agi.com",
+    "docs": [
+      "https://big-agi.com/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con molti modelli di IA fianco a fianco, confronta le risposte e usa voce e immagini in uno spazio di lavoro privato."
+    },
+    "es": {
+      "shortDescription": "Chatea con muchos modelos de IA a la vez, compara sus respuestas y usa voz e imágenes en un espacio de trabajo privado."
+    },
+    "de": {
+      "shortDescription": "Chatte mit vielen KI-Modellen nebeneinander, vergleiche ihre Antworten und nutze Sprache und Bilder in einem privaten Arbeitsbereich."
+    },
+    "fr": {
+      "shortDescription": "Discutez avec de nombreux modèles d'IA côte à côte, comparez leurs réponses et utilisez la voix et les images dans un espace privé."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com vários modelos de IA lado a lado, compare as respostas e use voz e imagens em um espaço de trabalho privado."
+    }
+  }
+}

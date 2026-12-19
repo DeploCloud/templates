@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Edit videos on a timeline with titles, transitions and filters, using the full Shotcut editor in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Meltytech",
+    "url": "https://www.shotcut.org/"
+  },
+  "links": {
+    "github": "https://github.com/mltframework/shotcut",
+    "website": "https://www.shotcut.org/",
+    "docs": [
+      "https://www.shotcut.org/howtos/getting-started/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Monta i tuoi video su una timeline con titoli, transizioni e filtri, usando l'editor Shotcut completo nel browser."
+    },
+    "es": {
+      "shortDescription": "Edita tus videos en una línea de tiempo con títulos, transiciones y filtros, con el editor Shotcut completo en el navegador."
+    },
+    "de": {
+      "shortDescription": "Schneide Videos auf einer Zeitleiste mit Titeln, Übergängen und Filtern, mit dem vollständigen Shotcut-Editor im Browser."
+    },
+    "fr": {
+      "shortDescription": "Montez vos vidéos sur une timeline avec titres, transitions et filtres, grâce à l'éditeur Shotcut complet dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Edite seus vídeos em uma linha do tempo com títulos, transições e filtros, usando o editor Shotcut completo no navegador."
+    }
+  }
+}

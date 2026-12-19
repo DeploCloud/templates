@@ -1,0 +1,1 @@
+Kener gives your product a public status page: it checks your websites and services around the clock, shows their uptime history and lets you post incidents and maintenance notices for your users. On first visit, open the sign-in page and create your account, which becomes the administrator, then set the site address in its settings to the App's address.

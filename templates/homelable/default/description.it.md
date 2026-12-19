@@ -1,0 +1,1 @@
+Homelable disegna il tuo homelab come un diagramma di rete interattivo: posiziona macchine, router e servizi, collegali tra loro e vedi a colpo d'occhio quali sono attivi. Può cercare dispositivi in un intervallo di indirizzi e continua a controllarne lo stato da solo. Accedi come admin con la password che trovi nelle Variabili dell'App.

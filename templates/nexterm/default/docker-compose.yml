@@ -1,0 +1,14 @@
+services:
+  nexterm:
+    image: nexterm/aio:1.2.3-BETA@sha256:14e83f15d8261e4e41fbe7e931e40ecb5bbb7e00eae473e6c10850b7a6105be6
+    restart: unless-stopped
+    expose:
+      - 6989
+    environment:
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      TRUST_PROXY: ${TRUST_PROXY}
+    volumes:
+      - nexterm-data:/app/data
+
+volumes:
+  nexterm-data: {}

@@ -1,0 +1,1 @@
+O Papra guarda seus documentos importantes em um único arquivo pesquisável: envie recibos, contratos e cartas, organize-os com tags e encontre qualquer um de novo com a busca de texto completo. Na primeira visita você cria sua conta, e a primeira conta vira a de administrador.

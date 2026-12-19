@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and run interactive Elixir notebooks for code, data and machine learning, right in your browser.",
+  "category": "development",
+  "developedBy": {
+    "label": "Livebook",
+    "url": "https://github.com/livebook-dev"
+  },
+  "links": {
+    "github": "https://github.com/livebook-dev/livebook",
+    "website": "https://livebook.dev",
+    "docs": [
+      "https://livebook.hexdocs.pm/readme.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi ed esegui notebook interattivi in Elixir per codice, dati e machine learning, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Escribe y ejecuta notebooks interactivos de Elixir para código, datos y machine learning, directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Schreib und führe interaktive Elixir-Notebooks für Code, Daten und Machine Learning direkt im Browser aus."
+    },
+    "fr": {
+      "shortDescription": "Écrivez et exécutez des notebooks Elixir interactifs pour le code, les données et le machine learning, dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e execute notebooks interativos em Elixir para código, dados e machine learning, direto no navegador."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "One account and one sign-in for all your apps, with two-factor login and control over who opens what.",
+  "category": "security",
+  "developedBy": {
+    "label": "Authentik",
+    "url": "https://goauthentik.io/"
+  },
+  "links": {
+    "github": "https://github.com/goauthentik/authentik",
+    "website": "https://goauthentik.io/",
+    "docs": ["https://docs.goauthentik.io/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un solo account e un solo accesso per tutte le tue app, con login a due fattori e controllo su chi apre cosa."
+    },
+    "es": {
+      "shortDescription": "Una sola cuenta y un solo inicio de sesión para todas tus apps, con verificación en dos pasos y control de quién abre qué."
+    },
+    "de": {
+      "shortDescription": "Ein Konto und eine Anmeldung für all deine Apps, mit Zwei-Faktor-Anmeldung und Kontrolle darüber, wer was öffnet."
+    },
+    "fr": {
+      "shortDescription": "Un seul compte et une seule connexion pour toutes vos apps, avec connexion à deux facteurs et contrôle de qui ouvre quoi."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma só conta e um só login para todos os seus apps, com login em duas etapas e controle de quem abre o quê."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Speedtest Tracker controlla a intervalli regolari quanto è veloce la connessione internet di questa macchina e mostra download, upload e ping nel tempo, così noti subito i rallentamenti. Un test parte ogni sei ore e puoi avviarne uno tu in qualsiasi momento. Accedi come admin@example.com con la password che trovi nelle Variabili dell'App, poi cambia entrambi dal tuo profilo.

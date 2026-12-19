@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open SSH, VNC and remote desktop sessions to your servers and move files over SFTP, all from your browser.",
+  "category": "networking",
+  "developedBy": {
+    "label": "gnmyt",
+    "url": "https://github.com/gnmyt"
+  },
+  "links": {
+    "github": "https://github.com/gnmyt/Nexterm",
+    "website": "https://nexterm.dev",
+    "docs": [
+      "https://docs.nexterm.dev/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri sessioni SSH, VNC e desktop remoto verso i tuoi server e sposta file via SFTP, tutto dal browser."
+    },
+    "es": {
+      "shortDescription": "Abre sesiones SSH, VNC y de escritorio remoto a tus servidores y mueve archivos por SFTP, todo desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Öffne SSH-, VNC- und Remote-Desktop-Sitzungen zu deinen Servern und verschiebe Dateien per SFTP, alles im Browser."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez des sessions SSH, VNC et bureau à distance vers vos serveurs et transférez des fichiers en SFTP, depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra sessões SSH, VNC e de área de trabalho remota nos seus servidores e transfira arquivos por SFTP, tudo pelo navegador."
+    }
+  }
+}

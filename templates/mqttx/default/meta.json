@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Test your MQTT devices and brokers from the browser: connect, subscribe to topics and publish messages.",
+  "category": "development",
+  "developedBy": {
+    "label": "EMQ Technologies",
+    "url": "https://github.com/emqx"
+  },
+  "links": {
+    "github": "https://github.com/emqx/MQTTX",
+    "website": "https://mqttx.app",
+    "docs": [
+      "https://mqttx.app/docs/web"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Prova i tuoi dispositivi e broker MQTT dal browser: connettiti, iscriviti ai topic e pubblica messaggi."
+    },
+    "es": {
+      "shortDescription": "Prueba tus dispositivos y brokers MQTT desde el navegador: conéctate, suscríbete a topics y publica mensajes."
+    },
+    "de": {
+      "shortDescription": "Teste deine MQTT-Geräte und Broker im Browser: verbinden, Topics abonnieren und Nachrichten veröffentlichen."
+    },
+    "fr": {
+      "shortDescription": "Testez vos appareils et brokers MQTT depuis le navigateur : connectez-vous, abonnez-vous aux topics, publiez des messages."
+    },
+    "pt-BR": {
+      "shortDescription": "Teste seus dispositivos e brokers MQTT pelo navegador: conecte, assine tópicos e publique mensagens."
+    }
+  }
+}

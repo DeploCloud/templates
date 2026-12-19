@@ -1,0 +1,1 @@
+qui is a fast web page for the qBittorrent downloaders you already run, so you can watch and manage all of them from one place. Search, filter and act on thousands of torrents at once, set up rules that tidy them for you, cross-seed between trackers and keep scheduled backups. On first visit you create your account, then add each qBittorrent by its address and login.

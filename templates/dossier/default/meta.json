@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write tailored resumes and cover letters with AI from one career profile, and track every job application.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "AienTech",
+    "url": "https://github.com/AienTech"
+  },
+  "links": {
+    "github": "https://github.com/AienTech/dossier",
+    "website": "https://dossier.aien.me",
+    "docs": [
+      "https://github.com/AienTech/dossier/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi con l'AI curriculum e lettere di presentazione su misura da un unico profilo, e segui ogni candidatura."
+    },
+    "es": {
+      "shortDescription": "Escribe con IA currículums y cartas de presentación a medida desde un solo perfil, y sigue cada candidatura."
+    },
+    "de": {
+      "shortDescription": "Schreib mit KI passende Lebensläufe und Anschreiben aus einem Karriereprofil und verfolge jede Bewerbung."
+    },
+    "fr": {
+      "shortDescription": "Rédigez avec l'IA des CV et lettres de motivation sur mesure à partir d'un seul profil, et suivez chaque candidature."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva com IA currículos e cartas de apresentação sob medida a partir de um só perfil, e acompanhe cada candidatura."
+    }
+  }
+}

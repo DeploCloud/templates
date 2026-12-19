@@ -1,0 +1,1 @@
+FluxDown scarica i file al posto tuo da link web, FTP, torrent, link magnet e stream video, e continua a lavorare anche quando il tuo computer è spento. Aggiungi un download dal browser, seguine l'avanzamento e salva il file finito sul tuo dispositivo con Download File nel suo menu. Accedi con la chiave di accesso che trovi nelle Variabili dell'App.

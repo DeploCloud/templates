@@ -1,0 +1,87 @@
+x-libredesk-env: &libredesk-env
+  LIBREDESK_SYSTEM_USER_PASSWORD: ${LIBREDESK_SYSTEM_USER_PASSWORD}
+  LIBREDESK_APP__ENV: prod
+  LIBREDESK_APP__LOG_LEVEL: info
+  LIBREDESK_APP__ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+  LIBREDESK_DB__HOST: libredesk-db
+  LIBREDESK_DB__USER: libredesk
+  LIBREDESK_DB__PASSWORD: ${DB_PASSWORD}
+  LIBREDESK_DB__DATABASE: libredesk
+  LIBREDESK_REDIS__ADDRESS: libredesk-redis:6379
+
+services:
+  libredesk-install:
+    image: libredesk/libredesk:v2.10.0@sha256:84a1640e169a0aa67c985b3530a8c7790171480ad6ddc6b8d53efb4467b478d2
+    restart: "no"
+    command: [sh, -c, "./libredesk --install --idempotent-install --yes && ./libredesk --upgrade --yes"]
+    environment: *libredesk-env
+    depends_on:
+      libredesk-db:
+        condition: service_healthy
+      libredesk-redis:
+        condition: service_healthy
+
+  # Points the stored address at the App's own https address until someone changes it in the settings.
+  libredesk-root-url:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: "no"
+    environment:
+      PGHOST: libredesk-db
+      PGUSER: libredesk
+      PGPASSWORD: ${DB_PASSWORD}
+      PGDATABASE: libredesk
+      ROOT_URL: ${ROOT_URL}
+    command:
+      - sh
+      - -c
+      - |
+        psql -v ON_ERROR_STOP=1 -v url="$$ROOT_URL" <<'SQL'
+        UPDATE settings SET value = to_jsonb(:'url'::text) WHERE key = 'app.root_url' AND value = '"http://localhost:9000"'::jsonb;
+        UPDATE settings SET value = to_jsonb(:'url' || '/favicon.ico') WHERE key = 'app.favicon_url' AND value = '"http://localhost:9000/favicon.ico"'::jsonb;
+        SQL
+    depends_on:
+      libredesk-install:
+        condition: service_completed_successfully
+
+  libredesk:
+    image: libredesk/libredesk:v2.10.0@sha256:84a1640e169a0aa67c985b3530a8c7790171480ad6ddc6b8d53efb4467b478d2
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment: *libredesk-env
+    volumes:
+      - libredesk-uploads:/libredesk/uploads
+    depends_on:
+      libredesk-root-url:
+        condition: service_completed_successfully
+
+  libredesk-db:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: libredesk
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: libredesk
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U libredesk -d libredesk"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    volumes:
+      - libredesk-db:/var/lib/postgresql/data
+
+  libredesk-redis:
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    volumes:
+      - libredesk-redis:/data
+
+volumes:
+  libredesk-uploads: {}
+  libredesk-db: {}
+  libredesk-redis: {}

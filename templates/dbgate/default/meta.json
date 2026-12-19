@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, query and edit your PostgreSQL, MySQL, SQL Server, MongoDB and Redis databases from one page in your browser.",
+  "category": "database",
+  "developedBy": {
+    "label": "DbGate",
+    "url": "https://www.dbgate.io"
+  },
+  "links": {
+    "github": "https://github.com/dbgate/dbgate",
+    "website": "https://www.dbgate.io",
+    "docs": [
+      "https://docs.dbgate.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, interroga e modifica i tuoi database PostgreSQL, MySQL, SQL Server, MongoDB e Redis da un'unica pagina nel browser."
+    },
+    "es": {
+      "shortDescription": "Explora, consulta y edita tus bases de datos PostgreSQL, MySQL, SQL Server, MongoDB y Redis desde una sola página en el navegador."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, frage ab und bearbeite deine PostgreSQL-, MySQL-, SQL-Server-, MongoDB- und Redis-Datenbanken auf einer Seite im Browser."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, interrogez et modifiez vos bases PostgreSQL, MySQL, SQL Server, MongoDB et Redis depuis une seule page du navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, consulte e edite seus bancos PostgreSQL, MySQL, SQL Server, MongoDB e Redis em uma única página no navegador."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+services:
+  openchamber:
+    image: ghcr.io/openchamber/openchamber:2.11.0@sha256:2f7282b7e4b811482d9a8be6e95a1377078bc13bb6764e0fcd227d322ce8fc4f
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      OPENCHAMBER_UI_PASSWORD: ${OPENCHAMBER_UI_PASSWORD}
+      OPENCODE_JWT_SECRET: ${OPENCODE_JWT_SECRET}
+      OPENCHAMBER_LAN_URL: ${OPENCHAMBER_LAN_URL}
+      OPENCHAMBER_TRUSTED_PROXIES: ${OPENCHAMBER_TRUSTED_PROXIES}
+    volumes:
+      # Only folders the image already has, so copy-up keeps them owned by its uid 1000 user
+      - openchamber-config:/home/openchamber/.config
+      - openchamber-local:/home/openchamber/.local
+      - openchamber-ssh:/home/openchamber/.ssh
+      - openchamber-workspaces:/home/openchamber/workspaces
+
+volumes:
+  openchamber-config: {}
+  openchamber-local: {}
+  openchamber-ssh: {}
+  openchamber-workspaces: {}

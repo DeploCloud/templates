@@ -1,0 +1,1 @@
+Homelable draws your homelab as an interactive network diagram: place your machines, routers and services, link them together and see at a glance which ones are up. It can scan address ranges for devices and keeps checking their status on its own. Sign in as admin with the password from the App's Variables.

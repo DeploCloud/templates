@@ -1,0 +1,1 @@
+Flame te da una página de inicio limpia con todas tus apps y marcadores en un solo lugar. Añádelos y ordénalos directamente en la página, busca en la web desde ella con tus propios atajos y elige un tema y un widget del tiempo. Los visitantes ven cada entrada que no marques como oculta; para hacer cambios, inicia sesión en Settings con la contraseña de las Variables de la App.

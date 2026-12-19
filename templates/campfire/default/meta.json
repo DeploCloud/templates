@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "A simple group chat for your team, with rooms, direct messages, file sharing, search and notifications.",
+  "category": "communication",
+  "developedBy": {
+    "label": "37signals",
+    "url": "https://37signals.com"
+  },
+  "links": {
+    "github": "https://github.com/basecamp/once-campfire",
+    "website": "https://once.com/campfire"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Una chat di gruppo semplice per il tuo team, con stanze, messaggi diretti, condivisione di file, ricerca e notifiche."
+    },
+    "es": {
+      "shortDescription": "Un chat de grupo sencillo para tu equipo, con salas, mensajes directos, archivos compartidos, búsqueda y avisos."
+    },
+    "de": {
+      "shortDescription": "Ein einfacher Gruppenchat für dein Team, mit Räumen, Direktnachrichten, Dateiaustausch, Suche und Benachrichtigungen."
+    },
+    "fr": {
+      "shortDescription": "Une messagerie de groupe simple pour votre équipe, avec salons, messages privés, partage de fichiers, recherche et alertes."
+    },
+    "pt-BR": {
+      "shortDescription": "Um chat em grupo simples para sua equipe, com salas, mensagens diretas, envio de arquivos, busca e notificações."
+    }
+  }
+}

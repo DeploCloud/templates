@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize tasks and projects in lists, boards and timelines, and share them with your team.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Vikunja",
+    "url": "https://vikunja.io/"
+  },
+  "links": {
+    "github": "https://github.com/go-vikunja/vikunja",
+    "website": "https://vikunja.io/",
+    "docs": [
+      "https://vikunja.io/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza attività e progetti in liste, bacheche e timeline, e condividili con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Organiza tareas y proyectos en listas, tableros y líneas de tiempo, y compártelos con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Organisiere Aufgaben und Projekte in Listen, Boards und Zeitleisten und teile sie mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Organisez tâches et projets en listes, tableaux et chronologies, et partagez-les avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize tarefas e projetos em listas, quadros e linhas do tempo, e compartilhe com sua equipe."
+    }
+  }
+}

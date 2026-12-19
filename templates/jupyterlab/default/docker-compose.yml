@@ -1,0 +1,13 @@
+services:
+  jupyterlab:
+    image: quay.io/jupyter/minimal-notebook:lab-4.7.0@sha256:3146adc11236d1f43d50bbe6d0a870b6ae9a237b7961121ff12bded1b476bdbd
+    restart: unless-stopped
+    expose:
+      - 8888
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN}
+    volumes:
+      - jupyterlab-home:/home/jovyan
+
+volumes:
+  jupyterlab-home: {}

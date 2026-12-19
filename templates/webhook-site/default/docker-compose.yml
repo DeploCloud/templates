@@ -1,0 +1,70 @@
+services:
+  webhook-site:
+    image: webhooksite/webhook.site:2.0@sha256:733e36d0a40e2757aa8e1455b94f6783e37cb7eb5089c894d45e960da227a1aa
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      APP_ENV: ${APP_ENV}
+      APP_DEBUG: ${APP_DEBUG}
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      APP_LOG: stderr
+      REDIS_HOST: webhook-site-redis
+      BROADCAST_DRIVER: redis
+      CACHE_DRIVER: redis
+      ECHO_HOST_MODE: path
+      WEBHOOK_MAX_REQUESTS: ${WEBHOOK_MAX_REQUESTS}
+      WEBHOOK_EXPIRY: ${WEBHOOK_EXPIRY}
+    depends_on:
+      webhook-site-redis:
+        condition: service_healthy
+
+  # the image proxies live updates to this exact name
+  laravel-echo-server:
+    image: webhooksite/laravel-echo-server:1.0.0@sha256:076d166700bfcbf2308f468ee6e2c0dc87408c8487d572ece82b11066735581b
+    restart: unless-stopped
+    expose:
+      - 6001
+    environment:
+      LARAVEL_ECHO_SERVER_HOST: 0.0.0.0
+      LARAVEL_ECHO_SERVER_PORT: 6001
+      LARAVEL_ECHO_SERVER_REDIS_HOST: webhook-site-redis
+      LARAVEL_ECHO_SERVER_REDIS_PORT: 6379
+    depends_on:
+      webhook-site-redis:
+        condition: service_healthy
+
+  webhook-site-redis:
+    image: redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - webhook-site-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # The app has no sign-in: this gate asks for the password everywhere except the capture URLs.
+  webhook-site-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        export ADMIN_HASH=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        exec caddy run --config /etc/caddy/Caddyfile --adapter caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - webhook-site
+
+volumes:
+  webhook-site-redis: {}

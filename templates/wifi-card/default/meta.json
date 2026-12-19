@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Print a card with a QR code your guests scan to join your Wi-Fi, without typing the password.",
+  "category": "networking",
+  "developedBy": {
+    "label": "bndw",
+    "url": "https://github.com/bndw"
+  },
+  "links": {
+    "github": "https://github.com/bndw/wifi-card",
+    "website": "https://wificard.io"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Stampa un biglietto con un codice QR che i tuoi ospiti scansionano per collegarsi al Wi-Fi, senza digitare la password."
+    },
+    "es": {
+      "shortDescription": "Imprime una tarjeta con un código QR que tus invitados escanean para conectarse a tu Wi-Fi sin escribir la contraseña."
+    },
+    "de": {
+      "shortDescription": "Drucke eine Karte mit QR-Code, die deine Gäste scannen, um sich ohne Passworteingabe mit deinem WLAN zu verbinden."
+    },
+    "fr": {
+      "shortDescription": "Imprimez une carte avec un code QR que vos invités scannent pour se connecter à votre Wi-Fi sans taper le mot de passe."
+    },
+    "pt-BR": {
+      "shortDescription": "Imprima um cartão com um QR code que seus convidados escaneiam para entrar no seu Wi-Fi sem digitar a senha."
+    }
+  }
+}

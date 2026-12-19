@@ -1,0 +1,1 @@
+O The Lounge permite conversar no IRC de qualquer navegador e continua conectado enquanto você está fora, para você não perder nenhuma mensagem. Entre nas suas redes e canais favoritos, leia o que aconteceu enquanto estava offline e continue a mesma conversa no celular ou no computador. Entre como admin com a senha das Variáveis do App e depois troque-a nas configurações.

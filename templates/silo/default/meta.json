@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Your own S3 storage for files, media and backups, with a web console to browse buckets and create access keys.",
+  "category": "storage",
+  "developedBy": {
+    "label": "PGSTY",
+    "url": "https://github.com/pgsty/silo"
+  },
+  "links": {
+    "github": "https://github.com/pgsty/silo",
+    "website": "https://silo.pgsty.com/",
+    "docs": [
+      "https://silo.pgsty.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Il tuo storage S3 per file, media e backup, con una console web per sfogliare i bucket e creare chiavi di accesso."
+    },
+    "es": {
+      "shortDescription": "Tu propio almacenamiento S3 para archivos, multimedia y copias de seguridad, con una consola web para buckets y claves."
+    },
+    "de": {
+      "shortDescription": "Dein eigener S3-Speicher für Dateien, Medien und Backups, mit einer Webkonsole für Buckets und Zugangsschlüssel."
+    },
+    "fr": {
+      "shortDescription": "Votre propre stockage S3 pour fichiers, médias et sauvegardes, avec une console web pour les buckets et les clés d'accès."
+    },
+    "pt-BR": {
+      "shortDescription": "Seu próprio armazenamento S3 para arquivos, mídia e backups, com um console web para buckets e chaves de acesso."
+    }
+  }
+}

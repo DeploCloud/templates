@@ -1,0 +1,1 @@
+O Kener dá ao seu produto uma página de status pública: ele verifica seus sites e serviços o tempo todo, mostra o histórico de disponibilidade e permite publicar incidentes e avisos de manutenção para seus usuários. Na primeira visita, abra a página de login e crie sua conta, que vira a de administrador, depois defina nas configurações o endereço do site igual ao endereço do App.

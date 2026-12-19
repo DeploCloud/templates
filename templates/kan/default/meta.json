@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan and track your team's work on kanban boards with cards, labels, checklists and comments.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kan",
+    "url": "https://github.com/kanbn"
+  },
+  "links": {
+    "github": "https://github.com/kanbn/kan",
+    "website": "https://kan.bn",
+    "docs": [
+      "https://docs.kan.bn/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica e segui il lavoro del tuo team su bacheche kanban con schede, etichette, checklist e commenti."
+    },
+    "es": {
+      "shortDescription": "Planifica y sigue el trabajo de tu equipo en tableros kanban con tarjetas, etiquetas, listas de control y comentarios."
+    },
+    "de": {
+      "shortDescription": "Plane und verfolge die Arbeit deines Teams auf Kanban-Boards mit Karten, Labels, Checklisten und Kommentaren."
+    },
+    "fr": {
+      "shortDescription": "Planifiez et suivez le travail de votre équipe sur des tableaux kanban avec cartes, étiquettes, listes et commentaires."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje e acompanhe o trabalho da sua equipe em quadros kanban com cartões, etiquetas, checklists e comentários."
+    }
+  }
+}

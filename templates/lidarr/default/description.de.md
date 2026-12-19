@@ -1,0 +1,1 @@
+Lidarr behält die Künstler im Blick, die du liebst, und holt ihre neuen Alben, sobald sie erscheinen. Verbinde in den Einstellungen die Indexer und den Download-Client, die du nutzt: Es wählt die beste Veröffentlichung, benennt die Dateien richtig und legt sie in deinem Musikordner ab. Beim ersten Besuch legst du den Benutzernamen und das Passwort fest, die es schützen.

@@ -1,0 +1,1 @@
+DbGate lets you manage your databases from the browser: browse and edit tables, run queries, compare structures and import or export data. It works with PostgreSQL, MySQL, MariaDB, SQL Server, MongoDB, Redis, SQLite and more. Sign in as admin with the password from the App's Variables, then add the connection details of each database you want to open.

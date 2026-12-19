@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "trailbase"
+port = 4_000
+host = "${domain}"
+
+[config.env]
+PUBLIC_URL = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"

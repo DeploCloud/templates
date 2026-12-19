@@ -1,0 +1,1 @@
+MQTTX Web is an MQTT client in your browser: connect to a broker, subscribe to topics, publish messages and watch payloads arrive in a chat-like view. It is handy for testing smart home devices, sensors and the apps that talk to them. Your connections and message history stay in your own browser, and brokers are reached over secure WebSocket addresses (wss://).

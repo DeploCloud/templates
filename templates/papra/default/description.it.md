@@ -1,0 +1,1 @@
+Papra conserva i tuoi documenti importanti in un unico archivio consultabile: carica ricevute, contratti e lettere, ordinali con i tag e ritrova qualsiasi file con la ricerca nel testo completo. Alla prima visita crei il tuo account, e il primo account diventa l'amministratore.

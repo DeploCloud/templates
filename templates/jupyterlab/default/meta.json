@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and run Python notebooks in your browser, with a code editor, a terminal and your files always at hand.",
+  "category": "development",
+  "developedBy": {
+    "label": "Project Jupyter",
+    "url": "https://jupyter.org/"
+  },
+  "links": {
+    "github": "https://github.com/jupyterlab/jupyterlab",
+    "website": "https://jupyter.org/",
+    "docs": [
+      "https://jupyterlab.readthedocs.io/en/stable/user/interface.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi ed esegui notebook Python nel browser, con un editor di codice, un terminale e i tuoi file sempre a portata di mano."
+    },
+    "es": {
+      "shortDescription": "Escribe y ejecuta notebooks de Python en tu navegador, con un editor de código, una terminal y tus archivos siempre a mano."
+    },
+    "de": {
+      "shortDescription": "Schreibe und starte Python-Notebooks im Browser, mit Code-Editor, Terminal und deinen Dateien immer griffbereit."
+    },
+    "fr": {
+      "shortDescription": "Écrivez et exécutez des notebooks Python dans votre navigateur, avec un éditeur de code, un terminal et vos fichiers à portée de main."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e rode notebooks Python no navegador, com editor de código, terminal e seus arquivos sempre à mão."
+    }
+  }
+}

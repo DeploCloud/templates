@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "mailcatcher-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+MAILCATCHER_MESSAGES_LIMIT = "1000"
+ADMIN_PASSWORD = "${admin_password}"

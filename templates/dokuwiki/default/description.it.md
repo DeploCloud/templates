@@ -1,0 +1,1 @@
+DokuWiki è un wiki semplice per note, guide e documentazione che il tuo team scrive insieme. Le pagine usano una sintassi di testo facile, conservano ogni versione precedente e si cercano in un attimo, e centinaia di plugin e temi aggiungono altro. Alla prima apertura, apri install.php dopo l'indirizzo dell'App per dare un nome al wiki e creare l'account amministratore.

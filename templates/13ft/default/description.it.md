@@ -1,0 +1,1 @@
+13ft apre un articolo come lo vede un motore di ricerca e ti mostra una pagina pulita e leggibile, senza pop-up, pubblicità e altro disordine, ripiegando su una copia archiviata quando il sito lo blocca. Incolla un link nella casella, oppure aggiungilo dopo l'indirizzo dell'App per aprirlo subito. Accedi come admin con la password che trovi nelle Variabili dell'App.

@@ -1,0 +1,1 @@
+Libredesk gibt deinem Team ein gemeinsames Postfach für den Kundensupport: Beantworte E-Mails und Live-Chats an einem Ort, weise Gespräche zu, nutze Textbausteine und Automatisierungen und veröffentliche ein Hilfe-Center für deine Kunden. Melde dich mit der E-Mail System und dem Passwort aus den Variablen der App an und lade dann dein Team ein.

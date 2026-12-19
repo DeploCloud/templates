@@ -1,0 +1,1 @@
+Pinchflat folgt deinen Lieblingskanälen und Playlists auf YouTube und lädt jedes neue Video selbstständig herunter, nach den Qualitäts- und Formatregeln, die du für jeden festlegst. Schau die Downloads in der Bibliothek an oder abonniere sie als Podcast-Feed. Melde dich als admin mit dem Passwort aus den Variablen der App an.

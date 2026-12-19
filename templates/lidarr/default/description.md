@@ -1,0 +1,1 @@
+Lidarr keeps track of the artists you love and fetches their new albums as soon as they come out. Connect the indexers and the download client you use in its settings, and it picks the best release, names the files properly and files them in your music folder. On first visit you choose the username and password that protect it.

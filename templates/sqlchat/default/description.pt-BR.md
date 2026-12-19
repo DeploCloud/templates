@@ -1,0 +1,1 @@
+O SQLChat permite conversar com seus bancos de dados em linguagem natural: faça uma pergunta e ele escreve a consulta SQL e a executa no MySQL, PostgreSQL, SQL Server, TiDB ou OceanBase. Traga uma chave de API da OpenAI para gerar as respostas. Suas conexões e conversas salvas ficam no seu próprio navegador. Entre como admin com a senha das Variáveis do App.

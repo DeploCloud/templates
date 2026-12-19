@@ -1,0 +1,1 @@
+Mit Nexterm erreichst du alle deine Server aus einem Browser-Tab: öffne SSH-Terminals, VNC- und Remote-Desktop-Sitzungen und verschiebe Dateien per SFTP. Speichere deine Server in Ordnern, teile sie mit deinem Team und bewahre Passwörter und Schlüssel verschlüsselt an einem Ort auf. Beim ersten Besuch legst du das Administratorkonto an, danach sind Registrierungen geschlossen.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own internet radio station, with an automatic DJ, playlists, schedules and live shows from the browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "AzuraCast",
+    "url": "https://github.com/AzuraCast"
+  },
+  "links": {
+    "github": "https://github.com/AzuraCast/AzuraCast",
+    "website": "https://www.azuracast.com/",
+    "docs": [
+      "https://www.azuracast.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci la tua radio su internet, con DJ automatico, playlist, palinsesti e dirette dal browser."
+    },
+    "es": {
+      "shortDescription": "Ten tu propia radio por internet, con DJ automático, listas, programación y directos desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Betreibe deinen eigenen Internetradiosender, mit automatischem DJ, Playlists, Sendeplänen und Live-Shows aus dem Browser."
+    },
+    "fr": {
+      "shortDescription": "Animez votre propre radio sur internet, avec DJ automatique, playlists, grille de programmes et direct depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha sua própria rádio na internet, com DJ automático, playlists, programação e shows ao vivo pelo navegador."
+    }
+  }
+}

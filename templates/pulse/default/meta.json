@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch your Proxmox servers, virtual machines and backups on one live dashboard, with alerts when something goes wrong.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Richard Courtman",
+    "url": "https://github.com/rcourtman"
+  },
+  "links": {
+    "github": "https://github.com/rcourtman/Pulse",
+    "website": "https://pulserelay.pro",
+    "docs": [
+      "https://github.com/rcourtman/Pulse/blob/main/docs/README.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni d'occhio server Proxmox, macchine virtuali e backup in un'unica dashboard dal vivo, con avvisi quando qualcosa va storto."
+    },
+    "es": {
+      "shortDescription": "Vigila tus servidores Proxmox, máquinas virtuales y copias de seguridad en un panel en vivo, con alertas cuando algo falla."
+    },
+    "de": {
+      "shortDescription": "Behalte deine Proxmox-Server, virtuellen Maschinen und Backups in einem Live-Dashboard im Blick, mit Alarmen bei Problemen."
+    },
+    "fr": {
+      "shortDescription": "Surveillez vos serveurs Proxmox, machines virtuelles et sauvegardes sur un tableau de bord en direct, avec des alertes en cas de souci."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe seus servidores Proxmox, máquinas virtuais e backups em um painel ao vivo, com alertas quando algo dá errado."
+    }
+  }
+}

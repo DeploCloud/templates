@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Make music in your browser: arrange tracks, mix with effects, write MIDI in a piano roll and export your songs.",
+  "category": "media",
+  "developedBy": {
+    "label": "ArtCraft",
+    "url": "https://getartcraft.com/"
+  },
+  "links": {
+    "github": "https://github.com/storytold/soundcraft",
+    "website": "https://getartcraft.com/apps/soundcraft",
+    "docs": [
+      "https://github.com/storytold/soundcraft/blob/main/README.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai musica nel browser: disponi le tracce, mixa con effetti, scrivi MIDI nel piano roll ed esporta i tuoi brani."
+    },
+    "es": {
+      "shortDescription": "Haz música en el navegador: organiza pistas, mezcla con efectos, escribe MIDI en un piano roll y exporta tus temas."
+    },
+    "de": {
+      "shortDescription": "Mach Musik im Browser: Spuren anordnen, mit Effekten mischen, MIDI im Piano Roll schreiben und Songs exportieren."
+    },
+    "fr": {
+      "shortDescription": "Faites de la musique dans le navigateur : pistes, mixage avec effets, MIDI dans un piano roll et export de vos morceaux."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça música no navegador: organize faixas, mixe com efeitos, escreva MIDI no piano roll e exporte suas músicas."
+    }
+  }
+}

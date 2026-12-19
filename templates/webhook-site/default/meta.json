@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Get unique web addresses that record every request sent to them, and watch each one arrive live.",
+  "category": "development",
+  "developedBy": {
+    "label": "Webhook.site",
+    "url": "https://github.com/webhooksite"
+  },
+  "links": {
+    "github": "https://github.com/webhooksite/webhook.site",
+    "website": "https://webhook.site",
+    "docs": [
+      "https://docs.webhook.site/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ottieni indirizzi web unici che registrano ogni richiesta ricevuta e guarda ognuna arrivare dal vivo."
+    },
+    "es": {
+      "shortDescription": "Obtén direcciones web únicas que registran cada petición que reciben y mira cómo llega cada una en vivo."
+    },
+    "de": {
+      "shortDescription": "Erhalte eigene Webadressen, die jede eingehende Anfrage aufzeichnen, und sieh jede davon live ankommen."
+    },
+    "fr": {
+      "shortDescription": "Obtenez des adresses web uniques qui enregistrent chaque requête reçue, et regardez-les arriver en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha endereços web únicos que registram cada requisição recebida e veja cada uma chegar ao vivo."
+    }
+  }
+}

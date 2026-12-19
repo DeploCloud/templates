@@ -1,0 +1,1 @@
+Flipt lets you switch features on and off in your apps without shipping new code. Create flags, target them at groups of users, roll them out to a share of people and keep the full history of every change. Your apps read the flags through its API with the same sign-in. Sign in as admin with the password from the App's Variables.

@@ -1,0 +1,1 @@
+The Lounge lets you chat on IRC from any browser and stays connected while you are away, so you never miss a message. Join your favorite networks and channels, read what happened while you were offline, and pick up the same conversation on your phone or computer. Sign in as admin with the password from the App's Variables, then change it in the settings.

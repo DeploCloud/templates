@@ -1,0 +1,1 @@
+O FluxDown baixa arquivos para você a partir de links da web, FTP, torrents, links magnet e streams de vídeo, e continua trabalhando mesmo com o seu computador desligado. Adicione um download pelo navegador, acompanhe o progresso e salve o arquivo pronto no seu dispositivo com Download File no menu dele. Entre com a chave de acesso das Variáveis do App.

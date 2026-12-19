@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your income and spending across all your accounts and currencies, with clear charts of where it goes.",
+  "category": "finance",
+  "developedBy": {
+    "label": "MaysWind",
+    "url": "https://github.com/mayswind"
+  },
+  "links": {
+    "github": "https://github.com/mayswind/ezbookkeeping",
+    "website": "https://ezbookkeeping.mayswind.net"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di entrate e spese su tutti i tuoi conti e valute, con grafici chiari su dove vanno i soldi."
+    },
+    "es": {
+      "shortDescription": "Controla tus ingresos y gastos en todas tus cuentas y monedas, con gráficos claros de en qué se va tu dinero."
+    },
+    "de": {
+      "shortDescription": "Behalte Einnahmen und Ausgaben über alle Konten und Währungen im Blick, mit klaren Diagrammen, wohin dein Geld geht."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos revenus et vos dépenses sur tous vos comptes et devises, avec des graphiques clairs sur où va votre argent."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe suas receitas e despesas em todas as contas e moedas, com gráficos claros de para onde vai seu dinheiro."
+    }
+  }
+}

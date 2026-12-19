@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Catch the emails your Apps send and read them in a web inbox, without anything reaching real people.",
+  "category": "development",
+  "developedBy": {
+    "label": "Samuel Cochran",
+    "url": "https://github.com/sj26"
+  },
+  "links": {
+    "github": "https://github.com/sj26/mailcatcher",
+    "website": "https://mailcatcher.me"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cattura le email che le tue App inviano e leggile in una casella web, senza che arrivino a persone reali."
+    },
+    "es": {
+      "shortDescription": "Atrapa los correos que envían tus Apps y léelos en una bandeja web, sin que lleguen a personas reales."
+    },
+    "de": {
+      "shortDescription": "Fange die E-Mails ab, die deine Apps senden, und lies sie in einem Web-Postfach, ohne dass sie echte Menschen erreichen."
+    },
+    "fr": {
+      "shortDescription": "Interceptez les e-mails envoyés par vos Apps et lisez-les dans une boîte web, sans qu'ils atteignent de vraies personnes."
+    },
+    "pt-BR": {
+      "shortDescription": "Capture os e-mails que seus Apps enviam e leia tudo em uma caixa de entrada web, sem chegar a pessoas reais."
+    }
+  }
+}

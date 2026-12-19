@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn features on and off in your apps without a redeploy, and roll them out gradually to chosen users.",
+  "category": "development",
+  "developedBy": {
+    "label": "Flipt",
+    "url": "https://flipt.io"
+  },
+  "links": {
+    "github": "https://github.com/flipt-io/flipt",
+    "website": "https://flipt.io",
+    "docs": [
+      "https://docs.flipt.io/v2/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Attiva e disattiva funzioni nelle tue app senza un nuovo deploy, e rilasciale gradualmente agli utenti che scegli."
+    },
+    "es": {
+      "shortDescription": "Activa y desactiva funciones en tus apps sin un nuevo deploy, y lánzalas poco a poco a los usuarios que elijas."
+    },
+    "de": {
+      "shortDescription": "Schalte Funktionen in deinen Apps ohne neues Deploy ein und aus und rolle sie schrittweise für ausgewählte Nutzer aus."
+    },
+    "fr": {
+      "shortDescription": "Activez et désactivez des fonctions dans vos apps sans nouveau deploy, et déployez-les peu à peu auprès des utilisateurs choisis."
+    },
+    "pt-BR": {
+      "shortDescription": "Ligue e desligue recursos nos seus apps sem um novo deploy e libere-os aos poucos para os usuários que escolher."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Homelable zeichnet dein Homelab als interaktives Netzwerkdiagramm: Platziere deine Rechner, Router und Dienste, verbinde sie miteinander und sieh auf einen Blick, welche laufen. Es kann Adressbereiche nach Geräten durchsuchen und prüft deren Status selbstständig weiter. Melde dich als admin mit dem Passwort aus den Variablen der App an.

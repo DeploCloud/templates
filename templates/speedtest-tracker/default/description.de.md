@@ -1,0 +1,1 @@
+Speedtest Tracker prüft nach Zeitplan, wie schnell die Internetverbindung dieses Rechners ist, und zeigt Download, Upload und Ping im Zeitverlauf, damit du Einbrüche erkennst. Alle sechs Stunden läuft ein Test, und du kannst jederzeit selbst einen starten. Melde dich als admin@example.com mit dem Passwort aus den Variablen der App an und ändere dann beides in deinem Profil.

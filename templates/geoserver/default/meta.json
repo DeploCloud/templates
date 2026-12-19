@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Publish your maps and geographic data on the web, ready for other map apps and websites to display.",
+  "category": "development",
+  "developedBy": {
+    "label": "GeoServer",
+    "url": "https://geoserver.org/"
+  },
+  "links": {
+    "github": "https://github.com/geoserver/geoserver",
+    "website": "https://geoserver.org/",
+    "docs": [
+      "https://docs.geoserver.org/stable/en/user/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pubblica sul web le tue mappe e i tuoi dati geografici, pronti da mostrare in altre app di mappe e siti web."
+    },
+    "es": {
+      "shortDescription": "Publica en la web tus mapas y datos geográficos, listos para mostrarse en otras apps de mapas y sitios web."
+    },
+    "de": {
+      "shortDescription": "Veröffentliche deine Karten und Geodaten im Web, bereit für andere Karten-Apps und Websites."
+    },
+    "fr": {
+      "shortDescription": "Publiez vos cartes et données géographiques sur le web, prêtes à être affichées par d'autres apps de cartographie et sites."
+    },
+    "pt-BR": {
+      "shortDescription": "Publique seus mapas e dados geográficos na web, prontos para outros apps de mapas e sites exibirem."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Your own Mastodon community: post, follow people on any other Mastodon server and get a timeline free of ads.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Mastodon",
+    "url": "https://github.com/mastodon"
+  },
+  "links": {
+    "github": "https://github.com/mastodon/mastodon",
+    "website": "https://joinmastodon.org",
+    "docs": ["https://docs.joinmastodon.org/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "La tua community Mastodon: pubblica, segui persone su qualsiasi altro server Mastodon e goditi una timeline senza pubblicità."
+    },
+    "es": {
+      "shortDescription": "Tu propia comunidad de Mastodon: publica, sigue a personas de cualquier otro servidor de Mastodon y ten una línea de tiempo sin anuncios."
+    },
+    "de": {
+      "shortDescription": "Deine eigene Mastodon-Community: poste, folge Leuten auf jedem anderen Mastodon-Server und genieße eine Timeline ohne Werbung."
+    },
+    "fr": {
+      "shortDescription": "Votre propre communauté Mastodon : publiez, suivez des personnes sur n'importe quel autre serveur Mastodon et profitez d'un fil sans publicité."
+    },
+    "pt-BR": {
+      "shortDescription": "Sua própria comunidade Mastodon: publique, siga pessoas em qualquer outro servidor Mastodon e tenha uma linha do tempo sem anúncios."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Lidarr tiene traccia degli artisti che ami e recupera i loro nuovi album appena escono. Collega nelle impostazioni gli indexer e il client di download che usi: sceglie la versione migliore, dà ai file il nome giusto e li archivia nella tua cartella musicale. Alla prima visita scegli il nome utente e la password che lo proteggono.

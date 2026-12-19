@@ -1,0 +1,1 @@
+CouchDB is a database that stores your data as documents and keeps copies in sync between devices, so the apps you build keep working offline. Its web dashboard lets you create databases, edit documents, run queries and set up replication from your browser, and your own apps reach it at the App's address. Sign in as admin with the password from the App's Variables.

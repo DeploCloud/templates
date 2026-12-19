@@ -1,0 +1,1 @@
+Dossier keeps your job search in one place: write your career history once, then turn it into a resume and cover letter tailored to each job, and track every application from first contact to offer. Drafting uses the AI provider of your choice, which you pick under Settings with your own key. Sign in with the password from the App's Variables.

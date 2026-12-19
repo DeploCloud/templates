@@ -1,0 +1,1 @@
+AzuraCast runs your own internet radio station. Upload your music, build playlists and schedules, and an automatic DJ keeps the station on air around the clock, while listeners tune in from any browser or radio app. You can also go live from the browser with the built-in Web DJ. On the first visit a setup wizard creates the administrator account and your first station.

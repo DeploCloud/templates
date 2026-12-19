@@ -1,0 +1,1 @@
+Nexterm ti fa raggiungere tutti i tuoi server da una scheda del browser: apri terminali SSH, sessioni VNC e desktop remoto, e sposta file via SFTP. Salva i tuoi server in cartelle, condividili con il tuo team e tieni password e chiavi cifrate in un unico posto. Alla prima apertura crei l'account amministratore, e dopo le registrazioni si chiudono.

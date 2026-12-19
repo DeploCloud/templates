@@ -1,0 +1,1 @@
+Radicale conserva calendari, elenchi di attività e contatti sul tuo indirizzo e li sincronizza con le app che usi già su telefono e computer, come Calendario e Contatti su iPhone, Thunderbird o DAVx5 su Android. Crea calendari e rubriche nella sua pagina web, poi aggiungi l'indirizzo alle tue app. Accedi come admin con la password che trovi nelle Variabili dell'App.

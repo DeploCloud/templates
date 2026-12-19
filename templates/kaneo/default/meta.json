@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan your team's projects on kanban boards, lists and timelines, in a clean workspace of your own.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kaneo",
+    "url": "https://github.com/usekaneo"
+  },
+  "links": {
+    "github": "https://github.com/usekaneo/kaneo",
+    "website": "https://kaneo.app/",
+    "docs": [
+      "https://kaneo.app/docs/core"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica i progetti del tuo team su bacheche kanban, liste e timeline, in uno spazio di lavoro pulito e tutto tuo."
+    },
+    "es": {
+      "shortDescription": "Planifica los proyectos de tu equipo en tableros kanban, listas y cronogramas, en un espacio de trabajo limpio y propio."
+    },
+    "de": {
+      "shortDescription": "Plane die Projekte deines Teams auf Kanban-Boards, in Listen und Zeitleisten, in einem aufgeräumten eigenen Arbeitsbereich."
+    },
+    "fr": {
+      "shortDescription": "Planifiez les projets de votre équipe sur des tableaux kanban, des listes et des chronologies, dans votre propre espace de travail."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje os projetos da sua equipe em quadros kanban, listas e linhas do tempo, em um espaço de trabalho limpo e só seu."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Speedtest Tracker checks how fast the internet connection of this machine is, on a schedule, and charts download, upload and ping over time so you can spot slowdowns. A test runs every six hours, and you can start one yourself at any time. Sign in as admin@example.com with the password from the App's Variables, then change both from your profile.

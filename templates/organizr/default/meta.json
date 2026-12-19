@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Bring all your web apps together in one dashboard of tabs behind a single sign-in, with widgets and user groups.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "causefx",
+    "url": "https://github.com/causefx"
+  },
+  "links": {
+    "github": "https://github.com/causefx/Organizr",
+    "docs": [
+      "https://docs.organizr.app/first-time-setup"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Riunisci tutte le tue web app in un'unica dashboard a schede con un solo accesso, widget e gruppi di utenti."
+    },
+    "es": {
+      "shortDescription": "Reúne todas tus apps web en un solo panel de pestañas con un único inicio de sesión, widgets y grupos de usuarios."
+    },
+    "de": {
+      "shortDescription": "Bring all deine Web-Apps in einem Dashboard mit Tabs hinter einer einzigen Anmeldung zusammen, mit Widgets und Benutzergruppen."
+    },
+    "fr": {
+      "shortDescription": "Réunissez toutes vos applications web dans un tableau de bord à onglets derrière une seule connexion, avec widgets et groupes."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna todos os seus apps web em um painel de abas com um único login, widgets e grupos de usuários."
+    }
+  }
+}

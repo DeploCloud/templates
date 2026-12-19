@@ -1,0 +1,1 @@
+Papra conserve vos documents importants dans une seule archive consultable : importez reçus, contrats et courriers, classez-les avec des tags et retrouvez n'importe lequel grâce à la recherche plein texte. Lors de la première visite, vous créez votre compte, et le premier compte devient administrateur.

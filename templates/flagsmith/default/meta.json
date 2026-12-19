@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn features on and off for your users without redeploying, with gradual rollouts and remote settings.",
+  "category": "development",
+  "developedBy": {
+    "label": "Flagsmith",
+    "url": "https://github.com/Flagsmith"
+  },
+  "links": {
+    "github": "https://github.com/Flagsmith/flagsmith",
+    "website": "https://www.flagsmith.com/",
+    "docs": [
+      "https://docs.flagsmith.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Attiva e disattiva le funzioni per i tuoi utenti senza ripubblicare, con rilasci graduali e impostazioni a distanza."
+    },
+    "es": {
+      "shortDescription": "Activa y desactiva funciones para tus usuarios sin volver a publicar, con lanzamientos graduales y ajustes a distancia."
+    },
+    "de": {
+      "shortDescription": "Schalte Funktionen für deine Nutzer ohne neues Deployment ein und aus, mit schrittweisen Rollouts und Fernsteuerung."
+    },
+    "fr": {
+      "shortDescription": "Activez et désactivez des fonctionnalités pour vos utilisateurs sans redéployer, avec déploiements progressifs et réglages à distance."
+    },
+    "pt-BR": {
+      "shortDescription": "Ligue e desligue recursos para seus usuários sem publicar de novo, com liberações graduais e configurações a distância."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Lidarr sigue a los artistas que te gustan y consigue sus nuevos álbumes en cuanto salen. Conecta en su configuración los indexadores y el cliente de descargas que usas: elige la mejor versión, nombra bien los archivos y los guarda en tu carpeta de música. En la primera visita eliges el usuario y la contraseña que lo protegen.

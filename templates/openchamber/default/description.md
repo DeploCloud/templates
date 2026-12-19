@@ -1,0 +1,1 @@
+OpenChamber is a browser workspace for AI coding agents built on OpenCode: chat with an agent about your code, review the changes it makes, commit them with Git and use a built-in terminal. Sign in with the password from the App's Variables. Then connect your AI provider in Settings with your own API key or account, clone a repository from the terminal and open it in OpenChamber.

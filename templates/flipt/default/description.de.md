@@ -1,0 +1,1 @@
+Mit Flipt schaltest du Funktionen in deinen Apps ein und aus, ohne neuen Code auszuliefern. Lege Flags an, richte sie auf Gruppen von Nutzern aus, rolle sie für einen Teil der Menschen aus und behalte den vollständigen Verlauf jeder Änderung. Deine Apps lesen die Flags über seine API mit derselben Anmeldung. Melde dich als admin mit dem Passwort aus den Variablen der App an.

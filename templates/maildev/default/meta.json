@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Catch and read every test email your other Apps send, without it ever reaching a real inbox.",
+  "category": "development",
+  "developedBy": {
+    "label": "MailDev",
+    "url": "https://github.com/maildev"
+  },
+  "links": {
+    "github": "https://github.com/maildev/maildev",
+    "website": "https://maildev.github.io/maildev/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cattura e leggi ogni email di prova inviata dalle tue altre App, senza che arrivi mai a una casella vera."
+    },
+    "es": {
+      "shortDescription": "Captura y lee cada correo de prueba que envían tus otras Apps, sin que llegue nunca a un buzón real."
+    },
+    "de": {
+      "shortDescription": "Fange jede Test-E-Mail deiner anderen Apps ab und lies sie, ohne dass sie je ein echtes Postfach erreicht."
+    },
+    "fr": {
+      "shortDescription": "Interceptez et lisez chaque e-mail de test envoyé par vos autres Apps, sans qu'il n'atteigne jamais une vraie boîte."
+    },
+    "pt-BR": {
+      "shortDescription": "Capture e leia cada e-mail de teste que seus outros Apps enviam, sem que ele chegue a uma caixa de entrada real."
+    }
+  }
+}

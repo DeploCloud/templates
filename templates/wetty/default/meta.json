@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Open a Linux terminal in your browser tab, on a private machine where you can install tools and run scripts.",
+  "category": "development",
+  "developedBy": {
+    "label": "Cian Butler",
+    "url": "https://github.com/butlerx"
+  },
+  "links": {
+    "github": "https://github.com/butlerx/wetty",
+    "website": "https://butlerx.github.io/wetty"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri un terminale Linux nella scheda del browser, su una macchina privata dove installare strumenti ed eseguire script."
+    },
+    "es": {
+      "shortDescription": "Abre una terminal Linux en la pestaña del navegador, en una máquina privada donde instalar herramientas y ejecutar scripts."
+    },
+    "de": {
+      "shortDescription": "Öffne ein Linux-Terminal im Browser-Tab, auf einem privaten Rechner, auf dem du Tools installieren und Skripte ausführen kannst."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez un terminal Linux dans un onglet du navigateur, sur une machine privée où installer des outils et lancer des scripts."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra um terminal Linux na aba do navegador, em uma máquina privada onde você instala ferramentas e roda scripts."
+    }
+  }
+}

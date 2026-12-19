@@ -1,0 +1,1 @@
+O Pinchflat acompanha seus canais e playlists favoritos do YouTube e baixa sozinho cada vídeo novo, seguindo as regras de qualidade e formato que você define para cada um. Assista aos downloads pela biblioteca ou assine-os como um feed de podcast. Entre como admin com a senha das Variáveis do App.

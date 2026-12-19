@@ -1,0 +1,30 @@
+services:
+  deckcraft:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    expose:
+      - 80
+    # Serves the official web build attached to the DeckCraft release, fetched and checked once.
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        v=0.20.0
+        if [ "$$(cat /usr/share/nginx/.deckcraft-version 2>/dev/null)" != "$$v" ]; then
+          cd /tmp
+          curl -fsSL -o web.zip "https://github.com/storytold/deckcraft/releases/download/v$$v/deckcraft-web-$$v.zip"
+          echo "43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551  web.zip" | sha256sum -c -
+          rm -rf "deckcraft-web-$$v" && unzip -q web.zip && rm web.zip
+          rm -rf /usr/share/nginx/html && mv "deckcraft-web-$$v" /usr/share/nginx/html
+          echo "$$v" > /usr/share/nginx/.deckcraft-version
+        fi
+        exec nginx -g "daemon off;"
+    volumes:
+      - ./deckcraft-nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 180s

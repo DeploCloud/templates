@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync your calendars, tasks and contacts across your phone and computer from your own private address.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kozea",
+    "url": "https://github.com/Kozea"
+  },
+  "links": {
+    "github": "https://github.com/Kozea/Radicale",
+    "website": "https://radicale.org",
+    "docs": [
+      "https://radicale.org/v3.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sincronizza calendari, attività e contatti tra telefono e computer dal tuo indirizzo privato."
+    },
+    "es": {
+      "shortDescription": "Sincroniza tus calendarios, tareas y contactos entre el móvil y el ordenador desde tu propia dirección privada."
+    },
+    "de": {
+      "shortDescription": "Synchronisiere Kalender, Aufgaben und Kontakte zwischen Handy und Computer über deine eigene private Adresse."
+    },
+    "fr": {
+      "shortDescription": "Synchronisez vos agendas, tâches et contacts entre téléphone et ordinateur depuis votre propre adresse privée."
+    },
+    "pt-BR": {
+      "shortDescription": "Sincronize agendas, tarefas e contatos entre celular e computador a partir do seu próprio endereço privado."
+    }
+  }
+}

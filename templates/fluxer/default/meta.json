@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own chat for friends, a club or a team, with communities, channels and direct messages.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Fluxer",
+    "url": "https://github.com/fluxerapp"
+  },
+  "links": {
+    "github": "https://github.com/fluxerapp/fluxer",
+    "website": "https://fluxer.com",
+    "docs": [
+      "https://fluxer.com/help"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci una chat tutta tua per amici, un club o un team, con community, canali e messaggi diretti."
+    },
+    "es": {
+      "shortDescription": "Ten tu propio chat para amigos, un club o un equipo, con comunidades, canales y mensajes directos."
+    },
+    "de": {
+      "shortDescription": "Betreibe deinen eigenen Chat für Freunde, einen Verein oder ein Team, mit Communities, Kanälen und Direktnachrichten."
+    },
+    "fr": {
+      "shortDescription": "Lancez votre propre messagerie pour vos amis, un club ou une équipe, avec communautés, salons et messages privés."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha seu próprio chat para amigos, um clube ou uma equipe, com comunidades, canais e mensagens diretas."
+    }
+  }
+}

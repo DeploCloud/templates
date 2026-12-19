@@ -1,0 +1,1 @@
+Shlink turns long links into short ones on your own address and counts every visit, with custom short codes, tags, QR codes and visit charts. Opening the address takes you to its admin page, on a second address starting with admin., where you create and manage your links. Sign in as admin with the password from the App's Variables.

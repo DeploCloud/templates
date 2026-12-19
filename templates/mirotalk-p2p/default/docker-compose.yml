@@ -1,0 +1,24 @@
+services:
+  mirotalk:
+    image: mirotalk/p2p:latest@sha256:d541c2fba49e912b61f6f34d0e4d9988227106343b02ea617535c4b8833b0c28
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 15s
+    expose:
+      - 3000
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOST: ${HOST}
+      TRUST_PROXY: "true"
+      JWT_KEY: ${JWT_KEY}
+      API_KEY_SECRET: ${API_KEY_SECRET}
+      HOST_PROTECTED: ${HOST_PROTECTED}
+      HOST_USER_AUTH: ${HOST_USER_AUTH}
+      HOST_USERS: ${HOST_USERS}
+      TURN_SERVER_ENABLED: ${TURN_SERVER_ENABLED}
+      TURN_SERVER_URL: ${TURN_SERVER_URL}
+      TURN_SERVER_USERNAME: ${TURN_SERVER_USERNAME}
+      TURN_SERVER_CREDENTIAL: ${TURN_SERVER_CREDENTIAL}
+      STATS_ENABLED: ${STATS_ENABLED}
+      SURVEY_ENABLED: ${SURVEY_ENABLED}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A ready backend for your apps with a database, live updates, user sign-in and an admin dashboard.",
+  "category": "development",
+  "developedBy": {
+    "label": "TrailBase",
+    "url": "https://github.com/trailbaseio"
+  },
+  "links": {
+    "github": "https://github.com/trailbaseio/trailbase",
+    "website": "https://trailbase.io",
+    "docs": [
+      "https://trailbase.io/getting-started/first-ui-app/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un backend pronto per le tue app con database, aggiornamenti in tempo reale, accesso utenti e dashboard di amministrazione."
+    },
+    "es": {
+      "shortDescription": "Un backend listo para tus apps con base de datos, actualizaciones en vivo, inicio de sesión de usuarios y panel de administración."
+    },
+    "de": {
+      "shortDescription": "Ein fertiges Backend für deine Apps mit Datenbank, Live-Updates, Benutzeranmeldung und Admin-Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Un backend prêt pour vos applications avec base de données, mises à jour en direct, connexion des utilisateurs et tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Um backend pronto para seus apps com banco de dados, atualizações ao vivo, login de usuários e painel de administração."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Papra keeps your important documents in one searchable archive: upload receipts, contracts and letters, sort them with tags and find any of them again with full-text search. On first visit you create your account, and the first account becomes the administrator.

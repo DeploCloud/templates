@@ -1,0 +1,1 @@
+Checkmate watches your websites, APIs and servers and alerts you the moment one goes down or slows down. See uptime and response times on clear charts, follow incidents, get notified by email, chat apps or webhooks, and share public status pages with your users. On first visit you create the administrator account, and everyone else joins by invitation.

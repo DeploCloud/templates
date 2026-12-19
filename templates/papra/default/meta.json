@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep receipts, contracts and other documents in one archive, sorted with tags and easy to find with full-text search.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Papra",
+    "url": "https://github.com/papra-hq"
+  },
+  "links": {
+    "github": "https://github.com/papra-hq/papra",
+    "website": "https://papra.app",
+    "docs": [
+      "https://docs.papra.app/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Conserva ricevute, contratti e altri documenti in un unico archivio, ordinati con tag e facili da trovare con la ricerca nel testo."
+    },
+    "es": {
+      "shortDescription": "Guarda recibos, contratos y otros documentos en un solo archivo, ordenados con etiquetas y fáciles de encontrar con búsqueda de texto."
+    },
+    "de": {
+      "shortDescription": "Bewahre Belege, Verträge und andere Dokumente in einem Archiv auf, mit Tags sortiert und per Volltextsuche schnell gefunden."
+    },
+    "fr": {
+      "shortDescription": "Rangez reçus, contrats et autres documents dans une seule archive, classés par tags et faciles à retrouver par recherche plein texte."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde recibos, contratos e outros documentos em um só arquivo, organizados com tags e fáceis de achar pela busca de texto."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "A simple wiki for your team's notes, guides and documentation, easy to write in and quick to search.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "DokuWiki",
+    "url": "https://www.dokuwiki.org/"
+  },
+  "links": {
+    "github": "https://github.com/dokuwiki/dokuwiki",
+    "website": "https://www.dokuwiki.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un wiki semplice per le note, le guide e la documentazione del tuo team, facile da scrivere e veloce da cercare."
+    },
+    "es": {
+      "shortDescription": "Un wiki sencillo para las notas, guías y documentación de tu equipo, fácil de escribir y rápido de buscar."
+    },
+    "de": {
+      "shortDescription": "Ein einfaches Wiki für die Notizen, Anleitungen und Dokumentation deines Teams, leicht zu schreiben und schnell durchsuchbar."
+    },
+    "fr": {
+      "shortDescription": "Un wiki simple pour les notes, guides et la documentation de votre équipe, facile à écrire et rapide à parcourir."
+    },
+    "pt-BR": {
+      "shortDescription": "Um wiki simples para as notas, guias e documentação da sua equipe, fácil de escrever e rápido de pesquisar."
+    }
+  }
+}

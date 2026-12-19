@@ -1,0 +1,1 @@
+Libredesk dà al tuo team un'unica casella condivisa per l'assistenza clienti: rispondi a email e chat dal vivo dallo stesso posto, assegna le conversazioni, usa risposte pronte e automazioni e pubblica un centro assistenza per i tuoi clienti. Accedi con l'email System e la password che trovi nelle Variabili dell'App, poi invita i tuoi colleghi.

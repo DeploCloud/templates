@@ -1,0 +1,19 @@
+services:
+  dokuwiki:
+    image: dokuwiki/dokuwiki:2026-07-14d@sha256:d8c5d3a8c57708b438228243dc2b9cc5b3d660119045beb5b0352fab0c2e04c8
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PHP_TIMEZONE: ${PHP_TIMEZONE}
+    volumes:
+      - dokuwiki-storage:/storage
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--fail", "http://localhost:8080/health.php"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  dokuwiki-storage: {}

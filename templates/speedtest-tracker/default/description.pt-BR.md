@@ -1,0 +1,1 @@
+O Speedtest Tracker verifica de forma programada a velocidade da conexão de internet desta máquina e mostra download, upload e ping ao longo do tempo, para você notar quedas. Um teste roda a cada seis horas, e você pode iniciar um quando quiser. Entre como admin@example.com com a senha das Variáveis do App e depois troque os dois no seu perfil.

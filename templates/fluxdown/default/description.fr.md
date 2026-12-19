@@ -1,0 +1,1 @@
+FluxDown télécharge des fichiers pour vous depuis des liens web, FTP, torrents, liens magnet et flux vidéo, et continue même lorsque votre ordinateur est éteint. Ajoutez un téléchargement depuis le navigateur, suivez sa progression et enregistrez le fichier terminé sur votre appareil avec Download File dans son menu. Connectez-vous avec la clé d'accès des Variables de l'App.

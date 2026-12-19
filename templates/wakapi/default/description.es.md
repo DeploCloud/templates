@@ -1,0 +1,1 @@
+Wakapi te muestra cómo pasas tu tiempo programando. Conecta el plugin de WakaTime de tu editor de código y registra los proyectos, lenguajes y archivos en los que trabajas, y luego los convierte en paneles, informes semanales y clasificaciones. La primera cuenta que crees será la de administrador, y la página de ajustes muestra la clave que debes pegar en tu editor.

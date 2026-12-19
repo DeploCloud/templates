@@ -1,0 +1,1 @@
+O Radicale guarda suas agendas, listas de tarefas e contatos no seu próprio endereço e os sincroniza com os apps que você já usa no celular e no computador, como Calendário e Contatos no iPhone, Thunderbird ou DAVx5 no Android. Crie agendas e catálogos de endereços na página web dele e depois adicione o endereço nos seus apps. Entre como admin com a senha das Variáveis do App.

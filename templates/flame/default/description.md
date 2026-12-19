@@ -1,0 +1,1 @@
+Flame gives you a clean start page with all your apps and bookmarks in one place. Add and arrange them right on the page, search the web from it with your own shortcuts, and pick a theme and a weather widget. Visitors see every entry you do not mark as hidden; to make changes, sign in under Settings with the password from the App's Variables.

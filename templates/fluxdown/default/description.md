@@ -1,0 +1,1 @@
+FluxDown downloads files for you from web links, FTP, torrents, magnet links and video streams, and keeps going while your computer is off. Add a download from the browser, follow its progress, and save the finished file to your device with Download File in its menu. Sign in with the access key from the App's Variables.

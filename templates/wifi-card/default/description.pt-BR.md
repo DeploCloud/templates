@@ -1,0 +1,1 @@
+O WiFi Card cria um cartão para imprimir com um QR code que seus convidados escaneiam com o celular para entrar no seu Wi-Fi, sem digitar a senha. Informe o nome da rede e a senha, escolha o tipo de segurança e depois imprima o cartão ou salve. Tudo acontece no seu navegador, então os dados da rede nunca são enviados para lugar nenhum, e não há nada para configurar.

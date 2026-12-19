@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "See who visits your website and which pages they read, without tracking anyone personally.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "Martin Tournoij",
+    "url": "https://github.com/arp242"
+  },
+  "links": {
+    "github": "https://github.com/arp242/goatcounter",
+    "website": "https://www.goatcounter.com",
+    "docs": [
+      "https://www.goatcounter.com/help/start"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri chi visita il tuo sito e quali pagine legge, senza tracciare nessuno personalmente."
+    },
+    "es": {
+      "shortDescription": "Descubre quién visita tu sitio web y qué páginas lee, sin rastrear a nadie de forma personal."
+    },
+    "de": {
+      "shortDescription": "Sieh, wer deine Website besucht und welche Seiten gelesen werden, ohne jemanden persönlich zu verfolgen."
+    },
+    "fr": {
+      "shortDescription": "Voyez qui visite votre site et quelles pages sont lues, sans suivre personne individuellement."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja quem visita seu site e quais páginas lê, sem rastrear ninguém pessoalmente."
+    }
+  }
+}

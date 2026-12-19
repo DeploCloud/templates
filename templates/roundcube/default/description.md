@@ -1,0 +1,1 @@
+Roundcube lets you read and send the email of a mailbox you already have, from any browser. It has folders, search, an address book, signatures and drag and drop, and your messages stay with your email provider. Bring the incoming and outgoing server addresses from your provider, then sign in with your usual email address and password.

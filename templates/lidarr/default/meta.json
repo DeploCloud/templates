@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow your favorite artists and get their new albums fetched and filed into your music library.",
+  "category": "media",
+  "developedBy": {
+    "label": "Lidarr",
+    "url": "https://lidarr.audio/"
+  },
+  "links": {
+    "github": "https://github.com/Lidarr/Lidarr",
+    "website": "https://lidarr.audio/",
+    "docs": [
+      "https://wiki.servarr.com/lidarr/quick-start-guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui i tuoi artisti preferiti e fai scaricare e archiviare i loro nuovi album nella tua libreria musicale."
+    },
+    "es": {
+      "shortDescription": "Sigue a tus artistas favoritos y consigue que sus nuevos álbumes se descarguen y ordenen en tu biblioteca musical."
+    },
+    "de": {
+      "shortDescription": "Folge deinen Lieblingskünstlern und lass ihre neuen Alben automatisch holen und in deine Musikbibliothek einsortieren."
+    },
+    "fr": {
+      "shortDescription": "Suivez vos artistes préférés et faites récupérer et ranger leurs nouveaux albums dans votre bibliothèque musicale."
+    },
+    "pt-BR": {
+      "shortDescription": "Siga seus artistas favoritos e tenha os novos álbuns baixados e organizados na sua biblioteca de música."
+    }
+  }
+}

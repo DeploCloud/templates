@@ -1,0 +1,1 @@
+Vikunja keeps your to-dos and projects organized in lists, boards, a Gantt chart or a table, whichever view fits the work. Add due dates, reminders, labels and recurring tasks, and share projects with your team or with a link. On first visit, register your account. Sign-ups stay open, so anyone who can reach the address can create an account of their own.

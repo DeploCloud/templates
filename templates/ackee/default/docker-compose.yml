@@ -1,0 +1,32 @@
+services:
+  ackee:
+    image: electerious/ackee:3.7.2@sha256:4b4cad27a032a1eb06b33106098a620c8155677ddb641af16c052b5b5a63de08
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      ACKEE_MONGODB: mongodb://${MONGO_USER}:${MONGO_PASSWORD}@ackee-db:27017/ackee?authSource=admin
+      ACKEE_USERNAME: ${ACKEE_USERNAME}
+      ACKEE_PASSWORD: ${ACKEE_PASSWORD}
+      ACKEE_AUTO_ORIGIN: ${ACKEE_AUTO_ORIGIN}
+    depends_on:
+      ackee-db:
+        condition: service_healthy
+
+  ackee-db:
+    image: mongo:8.0.40@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    volumes:
+      - ackee-db:/data/db
+
+volumes:
+  ackee-db: {}
