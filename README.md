@@ -29,7 +29,8 @@ templates/<template>/
     ├── description.md
     ├── description.<locale>.md   # one per translation: it, es, de, fr, pt-BR
     ├── logo.png              # optional
-    ├── images/               # optional screenshots
+    ├── images/               # optional screenshots: 1.webp, 2.webp and on
+    │   └── <locale>/         # the same screenshots translated, one folder per language
     ├── docker-compose.yml
     └── template.toml
 ```
@@ -87,7 +88,9 @@ Portuguese, and every variant is written in all six. English goes in
 `shortDescription` and `description.md`; each other language goes in
 `translations.<locale>.shortDescription` and `description.<locale>.md`. When a
 variant has `alerts`, every translation also lists their messages under
-`alerts`, in the same order.
+`alerts`, in the same order. Screenshots with text on them are translated too:
+`images/<locale>/` holds as many as `images/`, in the same order, and a
+language without that folder shows the English ones.
 
 Write for the person deploying the app, not for an operator: what the app does,
 what people use it for, and what happens on the first visit. Keep
