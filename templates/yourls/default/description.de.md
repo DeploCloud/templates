@@ -1,0 +1,1 @@
+YOURLS gibt dir kurze Links unter deiner eigenen Adresse, mit Klickstatistiken für jeden Link, einem Bookmarklet, das die gerade gelesene Seite kürzt, und einer API für deine anderen Tools. Beim ersten Besuch klickst du einmal auf Install YOURLS, um die Datenbank vorzubereiten, und meldest dich dann als admin mit dem Passwort aus den Variablen der App an.

@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn any text into natural-sounding speech with dozens of voices, played or downloaded straight from your browser.",
+  "category": "ai",
+  "developedBy": {
+    "label": "remsky",
+    "url": "https://github.com/remsky"
+  },
+  "links": {
+    "github": "https://github.com/remsky/Kokoro-FastAPI"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma qualsiasi testo in una voce naturale, con decine di voci da ascoltare o scaricare direttamente dal browser."
+    },
+    "es": {
+      "shortDescription": "Convierte cualquier texto en una voz natural, con decenas de voces para escuchar o descargar desde tu navegador."
+    },
+    "de": {
+      "shortDescription": "Verwandle jeden Text in natürlich klingende Sprache, mit Dutzenden Stimmen zum Anhören oder Herunterladen im Browser."
+    },
+    "fr": {
+      "shortDescription": "Transformez n'importe quel texte en voix naturelle, avec des dizaines de voix à écouter ou télécharger depuis votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme qualquer texto em fala natural, com dezenas de vozes para ouvir ou baixar direto do navegador."
+    }
+  }
+}

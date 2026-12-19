@@ -1,0 +1,1 @@
+RustFS gives you your own S3-compatible storage for files, media and backups, with a web console to browse buckets and upload files. Point other apps at this address as their S3 endpoint with path-style access, using an access key you create for each app in the console. Sign in as admin with the password stored as RUSTFS_SECRET_KEY in the App's Variables.

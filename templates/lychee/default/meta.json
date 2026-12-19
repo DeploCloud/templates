@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your photos in a private gallery, sorted into albums you can share with a link.",
+  "category": "media",
+  "developedBy": {
+    "label": "LycheeOrg",
+    "url": "https://github.com/LycheeOrg"
+  },
+  "links": {
+    "github": "https://github.com/LycheeOrg/Lychee",
+    "website": "https://lycheeorg.dev",
+    "docs": [
+      "https://lycheeorg.dev/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Conserva le tue foto in una galleria privata, organizzate in album da condividere con un link."
+    },
+    "es": {
+      "shortDescription": "Guarda tus fotos en una galería privada, ordenadas en álbumes que puedes compartir con un enlace."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Fotos in einer privaten Galerie auf, sortiert in Alben, die du per Link teilen kannst."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos photos dans une galerie privée, classées en albums à partager avec un lien."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde suas fotos numa galeria privada, organizadas em álbuns que você compartilha com um link."
+    }
+  }
+}

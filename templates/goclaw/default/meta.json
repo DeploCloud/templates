@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build teams of AI agents with memory, tools and chat channels, using your own AI provider keys, from one web dashboard.",
+  "category": "ai",
+  "developedBy": {
+    "label": "NextLevelBuilder",
+    "url": "https://github.com/nextlevelbuilder"
+  },
+  "links": {
+    "github": "https://github.com/nextlevelbuilder/goclaw",
+    "website": "https://goclaw.sh",
+    "docs": [
+      "https://docs.goclaw.sh/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea squadre di agenti AI con memoria, strumenti e canali di chat, usando le chiavi del tuo fornitore AI, da un'unica dashboard web."
+    },
+    "es": {
+      "shortDescription": "Crea equipos de agentes de IA con memoria, herramientas y canales de chat, con las claves de tu proveedor de IA, desde un panel web."
+    },
+    "de": {
+      "shortDescription": "Baue Teams aus KI-Agenten mit Gedächtnis, Werkzeugen und Chat-Kanälen, mit den Schlüsseln deines KI-Anbieters, in einem Web-Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Créez des équipes d'agents IA avec mémoire, outils et canaux de discussion, avec les clés de votre fournisseur IA, depuis un tableau de bord."
+    },
+    "pt-BR": {
+      "shortDescription": "Monte equipes de agentes de IA com memória, ferramentas e canais de chat, usando as chaves do seu provedor de IA, em um painel web."
+    }
+  }
+}

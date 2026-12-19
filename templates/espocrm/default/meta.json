@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Manage your customers, leads, deals, support cases, emails and calendar in one place for your whole sales team.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "EspoCRM",
+    "url": "https://github.com/espocrm"
+  },
+  "links": {
+    "github": "https://github.com/espocrm/espocrm",
+    "website": "https://www.espocrm.com",
+    "docs": [
+      "https://docs.espocrm.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci clienti, lead, trattative, richieste di assistenza, email e calendario in un unico posto per tutto il tuo team vendite."
+    },
+    "es": {
+      "shortDescription": "Gestiona clientes, leads, oportunidades, casos de soporte, correos y calendario en un solo lugar para todo tu equipo de ventas."
+    },
+    "de": {
+      "shortDescription": "Verwalte Kunden, Leads, Verkaufschancen, Supportfälle, E-Mails und Kalender an einem Ort für dein ganzes Vertriebsteam."
+    },
+    "fr": {
+      "shortDescription": "Gérez clients, prospects, opportunités, demandes de support, e-mails et agenda en un seul endroit pour toute votre équipe commerciale."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie clientes, leads, oportunidades, chamados de suporte, e-mails e agenda em um só lugar para toda a sua equipe de vendas."
+    }
+  }
+}

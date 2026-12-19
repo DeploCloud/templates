@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Share screenshots and files with short links straight from ShareX and other upload tools, and shorten any URL.",
+  "category": "storage",
+  "developedBy": {
+    "label": "diced",
+    "url": "https://github.com/diced"
+  },
+  "links": {
+    "github": "https://github.com/diced/zipline",
+    "website": "https://zipline.diced.sh"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi screenshot e file con link brevi direttamente da ShareX e da altri strumenti di upload, e accorcia qualsiasi URL."
+    },
+    "es": {
+      "shortDescription": "Comparte capturas y archivos con enlaces cortos directamente desde ShareX y otras herramientas de subida, y acorta cualquier URL."
+    },
+    "de": {
+      "shortDescription": "Teile Screenshots und Dateien mit kurzen Links direkt aus ShareX und anderen Upload-Tools und kürze beliebige URLs."
+    },
+    "fr": {
+      "shortDescription": "Partagez captures d'écran et fichiers avec des liens courts directement depuis ShareX et d'autres outils d'envoi, et raccourcissez vos URL."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe capturas de tela e arquivos com links curtos direto do ShareX e de outras ferramentas de upload, e encurte qualquer URL."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Joomla te permite crear y mantener un sitio web: escribe artículos, organiza páginas y menús, gestiona usuarios y añade miles de extensiones y plantillas. El sitio se instala solo durante el primer arranque, así que está listo cuando abres la dirección. Adminístralo en /administrator, iniciando sesión como admin con la contraseña de las Variables de la App.

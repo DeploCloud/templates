@@ -1,0 +1,1 @@
+Kimai erfasst die Zeit, die du und dein Team für Kunden und Projekte aufwendet: Starte einen Timer oder fülle deinen Stundenzettel aus und mach aus den Stunden Berichte und Rechnungen. Es unterstützt viele Benutzer mit Rollen, Teams, Budgets und Exporten nach Excel, CSV und PDF. Melde dich als admin mit dem Passwort aus den Variablen der App an.

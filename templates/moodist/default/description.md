@@ -1,0 +1,1 @@
+Moodist plays calming background sounds, from rain and wind to cafés, trains and waves, that you can layer into your own mix. Save your favorite mixes as presets, use the Pomodoro and sleep timers, and jot ideas in the built-in notepad. There is nothing to set up and no account: your mixes and notes stay in your own browser.

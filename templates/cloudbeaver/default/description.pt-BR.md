@@ -1,0 +1,1 @@
+O CloudBeaver permite navegar, consultar e editar seus bancos de dados pelo navegador: PostgreSQL, MySQL, MariaDB, SQLite, SQL Server e muitos outros. Explore tabelas, rode SQL em um editor com autocompletar, edite linhas em uma grade e exporte os resultados. Entre como cbadmin com a senha das Variáveis do App e depois adicione as conexões com seus bancos de dados.

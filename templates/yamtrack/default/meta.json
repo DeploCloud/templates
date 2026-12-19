@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep track of the movies, shows, anime, games and books you watch, play and read, with progress, ratings and release alerts.",
+  "category": "media",
+  "developedBy": {
+    "label": "FuzzyGrim",
+    "url": "https://github.com/FuzzyGrim"
+  },
+  "links": {
+    "github": "https://github.com/FuzzyGrim/Yamtrack",
+    "docs": [
+      "https://fuzzygrim.github.io/Yamtrack/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di film, serie, anime, giochi e libri che guardi, giochi e leggi, con progressi, voti e avvisi sulle uscite."
+    },
+    "es": {
+      "shortDescription": "Lleva la cuenta de las películas, series, anime, juegos y libros que ves, juegas y lees, con progreso, notas y avisos de estrenos."
+    },
+    "de": {
+      "shortDescription": "Behalte Filme, Serien, Anime, Spiele und Bücher im Blick, die du schaust, spielst und liest, mit Fortschritt, Wertungen und Hinweisen."
+    },
+    "fr": {
+      "shortDescription": "Suivez les films, séries, animés, jeux et livres que vous regardez, jouez et lisez, avec progression, notes et alertes de sortie."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe os filmes, séries, animes, jogos e livros que você assiste, joga e lê, com progresso, notas e avisos de lançamentos."
+    }
+  }
+}

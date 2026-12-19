@@ -1,0 +1,1 @@
+wanderer reúne tus rutas al aire libre en un solo lugar: sube trazas GPX o dibuja nuevos recorridos en el mapa, añade fotos y notas, y busca o filtra todo lo que has caminado o pedaleado. Comparte rutas y listas con tus amigos, o mantenlas privadas. El registro está abierto: en la primera visita creas tu cuenta, y cualquiera que llegue a la dirección también puede crear una.

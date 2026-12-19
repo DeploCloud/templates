@@ -1,0 +1,1 @@
+Blinko ti permette di annotare idee al volo in brevi note a scheda con Markdown e tag, e le raccoglie in una cronologia facile da consultare. Attiva le funzioni AI opzionali nelle impostazioni per cercare e chattare con le tue note, usando una chiave del tuo provider AI. Alla prima apertura ti registri, e quel primo account diventa l'amministratore.

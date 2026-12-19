@@ -1,0 +1,1 @@
+O Kimai registra o tempo que você e sua equipe dedicam a clientes e projetos: inicie um cronômetro ou preencha sua folha de horas e depois transforme as horas em relatórios e faturas. Ele aceita muitos usuários com funções, equipes, orçamentos e exportação para Excel, CSV e PDF. Entre como admin com a senha das Variáveis do App.

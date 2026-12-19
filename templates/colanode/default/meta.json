@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat, write pages, build databases and share files with your team in one workspace that also works offline.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Colanode",
+    "url": "https://github.com/colanode"
+  },
+  "links": {
+    "github": "https://github.com/colanode/colanode",
+    "website": "https://colanode.com",
+    "docs": [
+      "https://colanode.com/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta, scrivi pagine, crea database e condividi file con il tuo team in un unico spazio che funziona anche offline."
+    },
+    "es": {
+      "shortDescription": "Chatea, escribe páginas, crea bases de datos y comparte archivos con tu equipo en un espacio que también funciona sin conexión."
+    },
+    "de": {
+      "shortDescription": "Chatte, schreibe Seiten, baue Datenbanken und teile Dateien mit deinem Team in einem Arbeitsbereich, der auch offline läuft."
+    },
+    "fr": {
+      "shortDescription": "Discutez, rédigez des pages, créez des bases de données et partagez des fichiers en équipe, même hors ligne."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse, escreva páginas, crie bancos de dados e compartilhe arquivos com sua equipe em um espaço que funciona offline."
+    }
+  }
+}

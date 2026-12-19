@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize your tasks, projects, notes and recurring to-dos in one place, synced to your calendar apps.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Chris Veleris",
+    "url": "https://github.com/chrisvel"
+  },
+  "links": {
+    "github": "https://github.com/chrisvel/tududi",
+    "website": "https://tududi.com/",
+    "docs": [
+      "https://docs.tududi.com/getting-started/first-steps"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza attività, progetti, note e impegni ricorrenti in un unico posto, sincronizzati con le tue app di calendario."
+    },
+    "es": {
+      "shortDescription": "Organiza tus tareas, proyectos, notas y pendientes recurrentes en un solo lugar, sincronizados con tus apps de calendario."
+    },
+    "de": {
+      "shortDescription": "Organisiere Aufgaben, Projekte, Notizen und wiederkehrende To-dos an einem Ort, synchron mit deinen Kalender-Apps."
+    },
+    "fr": {
+      "shortDescription": "Organisez vos tâches, projets, notes et rappels récurrents au même endroit, synchronisés avec vos apps de calendrier."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize tarefas, projetos, notas e pendências recorrentes em um só lugar, sincronizados com seus apps de calendário."
+    }
+  }
+}

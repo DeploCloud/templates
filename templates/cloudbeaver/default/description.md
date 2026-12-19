@@ -1,0 +1,1 @@
+CloudBeaver lets you browse, query and edit your databases from the browser: PostgreSQL, MySQL, MariaDB, SQLite, SQL Server and many more. Explore tables, run SQL in an editor with autocomplete, edit rows in a grid and export the results. Sign in as cbadmin with the password from the App's Variables, then add your database connections.

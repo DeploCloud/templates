@@ -1,0 +1,27 @@
+services:
+  versitygw:
+    image: ghcr.io/versity/versitygw:v1.12.0@sha256:6c597c8e9f7aa4ea25ebc1c414349949d1b385a08eac84705e1ec2a876bb8158
+    restart: unless-stopped
+    expose:
+      - 7070
+      - 8080
+    environment:
+      ROOT_ACCESS_KEY: ${ROOT_ACCESS_KEY}
+      ROOT_SECRET_KEY: ${ROOT_SECRET_KEY}
+      VGW_BACKEND: posix
+      VGW_BACKEND_ARGS: /data/s3
+      VGW_PORT: ":7070"
+      VGW_IAM_DIR: /data/iam
+      VGW_VERSIONING_DIR: /data/versioning
+      VGW_WEBUI_PORT: ":8080"
+      VGW_WEBUI_GATEWAYS: ${VGW_WEBUI_GATEWAYS}
+      VGW_CORS_ALLOW_ORIGIN: ${VGW_CORS_ALLOW_ORIGIN}
+    volumes:
+      - versitygw-s3:/data/s3
+      - versitygw-versioning:/data/versioning
+      - versitygw-iam:/data/iam
+
+volumes:
+  versitygw-s3: {}
+  versitygw-versioning: {}
+  versitygw-iam: {}

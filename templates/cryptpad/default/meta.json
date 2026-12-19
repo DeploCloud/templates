@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Write, plan and share documents, boards and forms with your team, all encrypted end to end.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "XWiki CryptPad Team",
+    "url": "https://github.com/cryptpad"
+  },
+  "links": {
+    "github": "https://github.com/cryptpad/cryptpad",
+    "website": "https://cryptpad.org",
+    "docs": [
+      "https://docs.cryptpad.org/en/user_guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi, pianifica e condividi documenti, bacheche e moduli con il tuo team, tutto cifrato end-to-end."
+    },
+    "es": {
+      "shortDescription": "Escribe, planifica y comparte documentos, tableros y formularios con tu equipo, todo cifrado de extremo a extremo."
+    },
+    "de": {
+      "shortDescription": "Schreibe, plane und teile Dokumente, Boards und Formulare mit deinem Team, alles Ende-zu-Ende-verschlüsselt."
+    },
+    "fr": {
+      "shortDescription": "Rédigez, planifiez et partagez documents, tableaux et formulaires avec votre équipe, le tout chiffré de bout en bout."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva, planeje e compartilhe documentos, quadros e formulários com sua equipe, tudo com criptografia de ponta a ponta."
+    }
+  }
+}

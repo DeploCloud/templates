@@ -1,0 +1,1 @@
+wanderer keeps your outdoor trails in one place: upload GPX tracks or draw new routes on the map, add photos and notes, and search or filter everything you have walked or ridden. Share trails and lists with friends, or keep them private. Sign-ups are open: on first visit you create your account, and anyone who can reach the address can create one too.

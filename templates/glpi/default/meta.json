@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track your company's devices, software and licences, and run a help desk for your team's tickets.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "GLPI Project",
+    "url": "https://github.com/glpi-project"
+  },
+  "links": {
+    "github": "https://github.com/glpi-project/glpi",
+    "website": "https://glpi-project.org",
+    "docs": [
+      "https://glpi-user-documentation.readthedocs.io/en/latest/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di dispositivi, software e licenze dell'azienda e gestisci un help desk per i ticket del tuo team."
+    },
+    "es": {
+      "shortDescription": "Controla los equipos, el software y las licencias de tu empresa, y gestiona un help desk para los tickets de tu equipo."
+    },
+    "de": {
+      "shortDescription": "Behalte Geräte, Software und Lizenzen deiner Firma im Blick und betreibe einen Helpdesk für die Tickets deines Teams."
+    },
+    "fr": {
+      "shortDescription": "Suivez les appareils, logiciels et licences de votre entreprise, et gérez un service d'assistance pour les tickets de votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe os equipamentos, softwares e licenças da sua empresa e mantenha um help desk para os chamados do seu time."
+    }
+  }
+}

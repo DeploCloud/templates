@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share grocery lists, recipes and a weekly meal plan with everyone in your household, synced live across phones and browsers.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Tom Bursch",
+    "url": "https://github.com/TomBursch"
+  },
+  "links": {
+    "github": "https://github.com/TomBursch/kitchenowl",
+    "website": "https://kitchenowl.org/",
+    "docs": [
+      "https://docs.kitchenowl.org/latest/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi liste della spesa, ricette e un piano pasti settimanale con tutta la famiglia, sincronizzati su telefoni e browser."
+    },
+    "es": {
+      "shortDescription": "Comparte listas de la compra, recetas y un plan semanal de comidas con todo tu hogar, sincronizados en móviles y navegadores."
+    },
+    "de": {
+      "shortDescription": "Teile Einkaufslisten, Rezepte und einen Wochenplan für Mahlzeiten mit deinem Haushalt, live synchronisiert auf Handys und Browsern."
+    },
+    "fr": {
+      "shortDescription": "Partagez listes de courses, recettes et menus de la semaine avec tout votre foyer, synchronisés en direct sur mobiles et navigateurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe listas de compras, receitas e um cardápio semanal com toda a sua casa, sincronizados ao vivo em celulares e navegadores."
+    }
+  }
+}

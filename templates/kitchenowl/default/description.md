@@ -1,0 +1,1 @@
+KitchenOwl keeps your household's grocery list, recipes and meal plan in one place, updated live for everyone in the browser or the KitchenOwl apps. Add items in a tap, import recipes from the web, plan the week's meals and split shared expenses. Open the address right after deploying: the first account you create becomes the administrator, who then adds the other members.

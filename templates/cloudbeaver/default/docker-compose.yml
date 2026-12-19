@@ -1,0 +1,17 @@
+services:
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:26.3.0@sha256:a5a7db2e9c0b7c657a148d97af1db8391f741124759278d8602f8ba4f4b636a0
+    restart: unless-stopped
+    expose:
+      - 8978
+    environment:
+      CB_SERVER_NAME: ${CB_SERVER_NAME}
+      CB_ADMIN_NAME: ${CB_ADMIN_NAME}
+      CB_ADMIN_PASSWORD: ${CB_ADMIN_PASSWORD}
+      CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED: ${CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED}
+      CLOUDBEAVER_APP_FORWARD_PROXY: ${CLOUDBEAVER_APP_FORWARD_PROXY}
+    volumes:
+      - cloudbeaver-workspace:/opt/cloudbeaver/workspace
+
+volumes:
+  cloudbeaver-workspace: {}

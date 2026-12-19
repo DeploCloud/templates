@@ -1,0 +1,48 @@
+services:
+  stemdeck:
+    image: ghcr.io/stemdeckapp/stemdeck:0.22.6@sha256:4625e75b2c65c69ecfa3fdc243950db298ab88ebcc3a899e7d6b68c2a4bd1728
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      # Settings, logs and extra models live beside the Demucs weights in /cache.
+      STEMDECK_DATA_DIR: /cache
+      STEMDECK_JOBS_DIR: /app/jobs
+      STEMDECK_PERSIST_LIBRARY: ${STEMDECK_PERSIST_LIBRARY}
+      STEMDECK_MAX_DURATION_SEC: ${STEMDECK_MAX_DURATION_SEC}
+      STEMDECK_MAX_PENDING_JOBS: ${STEMDECK_MAX_PENDING_JOBS}
+      STEMDECK_STEM_FORMAT: ${STEMDECK_STEM_FORMAT}
+      STEMDECK_IDLE_UNLOAD_MINUTES: ${STEMDECK_IDLE_UNLOAD_MINUTES}
+    volumes:
+      - stemdeck-jobs:/app/jobs
+      - stemdeck-cache:/cache
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # StemDeck has no sign-in of its own, so this gate asks for the password first.
+  # It also tells StemDeck the page is on https, which its audio features require.
+  stemdeck-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy stemdeck:8000 {\n\t\theader_up X-Forwarded-Proto https\n\t}\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      stemdeck:
+        condition: service_healthy
+
+volumes:
+  stemdeck-jobs: {}
+  stemdeck-cache: {}

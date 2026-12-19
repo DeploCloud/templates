@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Build a website of any size, from a blog to a large site with many editors, extended by thousands of free modules.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Drupal",
+    "url": "https://www.drupal.org/"
+  },
+  "links": {
+    "github": "https://github.com/drupal/drupal",
+    "website": "https://www.drupal.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea un sito web di ogni dimensione, da un blog a un grande sito con molti redattori, esteso da migliaia di moduli gratuiti."
+    },
+    "es": {
+      "shortDescription": "Crea un sitio web de cualquier tamaño, desde un blog hasta un gran sitio con muchos editores, ampliable con miles de módulos."
+    },
+    "de": {
+      "shortDescription": "Baue eine Website jeder Größe, vom Blog bis zur großen Seite mit vielen Redakteuren, erweiterbar mit Tausenden Modulen."
+    },
+    "fr": {
+      "shortDescription": "Créez un site web de toute taille, du blog au grand site à plusieurs rédacteurs, enrichi par des milliers de modules gratuits."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie um site de qualquer tamanho, de um blog a um grande site com muitos editores, ampliado por milhares de módulos gratuitos."
+    }
+  }
+}

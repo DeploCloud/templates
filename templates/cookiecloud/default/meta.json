@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your browser logins in sync across browsers and devices, encrypted before they leave your browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "easychen",
+    "url": "https://github.com/easychen"
+  },
+  "links": {
+    "github": "https://github.com/easychen/CookieCloud",
+    "website": "https://cc.ft07.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Mantieni sincronizzati gli accessi del browser tra browser e dispositivi, cifrati prima che lascino il tuo browser."
+    },
+    "es": {
+      "shortDescription": "Mantén sincronizados los inicios de sesión de tu navegador entre navegadores y dispositivos, cifrados antes de salir de él."
+    },
+    "de": {
+      "shortDescription": "Halte deine Browser-Anmeldungen über Browser und Geräte hinweg synchron, verschlüsselt, bevor sie deinen Browser verlassen."
+    },
+    "fr": {
+      "shortDescription": "Gardez les connexions de votre navigateur synchronisées entre navigateurs et appareils, chiffrées avant de quitter votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Mantenha os logins do navegador sincronizados entre navegadores e dispositivos, criptografados antes de sair do seu navegador."
+    }
+  }
+}

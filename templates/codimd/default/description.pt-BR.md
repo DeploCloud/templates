@@ -1,0 +1,1 @@
+CodiMD é um editor de markdown compartilhado onde sua equipe escreve notas, documentos e apresentações em conjunto e vê cada alteração enquanto ela é digitada. Compartilhe uma nota por link, defina quem pode ler ou editar e arraste imagens direto para a página. No primeiro acesso, cadastre-se com seu e-mail e uma senha; qualquer pessoa que acesse o endereço pode fazer o mesmo.

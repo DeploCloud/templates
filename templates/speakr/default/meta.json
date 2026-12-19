@@ -1,0 +1,70 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn meetings and voice notes into searchable transcripts with speaker names, summaries and answers to your questions.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Murtaza Nasir",
+    "url": "https://github.com/murtaza-nasir"
+  },
+  "links": {
+    "github": "https://github.com/murtaza-nasir/speakr",
+    "docs": [
+      "https://murtaza-nasir.github.io/speakr/user-guide/"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "OPENAI_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com, under API keys.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma riunioni e note vocali in trascrizioni ricercabili, con i nomi di chi parla, riassunti e risposte alle tue domande.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com, nella sezione API keys."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Convierte reuniones y notas de voz en transcripciones con quién habla, resúmenes y respuestas a tus preguntas.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clave API de OpenAI",
+          "help": "Crea una en platform.openai.com, en la sección API keys."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Mach aus Meetings und Sprachnotizen durchsuchbare Transkripte mit Sprechern, Zusammenfassungen und Antworten auf deine Fragen.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Transformez réunions et notes vocales en transcriptions avec les intervenants, des résumés et des réponses à vos questions.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clé API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, dans la rubrique API keys."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme reuniões e notas de voz em transcrições pesquisáveis, com quem falou, resumos e respostas às suas perguntas.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys."
+        }
+      }
+    }
+  }
+}

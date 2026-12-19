@@ -1,0 +1,1 @@
+Flatnotes is a simple notebook for your browser. Write in a clean editor with Markdown or a visual mode, organize notes with tags, and find anything in seconds with full-text search. Every note is kept as a plain Markdown file, so your notes never get locked inside the app. Sign in as admin with the password from the App's Variables.

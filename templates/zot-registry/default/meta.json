@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your team's app images in a private registry of your own, with a web page to browse and search them.",
+  "category": "development",
+  "developedBy": {
+    "label": "Project zot",
+    "url": "https://github.com/project-zot"
+  },
+  "links": {
+    "github": "https://github.com/project-zot/zot",
+    "website": "https://zotregistry.dev",
+    "docs": [
+      "https://zotregistry.dev/latest/user-guides/user-guide-gui/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni le immagini delle app del tuo team in un registro privato tutto tuo, con una pagina web per sfogliarle e cercarle."
+    },
+    "es": {
+      "shortDescription": "Guarda las imágenes de las apps de tu equipo en tu propio registro privado, con una página web para explorarlas y buscarlas."
+    },
+    "de": {
+      "shortDescription": "Bewahre die App-Images deines Teams in deiner eigenen privaten Registry auf, mit einer Webseite zum Durchsuchen."
+    },
+    "fr": {
+      "shortDescription": "Gardez les images des apps de votre équipe dans votre propre registre privé, avec une page web pour les parcourir et les rechercher."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde as imagens dos apps da sua equipe em um registro privado só seu, com uma página web para navegar e buscar."
+    }
+  }
+}

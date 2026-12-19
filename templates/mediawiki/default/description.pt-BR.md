@@ -1,0 +1,1 @@
+O MediaWiki é o software wiki por trás da Wikipédia: escreva páginas e ligue umas às outras, acompanhe cada alteração com o histórico completo, envie imagens e organize o conhecimento com categorias e predefinições. Ele já está pronto para usar na primeira visita, sem assistente de configuração. Entre como Admin com a senha das Variáveis do App.

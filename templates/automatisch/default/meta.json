@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Automate the work between your apps: when something happens in one, take action in the others without code.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Automatisch",
+    "url": "https://github.com/automatisch"
+  },
+  "links": {
+    "github": "https://github.com/automatisch/automatisch",
+    "website": "https://automatisch.io",
+    "docs": [
+      "https://automatisch.io/docs/guide/key-concepts"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Automatizza il lavoro tra le tue app: quando succede qualcosa in una, esegui azioni nelle altre senza codice."
+    },
+    "es": {
+      "shortDescription": "Automatiza el trabajo entre tus apps: cuando algo pasa en una, realiza acciones en las demás sin código."
+    },
+    "de": {
+      "shortDescription": "Automatisiere die Arbeit zwischen deinen Apps: Passiert in einer etwas, folgen Aktionen in den anderen, ohne Code."
+    },
+    "fr": {
+      "shortDescription": "Automatisez le travail entre vos apps : quand quelque chose se passe dans l'une, agissez dans les autres sans code."
+    },
+    "pt-BR": {
+      "shortDescription": "Automatize o trabalho entre seus apps: quando algo acontece em um, execute ações nos outros sem código."
+    }
+  }
+}

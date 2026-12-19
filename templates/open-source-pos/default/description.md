@@ -1,0 +1,1 @@
+Open Source Point of Sale runs the till and the stockroom of a shop from any browser. Ring up sales and returns, receive stock, print receipts and invoices, manage customers and gift cards, and follow everything in daily reports. On the first visit, click Initialize to prepare the database, then sign in as admin with the password from the App's Variables.

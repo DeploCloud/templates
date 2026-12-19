@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open your own online store with a product catalog, cart, checkout and an admin panel to manage orders.",
+  "category": "other",
+  "developedBy": {
+    "label": "EverShop",
+    "url": "https://github.com/evershopcommerce"
+  },
+  "links": {
+    "github": "https://github.com/evershopcommerce/evershop",
+    "website": "https://evershop.io/",
+    "docs": [
+      "https://evershop.io/docs/user-guide"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri il tuo negozio online con catalogo prodotti, carrello, pagamento e un pannello per gestire gli ordini."
+    },
+    "es": {
+      "shortDescription": "Abre tu propia tienda online con catálogo de productos, carrito, pago y un panel para gestionar los pedidos."
+    },
+    "de": {
+      "shortDescription": "Eröffne deinen eigenen Onlineshop mit Produktkatalog, Warenkorb, Kasse und einem Adminbereich für deine Bestellungen."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez votre propre boutique en ligne avec catalogue, panier, paiement et un panneau pour gérer les commandes."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra sua própria loja virtual com catálogo de produtos, carrinho, checkout e um painel para gerenciar os pedidos."
+    }
+  }
+}

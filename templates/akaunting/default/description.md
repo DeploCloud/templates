@@ -1,0 +1,1 @@
+Akaunting is online accounting for small businesses and freelancers. Send invoices and get paid, record bills and expenses, reconcile your bank accounts, handle taxes and see where your money goes in clear reports. Sign in with the email admin@example.com and the password from the App's Variables, then a short wizard asks for your company details.

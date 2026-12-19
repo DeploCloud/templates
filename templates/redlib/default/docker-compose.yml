@@ -1,0 +1,36 @@
+services:
+  redlib:
+    image: quay.io/redlib/redlib:sha-ba116c1@sha256:37f624d87ce6cdd90d945af3688fdf0c195a0251d3b5ba62047792e8be2390df
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    environment:
+      REDLIB_ROBOTS_DISABLE_INDEXING: ${REDLIB_ROBOTS_DISABLE_INDEXING}
+      REDLIB_FULL_URL: ${REDLIB_FULL_URL}
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "--tries=1", "http://localhost:8080/settings"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Redlib has no sign-in and fetches every page for its visitors, so this gate asks for the password first.
+  redlib-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8081
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8081 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy redlib:8080\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      redlib:
+        condition: service_healthy

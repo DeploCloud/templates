@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, compare and touch up your photos in the full nomacs image viewer, right in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "nomacs",
+    "url": "https://github.com/nomacs"
+  },
+  "links": {
+    "github": "https://github.com/nomacs/nomacs",
+    "website": "https://nomacs.org/",
+    "docs": [
+      "https://nomacs.org/docs/getting-started/introduction/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, confronta e ritocca le tue foto con il visualizzatore di immagini nomacs completo, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Explora, compara y retoca tus fotos con el visor de imágenes nomacs completo, directamente en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, vergleiche und bearbeite deine Fotos im kompletten Bildbetrachter nomacs, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, comparez et retouchez vos photos avec la visionneuse d'images nomacs complète, directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, compare e retoque suas fotos com o visualizador de imagens nomacs completo, direto no navegador."
+    }
+  }
+}

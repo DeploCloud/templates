@@ -1,0 +1,1 @@
+O Mongo Express oferece um banco de dados MongoDB junto com uma página web simples para gerenciá-lo. Crie bancos e coleções, navegue, pesquise, adicione e edite documentos, e importe ou exporte dados, tudo pelo navegador. Seus outros Apps também podem guardar dados neste banco. Entre como admin com a senha das Variáveis do App.

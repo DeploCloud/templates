@@ -1,0 +1,1 @@
+O Joomla permite criar e manter um site: escreva artigos, organize páginas e menus, gerencie usuários e adicione milhares de extensões e templates. O site é instalado sozinho na primeira inicialização, então já está pronto quando você abre o endereço. Gerencie em /administrator, entrando como admin com a senha das Variáveis do App.

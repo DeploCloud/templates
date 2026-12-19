@@ -1,0 +1,1 @@
+Joomla lets you build and run a website: write articles, arrange pages and menus, manage users and add thousands of extensions and templates. The site is installed on its own during the first start, so it is ready when you open the address. Manage it at /administrator, signing in as admin with the password from the App's Variables.

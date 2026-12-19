@@ -1,0 +1,1 @@
+tududi mantiene ordenadas tus tareas, proyectos, notas y etiquetas por áreas de tu vida, con tareas recurrentes para lo que haces cada semana. Planifica tu día desde la vista Today y sincroniza las tareas con tus apps de calendario y de pendientes mediante CalDAV. Inicia sesión como admin@example.com con la contraseña de las Variables de la App.

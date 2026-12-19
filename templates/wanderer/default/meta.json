@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Plan, record and share your hikes, rides and other outdoor trails on a map, with photos and a searchable trail list.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "open-wanderer",
+    "url": "https://github.com/open-wanderer"
+  },
+  "links": {
+    "github": "https://github.com/open-wanderer/wanderer",
+    "website": "https://wanderer.to",
+    "docs": [
+      "https://wanderer.to/use/create-a-trail"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Pianifica, registra e condividi escursioni, giri in bici e altri percorsi all'aperto su una mappa, con foto e un elenco ricercabile."
+    },
+    "es": {
+      "shortDescription": "Planifica, registra y comparte tus rutas de senderismo, bici y otras salidas al aire libre en un mapa, con fotos y búsqueda."
+    },
+    "de": {
+      "shortDescription": "Plane, erfasse und teile deine Wanderungen, Radtouren und andere Outdoor-Routen auf einer Karte, mit Fotos und Suche."
+    },
+    "fr": {
+      "shortDescription": "Planifiez, enregistrez et partagez vos randonnées, sorties à vélo et autres parcours en plein air sur une carte, avec photos."
+    },
+    "pt-BR": {
+      "shortDescription": "Planeje, registre e compartilhe suas trilhas, pedaladas e outros percursos ao ar livre em um mapa, com fotos e busca."
+    }
+  }
+}

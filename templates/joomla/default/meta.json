@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Build a website with pages, menus, articles and extensions, managed from an easy admin area.",
+  "category": "cms",
+  "developedBy": {
+    "label": "Joomla! Project",
+    "url": "https://www.joomla.org/"
+  },
+  "links": {
+    "github": "https://github.com/joomla/joomla-cms",
+    "website": "https://www.joomla.org/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea un sito web con pagine, menu, articoli ed estensioni, gestito da un'area di amministrazione semplice."
+    },
+    "es": {
+      "shortDescription": "Crea un sitio web con páginas, menús, artículos y extensiones, gestionado desde un área de administración sencilla."
+    },
+    "de": {
+      "shortDescription": "Baue eine Website mit Seiten, Menüs, Beiträgen und Erweiterungen, verwaltet über einen einfachen Adminbereich."
+    },
+    "fr": {
+      "shortDescription": "Créez un site web avec pages, menus, articles et extensions, géré depuis un espace d'administration simple."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie um site com páginas, menus, artigos e extensões, gerenciado por uma área administrativa simples."
+    }
+  }
+}

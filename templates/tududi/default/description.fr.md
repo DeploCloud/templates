@@ -1,0 +1,1 @@
+tududi range vos tâches, projets, notes et étiquettes par domaines de votre vie, avec des tâches récurrentes pour ce que vous faites chaque semaine. Planifiez votre journée depuis la vue Today et synchronisez vos tâches avec vos apps de calendrier et de tâches via CalDAV. Connectez-vous en tant qu'admin@example.com avec le mot de passe indiqué dans les Variables de l'App.

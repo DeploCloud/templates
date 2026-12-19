@@ -1,0 +1,1 @@
+Lychee bewahrt deine Fotos in einer eigenen, privaten Galerie auf. Lade Bilder im Browser hoch, sortiere sie in Alben, sieh, wo und wann sie aufgenommen wurden, und teile ein Album oder ein einzelnes Foto per Link. Beim ersten Besuch legst du das Administratorkonto an.

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Let your family and friends request movies, shows and music for your Plex, Emby or Jellyfin library, and approve them in one place.",
+  "category": "media",
+  "developedBy": {
+    "label": "Ombi",
+    "url": "https://github.com/Ombi-app"
+  },
+  "links": {
+    "github": "https://github.com/Ombi-app/Ombi",
+    "website": "https://ombi.io",
+    "docs": [
+      "https://docs.ombi.app/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai richiedere a famiglia e amici film, serie e musica per la tua libreria Plex, Emby o Jellyfin, e approvali in un unico posto."
+    },
+    "es": {
+      "shortDescription": "Deja que tu familia y tus amigos pidan películas, series y música para tu biblioteca de Plex, Emby o Jellyfin, y apruébalas en un lugar."
+    },
+    "de": {
+      "shortDescription": "Lass Familie und Freunde Filme, Serien und Musik für deine Plex-, Emby- oder Jellyfin-Bibliothek wünschen und gib sie an einem Ort frei."
+    },
+    "fr": {
+      "shortDescription": "Laissez vos proches demander films, séries et musique pour votre bibliothèque Plex, Emby ou Jellyfin, et validez-les en un seul endroit."
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe sua família e amigos pedirem filmes, séries e músicas para sua biblioteca Plex, Emby ou Jellyfin, e aprove tudo em um só lugar."
+    }
+  }
+}

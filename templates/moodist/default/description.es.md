@@ -1,0 +1,1 @@
+Moodist reproduce sonidos de fondo relajantes, desde lluvia y viento hasta cafeterías, trenes y olas, que puedes combinar en tu propia mezcla. Guarda tus mezclas favoritas como ajustes, usa el temporizador Pomodoro y el de sueño, y apunta ideas en el bloc de notas integrado. No hay nada que configurar ni cuentas: tus mezclas y notas se quedan en tu propio navegador.

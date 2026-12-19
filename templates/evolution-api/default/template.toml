@@ -1,0 +1,38 @@
+[variables]
+db_password = "${password:32}"
+api_key = "${password:40}"
+
+[config]
+
+[[config.domains]]
+serviceName = "evolution-api-web"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = """
+{
+	admin off
+	auto_https off
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+:80 {
+	@page {
+		path /
+		header Accept *text/html*
+	}
+	redir @page /manager/ 302
+	reverse_proxy evolution-api:8080
+}
+"""
+
+[config.env]
+SERVER_URL = "https://${domain}"
+AUTHENTICATION_API_KEY = "${api_key}"
+DB_NAME = "evolution"
+DB_USER = "evolution"
+DB_PASSWORD = "${db_password}"

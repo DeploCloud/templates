@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, query and edit PostgreSQL, MySQL and many other databases from your browser, with a full SQL editor.",
+  "category": "database",
+  "developedBy": {
+    "label": "DBeaver",
+    "url": "https://dbeaver.com/"
+  },
+  "links": {
+    "github": "https://github.com/dbeaver/cloudbeaver",
+    "website": "https://dbeaver.com/",
+    "docs": [
+      "https://dbeaver.com/docs/cloudbeaver/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esplora, interroga e modifica PostgreSQL, MySQL e molti altri database dal browser, con un editor SQL completo."
+    },
+    "es": {
+      "shortDescription": "Explora, consulta y edita PostgreSQL, MySQL y muchas otras bases de datos desde tu navegador, con un editor SQL completo."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, frage ab und bearbeite PostgreSQL, MySQL und viele andere Datenbanken im Browser, mit vollem SQL-Editor."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, interrogez et modifiez PostgreSQL, MySQL et bien d'autres bases depuis votre navigateur, avec un éditeur SQL complet."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, consulte e edite PostgreSQL, MySQL e muitos outros bancos de dados no navegador, com um editor SQL completo."
+    }
+  }
+}

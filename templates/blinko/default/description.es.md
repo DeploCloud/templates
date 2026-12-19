@@ -1,0 +1,1 @@
+Blinko te permite apuntar ideas rápidas como notas breves en forma de tarjeta, con Markdown y etiquetas, y las guarda en una línea de tiempo fácil de buscar. Activa las funciones de IA opcionales en los ajustes para buscar y chatear con tus notas, usando una clave de tu propio proveedor de IA. En la primera visita te registras, y esa primera cuenta pasa a ser la de administrador.

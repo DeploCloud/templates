@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse, query and manage your PostgreSQL databases from the browser, with a query editor, table viewer and backups.",
+  "category": "database",
+  "developedBy": {
+    "label": "pgAdmin Development Team",
+    "url": "https://github.com/pgadmin-org"
+  },
+  "links": {
+    "github": "https://github.com/pgadmin-org/pgadmin4",
+    "website": "https://www.pgadmin.org",
+    "docs": [
+      "https://www.pgadmin.org/docs/pgadmin4/latest/getting_started.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia, interroga e gestisci i tuoi database PostgreSQL dal browser, con editor di query, visualizzatore di tabelle e backup."
+    },
+    "es": {
+      "shortDescription": "Explora, consulta y gestiona tus bases de datos PostgreSQL desde el navegador, con editor de consultas, visor de tablas y copias."
+    },
+    "de": {
+      "shortDescription": "Durchsuche, frage ab und verwalte deine PostgreSQL-Datenbanken im Browser, mit Abfrage-Editor, Tabellenansicht und Backups."
+    },
+    "fr": {
+      "shortDescription": "Parcourez, interrogez et gérez vos bases PostgreSQL depuis le navigateur, avec éditeur de requêtes, vue des tables et sauvegardes."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue, consulte e gerencie seus bancos PostgreSQL pelo navegador, com editor de consultas, visualizador de tabelas e backups."
+    }
+  }
+}

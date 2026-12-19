@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn text into speech, clone voices, transcribe recordings and split songs into parts, all on your own server.",
+  "category": "ai",
+  "developedBy": {
+    "label": "0xShug0",
+    "url": "https://github.com/0xShug0"
+  },
+  "links": {
+    "github": "https://github.com/0xShug0/audio.cpp",
+    "docs": [
+      "https://github.com/0xShug0/audio.cpp/blob/main/webui/README.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma testo in voce, clona voci, trascrivi registrazioni e separa le canzoni in tracce, sul tuo server."
+    },
+    "es": {
+      "shortDescription": "Convierte texto en voz, clona voces, transcribe grabaciones y separa canciones en pistas, en tu propio servidor."
+    },
+    "de": {
+      "shortDescription": "Wandle Text in Sprache, klone Stimmen, transkribiere Aufnahmen und zerlege Songs in Spuren, auf deinem Server."
+    },
+    "fr": {
+      "shortDescription": "Transformez du texte en voix, clonez des voix, transcrivez des enregistrements et séparez les pistes d'un morceau."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme texto em voz, clone vozes, transcreva gravações e separe músicas em faixas, no seu próprio servidor."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Read Reddit in a fast, private page with no ads, no tracking and no app prompts, fetched for you so Reddit never sees your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Redlib",
+    "url": "https://github.com/redlib-org"
+  },
+  "links": {
+    "github": "https://github.com/redlib-org/redlib"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi Reddit in una pagina veloce e privata, senza pubblicità né tracciamento, caricata per te così Reddit non vede il tuo browser."
+    },
+    "es": {
+      "shortDescription": "Lee Reddit en una página rápida y privada, sin anuncios ni rastreo, cargada por ti para que Reddit nunca vea tu navegador."
+    },
+    "de": {
+      "shortDescription": "Lies Reddit auf einer schnellen, privaten Seite ohne Werbung und Tracking, für dich abgerufen, damit Reddit deinen Browser nie sieht."
+    },
+    "fr": {
+      "shortDescription": "Lisez Reddit sur une page rapide et privée, sans publicité ni pistage, chargée pour vous afin que Reddit ne voie jamais votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia o Reddit em uma página rápida e privada, sem anúncios nem rastreamento, carregada por você para o Reddit nunca ver seu navegador."
+    }
+  }
+}

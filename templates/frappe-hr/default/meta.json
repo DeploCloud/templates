@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Manage employees, leave, attendance, expense claims and payroll for your whole team in one HR app.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Frappe",
+    "url": "https://github.com/frappe"
+  },
+  "links": {
+    "github": "https://github.com/frappe/hrms",
+    "website": "https://frappe.io/hr",
+    "docs": [
+      "https://docs.frappe.io/hr/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci dipendenti, ferie, presenze, note spese e buste paga di tutto il team in un'unica app per le risorse umane."
+    },
+    "es": {
+      "shortDescription": "Gestiona empleados, vacaciones, asistencia, gastos y nómina de todo tu equipo en una sola app de recursos humanos."
+    },
+    "de": {
+      "shortDescription": "Verwalte Mitarbeitende, Urlaub, Anwesenheit, Spesen und Gehaltsabrechnung deines ganzen Teams in einer HR-App."
+    },
+    "fr": {
+      "shortDescription": "Gérez les employés, les congés, les présences, les notes de frais et la paie de toute votre équipe dans une seule app RH."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie funcionários, férias, frequência, reembolsos e folha de pagamento de toda a equipe em um só aplicativo de RH."
+    }
+  }
+}

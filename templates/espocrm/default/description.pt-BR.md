@@ -1,0 +1,1 @@
+O EspoCRM reúne o relacionamento com seus clientes em um só lugar: leads, contatos, empresas, oportunidades e chamados de suporte, com e-mail, agendas, tarefas e relatórios para toda a equipe. As mudanças aparecem ao vivo para todos, e você pode adicionar seus próprios campos e layouts sem escrever código. Entre como admin com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+MediaWiki is the wiki software behind Wikipedia: write and link pages together, track every change with full history, upload images and organise knowledge with categories and templates. It is ready to use on the first visit, with no setup wizard. Sign in as Admin with the password from the App's Variables.

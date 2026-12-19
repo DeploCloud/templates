@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run the till and stock of your shop from the browser, with sales, receipts, invoices, customers and daily reports.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Open Source Point of Sale",
+    "url": "https://github.com/opensourcepos"
+  },
+  "links": {
+    "github": "https://github.com/opensourcepos/opensourcepos",
+    "website": "https://opensourcepos.org/",
+    "docs": [
+      "https://github.com/opensourcepos/opensourcepos/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci cassa e magazzino del tuo negozio dal browser, con vendite, scontrini, fatture, clienti e report giornalieri."
+    },
+    "es": {
+      "shortDescription": "Lleva la caja y el inventario de tu tienda desde el navegador, con ventas, tickets, facturas, clientes e informes diarios."
+    },
+    "de": {
+      "shortDescription": "Führe Kasse und Lager deines Ladens im Browser, mit Verkäufen, Belegen, Rechnungen, Kunden und täglichen Berichten."
+    },
+    "fr": {
+      "shortDescription": "Gérez la caisse et le stock de votre magasin depuis le navigateur : ventes, tickets, factures, clients et rapports quotidiens."
+    },
+    "pt-BR": {
+      "shortDescription": "Controle o caixa e o estoque da sua loja pelo navegador, com vendas, recibos, notas, clientes e relatórios diários."
+    }
+  }
+}

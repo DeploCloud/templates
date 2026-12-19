@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send your own push notifications to your iPhone from scripts, apps and AI agents with a simple link, through the Bark app.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Finb",
+    "url": "https://github.com/Finb"
+  },
+  "links": {
+    "github": "https://github.com/Finb/bark-server",
+    "website": "https://bark.day.app",
+    "docs": [
+      "https://bark.day.app/#/en-us/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia notifiche push personalizzate al tuo iPhone da script, app e agenti AI con un semplice link, tramite l'app Bark."
+    },
+    "es": {
+      "shortDescription": "Envía tus propias notificaciones push a tu iPhone desde scripts, apps y agentes de IA con un simple enlace, con la app Bark."
+    },
+    "de": {
+      "shortDescription": "Schicke eigene Push-Benachrichtigungen an dein iPhone, aus Skripten, Apps und KI-Agenten per einfachem Link, über die Bark-App."
+    },
+    "fr": {
+      "shortDescription": "Envoyez vos propres notifications push sur votre iPhone depuis des scripts, des applis et des agents IA avec un lien, via Bark."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie suas próprias notificações push para o seu iPhone a partir de scripts, apps e agentes de IA com um link, pelo app Bark."
+    }
+  }
+}

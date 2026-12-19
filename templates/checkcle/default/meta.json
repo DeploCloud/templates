@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Know the moment your sites, servers or certificates have a problem, and keep your users informed with a status page.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Operacle",
+    "url": "https://github.com/operacle"
+  },
+  "links": {
+    "github": "https://github.com/operacle/checkcle",
+    "docs": [
+      "https://docs.checkcle.io"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scopri subito quando siti, server o certificati hanno un problema e tieni informati i tuoi utenti con una pagina di stato."
+    },
+    "es": {
+      "shortDescription": "Entérate al momento cuando tus sitios, servidores o certificados fallan, y mantén informados a tus usuarios con una página de estado."
+    },
+    "de": {
+      "shortDescription": "Erfahre sofort, wenn deine Websites, Server oder Zertifikate ein Problem haben, und informiere deine Nutzer mit einer Statusseite."
+    },
+    "fr": {
+      "shortDescription": "Sachez dès qu'un de vos sites, serveurs ou certificats a un problème, et informez vos utilisateurs avec une page de statut."
+    },
+    "pt-BR": {
+      "shortDescription": "Saiba na hora quando seus sites, servidores ou certificados têm um problema e mantenha seus usuários informados com uma página de status."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Moodist spielt beruhigende Hintergrundklänge, von Regen und Wind bis zu Cafés, Zügen und Wellen, die du zu deinem eigenen Mix übereinanderlegen kannst. Speichere deine Lieblingsmixe als Presets, nutze den Pomodoro- und den Schlaf-Timer und notiere Ideen im eingebauten Notizblock. Es gibt nichts einzurichten und kein Konto: Deine Mixe und Notizen bleiben in deinem eigenen Browser.

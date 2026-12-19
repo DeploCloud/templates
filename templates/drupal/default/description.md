@@ -1,0 +1,1 @@
+Drupal builds websites of any size, from a simple blog to a large organization's site with many editors. Create pages and articles, organize content with menus and tags, manage who can edit what, and extend the site with thousands of free modules and themes. On the first visit a short installer asks for the language, the site name and the administrator account.

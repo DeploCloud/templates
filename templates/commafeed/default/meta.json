@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Follow all your news sites and blogs in one fast feed reader, on the web and in your favourite mobile apps.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Athou",
+    "url": "https://github.com/Athou"
+  },
+  "links": {
+    "github": "https://github.com/Athou/commafeed",
+    "website": "https://www.commafeed.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Segui tutti i tuoi siti di notizie e blog in un unico lettore veloce, sul web e nelle tue app mobili preferite."
+    },
+    "es": {
+      "shortDescription": "Sigue todos tus sitios de noticias y blogs en un lector rápido, en la web y en tus apps móviles favoritas."
+    },
+    "de": {
+      "shortDescription": "Verfolge all deine Nachrichtenseiten und Blogs in einem schnellen Feedreader, im Web und in deinen liebsten Mobil-Apps."
+    },
+    "fr": {
+      "shortDescription": "Suivez tous vos sites d'actualité et blogs dans un lecteur de flux rapide, sur le web et dans vos apps mobiles préférées."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe todos os seus sites de notícias e blogs em um leitor rápido, na web e nos seus apps de celular favoritos."
+    }
+  }
+}

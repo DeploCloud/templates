@@ -1,0 +1,1 @@
+EspoCRM bündelt deine Kundenbeziehungen an einem Ort: Leads, Kontakte, Firmen, Verkaufschancen und Supportfälle, mit E-Mail, Kalendern, Aufgaben und Berichten für dein ganzes Team. Änderungen erscheinen bei allen sofort, und du kannst eigene Felder und Layouts ganz ohne Code hinzufügen. Melde dich als admin mit dem Passwort aus den Variablen der App an.

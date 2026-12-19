@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Test the download and upload speed, ping and jitter between any device and your server, right in the browser.",
+  "category": "networking",
+  "developedBy": {
+    "label": "OpenSpeedTest",
+    "url": "https://openspeedtest.com"
+  },
+  "links": {
+    "github": "https://github.com/openspeedtest/Speed-Test",
+    "website": "https://openspeedtest.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Misura velocità di download e upload, ping e jitter tra qualsiasi dispositivo e il tuo server, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Mide la velocidad de descarga y subida, el ping y el jitter entre cualquier dispositivo y tu servidor, en el navegador."
+    },
+    "de": {
+      "shortDescription": "Miss Download- und Upload-Geschwindigkeit, Ping und Jitter zwischen jedem Gerät und deinem Server, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Mesurez débit descendant et montant, ping et gigue entre n'importe quel appareil et votre serveur, directement dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Meça a velocidade de download e upload, o ping e o jitter entre qualquer dispositivo e o seu servidor, direto no navegador."
+    }
+  }
+}

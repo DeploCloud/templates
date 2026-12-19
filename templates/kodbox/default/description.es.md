@@ -1,0 +1,1 @@
+Kodbox es una unidad en línea con un gestor de archivos de estilo escritorio en tu navegador. Sube y organiza archivos, previsualiza documentos, imágenes, audio y vídeo sin descargarlos, edita texto y código en el editor integrado y comparte archivos o carpetas con enlaces o con otros usuarios y grupos. Inicia sesión como admin con la contraseña de las Variables de la App.

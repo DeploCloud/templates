@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send invoices, track bills and expenses, and see your business finances in clear reports.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Akaunting",
+    "url": "https://akaunting.com"
+  },
+  "links": {
+    "github": "https://github.com/akaunting/akaunting",
+    "website": "https://akaunting.com",
+    "docs": [
+      "https://akaunting.com/hc/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia fatture, registra spese e fatture dei fornitori e segui le finanze della tua attività con report chiari."
+    },
+    "es": {
+      "shortDescription": "Envía facturas, controla gastos y facturas de proveedores y consulta las finanzas de tu negocio en informes claros."
+    },
+    "de": {
+      "shortDescription": "Schreibe Rechnungen, erfasse Ausgaben und Eingangsrechnungen und behalte deine Finanzen mit klaren Berichten im Blick."
+    },
+    "fr": {
+      "shortDescription": "Envoyez des factures, suivez dépenses et factures fournisseurs, et consultez les finances de votre entreprise en un coup d'œil."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie faturas, controle despesas e contas a pagar e acompanhe as finanças do seu negócio em relatórios claros."
+    }
+  }
+}

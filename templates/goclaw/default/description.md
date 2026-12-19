@@ -1,0 +1,1 @@
+GoClaw runs your own AI agents and agent teams, with long-term memory, tools, skills and connections to chat apps, and offers them to other programs through an OpenAI-compatible API. Sign in with the user ID system and the gateway token from the App's Variables, then add the API key of your AI provider in the setup wizard. Its licence allows only non-commercial use.

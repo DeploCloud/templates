@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share files and folders from a simple web page, with accounts, upload permissions and download links you control.",
+  "category": "storage",
+  "developedBy": {
+    "label": "rejetto",
+    "url": "https://github.com/rejetto"
+  },
+  "links": {
+    "github": "https://github.com/rejetto/hfs",
+    "website": "https://www.rejetto.com/hfs/",
+    "docs": [
+      "https://github.com/rejetto/hfs/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi file e cartelle da una semplice pagina web, con account, permessi di caricamento e link di download che controlli tu."
+    },
+    "es": {
+      "shortDescription": "Comparte archivos y carpetas desde una página web sencilla, con cuentas, permisos de subida y enlaces de descarga que tú controlas."
+    },
+    "de": {
+      "shortDescription": "Teile Dateien und Ordner über eine einfache Webseite, mit Konten, Upload-Rechten und Download-Links, die du selbst steuerst."
+    },
+    "fr": {
+      "shortDescription": "Partagez fichiers et dossiers depuis une page web simple, avec des comptes, des droits d'envoi et des liens de téléchargement maîtrisés."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe arquivos e pastas em uma página web simples, com contas, permissões de envio e links de download que você controla."
+    }
+  }
+}

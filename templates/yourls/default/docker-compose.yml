@@ -1,0 +1,42 @@
+services:
+  yourls:
+    image: yourls:1.10.6-apache@sha256:cd4ff11bfd748d492d295796675d2292ea48765b6868da9237db770a20a8fc48
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      YOURLS_SITE: ${YOURLS_SITE}
+      YOURLS_USER: ${YOURLS_USER}
+      YOURLS_PASS: ${YOURLS_PASS}
+      YOURLS_COOKIEKEY: ${YOURLS_COOKIEKEY}
+      YOURLS_DB_HOST: yourls-db
+      YOURLS_DB_NAME: ${YOURLS_DB_NAME}
+      YOURLS_DB_USER: ${YOURLS_DB_USER}
+      YOURLS_DB_PASS: ${YOURLS_DB_PASS}
+    volumes:
+      - yourls-user:/var/www/html/user
+      - ./index.php:/var/www/html/index.php:ro
+    depends_on:
+      yourls-db:
+        condition: service_healthy
+
+  yourls-db:
+    image: mysql:8.4.13@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${YOURLS_DB_NAME}
+      MYSQL_USER: ${YOURLS_DB_USER}
+      MYSQL_PASSWORD: ${YOURLS_DB_PASS}
+    volumes:
+      - yourls-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  yourls-user: {}
+  yourls-db: {}

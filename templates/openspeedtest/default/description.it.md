@@ -1,0 +1,1 @@
+OpenSpeedTest misura la velocità di download e upload, il ping e il jitter tra il tuo dispositivo e il tuo server, da qualsiasi browser su computer, telefono o TV, senza installare nulla. Non conserva dati e non richiede configurazione. Accedi come admin con la password che trovi nelle Variabili dell'App, poi premi Start.

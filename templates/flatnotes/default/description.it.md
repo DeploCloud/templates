@@ -1,0 +1,1 @@
+Flatnotes è un taccuino semplice per il tuo browser. Scrivi in un editor pulito in Markdown o in modalità visuale, organizza le note con i tag e trova qualsiasi cosa in pochi secondi con la ricerca nel testo. Ogni nota è salvata come semplice file Markdown, così le tue note non restano mai chiuse dentro l'app. Accedi come admin con la password che trovi nelle Variabili dell'App.

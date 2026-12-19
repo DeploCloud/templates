@@ -1,0 +1,1 @@
+Easy!Appointments lets your customers book appointments online through a public booking page. Set up your services and the people who provide them, define working hours and breaks, and see every booking in a shared calendar. On the first visit, a short setup wizard creates the administrator account and your company details.

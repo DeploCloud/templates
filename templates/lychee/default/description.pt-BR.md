@@ -1,0 +1,1 @@
+O Lychee guarda suas fotos numa galeria privada só sua. Envie imagens pelo navegador, organize em álbuns, veja onde e quando foram tiradas e compartilhe um álbum ou uma única foto com um link. Na primeira visita você cria a conta de administrador.

@@ -1,0 +1,78 @@
+services:
+  evershop:
+    image: evershop/evershop:2.4.0@sha256:385934128c115f0ea92df17f5d70998532208d4a94b9b6b28149af74b5b3f6b2
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DB_HOST: evershop-db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_SSLMODE: disable
+      EVERSHOP_HOME_URL: ${EVERSHOP_HOME_URL}
+      JWT_ADMIN_SECRET: ${JWT_ADMIN_SECRET}
+      JWT_ADMIN_REFRESH_SECRET: ${JWT_ADMIN_REFRESH_SECRET}
+      JWT_CUSTOMER_SECRET: ${JWT_CUSTOMER_SECRET}
+      JWT_CUSTOMER_REFRESH_SECRET: ${JWT_CUSTOMER_REFRESH_SECRET}
+      ORDER_TRACKING_TOKEN_SECRET: ${ORDER_TRACKING_TOKEN_SECRET}
+      CART_RECOVERY_TOKEN_SECRET: ${CART_RECOVERY_TOKEN_SECRET}
+    volumes:
+      - evershop-media:/app/media
+      - ./production.json:/app/config/production.json:ro
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.status < 500 ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 120s
+    depends_on:
+      evershop-db:
+        condition: service_healthy
+
+  # Once the store has migrated its database: the first admin, only while there is none.
+  evershop-admin:
+    image: evershop/evershop:2.4.0@sha256:385934128c115f0ea92df17f5d70998532208d4a94b9b6b28149af74b5b3f6b2
+    restart: "no"
+    environment:
+      DB_HOST: evershop-db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_SSLMODE: disable
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    command:
+      - sh
+      - -c
+      - |
+        node --input-type=module -e "import pg from 'pg'; const c = new pg.Client({ host: process.env.DB_HOST, port: Number(process.env.DB_PORT), user: process.env.DB_USER, password: process.env.DB_PASSWORD, database: process.env.DB_NAME }); await c.connect(); const r = await c.query('SELECT 1 FROM admin_user LIMIT 1'); process.exit(r.rowCount ? 0 : 1);" && exit 0
+        npm run user:create -- --name=Admin "--email=$$ADMIN_EMAIL" "--password=$$ADMIN_PASSWORD"
+    depends_on:
+      evershop:
+        condition: service_healthy
+
+  evershop-db:
+    image: postgres:16.16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - evershop-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  evershop-media: {}
+  evershop-db: {}

@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Write notes, documents and slides together in markdown, with everyone's edits showing up live.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "HackMD",
+    "url": "https://github.com/hackmdio"
+  },
+  "links": {
+    "github": "https://github.com/hackmdio/codimd",
+    "docs": [
+      "https://hackmd.io/c/codimd-documentation"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi note, documenti e presentazioni insieme in markdown, con le modifiche di tutti visibili in tempo reale."
+    },
+    "es": {
+      "shortDescription": "Escribe notas, documentos y presentaciones a la vez en markdown, con los cambios de todos visibles en directo."
+    },
+    "de": {
+      "shortDescription": "Schreib Notizen, Dokumente und Präsentationen gemeinsam in Markdown und sieh alle Änderungen live."
+    },
+    "fr": {
+      "shortDescription": "Rédigez ensemble notes, documents et présentations en markdown, avec les modifications de chacun visibles en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva notas, documentos e apresentações em conjunto em markdown, com as edições de todos aparecendo ao vivo."
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Save, tag and find your bookmarks in a fast personal link list, with private links, notes and feeds to share.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Shaarli Community",
+    "url": "https://github.com/shaarli"
+  },
+  "links": {
+    "github": "https://github.com/shaarli/Shaarli",
+    "docs": [
+      "https://shaarli.readthedocs.io/en/master/Usage.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva, etichetta e ritrova i tuoi segnalibri in un elenco personale veloce, con link privati, note e feed da condividere."
+    },
+    "es": {
+      "shortDescription": "Guarda, etiqueta y encuentra tus marcadores en una lista personal rápida, con enlaces privados, notas y feeds para compartir."
+    },
+    "de": {
+      "shortDescription": "Speichere, verschlagworte und finde deine Lesezeichen in einer schnellen eigenen Linkliste, mit privaten Links, Notizen und Feeds."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez, étiquetez et retrouvez vos favoris dans une liste de liens personnelle et rapide, avec liens privés, notes et flux."
+    },
+    "pt-BR": {
+      "shortDescription": "Salve, marque e encontre seus favoritos em uma lista pessoal e rápida de links, com links privados, notas e feeds para compartilhar."
+    }
+  }
+}

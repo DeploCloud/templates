@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Your ebook library online, with books converted, tidied and synced to your Kobo or KOReader on their own.",
+  "category": "media",
+  "developedBy": {
+    "label": "CrocodileStick",
+    "url": "https://github.com/crocodilestick"
+  },
+  "links": {
+    "github": "https://github.com/crocodilestick/Calibre-Web-Automated",
+    "docs": [
+      "https://github.com/crocodilestick/Calibre-Web-Automated/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "La tua biblioteca di ebook online, con i libri convertiti, sistemati e sincronizzati con Kobo o KOReader da soli."
+    },
+    "es": {
+      "shortDescription": "Tu biblioteca de ebooks en línea, con los libros convertidos, ordenados y sincronizados con Kobo o KOReader solos."
+    },
+    "de": {
+      "shortDescription": "Deine E-Book-Bibliothek online, mit Büchern, die von selbst konvertiert, aufgeräumt und mit Kobo oder KOReader synchronisiert werden."
+    },
+    "fr": {
+      "shortDescription": "Votre bibliothèque d'ebooks en ligne, avec des livres convertis, corrigés et synchronisés avec Kobo ou KOReader tout seuls."
+    },
+    "pt-BR": {
+      "shortDescription": "Sua biblioteca de ebooks online, com livros convertidos, organizados e sincronizados com Kobo ou KOReader sozinhos."
+    }
+  }
+}

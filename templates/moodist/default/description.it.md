@@ -1,0 +1,1 @@
+Moodist riproduce suoni di sottofondo rilassanti, dalla pioggia e dal vento a bar, treni e onde, che puoi sovrapporre in un mix tutto tuo. Salva i mix preferiti come preset, usa il timer Pomodoro e il timer per dormire, e annota le idee nel blocco note integrato. Non c'è niente da configurare e nessun account: i tuoi mix e le tue note restano nel tuo browser.

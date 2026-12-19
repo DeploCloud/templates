@@ -1,0 +1,1 @@
+Easy!Appointments permite que tus clientes reserven citas en línea desde una página de reservas pública. Configura tus servicios y las personas que los prestan, define horarios de trabajo y descansos, y consulta cada reserva en un calendario compartido. En la primera visita, un breve asistente crea la cuenta de administrador y los datos de tu empresa.

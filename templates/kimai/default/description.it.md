@@ -1,0 +1,1 @@
+Kimai registra il tempo che tu e il tuo team dedicate a clienti e progetti: avvia un timer o compila il foglio ore, poi trasforma le ore in report e fatture. Supporta molti utenti con ruoli, team, budget ed esportazioni in Excel, CSV e PDF. Accedi come admin con la password che trovi nelle Variabili dell'App.

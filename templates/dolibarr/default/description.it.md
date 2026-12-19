@@ -1,0 +1,1 @@
+Dolibarr gestisce la tua attività in un unico posto: contatti, preventivi, ordini, fatture, magazzino, progetti, personale e contabilità. Attiva solo i moduli che ti servono e inserisci i dati della tua azienda nelle impostazioni. Il primo avvio richiede qualche minuto mentre prepara il database. Accedi come admin con la password che trovi nelle Variabili dell'App.

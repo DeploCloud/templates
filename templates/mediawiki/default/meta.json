@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Build your own wiki with the software behind Wikipedia, with page history, uploads, categories and templates.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Wikimedia Foundation",
+    "url": "https://wikimediafoundation.org"
+  },
+  "links": {
+    "github": "https://github.com/wikimedia/mediawiki",
+    "website": "https://www.mediawiki.org",
+    "docs": [
+      "https://www.mediawiki.org/wiki/Help:Contents"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea il tuo wiki con il software di Wikipedia, con cronologia delle pagine, caricamenti, categorie e template."
+    },
+    "es": {
+      "shortDescription": "Crea tu propio wiki con el software de Wikipedia, con historial de páginas, subida de archivos, categorías y plantillas."
+    },
+    "de": {
+      "shortDescription": "Baue dein eigenes Wiki mit der Software hinter Wikipedia, mit Versionsgeschichte, Uploads, Kategorien und Vorlagen."
+    },
+    "fr": {
+      "shortDescription": "Créez votre propre wiki avec le logiciel de Wikipédia, avec historique des pages, envoi de fichiers, catégories et modèles."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie seu próprio wiki com o software da Wikipédia, com histórico de páginas, envio de arquivos, categorias e predefinições."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+admin_password = "${password:16}"
+
+[config]
+[[config.mounts]]
+filePath = "guard.php"
+content = """
+<?php
+mysqli_report(MYSQLI_REPORT_OFF);
+while (true) {
+    $db = @new mysqli(getenv('MYSQL_HOST_NAME'), getenv('MYSQL_USERNAME'), getenv('MYSQL_PASSWORD'), getenv('MYSQL_DB_NAME'));
+    if (!$db->connect_errno) {
+        $res = $db->query("SELECT password, hash_version FROM ospos_employees WHERE username = 'admin'");
+        $row = $res ? $res->fetch_assoc() : null;
+        if ($row && ($row['password'] === md5('pointofsale') || password_verify('pointofsale', $row['password']))) {
+            $hash = password_hash(getenv('ADMIN_PASSWORD'), PASSWORD_DEFAULT);
+            $stmt = $db->prepare("UPDATE ospos_employees SET password = ?, hash_version = 2 WHERE username = 'admin'");
+            if ($stmt && $stmt->bind_param('s', $hash) && $stmt->execute()) {
+                echo "default password replaced\\n";
+            }
+        }
+        $db->close();
+    }
+    sleep(10);
+}
+"""
+
+[[config.domains]]
+serviceName = "open-source-pos"
+port = 80
+host = "${domain}"
+
+[config.env]
+ALLOWED_HOSTNAMES = "${domain}"
+PHP_TIMEZONE = "UTC"
+DB_NAME = "ospos"
+DB_USER = "ospos"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+ENCRYPTION_KEY = "${hash:64}"
+THROTTLE_KEY = "${hash:64}"
+ADMIN_PASSWORD = "${admin_password}"

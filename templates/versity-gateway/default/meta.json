@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Your own S3-compatible storage for backups, apps and files, with a web page to manage buckets and users.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Versity Software",
+    "url": "https://www.versity.com/"
+  },
+  "links": {
+    "github": "https://github.com/versity/versitygw",
+    "website": "https://www.versity.com/products/versitygw/",
+    "docs": [
+      "https://github.com/versity/versitygw/wiki/WebGUI"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Uno spazio di archiviazione compatibile S3 tutto tuo per backup, app e file, con una pagina web per gestire bucket e utenti."
+    },
+    "es": {
+      "shortDescription": "Tu propio almacenamiento compatible con S3 para copias de seguridad, apps y archivos, con una página web para gestionar buckets y usuarios."
+    },
+    "de": {
+      "shortDescription": "Dein eigener S3-kompatibler Speicher für Backups, Apps und Dateien, mit einer Webseite zum Verwalten von Buckets und Benutzern."
+    },
+    "fr": {
+      "shortDescription": "Votre propre stockage compatible S3 pour sauvegardes, apps et fichiers, avec une page web pour gérer buckets et utilisateurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Seu próprio armazenamento compatível com S3 para backups, apps e arquivos, com uma página web para gerenciar buckets e usuários."
+    }
+  }
+}

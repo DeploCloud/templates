@@ -1,0 +1,1 @@
+O Apache Guacamole abre seus desktops remotos e terminais em uma aba do navegador, por RDP, VNC, SSH ou Telnet, para você acessar suas máquinas de qualquer computador sem instalar nada. Salve suas conexões uma vez, compartilhe com outros usuários e continue de onde parou. Entre como guacadmin com a senha das Variáveis do App e depois adicione suas conexões nas configurações.

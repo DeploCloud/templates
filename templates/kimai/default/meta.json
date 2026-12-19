@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track the time your team spends on customers and projects, then turn it into reports and invoices.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Kimai",
+    "url": "https://www.kimai.org/"
+  },
+  "links": {
+    "github": "https://github.com/kimai/kimai",
+    "website": "https://www.kimai.org/",
+    "docs": [
+      "https://www.kimai.org/documentation/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra il tempo che il tuo team dedica a clienti e progetti, poi trasformalo in report e fatture."
+    },
+    "es": {
+      "shortDescription": "Registra el tiempo que tu equipo dedica a clientes y proyectos y conviértelo en informes y facturas."
+    },
+    "de": {
+      "shortDescription": "Erfasse die Zeit, die dein Team für Kunden und Projekte aufwendet, und mach daraus Berichte und Rechnungen."
+    },
+    "fr": {
+      "shortDescription": "Suivez le temps que votre équipe consacre aux clients et aux projets, puis transformez-le en rapports et en factures."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre o tempo que sua equipe dedica a clientes e projetos e transforme-o em relatórios e faturas."
+    }
+  }
+}

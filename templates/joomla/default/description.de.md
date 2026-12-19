@@ -1,0 +1,1 @@
+Mit Joomla baust und betreibst du eine Website: schreibe Beiträge, ordne Seiten und Menüs, verwalte Benutzer und füge Tausende Erweiterungen und Templates hinzu. Die Website wird beim ersten Start von selbst installiert, sodass sie bereit ist, wenn du die Adresse öffnest. Verwalte sie unter /administrator und melde dich als admin mit dem Passwort aus den Variablen der App an.

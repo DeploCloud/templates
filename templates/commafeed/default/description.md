@@ -1,0 +1,1 @@
+CommaFeed collects the articles of all your news sites, blogs and podcasts in one reader. Import your subscriptions from another reader, pick the layout you like and move through new items with keyboard shortcuts, or read on your phone with any app that supports the Fever or Google Reader sync. On first visit, the Initial Setup page creates the administrator account.

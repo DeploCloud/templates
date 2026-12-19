@@ -1,0 +1,1 @@
+Joomla ti permette di creare e gestire un sito web: scrivi articoli, organizza pagine e menu, gestisci gli utenti e aggiungi migliaia di estensioni e temi. Il sito si installa da solo al primo avvio, così è pronto appena apri l'indirizzo. Gestiscilo da /administrator, accedendo come admin con la password che trovi nelle Variabili dell'App.

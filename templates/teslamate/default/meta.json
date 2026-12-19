@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Log every drive and charge of your Tesla, with detailed charts on battery health, efficiency and trips.",
+  "category": "analytics",
+  "developedBy": {
+    "label": "TeslaMate",
+    "url": "https://github.com/teslamate-org"
+  },
+  "links": {
+    "github": "https://github.com/teslamate-org/teslamate",
+    "website": "https://docs.teslamate.org/",
+    "docs": [
+      "https://docs.teslamate.org/docs/installation/tokens/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra ogni viaggio e ogni ricarica della tua Tesla, con grafici dettagliati su salute della batteria, consumi e tragitti."
+    },
+    "es": {
+      "shortDescription": "Registra cada viaje y cada carga de tu Tesla, con gráficos detallados de la salud de la batería, la eficiencia y los trayectos."
+    },
+    "de": {
+      "shortDescription": "Zeichne jede Fahrt und jede Ladung deines Tesla auf, mit detaillierten Diagrammen zu Akkuzustand, Effizienz und Strecken."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez chaque trajet et chaque recharge de votre Tesla, avec des graphiques détaillés sur la batterie, l'efficacité et les parcours."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre cada viagem e cada recarga do seu Tesla, com gráficos detalhados sobre a saúde da bateria, a eficiência e os trajetos."
+    }
+  }
+}

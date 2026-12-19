@@ -1,0 +1,1 @@
+tududi keeps your tasks, projects, notes and tags organized by areas of your life, with recurring tasks for the things you do every week. Plan your day from the Today view and sync tasks with your calendar and to-do apps through CalDAV. Sign in as admin@example.com with the password from the App's Variables.

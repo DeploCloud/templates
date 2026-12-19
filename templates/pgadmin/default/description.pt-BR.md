@@ -1,0 +1,1 @@
+O pgAdmin permite trabalhar com seus bancos de dados PostgreSQL pelo navegador: navegue pelas tabelas, edite linhas, escreva e execute consultas, projete esquemas e faça backup ou restaure um banco. Ele não traz um banco de dados próprio, então você adiciona os bancos que quer gerenciar depois de entrar. Entre como admin@example.com com a senha das Variáveis do App.

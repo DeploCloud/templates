@@ -1,0 +1,15 @@
+services:
+  wizarr:
+    image: ghcr.io/wizarrrr/wizarr:v2026.12.0@sha256:cb78c7c581229792c3534bd1a720b586aeb14347532a08d27888fe11610c623f
+    restart: unless-stopped
+    expose:
+      - 5690
+    environment:
+      TZ: ${TZ}
+      DISABLE_BUILTIN_AUTH: "false"
+      TRUST_PROXY_HEADERS: ${TRUST_PROXY_HEADERS}
+    volumes:
+      - wizarr-data:/data
+
+volumes:
+  wizarr-data: {}

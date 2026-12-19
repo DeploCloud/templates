@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "kokoro-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+API_LOG_LEVEL = "INFO"
+DEFAULT_VOICE = "af_heart"
+ADMIN_PASSWORD = "${admin_password}"

@@ -1,0 +1,1 @@
+Mit Easy!Appointments buchen deine Kunden Termine online über eine öffentliche Buchungsseite. Lege deine Leistungen und die Personen an, die sie erbringen, bestimme Arbeitszeiten und Pausen und sieh jede Buchung in einem gemeinsamen Kalender. Beim ersten Besuch legt ein kurzer Einrichtungsassistent das Administratorkonto und deine Firmendaten an.

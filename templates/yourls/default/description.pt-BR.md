@@ -1,0 +1,1 @@
+O YOURLS oferece links curtos no seu próprio endereço, com estatísticas de cliques para cada link, um bookmarklet que encurta a página que você está lendo e uma API para suas outras ferramentas. Na primeira visita, você clica uma vez em Install YOURLS para preparar o banco de dados e depois entra como admin com a senha que está nas Variáveis da App.

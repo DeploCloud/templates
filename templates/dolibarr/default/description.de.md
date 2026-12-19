@@ -1,0 +1,1 @@
+Dolibarr führt dein Unternehmen an einem Ort: Kontakte, Angebote, Aufträge, Rechnungen, Lager, Projekte, Personal und Buchhaltung. Aktiviere nur die Module, die du brauchst, und trage deine Firmendaten in den Einstellungen ein. Der erste Start dauert ein paar Minuten, während die Datenbank vorbereitet wird. Melde dich als admin mit dem Passwort aus den Variablen der App an.

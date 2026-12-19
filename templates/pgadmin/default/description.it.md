@@ -1,0 +1,1 @@
+pgAdmin ti fa lavorare con i tuoi database PostgreSQL dal browser: sfoglia le tabelle, modifica le righe, scrivi ed esegui query, progetta schemi ed esegui backup o ripristini di un database. Non include un database proprio, quindi aggiungi i database che vuoi gestire dopo aver effettuato l'accesso. Accedi come admin@example.com con la password che trovi nelle Variabili dell'App.

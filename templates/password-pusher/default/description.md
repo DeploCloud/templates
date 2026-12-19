@@ -1,0 +1,1 @@
+Password Pusher lets you send passwords, private notes and links without leaving them in chats or inboxes. Paste the secret, choose after how many views or days it expires, and share the link: once it expires the content is deleted for good. Anyone can create a push from the home page, and people who sign up get a dashboard of their pushes with a log of every time one was opened.

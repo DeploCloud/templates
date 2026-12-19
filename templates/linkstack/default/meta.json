@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Put all your links on one page you own, with your photo, a theme of your choice and simple click stats.",
+  "category": "cms",
+  "developedBy": {
+    "label": "LinkStack",
+    "url": "https://github.com/LinkStackOrg"
+  },
+  "links": {
+    "github": "https://github.com/LinkStackOrg/LinkStack",
+    "docs": [
+      "https://docs.linkstack.org/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli tutti i tuoi link in una pagina tutta tua, con la tua foto, il tema che preferisci e semplici statistiche sui clic."
+    },
+    "es": {
+      "shortDescription": "Reúne todos tus enlaces en una página propia, con tu foto, el tema que elijas y estadísticas sencillas de clics."
+    },
+    "de": {
+      "shortDescription": "Bündle all deine Links auf einer eigenen Seite, mit deinem Foto, einem Theme deiner Wahl und einfachen Klickstatistiken."
+    },
+    "fr": {
+      "shortDescription": "Rassemblez tous vos liens sur une page à vous, avec votre photo, le thème de votre choix et des statistiques de clics simples."
+    },
+    "pt-BR": {
+      "shortDescription": "Reúna todos os seus links em uma página só sua, com sua foto, o tema que preferir e estatísticas simples de cliques."
+    }
+  }
+}

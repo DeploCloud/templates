@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Open your remote desktops and terminals in any browser, over RDP, VNC or SSH, with no app to install on the computer you use.",
+  "category": "networking",
+  "developedBy": {
+    "label": "Apache Software Foundation",
+    "url": "https://www.apache.org/"
+  },
+  "links": {
+    "github": "https://github.com/apache/guacamole-server",
+    "website": "https://guacamole.apache.org/",
+    "docs": [
+      "https://guacamole.apache.org/doc/gug/using-guacamole.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Apri i tuoi desktop remoti e i tuoi terminali in qualsiasi browser, via RDP, VNC o SSH, senza installare nulla sul computer che usi."
+    },
+    "es": {
+      "shortDescription": "Abre tus escritorios remotos y terminales en cualquier navegador, por RDP, VNC o SSH, sin instalar nada en el equipo que usas."
+    },
+    "de": {
+      "shortDescription": "Öffne deine Remote-Desktops und Terminals in jedem Browser, per RDP, VNC oder SSH, ohne etwas auf dem genutzten Rechner zu installieren."
+    },
+    "fr": {
+      "shortDescription": "Ouvrez vos bureaux à distance et vos terminaux dans n'importe quel navigateur, en RDP, VNC ou SSH, sans rien installer sur votre poste."
+    },
+    "pt-BR": {
+      "shortDescription": "Abra seus desktops remotos e terminais em qualquer navegador, por RDP, VNC ou SSH, sem instalar nada no computador que você usa."
+    }
+  }
+}

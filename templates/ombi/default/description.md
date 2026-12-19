@@ -1,0 +1,1 @@
+Ombi gives the people who watch your Plex, Emby or Jellyfin library a simple page to request movies, shows and music. You approve what they ask for and can pass it on to Sonarr, Radarr or Lidarr, and everyone is told when their request is ready to watch. Open the address right after deploying: the setup wizard connects your media server and creates your administrator account.

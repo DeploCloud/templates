@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your files in your own online drive: preview and edit documents, images and code in the browser, and share them with links.",
+  "category": "storage",
+  "developedBy": {
+    "label": "KodCloud",
+    "url": "https://kodcloud.com"
+  },
+  "links": {
+    "github": "https://github.com/kalcaddle/kodbox",
+    "website": "https://kodcloud.com",
+    "docs": [
+      "https://doc.kodcloud.com/v2/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni i tuoi file in un drive online tutto tuo: anteprima e modifica di documenti, immagini e codice nel browser, e condivisione con link."
+    },
+    "es": {
+      "shortDescription": "Guarda tus archivos en tu propia unidad en línea: previsualiza y edita documentos, imágenes y código en el navegador, y compártelos con enlaces."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Dateien in deinem eigenen Online-Speicher auf: Dokumente, Bilder und Code im Browser ansehen, bearbeiten und per Link teilen."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos fichiers dans votre propre espace en ligne : aperçu et modification de documents, images et code dans le navigateur, partage par lien."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde seus arquivos no seu próprio drive online: visualize e edite documentos, imagens e código no navegador, e compartilhe por link."
+    }
+  }
+}

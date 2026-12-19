@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Back up your PostgreSQL, MySQL, MariaDB and MongoDB databases on a schedule, encrypted and easy to restore.",
+  "category": "database",
+  "developedBy": {
+    "label": "Databasus",
+    "url": "https://github.com/databasus"
+  },
+  "links": {
+    "github": "https://github.com/databasus/databasus",
+    "website": "https://databasus.com",
+    "docs": [
+      "https://databasus.com/faq"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai il backup programmato dei tuoi database PostgreSQL, MySQL, MariaDB e MongoDB, cifrato e facile da ripristinare."
+    },
+    "es": {
+      "shortDescription": "Haz copias de seguridad programadas de tus bases de datos PostgreSQL, MySQL, MariaDB y MongoDB, cifradas y fáciles de restaurar."
+    },
+    "de": {
+      "shortDescription": "Sichere deine PostgreSQL-, MySQL-, MariaDB- und MongoDB-Datenbanken nach Zeitplan, verschlüsselt und leicht wiederherstellbar."
+    },
+    "fr": {
+      "shortDescription": "Sauvegardez vos bases PostgreSQL, MySQL, MariaDB et MongoDB selon un calendrier, avec chiffrement et restauration facile."
+    },
+    "pt-BR": {
+      "shortDescription": "Faça backups programados dos seus bancos PostgreSQL, MySQL, MariaDB e MongoDB, criptografados e fáceis de restaurar."
+    }
+  }
+}

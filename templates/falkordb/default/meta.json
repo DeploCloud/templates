@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store connected data as a graph, query it with Cypher and explore the results visually in your browser.",
+  "category": "database",
+  "developedBy": {
+    "label": "FalkorDB",
+    "url": "https://www.falkordb.com/"
+  },
+  "links": {
+    "github": "https://github.com/FalkorDB/FalkorDB",
+    "website": "https://www.falkordb.com/",
+    "docs": [
+      "https://docs.falkordb.com/browser/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Salva i dati collegati in un grafo, interrogali con Cypher ed esplora i risultati in modo visivo nel browser."
+    },
+    "es": {
+      "shortDescription": "Guarda datos conectados como un grafo, consúltalos con Cypher y explora los resultados de forma visual en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Speichere verknüpfte Daten als Graph, frage sie mit Cypher ab und erkunde die Ergebnisse visuell im Browser."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez des données liées sous forme de graphe, interrogez-les avec Cypher et explorez les résultats visuellement."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde dados conectados como um grafo, consulte com Cypher e explore os resultados de forma visual no navegador."
+    }
+  }
+}

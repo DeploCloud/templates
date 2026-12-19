@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Stream your own music collection from any browser or phone, with playlists, smart lists, and support for Subsonic apps.",
+  "category": "media",
+  "developedBy": {
+    "label": "Ampache",
+    "url": "https://github.com/ampache"
+  },
+  "links": {
+    "github": "https://github.com/ampache/ampache",
+    "website": "https://ampache.org",
+    "docs": [
+      "https://ampache.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ascolta in streaming la tua collezione musicale da qualsiasi browser o telefono, con playlist, liste smart e app Subsonic."
+    },
+    "es": {
+      "shortDescription": "Escucha tu colección de música en streaming desde cualquier navegador o móvil, con listas, listas inteligentes y apps Subsonic."
+    },
+    "de": {
+      "shortDescription": "Streame deine eigene Musiksammlung in jeden Browser und aufs Handy, mit Playlists, smarten Listen und Subsonic-Apps."
+    },
+    "fr": {
+      "shortDescription": "Écoutez votre propre collection musicale en streaming depuis n'importe quel navigateur ou téléphone, avec listes et applis Subsonic."
+    },
+    "pt-BR": {
+      "shortDescription": "Ouça sua própria coleção de músicas em streaming em qualquer navegador ou celular, com playlists, listas inteligentes e apps Subsonic."
+    }
+  }
+}

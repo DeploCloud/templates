@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your AI assistant in Open WebUI its own Linux computer to run code, manage files and use a browser, guarded by a key.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Open WebUI",
+    "url": "https://github.com/open-webui"
+  },
+  "links": {
+    "github": "https://github.com/open-webui/open-terminal",
+    "website": "https://openterminal.sh/",
+    "docs": [
+      "https://docs.openwebui.com/features/open-terminal/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai al tuo assistente AI in Open WebUI un computer Linux tutto suo per eseguire codice, gestire file e usare un browser, protetto da una chiave."
+    },
+    "es": {
+      "shortDescription": "Dale a tu asistente de IA en Open WebUI su propio equipo Linux para ejecutar código, gestionar archivos y usar un navegador, con clave."
+    },
+    "de": {
+      "shortDescription": "Gib deinem KI-Assistenten in Open WebUI einen eigenen Linux-Rechner für Code, Dateien und einen Browser, geschützt durch einen Schlüssel."
+    },
+    "fr": {
+      "shortDescription": "Offrez à votre assistant IA dans Open WebUI son propre ordinateur Linux pour lancer du code, gérer des fichiers et naviguer, avec une clé."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê ao seu assistente de IA no Open WebUI um computador Linux próprio para rodar código, gerenciar arquivos e usar um navegador, com chave."
+    }
+  }
+}

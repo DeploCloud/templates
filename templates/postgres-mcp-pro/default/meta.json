@@ -1,0 +1,67 @@
+{
+  "name": "Default",
+  "shortDescription": "Let your AI assistant explore your PostgreSQL database, run safe read-only queries and suggest indexes and fixes.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Crystal DBA",
+    "url": "https://github.com/crystaldba"
+  },
+  "links": {
+    "github": "https://github.com/crystaldba/postgres-mcp"
+  },
+  "inputs": [
+    {
+      "env": "DATABASE_URI",
+      "label": "Database connection URL",
+      "help": "The postgresql:// address of your database with user and password, as your database provider shows it.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Lascia che il tuo assistente AI esplori il tuo database PostgreSQL, esegua query sicure in sola lettura e suggerisca indici e correzioni.",
+      "inputs": {
+        "DATABASE_URI": {
+          "label": "URL di connessione al database",
+          "help": "L'indirizzo postgresql:// del tuo database con utente e password, come lo mostra il tuo fornitore del database."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Deja que tu asistente de IA explore tu base de datos PostgreSQL, ejecute consultas seguras de solo lectura y sugiera índices y mejoras.",
+      "inputs": {
+        "DATABASE_URI": {
+          "label": "URL de conexión a la base de datos",
+          "help": "La dirección postgresql:// de tu base de datos con usuario y contraseña, tal como la muestra tu proveedor."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Lass deinen KI-Assistenten deine PostgreSQL-Datenbank erkunden, sichere Leseabfragen ausführen und Indizes und Verbesserungen vorschlagen.",
+      "inputs": {
+        "DATABASE_URI": {
+          "label": "Verbindungs-URL der Datenbank",
+          "help": "Die postgresql://-Adresse deiner Datenbank mit Benutzer und Passwort, wie dein Datenbankanbieter sie anzeigt."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Laissez votre assistant IA explorer votre base PostgreSQL, lancer des requêtes sûres en lecture seule et proposer index et correctifs.",
+      "inputs": {
+        "DATABASE_URI": {
+          "label": "URL de connexion à la base de données",
+          "help": "L'adresse postgresql:// de votre base de données avec utilisateur et mot de passe, telle que votre fournisseur l'affiche."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe seu assistente de IA explorar seu banco PostgreSQL, rodar consultas seguras somente leitura e sugerir índices e correções.",
+      "inputs": {
+        "DATABASE_URI": {
+          "label": "URL de conexão do banco de dados",
+          "help": "O endereço postgresql:// do seu banco de dados com usuário e senha, como o seu provedor mostra."
+        }
+      }
+    }
+  }
+}

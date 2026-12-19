@@ -1,0 +1,53 @@
+services:
+  glpi:
+    image: glpi/glpi:12.0.3@sha256:88ab57073ef1c9d89d5d5e8ebfcd63ed87a89dfad360da0968fac369bedf1d0e
+    restart: unless-stopped
+    expose:
+      - 80
+    # first start only: the generated password replaces the public glpi/glpi, the other default accounts are disabled
+    command:
+      - /bin/bash
+      - -c
+      - >-
+        if [ ! -f /var/glpi/.first-start-done ]; then
+        cd /var/www/glpi &&
+        bin/console user:reset_password glpi --password="$$ADMIN_PASSWORD" --no-interaction &&
+        for u in tech normal post-only; do bin/console user:disable "$$u" --no-interaction || exit 1; done &&
+        bin/console config:set url_base "https://$$GLPI_URL" --no-interaction &&
+        touch /var/glpi/.first-start-done || exit 1;
+        fi;
+        exec /usr/bin/supervisord -c /etc/supervisor/supervisord.conf
+    environment:
+      GLPI_DB_HOST: glpi-db
+      GLPI_DB_PORT: 3306
+      GLPI_DB_NAME: ${GLPI_DB_NAME}
+      GLPI_DB_USER: ${GLPI_DB_USER}
+      GLPI_DB_PASSWORD: ${GLPI_DB_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      GLPI_URL: ${GLPI_URL}
+    volumes:
+      - glpi-data:/var/glpi
+    depends_on:
+      glpi-db:
+        condition: service_healthy
+
+  glpi-db:
+    image: mysql:8.4.13@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${GLPI_DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${GLPI_DB_NAME}
+      MYSQL_USER: ${GLPI_DB_USER}
+      MYSQL_PASSWORD: ${GLPI_DB_PASSWORD}
+    volumes:
+      - glpi-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'mysqladmin ping -h 127.0.0.1 -uroot -p"$${MYSQL_ROOT_PASSWORD}"']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  glpi-data: {}
+  glpi-db: {}

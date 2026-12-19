@@ -1,0 +1,1 @@
+Dolibarr runs your business in one place: contacts, quotes, orders, invoices, stock, projects, HR and accounting. Turn on only the modules you need and add your company details under Setup. The first start takes a few minutes while it prepares its database. Sign in as admin with the password from the App's Variables.

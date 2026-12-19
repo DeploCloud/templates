@@ -1,0 +1,1 @@
+tududi tiene in ordine attività, progetti, note e tag per aree della tua vita, con attività ricorrenti per le cose che fai ogni settimana. Pianifica la giornata dalla vista Today e sincronizza le attività con le tue app di calendario e di promemoria tramite CalDAV. Accedi come admin@example.com con la password che trovi nelle Variabili dell'App.

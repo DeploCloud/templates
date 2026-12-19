@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep track of every 3D printing filament spool you own, how much is left, and what each print used.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Donkie",
+    "url": "https://github.com/Donkie"
+  },
+  "links": {
+    "github": "https://github.com/Donkie/Spoolman",
+    "docs": [
+      "https://github.com/Donkie/Spoolman/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni traccia di ogni bobina di filamento per la stampa 3D che possiedi, di quanto ne resta e di quanto ha usato ogni stampa."
+    },
+    "es": {
+      "shortDescription": "Lleva el control de cada bobina de filamento de impresión 3D que tienes, de cuánto queda y de lo que usó cada impresión."
+    },
+    "de": {
+      "shortDescription": "Behalte jede 3D-Druck-Filamentspule im Blick, die du besitzt, wie viel noch übrig ist und was jeder Druck verbraucht hat."
+    },
+    "fr": {
+      "shortDescription": "Suivez chaque bobine de filament d'impression 3D que vous possédez, ce qu'il en reste et ce que chaque impression a consommé."
+    },
+    "pt-BR": {
+      "shortDescription": "Acompanhe cada carretel de filamento de impressão 3D que você tem, quanto sobrou e quanto cada impressão gastou."
+    }
+  }
+}

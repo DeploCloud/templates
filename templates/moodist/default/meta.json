@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Mix calming background sounds like rain, cafés and waves to focus, relax or fall asleep, with timers and a notepad.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "remvze",
+    "url": "https://github.com/remvze"
+  },
+  "links": {
+    "github": "https://github.com/remvze/moodist",
+    "website": "https://moodist.mvze.net"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Mescola suoni rilassanti come pioggia, bar e onde per concentrarti, rilassarti o addormentarti, con timer e un blocco note."
+    },
+    "es": {
+      "shortDescription": "Mezcla sonidos relajantes como lluvia, cafeterías y olas para concentrarte, relajarte o dormir, con temporizadores y notas."
+    },
+    "de": {
+      "shortDescription": "Mische beruhigende Klänge wie Regen, Cafés und Wellen, um dich zu konzentrieren, zu entspannen oder einzuschlafen, mit Timern."
+    },
+    "fr": {
+      "shortDescription": "Mélangez des sons apaisants comme la pluie, les cafés et les vagues pour vous concentrer, vous détendre ou dormir, avec minuteurs."
+    },
+    "pt-BR": {
+      "shortDescription": "Misture sons relaxantes como chuva, cafés e ondas para se concentrar, relaxar ou dormir, com timers e um bloco de notas."
+    }
+  }
+}

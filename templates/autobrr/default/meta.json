@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Grab new releases the moment your trackers announce them and send them straight to your download apps, by your own filters.",
+  "category": "media",
+  "developedBy": {
+    "label": "autobrr",
+    "url": "https://github.com/autobrr"
+  },
+  "links": {
+    "github": "https://github.com/autobrr/autobrr",
+    "website": "https://autobrr.com"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Prendi le nuove uscite appena i tuoi tracker le annunciano e inviale subito alle tue app di download, secondo i tuoi filtri."
+    },
+    "es": {
+      "shortDescription": "Captura los nuevos lanzamientos en cuanto tus trackers los anuncian y envíalos directo a tus apps de descarga, según tus filtros."
+    },
+    "de": {
+      "shortDescription": "Schnapp dir neue Releases, sobald deine Tracker sie ankündigen, und schick sie nach deinen Filtern direkt an deine Download-Apps."
+    },
+    "fr": {
+      "shortDescription": "Récupérez les nouvelles sorties dès que vos trackers les annoncent et envoyez-les à vos apps de téléchargement selon vos filtres."
+    },
+    "pt-BR": {
+      "shortDescription": "Pegue os novos lançamentos assim que seus trackers anunciam e envie direto para seus apps de download, pelos seus filtros."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+services:
+  arangodb:
+    image: arangodb:3.12.15@sha256:057850a585157fb7d70817a39ee42242155780379573e5d8638d1f2ce593b38e
+    restart: unless-stopped
+    expose:
+      - 8529
+    environment:
+      ARANGO_ROOT_PASSWORD: ${ARANGO_ROOT_PASSWORD}
+    volumes:
+      - arangodb-data:/var/lib/arangodb3
+      - arangodb-apps:/var/lib/arangodb3-apps
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8529/_admin/server/availability"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+
+volumes:
+  arangodb-data: {}
+  arangodb-apps: {}

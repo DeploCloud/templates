@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own Capture The Flag security contest, with challenges, teams and a live scoreboard.",
+  "category": "security",
+  "developedBy": {
+    "label": "CTFd",
+    "url": "https://ctfd.io"
+  },
+  "links": {
+    "github": "https://github.com/CTFd/CTFd",
+    "website": "https://ctfd.io",
+    "docs": [
+      "https://docs.ctfd.io/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza la tua gara di sicurezza Capture The Flag, con sfide, squadre e una classifica dal vivo."
+    },
+    "es": {
+      "shortDescription": "Organiza tu propia competición de seguridad Capture The Flag, con retos, equipos y un marcador en vivo."
+    },
+    "de": {
+      "shortDescription": "Veranstalte deinen eigenen Capture-The-Flag-Sicherheitswettbewerb, mit Aufgaben, Teams und einer Live-Rangliste."
+    },
+    "fr": {
+      "shortDescription": "Organisez votre propre compétition de sécurité Capture The Flag, avec des défis, des équipes et un classement en direct."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize sua própria competição de segurança Capture The Flag, com desafios, equipes e um placar ao vivo."
+    }
+  }
+}

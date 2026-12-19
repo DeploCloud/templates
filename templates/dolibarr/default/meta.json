@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your business in one place: customers, quotes, orders, invoices, stock, projects, HR and accounting.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Dolibarr",
+    "url": "https://github.com/Dolibarr"
+  },
+  "links": {
+    "github": "https://github.com/Dolibarr/dolibarr",
+    "website": "https://www.dolibarr.org",
+    "docs": [
+      "https://wiki.dolibarr.org/index.php/User_documentation"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gestisci la tua attività in un unico posto: clienti, preventivi, ordini, fatture, magazzino, progetti, personale e contabilità."
+    },
+    "es": {
+      "shortDescription": "Gestiona tu negocio en un solo lugar: clientes, presupuestos, pedidos, facturas, inventario, proyectos, RR. HH. y contabilidad."
+    },
+    "de": {
+      "shortDescription": "Führe dein Unternehmen an einem Ort: Kunden, Angebote, Aufträge, Rechnungen, Lager, Projekte, Personal und Buchhaltung."
+    },
+    "fr": {
+      "shortDescription": "Gérez votre activité en un seul endroit : clients, devis, commandes, factures, stock, projets, RH et comptabilité."
+    },
+    "pt-BR": {
+      "shortDescription": "Gerencie o seu negócio em um só lugar: clientes, orçamentos, pedidos, faturas, estoque, projetos, RH e contabilidade."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Let customers book appointments with you online, with a public booking page, staff calendars and working hours.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Alex Tselegidis",
+    "url": "https://github.com/alextselegidis"
+  },
+  "links": {
+    "github": "https://github.com/alextselegidis/easyappointments",
+    "website": "https://easyappointments.org",
+    "docs": [
+      "https://easyappointments.org/documentation/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai prenotare appuntamenti online ai tuoi clienti, con una pagina di prenotazione pubblica, calendari del personale e orari."
+    },
+    "es": {
+      "shortDescription": "Deja que tus clientes reserven citas en línea, con una página de reservas pública, calendarios del equipo y horarios."
+    },
+    "de": {
+      "shortDescription": "Lass Kunden online Termine bei dir buchen, mit öffentlicher Buchungsseite, Kalendern fürs Team und Arbeitszeiten."
+    },
+    "fr": {
+      "shortDescription": "Laissez vos clients prendre rendez-vous en ligne, avec une page de réservation publique, des agendas d'équipe et des horaires."
+    },
+    "pt-BR": {
+      "shortDescription": "Deixe seus clientes marcarem horários online, com uma página de agendamento pública, agendas da equipe e horários."
+    }
+  }
+}

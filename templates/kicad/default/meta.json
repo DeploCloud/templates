@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Design circuit boards from schematic to PCB layout and 3D preview with the full KiCad suite, right in your browser.",
+  "category": "development",
+  "developedBy": {
+    "label": "KiCad project",
+    "url": "https://www.kicad.org/"
+  },
+  "links": {
+    "github": "https://github.com/KiCad/kicad-source-mirror",
+    "website": "https://www.kicad.org/",
+    "docs": [
+      "https://docs.kicad.org/10.0/en/getting_started_in_kicad/getting_started_in_kicad.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Progetta circuiti stampati dallo schema elettrico al layout PCB e all'anteprima 3D con la suite KiCad completa, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Diseña placas de circuito desde el esquema hasta el diseño de la PCB y la vista 3D con la suite KiCad completa, en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Entwirf Leiterplatten vom Schaltplan über das PCB-Layout bis zur 3D-Vorschau mit der kompletten KiCad-Suite, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Concevez des circuits imprimés, du schéma au routage PCB et à l'aperçu 3D, avec la suite KiCad complète dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Projete placas de circuito do esquema ao layout da PCB e à prévia em 3D com a suíte KiCad completa, direto no navegador."
+    }
+  }
+}

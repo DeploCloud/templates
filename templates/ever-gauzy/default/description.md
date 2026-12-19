@@ -1,0 +1,1 @@
+Ever Gauzy runs your company in one place: time tracking, projects and tasks, clients and sales, hiring, people and invoices. Sign in as admin@ever.co with the super admin password from the App's Variables, then add your team from the app. The first start takes several minutes while it prepares its data, and it needs a server with an Intel or AMD processor.

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Invite friends and family to your media server with one link, and walk them through setting up their apps.",
+  "category": "media",
+  "developedBy": {
+    "label": "Wizarr",
+    "url": "https://github.com/wizarrrr"
+  },
+  "links": {
+    "github": "https://github.com/wizarrrr/wizarr",
+    "website": "https://docs.wizarr.dev"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invita amici e familiari sul tuo media server con un solo link e guidali nella configurazione delle loro app."
+    },
+    "es": {
+      "shortDescription": "Invita a amigos y familia a tu servidor multimedia con un solo enlace y guíalos para configurar sus apps."
+    },
+    "de": {
+      "shortDescription": "Lade Freunde und Familie mit einem einzigen Link auf deinen Medienserver ein und führe sie durch die Einrichtung ihrer Apps."
+    },
+    "fr": {
+      "shortDescription": "Invitez amis et famille sur votre serveur multimédia avec un seul lien, et guidez-les dans la configuration de leurs apps."
+    },
+    "pt-BR": {
+      "shortDescription": "Convide amigos e família para o seu servidor de mídia com um só link e guie-os na configuração dos apps."
+    }
+  }
+}

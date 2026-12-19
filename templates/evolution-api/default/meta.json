@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Link WhatsApp numbers to your chatbots and apps, and read and answer chats from a web manager.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Evolution Foundation",
+    "url": "https://evolutionfoundation.com.br"
+  },
+  "links": {
+    "github": "https://github.com/evolution-foundation/evolution-api",
+    "website": "https://evolutionfoundation.com.br",
+    "docs": [
+      "https://docs.evolutionfoundation.com.br/en/evolution-api"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Collega numeri WhatsApp ai tuoi chatbot e alle tue app, e leggi e rispondi alle chat da un pannello web."
+    },
+    "es": {
+      "shortDescription": "Conecta números de WhatsApp a tus chatbots y apps, y lee y responde chats desde un gestor web."
+    },
+    "de": {
+      "shortDescription": "Verbinde WhatsApp-Nummern mit deinen Chatbots und Apps und lies und beantworte Chats in einer Weboberfläche."
+    },
+    "fr": {
+      "shortDescription": "Reliez des numéros WhatsApp à vos chatbots et applications, et lisez et répondez aux discussions depuis le web."
+    },
+    "pt-BR": {
+      "shortDescription": "Conecte números de WhatsApp aos seus chatbots e apps, e leia e responda conversas em um gerenciador web."
+    }
+  }
+}

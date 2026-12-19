@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Read your manga, comics and ebooks in the browser, with reading progress saved for every reader.",
+  "category": "media",
+  "developedBy": {
+    "label": "Kareadita",
+    "url": "https://github.com/Kareadita"
+  },
+  "links": {
+    "github": "https://github.com/Kareadita/Kavita",
+    "website": "https://www.kavitareader.com",
+    "docs": [
+      "https://wiki.kavitareader.com/guides/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi manga, fumetti ed ebook nel browser, con i progressi di lettura salvati per ogni lettore."
+    },
+    "es": {
+      "shortDescription": "Lee tus manga, cómics y ebooks en el navegador, con el progreso de lectura guardado para cada lector."
+    },
+    "de": {
+      "shortDescription": "Lies deine Manga, Comics und E-Books im Browser, mit gespeichertem Lesefortschritt für alle, die mitlesen."
+    },
+    "fr": {
+      "shortDescription": "Lisez vos mangas, BD et ebooks dans le navigateur, avec la progression de lecture enregistrée pour chaque lecteur."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia seus mangás, quadrinhos e ebooks no navegador, com o progresso de leitura salvo para cada leitor."
+    }
+  }
+}

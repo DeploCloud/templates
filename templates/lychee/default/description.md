@@ -1,0 +1,1 @@
+Lychee keeps your photos in a private gallery of your own. Upload pictures from the browser, sort them into albums, see where and when they were taken, and share an album or a single photo with a link. On the first visit you create the administrator account.

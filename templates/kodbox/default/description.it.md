@@ -1,0 +1,1 @@
+Kodbox è un drive online con un gestore di file in stile desktop nel tuo browser. Carica e organizza i file, guarda l'anteprima di documenti, immagini, audio e video senza scaricarli, modifica testo e codice nell'editor integrato e condividi file o cartelle con link o con altri utenti e gruppi. Accedi come admin con la password che trovi nelle Variabili dell'App.

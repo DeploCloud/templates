@@ -1,0 +1,1 @@
+Kodbox is an online drive with a desktop-like file manager in your browser. Upload and organize files, preview documents, images, audio and video without downloading them, edit text and code in the built-in editor, and share files or folders with links or with other users and groups. Sign in as admin with the password from the App's Variables.

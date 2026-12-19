@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share code snippets and notes with links, keep every edit in history, and clone or push them with Git.",
+  "category": "development",
+  "developedBy": {
+    "label": "Thomas Miceli",
+    "url": "https://github.com/thomiceli"
+  },
+  "links": {
+    "github": "https://github.com/thomiceli/opengist",
+    "website": "https://opengist.io",
+    "docs": [
+      "https://opengist.io/docs"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi frammenti di codice e note con un link, conserva ogni modifica nella cronologia e clonali o aggiornali con Git."
+    },
+    "es": {
+      "shortDescription": "Comparte fragmentos de código y notas con un enlace, conserva cada cambio en el historial y clónalos o actualízalos con Git."
+    },
+    "de": {
+      "shortDescription": "Teile Codeschnipsel und Notizen per Link, behalte jede Änderung im Verlauf und klone oder pushe sie mit Git."
+    },
+    "fr": {
+      "shortDescription": "Partagez extraits de code et notes par un lien, gardez chaque modification dans l'historique et clonez-les ou poussez-les avec Git."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe trechos de código e notas por link, guarde cada alteração no histórico e clone ou envie tudo com Git."
+    }
+  }
+}

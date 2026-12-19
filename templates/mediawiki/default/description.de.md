@@ -1,0 +1,1 @@
+MediaWiki ist die Wiki-Software hinter Wikipedia: Schreibe Seiten und verlinke sie miteinander, verfolge jede Änderung mit der vollständigen Versionsgeschichte, lade Bilder hoch und ordne Wissen mit Kategorien und Vorlagen. Es ist beim ersten Besuch sofort einsatzbereit, ohne Einrichtungsassistent. Melde dich als Admin mit dem Passwort aus den Variablen der App an.

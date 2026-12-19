@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your passwords in an encrypted vault and give every website its own email alias, with apps for browsers and phones.",
+  "category": "security",
+  "developedBy": {
+    "label": "AliasVault",
+    "url": "https://github.com/aliasvault"
+  },
+  "links": {
+    "github": "https://github.com/aliasvault/aliasvault",
+    "website": "https://www.aliasvault.com",
+    "docs": [
+      "https://docs.aliasvault.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Tieni le password in una cassaforte cifrata e dai a ogni sito un alias email tutto suo, con app per browser e telefoni."
+    },
+    "es": {
+      "shortDescription": "Guarda tus contraseñas en una bóveda cifrada y da a cada sitio web su propio alias de correo, con apps para navegador y móvil."
+    },
+    "de": {
+      "shortDescription": "Bewahre deine Passwörter in einem verschlüsselten Tresor auf und gib jeder Website einen eigenen E-Mail-Alias, mit Apps für Browser und Handy."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos mots de passe dans un coffre chiffré et donnez à chaque site son propre alias e-mail, avec des applis navigateur et mobile."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde suas senhas em um cofre criptografado e dê a cada site seu próprio alias de e-mail, com apps para navegador e celular."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Store and share your files and photos, and sync your calendars and contacts across devices, in a fast cloud of your own.",
+  "category": "storage",
+  "developedBy": {
+    "label": "AtalayaLabs",
+    "url": "https://github.com/AtalayaLabs"
+  },
+  "links": {
+    "github": "https://github.com/AtalayaLabs/OxiCloud",
+    "website": "https://atalayalabs.github.io/OxiCloud/",
+    "docs": [
+      "https://atalayalabs.github.io/OxiCloud/guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Archivia e condividi file e foto, e sincronizza calendari e contatti su tutti i dispositivi, in un cloud veloce tutto tuo."
+    },
+    "es": {
+      "shortDescription": "Guarda y comparte tus archivos y fotos, y sincroniza calendarios y contactos entre dispositivos, en una nube rápida y propia."
+    },
+    "de": {
+      "shortDescription": "Speichere und teile deine Dateien und Fotos und synchronisiere Kalender und Kontakte auf allen Geräten, in deiner eigenen Cloud."
+    },
+    "fr": {
+      "shortDescription": "Stockez et partagez fichiers et photos, et synchronisez agendas et contacts sur tous vos appareils, dans un cloud rapide bien à vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde e compartilhe seus arquivos e fotos, e sincronize agendas e contatos entre dispositivos, em uma nuvem rápida só sua."
+    }
+  }
+}

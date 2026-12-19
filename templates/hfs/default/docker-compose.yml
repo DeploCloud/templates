@@ -1,0 +1,17 @@
+services:
+  hfs:
+    image: rejetto/hfs:v3.4.3@sha256:cdc8b46d89d66212d8f920a274eb714c33bbe7e916b0558f7ee451772ef4de6e
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      HFS_INITIAL_ADMIN_PASSWORD: ${HFS_INITIAL_ADMIN_PASSWORD}
+      HFS_PROXIES: ${HFS_PROXIES}
+      HFS_BASE_URL: ${HFS_BASE_URL}
+    volumes:
+      - hfs-data:/data
+      - hfs-shares:/shares
+
+volumes:
+  hfs-data: {}
+  hfs-shares: {}

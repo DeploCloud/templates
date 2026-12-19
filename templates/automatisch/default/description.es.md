@@ -1,0 +1,1 @@
+Automatisch automatiza el trabajo entre las apps que ya usas: cuando algo pasa en una, realiza acciones en las demás, sin escribir código. Crea un flujo paso a paso en un editor visual, elige entre conexiones listas para apps como Slack, GitHub y Google Sheets y deja que funcione en segundo plano. En la primera visita creas la cuenta de administrador.

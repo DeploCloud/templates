@@ -1,0 +1,1 @@
+O Easy!Appointments permite que seus clientes marquem horários online por uma página de agendamento pública. Cadastre seus serviços e as pessoas que os atendem, defina horários de trabalho e intervalos e veja cada agendamento em um calendário compartilhado. Na primeira visita, um assistente rápido cria a conta de administrador e os dados da sua empresa.

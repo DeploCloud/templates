@@ -1,0 +1,1 @@
+O Moodist toca sons ambientes relaxantes, da chuva e do vento a cafés, trens e ondas, que você pode sobrepor em uma mistura só sua. Salve suas misturas favoritas como predefinições, use o timer Pomodoro e o timer de sono, e anote ideias no bloco de notas integrado. Não há nada para configurar e nenhuma conta: suas misturas e anotações ficam no seu próprio navegador.

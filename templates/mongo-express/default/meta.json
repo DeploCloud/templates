@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Get a MongoDB database and manage its collections and documents from a simple page in your browser.",
+  "category": "database",
+  "developedBy": {
+    "label": "mongo-express",
+    "url": "https://github.com/mongo-express"
+  },
+  "links": {
+    "github": "https://github.com/mongo-express/mongo-express"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ottieni un database MongoDB e gestisci collezioni e documenti da una semplice pagina nel browser."
+    },
+    "es": {
+      "shortDescription": "Obtén una base de datos MongoDB y gestiona sus colecciones y documentos desde una página sencilla en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Erhalte eine MongoDB-Datenbank und verwalte Sammlungen und Dokumente über eine einfache Seite im Browser."
+    },
+    "fr": {
+      "shortDescription": "Obtenez une base de données MongoDB et gérez ses collections et documents depuis une page simple dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um banco de dados MongoDB e gerencie coleções e documentos em uma página simples no navegador."
+    }
+  }
+}

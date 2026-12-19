@@ -1,0 +1,1 @@
+Mathesar ti fa usare un database con la stessa facilità di un foglio di calcolo: crea tabelle, inserisci e modifica dati, collega i record tra loro, filtrali e raggruppali e crea report, senza scrivere SQL. Include un suo database pronto a contenere i tuoi dati, e i permessi decidono chi può vedere o modificare ogni tabella. Alla prima visita crei l'account di amministratore.

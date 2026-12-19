@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and organize your notes and docs in rich Markdown, share workspaces with your team and keep reading offline.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Smaug6739",
+    "url": "https://github.com/Smaug6739"
+  },
+  "links": {
+    "github": "https://github.com/Smaug6739/Alexandrie"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi e organizza note e documenti in Markdown avanzato, condividi spazi di lavoro con il tuo team e continua a leggere offline."
+    },
+    "es": {
+      "shortDescription": "Escribe y organiza tus notas y documentos en Markdown enriquecido, comparte espacios con tu equipo y sigue leyendo sin conexión."
+    },
+    "de": {
+      "shortDescription": "Schreibe und ordne Notizen und Dokumente in erweitertem Markdown, teile Arbeitsbereiche mit deinem Team und lies auch offline."
+    },
+    "fr": {
+      "shortDescription": "Rédigez et organisez vos notes et documents en Markdown enrichi, partagez des espaces avec votre équipe et lisez même hors ligne."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e organize suas notas e documentos em Markdown avançado, compartilhe espaços com sua equipe e continue lendo offline."
+    }
+  }
+}

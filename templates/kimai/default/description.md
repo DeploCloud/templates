@@ -1,0 +1,1 @@
+Kimai tracks the time you and your team spend on customers and projects: start a timer or fill in your timesheet, then turn the hours into reports and invoices. It supports many users with roles, teams, budgets and exports to Excel, CSV and PDF. Sign in as admin with the password from the App's Variables.

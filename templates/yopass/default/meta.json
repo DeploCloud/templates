@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Send a password or secret message through a link that expires and can be opened only once, encrypted in your browser.",
+  "category": "security",
+  "developedBy": {
+    "label": "Johan Haals",
+    "url": "https://github.com/jhaals"
+  },
+  "links": {
+    "github": "https://github.com/jhaals/yopass",
+    "website": "https://yopass.se",
+    "docs": [
+      "https://yopass.se/docs/quickstart"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Invia una password o un messaggio segreto con un link che scade e si apre una sola volta, cifrato nel tuo browser."
+    },
+    "es": {
+      "shortDescription": "Envía una contraseña o un mensaje secreto con un enlace que caduca y solo se abre una vez, cifrado en tu navegador."
+    },
+    "de": {
+      "shortDescription": "Schicke ein Passwort oder eine geheime Nachricht per Link, der abläuft und sich nur einmal öffnen lässt, verschlüsselt in deinem Browser."
+    },
+    "fr": {
+      "shortDescription": "Envoyez un mot de passe ou un message secret par un lien qui expire et ne s'ouvre qu'une fois, chiffré dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie uma senha ou mensagem secreta por um link que expira e só abre uma vez, criptografado no seu navegador."
+    }
+  }
+}

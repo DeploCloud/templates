@@ -1,0 +1,1 @@
+Shaarli is a fast personal list of bookmarks: save any link with a bookmarklet or the browser extension, add tags and a note, and find it again with search and tag clouds. Keep links private or share them through a public page and RSS feed. Open the address right after deploying: an installation form sets your login, password and site title.

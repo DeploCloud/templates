@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Track time and run projects, clients, hiring and invoices for your whole company in one app.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Ever Co.",
+    "url": "https://ever.co/"
+  },
+  "links": {
+    "github": "https://github.com/ever-co/ever-gauzy",
+    "website": "https://gauzy.co/",
+    "docs": [
+      "https://docs.gauzy.co/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra le ore e gestisci progetti, clienti, assunzioni e fatture di tutta la tua azienda in un'unica app."
+    },
+    "es": {
+      "shortDescription": "Registra horas y gestiona proyectos, clientes, contrataciones y facturas de toda tu empresa en una sola app."
+    },
+    "de": {
+      "shortDescription": "Erfasse Arbeitszeiten und verwalte Projekte, Kunden, Recruiting und Rechnungen deiner ganzen Firma in einer App."
+    },
+    "fr": {
+      "shortDescription": "Suivez le temps passé et gérez projets, clients, recrutements et factures de toute votre entreprise dans une seule app."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre horas e gerencie projetos, clientes, contratações e faturas de toda a sua empresa em um só app."
+    }
+  }
+}

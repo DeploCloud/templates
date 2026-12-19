@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn long web addresses into short, memorable s/ links and share collections of them with your team.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "yourselfhosted",
+    "url": "https://github.com/yourselfhosted"
+  },
+  "links": {
+    "github": "https://github.com/yourselfhosted/slash",
+    "docs": [
+      "https://github.com/yourselfhosted/slash/blob/main/docs/getting-started/shortcuts.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma indirizzi web lunghi in link s/ brevi e facili da ricordare e condividine raccolte con il tuo team."
+    },
+    "es": {
+      "shortDescription": "Convierte direcciones web largas en enlaces s/ cortos y fáciles de recordar, y comparte colecciones con tu equipo."
+    },
+    "de": {
+      "shortDescription": "Mach aus langen Webadressen kurze, einprägsame s/-Links und teile Sammlungen davon mit deinem Team."
+    },
+    "fr": {
+      "shortDescription": "Transformez les longues adresses web en liens s/ courts et faciles à retenir, et partagez-en des collections avec votre équipe."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme endereços web longos em links s/ curtos e fáceis de lembrar e compartilhe coleções deles com sua equipe."
+    }
+  }
+}

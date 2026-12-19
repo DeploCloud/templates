@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Answer customer questions as a team: tickets from email and a web portal, reply deadlines and a help center your customers can search.",
+  "category": "communication",
+  "developedBy": {
+    "label": "Frappe Technologies",
+    "url": "https://frappe.io/"
+  },
+  "links": {
+    "github": "https://github.com/frappe/helpdesk",
+    "website": "https://frappe.io/helpdesk",
+    "docs": [
+      "https://docs.frappe.io/helpdesk/setting-up"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Rispondi ai clienti in team: ticket da email e da un portale web, scadenze di risposta e un centro assistenza consultabile."
+    },
+    "es": {
+      "shortDescription": "Atiende a tus clientes en equipo: tickets desde el correo y un portal web, plazos de respuesta y un centro de ayuda con buscador."
+    },
+    "de": {
+      "shortDescription": "Beantworte Kundenanfragen im Team: Tickets aus E-Mail und Webportal, Antwortfristen und ein durchsuchbares Hilfecenter."
+    },
+    "fr": {
+      "shortDescription": "Répondez à vos clients en équipe : tickets par e-mail et portail web, délais de réponse et centre d'aide consultable."
+    },
+    "pt-BR": {
+      "shortDescription": "Atenda clientes em equipe: tickets por e-mail e por um portal web, prazos de resposta e uma central de ajuda pesquisável."
+    }
+  }
+}

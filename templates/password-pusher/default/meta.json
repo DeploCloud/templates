@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Share passwords and private notes through links that expire after a few views or days, with a log of every visit.",
+  "category": "security",
+  "developedBy": {
+    "label": "Peter Giacomo Lombardo",
+    "url": "https://github.com/pglombardo"
+  },
+  "links": {
+    "github": "https://github.com/pglombardo/PasswordPusher",
+    "website": "https://pwpush.com",
+    "docs": [
+      "https://docs.pwpush.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Condividi password e note private con link che scadono dopo poche visualizzazioni o giorni, con un registro di ogni apertura."
+    },
+    "es": {
+      "shortDescription": "Comparte contraseñas y notas privadas con enlaces que caducan tras unas vistas o días, con un registro de cada apertura."
+    },
+    "de": {
+      "shortDescription": "Teile Passwörter und private Notizen über Links, die nach einigen Aufrufen oder Tagen ablaufen, mit einem Protokoll jedes Aufrufs."
+    },
+    "fr": {
+      "shortDescription": "Partagez mots de passe et notes privées par des liens qui expirent après quelques vues ou jours, avec un journal de chaque ouverture."
+    },
+    "pt-BR": {
+      "shortDescription": "Compartilhe senhas e notas privadas por links que expiram após algumas visualizações ou dias, com registro de cada acesso."
+    }
+  }
+}

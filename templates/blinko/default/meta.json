@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Capture quick ideas as short notes with Markdown and tags, and find them again with optional AI search.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Blinko",
+    "url": "https://github.com/blinkospace"
+  },
+  "links": {
+    "github": "https://github.com/blinkospace/blinko",
+    "website": "https://blinko.space",
+    "docs": [
+      "https://docs.blinko.space/en/introduction"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Annota le idee al volo in brevi note con Markdown e tag, e ritrovale con la ricerca AI opzionale."
+    },
+    "es": {
+      "shortDescription": "Apunta ideas rápidas en notas breves con Markdown y etiquetas, y encuéntralas con la búsqueda opcional con IA."
+    },
+    "de": {
+      "shortDescription": "Halte schnelle Ideen als kurze Notizen mit Markdown und Tags fest und finde sie mit optionaler KI-Suche wieder."
+    },
+    "fr": {
+      "shortDescription": "Notez vos idées en quelques lignes avec Markdown et étiquettes, et retrouvez-les grâce à la recherche IA facultative."
+    },
+    "pt-BR": {
+      "shortDescription": "Anote ideias rápidas em notas curtas com Markdown e tags, e encontre tudo de novo com a busca opcional por IA."
+    }
+  }
+}

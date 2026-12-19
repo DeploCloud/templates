@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Write and find your notes in a clean, distraction-free notebook, kept as plain Markdown files you always own.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Adam Dullage",
+    "url": "https://github.com/dullage"
+  },
+  "links": {
+    "github": "https://github.com/dullage/flatnotes",
+    "docs": [
+      "https://github.com/dullage/flatnotes/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi e ritrova le tue note in un taccuino pulito e senza distrazioni, salvate come semplici file Markdown sempre tuoi."
+    },
+    "es": {
+      "shortDescription": "Escribe y encuentra tus notas en un cuaderno limpio y sin distracciones, guardadas como archivos Markdown que siempre son tuyos."
+    },
+    "de": {
+      "shortDescription": "Schreibe und finde deine Notizen in einem aufgeräumten Notizbuch ohne Ablenkung, gespeichert als Markdown-Dateien, die dir gehören."
+    },
+    "fr": {
+      "shortDescription": "Écrivez et retrouvez vos notes dans un carnet épuré et sans distraction, enregistrées en simples fichiers Markdown qui restent à vous."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva e encontre suas notas em um caderno limpo e sem distrações, guardadas como arquivos Markdown que são sempre seus."
+    }
+  }
+}

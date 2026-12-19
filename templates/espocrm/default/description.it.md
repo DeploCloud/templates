@@ -1,0 +1,1 @@
+EspoCRM raccoglie in un unico posto i rapporti con i tuoi clienti: lead, contatti, aziende, trattative e richieste di assistenza, con email, calendari, attività e report per tutto il team. Le modifiche compaiono in tempo reale per tutti, e puoi aggiungere campi e layout tuoi senza scrivere codice. Accedi come admin con la password che trovi nelle Variabili dell'App.

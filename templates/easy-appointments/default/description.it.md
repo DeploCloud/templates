@@ -1,0 +1,1 @@
+Easy!Appointments permette ai tuoi clienti di prenotare appuntamenti online da una pagina di prenotazione pubblica. Configura i servizi e le persone che li offrono, definisci orari di lavoro e pause e vedi ogni prenotazione in un calendario condiviso. Alla prima visita, una breve procedura guidata crea l'account amministratore e i dati della tua azienda.

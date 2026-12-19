@@ -1,0 +1,1 @@
+O Kokoro transforma qualquer texto em fala com som natural, direto no seu navegador: digite ou cole o texto, escolha entre dezenas de vozes e idiomas e depois ouça ou baixe o áudio. Seus outros apps também podem usá-lo, pelo mesmo tipo de API de voz que a OpenAI oferece. Tudo roda no seu próprio servidor, sem serviço externo. Entre como admin com a senha das Variáveis do App.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Store files and backups in your own S3-compatible storage, with a web console to manage buckets and access keys.",
+  "category": "storage",
+  "developedBy": {
+    "label": "RustFS",
+    "url": "https://rustfs.com"
+  },
+  "links": {
+    "github": "https://github.com/rustfs/rustfs",
+    "website": "https://rustfs.com",
+    "docs": ["https://docs.rustfs.com/en/administration/console"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Conserva file e backup in uno storage compatibile S3 tutto tuo, con una console web per gestire bucket e chiavi di accesso."
+    },
+    "es": {
+      "shortDescription": "Guarda archivos y copias de seguridad en tu propio almacenamiento compatible con S3, con una consola web para buckets y claves de acceso."
+    },
+    "de": {
+      "shortDescription": "Speichere Dateien und Backups in deinem eigenen S3-kompatiblen Speicher, mit einer Webkonsole für Buckets und Zugriffsschlüssel."
+    },
+    "fr": {
+      "shortDescription": "Stockez fichiers et sauvegardes dans votre propre stockage compatible S3, avec une console web pour gérer buckets et clés d'accès."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde arquivos e backups no seu próprio armazenamento compatível com S3, com um console web para gerenciar buckets e chaves de acesso."
+    }
+  }
+}

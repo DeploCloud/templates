@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "A private web browser in the cloud that you drive from your own browser, or hand to your AI agents and scripts.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Steel",
+    "url": "https://steel.dev"
+  },
+  "links": {
+    "github": "https://github.com/steel-dev/steel-browser",
+    "website": "https://steel.dev"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un browser web privato nel cloud da usare dal tuo browser o da affidare ai tuoi agenti AI e script."
+    },
+    "es": {
+      "shortDescription": "Un navegador web privado en la nube que manejas desde tu navegador o que pasas a tus agentes de IA y scripts."
+    },
+    "de": {
+      "shortDescription": "Ein privater Webbrowser in der Cloud, den du aus deinem Browser steuerst oder deinen KI-Agenten und Skripten überlässt."
+    },
+    "fr": {
+      "shortDescription": "Un navigateur web privé dans le cloud, que vous pilotez depuis votre navigateur ou confiez à vos agents IA et scripts."
+    },
+    "pt-BR": {
+      "shortDescription": "Um navegador web privado na nuvem que você controla pelo seu navegador ou entrega aos seus agentes de IA e scripts."
+    }
+  }
+}

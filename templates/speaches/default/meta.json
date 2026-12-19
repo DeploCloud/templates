@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn speech into text and text into natural voices through an API that works with apps built for OpenAI's audio API.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Speaches",
+    "url": "https://github.com/speaches-ai"
+  },
+  "links": {
+    "github": "https://github.com/speaches-ai/speaches",
+    "website": "https://speaches.ai/",
+    "docs": [
+      "https://speaches.ai/usage/speech-to-text/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma il parlato in testo e il testo in voci naturali tramite un'API compatibile con le app fatte per l'API audio di OpenAI."
+    },
+    "es": {
+      "shortDescription": "Convierte voz en texto y texto en voces naturales con una API que funciona con las apps hechas para la API de audio de OpenAI."
+    },
+    "de": {
+      "shortDescription": "Mach Sprache zu Text und Text zu natürlichen Stimmen, über eine API, die mit Apps für die Audio-API von OpenAI funktioniert."
+    },
+    "fr": {
+      "shortDescription": "Transformez la parole en texte et le texte en voix naturelles via une API compatible avec les applis faites pour l'API audio d'OpenAI."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme fala em texto e texto em vozes naturais por uma API que funciona com apps feitos para a API de áudio da OpenAI."
+    }
+  }
+}

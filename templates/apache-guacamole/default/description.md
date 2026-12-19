@@ -1,0 +1,1 @@
+Apache Guacamole opens your remote desktops and terminals in a browser tab, over RDP, VNC, SSH or Telnet, so you can reach your machines from any computer without installing anything. Save your connections once, share them with other users and pick up where you left off. Sign in as guacadmin with the password from the App's Variables, then add your connections in the settings.

@@ -1,0 +1,1 @@
+O Flatnotes é um caderno simples para o seu navegador. Escreva em um editor limpo com Markdown ou no modo visual, organize as notas com tags e encontre qualquer coisa em segundos com a busca no texto completo. Cada nota é guardada como um arquivo Markdown simples, então suas notas nunca ficam presas no app. Entre como admin com a senha das Variáveis do App.

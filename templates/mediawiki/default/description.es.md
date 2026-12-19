@@ -1,0 +1,1 @@
+MediaWiki es el software wiki que usa Wikipedia: escribe páginas y enlázalas entre sí, sigue cada cambio con el historial completo, sube imágenes y organiza el conocimiento con categorías y plantillas. Está listo para usar desde la primera visita, sin asistente de configuración. Inicia sesión como Admin con la contraseña de las Variables de la App.

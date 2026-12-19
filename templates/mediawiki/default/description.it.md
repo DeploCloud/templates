@@ -1,0 +1,1 @@
+MediaWiki è il software wiki di Wikipedia: scrivi pagine e collegale tra loro, segui ogni modifica con la cronologia completa, carica immagini e organizza le conoscenze con categorie e template. È pronto da usare alla prima visita, senza procedura di configurazione. Accedi come Admin con la password che trovi nelle Variabili dell'App.

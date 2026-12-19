@@ -1,0 +1,1 @@
+CTFd te permite organizar una competición Capture The Flag en la que los jugadores resuelven retos de seguridad para ganar puntos. Añade retos con pistas y archivos, deja que la gente juegue sola o en equipo y sigue la carrera en un marcador en vivo. En la primera visita, un asistente te pide que pongas nombre al evento y crees la cuenta de administrador.

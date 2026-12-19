@@ -1,0 +1,1 @@
+Automatisch automatisiert die Arbeit zwischen den Apps, die du schon nutzt: Passiert in einer etwas, löst es Aktionen in den anderen aus, ganz ohne Code. Baue einen Ablauf Schritt für Schritt in einem visuellen Editor, wähle fertige Verbindungen zu Apps wie Slack, GitHub und Google Sheets und lass ihn im Hintergrund laufen. Beim ersten Besuch legst du das Administratorkonto an.

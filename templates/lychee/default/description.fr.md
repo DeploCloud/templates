@@ -1,0 +1,1 @@
+Lychee conserve vos photos dans une galerie privée rien qu'à vous. Importez vos images depuis le navigateur, classez-les en albums, voyez où et quand elles ont été prises, et partagez un album ou une seule photo avec un lien. Lors de la première visite, vous créez le compte administrateur.

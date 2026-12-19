@@ -1,0 +1,31 @@
+services:
+  calibre-web-automated:
+    image: crocodilestick/calibre-web-automated:v4.0.8@sha256:5e00373854247750cc3e4479b492ae09293ff5e06ed10177f226634d97888679
+    restart: unless-stopped
+    expose:
+      - 8083
+    # first start only: replace the public default password with the generated one, uploads on
+    entrypoint:
+      - /bin/bash
+      - -c
+      - >-
+        if [ ! -f /config/app.db ]; then
+        ( cd /app/calibre-web-automated &&
+        CALIBRE_DBPATH=/config python3 cps.py -p /config/app.db -s "admin:$$ADMIN_PASSWORD" &&
+        sqlite3 /config/app.db "update settings set config_uploading=1;" ) || { rm -f /config/app.db; exit 1; };
+        fi;
+        exec /init
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - cwa-config:/config
+      - cwa-library:/calibre-library
+      - cwa-ingest:/cwa-book-ingest
+
+volumes:
+  cwa-config: {}
+  cwa-library: {}
+  cwa-ingest: {}

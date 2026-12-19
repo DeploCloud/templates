@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Split any song into vocals, drums, bass, guitar and piano to practice, sing karaoke or remix.",
+  "category": "media",
+  "developedBy": {
+    "label": "StemDeck",
+    "url": "https://stemdeck.app"
+  },
+  "links": {
+    "github": "https://github.com/stemdeckapp/stemdeck",
+    "website": "https://stemdeck.app",
+    "docs": [
+      "https://github.com/stemdeckapp/stemdeck/blob/main/docs/configuration.md"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Separa qualsiasi canzone in voce, batteria, basso, chitarra e piano per esercitarti, fare karaoke o remixare."
+    },
+    "es": {
+      "shortDescription": "Separa cualquier canción en voz, batería, bajo, guitarra y piano para practicar, cantar karaoke o hacer remixes."
+    },
+    "de": {
+      "shortDescription": "Zerlege jeden Song in Gesang, Schlagzeug, Bass, Gitarre und Klavier, zum Üben, für Karaoke oder Remixe."
+    },
+    "fr": {
+      "shortDescription": "Séparez n'importe quel morceau en voix, batterie, basse, guitare et piano pour répéter, chanter en karaoké ou remixer."
+    },
+    "pt-BR": {
+      "shortDescription": "Separe qualquer música em voz, bateria, baixo, guitarra e piano para praticar, cantar no karaokê ou remixar."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[config]
+
+[[config.domains]]
+serviceName = "shaarli"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "nginx.conf"
+content = """user nginx nginx;
+daemon off;
+worker_processes 4;
+pid /var/run/nginx.pid;
+
+events {
+    worker_connections  768;
+}
+
+http {
+    include            mime.types;
+    default_type       application/octet-stream;
+    keepalive_timeout  20;
+
+    client_max_body_size 10m;
+
+    index index.html index.php;
+
+    set_real_ip_from 10.0.0.0/8;
+    set_real_ip_from 172.16.0.0/12;
+    set_real_ip_from 192.168.0.0/16;
+    real_ip_header X-Forwarded-For;
+    real_ip_recursive on;
+
+    server {
+        listen      80;
+        listen      [::]:80;
+        root        /var/www/shaarli;
+
+        access_log  /var/log/nginx/shaarli.access.log;
+        error_log   /var/log/nginx/shaarli.error.log;
+
+        location ~* [.](?:ico|css|js|gif|jpe?g|png|ttf|oet|woff2?)$ {
+            expires    max;
+            add_header Pragma public;
+            add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+        }
+
+        location = /favicon.ico {
+            alias /var/www/shaarli/images/favicon.ico;
+        }
+
+        location /doc/html/ {
+            default_type "text/html";
+            try_files $uri $uri/ $uri.html =404;
+        }
+
+        location / {
+            try_files _ /index.php$is_args$args;
+        }
+
+        location ~ index[.]php$ {
+            try_files $uri =404;
+            fastcgi_split_path_info ^(index.php)(/.+)$;
+
+            fastcgi_pass   unix:/var/run/php-fpm.sock;
+            fastcgi_index  index.php;
+            include        fastcgi.conf;
+            fastcgi_param  HTTPS on;
+        }
+    }
+}
+"""

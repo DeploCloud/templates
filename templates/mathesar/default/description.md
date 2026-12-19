@@ -1,0 +1,1 @@
+Mathesar lets you work with a database as easily as a spreadsheet: create tables, enter and edit data, link records together, filter and group them and build reports, without writing SQL. It comes with its own database ready to hold your data, and permissions decide who can see or change each table. On first visit you create the administrator account.

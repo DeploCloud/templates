@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "redlib-auth"
+port = 8_081
+host = "${domain}"
+
+[config.env]
+REDLIB_ROBOTS_DISABLE_INDEXING = "on"
+REDLIB_FULL_URL = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"

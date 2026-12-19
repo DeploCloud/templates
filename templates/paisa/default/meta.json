@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "See your net worth, spending, budgets and investments at a glance, from a simple plain-text record of your money.",
+  "category": "finance",
+  "developedBy": {
+    "label": "Anantha Kumaran",
+    "url": "https://github.com/ananthakumaran"
+  },
+  "links": {
+    "github": "https://github.com/ananthakumaran/paisa",
+    "website": "https://paisa.fyi/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda a colpo d'occhio patrimonio, spese, budget e investimenti, partendo da un semplice registro in testo dei tuoi soldi."
+    },
+    "es": {
+      "shortDescription": "Ve de un vistazo tu patrimonio, gastos, presupuestos e inversiones, a partir de un registro sencillo en texto de tu dinero."
+    },
+    "de": {
+      "shortDescription": "Sieh Vermögen, Ausgaben, Budgets und Investments auf einen Blick, auf Basis einer einfachen Textaufzeichnung deines Geldes."
+    },
+    "fr": {
+      "shortDescription": "Voyez en un coup d'œil patrimoine, dépenses, budgets et placements, à partir d'un simple registre texte de votre argent."
+    },
+    "pt-BR": {
+      "shortDescription": "Veja de relance patrimônio, gastos, orçamentos e investimentos, a partir de um registro simples em texto do seu dinheiro."
+    }
+  }
+}

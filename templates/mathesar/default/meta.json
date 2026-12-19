@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Work with your data in tables as easily as a spreadsheet, with linked records, filters and reports, no SQL needed.",
+  "category": "database",
+  "developedBy": {
+    "label": "Mathesar Foundation",
+    "url": "https://github.com/mathesar-foundation"
+  },
+  "links": {
+    "github": "https://github.com/mathesar-foundation/mathesar",
+    "website": "https://mathesar.org/",
+    "docs": [
+      "https://docs.mathesar.org/latest/user-guide/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Lavora con i tuoi dati in tabelle semplici come un foglio di calcolo, con record collegati, filtri e report, senza SQL."
+    },
+    "es": {
+      "shortDescription": "Trabaja con tus datos en tablas tan fácil como en una hoja de cálculo, con registros enlazados, filtros e informes, sin SQL."
+    },
+    "de": {
+      "shortDescription": "Arbeite mit deinen Daten in Tabellen so einfach wie in einer Tabellenkalkulation, mit verknüpften Einträgen, Filtern und Berichten."
+    },
+    "fr": {
+      "shortDescription": "Travaillez vos données en tableaux aussi simplement qu'un tableur, avec enregistrements liés, filtres et rapports, sans SQL."
+    },
+    "pt-BR": {
+      "shortDescription": "Trabalhe com seus dados em tabelas tão fácil quanto numa planilha, com registros vinculados, filtros e relatórios, sem SQL."
+    }
+  }
+}

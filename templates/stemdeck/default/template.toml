@@ -1,0 +1,18 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "stemdeck-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"
+STEMDECK_PERSIST_LIBRARY = "1"
+STEMDECK_MAX_DURATION_SEC = "1200"
+STEMDECK_MAX_PENDING_JOBS = "3"
+STEMDECK_STEM_FORMAT = "mp3"
+STEMDECK_IDLE_UNLOAD_MINUTES = "10"

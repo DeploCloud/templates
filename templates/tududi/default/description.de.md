@@ -1,0 +1,1 @@
+tududi ordnet deine Aufgaben, Projekte, Notizen und Tags nach Lebensbereichen, mit wiederkehrenden Aufgaben für alles, was du jede Woche erledigst. Plane deinen Tag in der Ansicht Today und synchronisiere Aufgaben per CalDAV mit deinen Kalender- und To-do-Apps. Melde dich als admin@example.com mit dem Passwort aus den Variablen der App an.

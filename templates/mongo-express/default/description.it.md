@@ -1,0 +1,1 @@
+Mongo Express ti dà un database MongoDB insieme a una semplice pagina web per gestirlo. Crea database e collezioni, sfoglia, cerca, aggiungi e modifica documenti, e importa o esporta dati, tutto dal browser. Anche le tue altre App possono salvare i loro dati in questo database. Accedi come admin con la password che trovi nelle Variabili dell'App.

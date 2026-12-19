@@ -1,0 +1,1 @@
+CTFd lets you host a Capture The Flag contest where players solve security challenges to earn points. Add challenges with hints and files, let people play alone or in teams, and follow the race on a live scoreboard. On first visit a setup wizard asks you to name the event and create the administrator account.

@@ -1,0 +1,1 @@
+O Mathesar permite usar um banco de dados com a mesma facilidade de uma planilha: crie tabelas, insira e edite dados, vincule registros entre si, filtre e agrupe e monte relatórios, sem escrever SQL. Ele traz o próprio banco de dados pronto para guardar seus dados, e as permissões definem quem pode ver ou alterar cada tabela. Na primeira visita você cria a conta de administrador.

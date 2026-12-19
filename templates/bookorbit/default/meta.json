@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Read and listen to your ebooks, comics and audiobooks anywhere, with your progress synced across devices.",
+  "category": "media",
+  "developedBy": {
+    "label": "BookOrbit",
+    "url": "https://github.com/bookorbit"
+  },
+  "links": {
+    "github": "https://github.com/bookorbit/bookorbit",
+    "website": "https://bookorbit.app",
+    "docs": [
+      "https://bookorbit.app/creating-a-library"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Leggi e ascolta ebook, fumetti e audiolibri ovunque, con i progressi sincronizzati su tutti i dispositivi."
+    },
+    "es": {
+      "shortDescription": "Lee y escucha tus ebooks, cómics y audiolibros en cualquier lugar, con tu progreso sincronizado entre dispositivos."
+    },
+    "de": {
+      "shortDescription": "Lies und höre deine E-Books, Comics und Hörbücher überall, mit deinem Fortschritt auf allen Geräten synchron."
+    },
+    "fr": {
+      "shortDescription": "Lisez et écoutez vos livres numériques, BD et livres audio partout, avec votre progression synchronisée sur vos appareils."
+    },
+    "pt-BR": {
+      "shortDescription": "Leia e ouça seus ebooks, quadrinhos e audiolivros em qualquer lugar, com o progresso sincronizado entre dispositivos."
+    }
+  }
+}

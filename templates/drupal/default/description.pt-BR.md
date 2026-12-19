@@ -1,0 +1,1 @@
+O Drupal cria sites de qualquer tamanho, de um blog simples ao grande site de uma organização com muitos editores. Crie páginas e artigos, organize o conteúdo com menus e tags, defina quem pode editar o quê e amplie o site com milhares de módulos e temas gratuitos. Na primeira visita, um instalador rápido pede o idioma, o nome do site e a conta de administrador.

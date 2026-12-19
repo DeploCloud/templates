@@ -1,0 +1,1 @@
+O tududi mantém suas tarefas, projetos, notas e tags organizados por áreas da sua vida, com tarefas recorrentes para o que você faz toda semana. Planeje o dia pela visão Today e sincronize as tarefas com seus apps de calendário e de lembretes via CalDAV. Entre como admin@example.com com a senha das Variáveis do App.

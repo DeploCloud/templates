@@ -1,0 +1,1 @@
+O Colanode reúne o chat, os documentos, os bancos de dados e os arquivos da sua equipe em um só espaço de trabalho que continua funcionando offline e sincroniza quando você volta a ficar online. Na primeira visita, escolha adicionar um servidor, digite o endereço do App seguido de /api/config e depois crie sua conta. Use o mesmo endereço nos apps de desktop do Colanode.

@@ -1,0 +1,1 @@
+Blinko lets you jot down quick ideas as short, card-style notes with Markdown and tags, and keeps them in a timeline that is easy to search. Turn on the optional AI features in the settings to search and chat with your notes, using a key from your own AI provider. On first visit you sign up, and that first account becomes the administrator.
