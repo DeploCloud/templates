@@ -1,0 +1,1 @@
+O MeTube baixa vídeos e músicas do YouTube e de centenas de outros sites. Cole um link, escolha a qualidade ou só o áudio e salve o arquivo pronto no seu dispositivo direto da lista. Ele também aceita playlists e canais inteiros, e pode seguir um canal para baixar os vídeos novos sozinho. Entre como admin com a senha das Variáveis do App.

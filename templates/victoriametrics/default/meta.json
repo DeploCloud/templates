@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your apps' metrics in a fast, compact store, then query them and draw graphs in the browser.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "VictoriaMetrics",
+    "url": "https://victoriametrics.com/"
+  },
+  "links": {
+    "github": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+    "website": "https://victoriametrics.com/",
+    "docs": [
+      "https://docs.victoriametrics.com/victoriametrics/metricsql/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Conserva le metriche delle tue app in un archivio veloce e compatto, poi interrogale e disegna grafici nel browser."
+    },
+    "es": {
+      "shortDescription": "Guarda las métricas de tus apps en un almacén rápido y compacto, luego consúltalas y crea gráficos en el navegador."
+    },
+    "de": {
+      "shortDescription": "Speichere die Metriken deiner Apps schnell und kompakt, frag sie ab und erstelle Diagramme direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Conservez les métriques de vos apps dans un stockage rapide et compact, puis interrogez-les et tracez des graphiques."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde as métricas das suas apps em um armazenamento rápido e compacto, depois consulte e crie gráficos no navegador."
+    }
+  }
+}

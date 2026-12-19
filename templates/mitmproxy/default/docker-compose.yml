@@ -1,0 +1,22 @@
+services:
+  mitmproxy:
+    image: ghcr.io/mitmproxy/mitmproxy:12.3.2@sha256:1287b9c8624fb66542863408db36775f990404ad3963df85557ad430057e7687
+    restart: unless-stopped
+    command:
+      - mitmweb
+      - --web-host
+      - 0.0.0.0
+      - --mode
+      - reverse:${MITM_UPSTREAM}
+      - --set
+      - web_password=${WEB_PASSWORD}
+      - --set
+      - web_open_browser=false
+    expose:
+      - 8080
+      - 8081
+    volumes:
+      - mitmproxy-data:/home/mitmproxy/.mitmproxy
+
+volumes:
+  mitmproxy-data: {}

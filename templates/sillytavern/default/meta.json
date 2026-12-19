@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat and roleplay with AI characters, with lorebooks, group chats and extensions, using the AI provider you choose.",
+  "category": "ai",
+  "developedBy": {
+    "label": "SillyTavern",
+    "url": "https://github.com/SillyTavern"
+  },
+  "links": {
+    "github": "https://github.com/SillyTavern/SillyTavern",
+    "website": "https://sillytavern.app",
+    "docs": ["https://docs.sillytavern.app/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta e fai roleplay con personaggi AI, con lorebook, chat di gruppo ed estensioni, usando il provider AI che scegli tu."
+    },
+    "es": {
+      "shortDescription": "Chatea y haz roleplay con personajes de IA, con lorebooks, chats de grupo y extensiones, usando el proveedor de IA que elijas."
+    },
+    "de": {
+      "shortDescription": "Chatte und spiele Rollenspiele mit KI-Charakteren, mit Lorebooks, Gruppenchats und Erweiterungen, über den KI-Anbieter deiner Wahl."
+    },
+    "fr": {
+      "shortDescription": "Discutez et jouez des rôles avec des personnages IA, avec lorebooks, discussions de groupe et extensions, via le fournisseur d'IA de votre choix."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse e faça roleplay com personagens de IA, com lorebooks, chats em grupo e extensões, usando o provedor de IA que você escolher."
+    }
+  }
+}

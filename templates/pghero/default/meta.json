@@ -1,0 +1,67 @@
+{
+  "name": "Default",
+  "shortDescription": "See slow queries, missing indexes and space usage of your PostgreSQL database on one dashboard.",
+  "category": "database",
+  "developedBy": {
+    "label": "Andrew Kane",
+    "url": "https://github.com/ankane"
+  },
+  "links": {
+    "github": "https://github.com/ankane/pghero"
+  },
+  "inputs": [
+    {
+      "env": "PGHERO_DATABASE_URL",
+      "label": "Database connection address",
+      "help": "Copy it from your database's connection details, in the form postgres://user:password@host:5432/name.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Vedi query lente, indici mancanti e spazio occupato del tuo database PostgreSQL in un'unica dashboard.",
+      "inputs": {
+        "PGHERO_DATABASE_URL": {
+          "label": "Indirizzo di connessione del database",
+          "help": "Copialo dai dettagli di connessione del tuo database, nella forma postgres://utente:password@host:5432/nome."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Mira las consultas lentas, los índices que faltan y el espacio de tu base de datos PostgreSQL en un solo panel.",
+      "inputs": {
+        "PGHERO_DATABASE_URL": {
+          "label": "Dirección de conexión de la base de datos",
+          "help": "Cópiala de los datos de conexión de tu base de datos, con la forma postgres://usuario:contraseña@host:5432/nombre."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Sieh langsame Abfragen, fehlende Indizes und den Speicherplatz deiner PostgreSQL-Datenbank auf einem Dashboard.",
+      "inputs": {
+        "PGHERO_DATABASE_URL": {
+          "label": "Verbindungsadresse der Datenbank",
+          "help": "Kopiere sie aus den Verbindungsdaten deiner Datenbank, in der Form postgres://benutzer:passwort@host:5432/name."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Visualisez les requêtes lentes, les index manquants et l'espace occupé de votre base PostgreSQL sur un seul tableau de bord.",
+      "inputs": {
+        "PGHERO_DATABASE_URL": {
+          "label": "Adresse de connexion de la base de données",
+          "help": "Copiez-la depuis les informations de connexion de votre base de données, sous la forme postgres://utilisateur:motdepasse@hote:5432/nom."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Veja consultas lentas, índices que faltam e o espaço usado do seu banco de dados PostgreSQL em um só painel.",
+      "inputs": {
+        "PGHERO_DATABASE_URL": {
+          "label": "Endereço de conexão do banco de dados",
+          "help": "Copie dos dados de conexão do seu banco de dados, no formato postgres://usuario:senha@host:5432/nome."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+OpenClaw is a personal AI assistant you chat with in the browser, and it can also answer you in your messaging apps, use tools and run tasks for you. When you open the address, sign in as admin with the password from the App's Variables. Then add the key from your AI provider under Settings, Models, and the assistant is ready to reply.

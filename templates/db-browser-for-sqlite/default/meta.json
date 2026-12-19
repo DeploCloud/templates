@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Create, open and edit SQLite database files from your browser with the full DB Browser for SQLite desktop app.",
+  "category": "database",
+  "developedBy": {
+    "label": "DB Browser for SQLite",
+    "url": "https://github.com/sqlitebrowser"
+  },
+  "links": {
+    "github": "https://github.com/sqlitebrowser/sqlitebrowser",
+    "website": "https://sqlitebrowser.org/",
+    "docs": [
+      "https://github.com/sqlitebrowser/sqlitebrowser/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Crea, apri e modifica file di database SQLite dal browser con l'intera app desktop DB Browser for SQLite."
+    },
+    "es": {
+      "shortDescription": "Crea, abre y edita archivos de base de datos SQLite desde el navegador con la app de escritorio completa DB Browser for SQLite."
+    },
+    "de": {
+      "shortDescription": "Erstelle, öffne und bearbeite SQLite-Datenbankdateien im Browser mit der kompletten Desktop-App DB Browser for SQLite."
+    },
+    "fr": {
+      "shortDescription": "Créez, ouvrez et modifiez des fichiers de base de données SQLite depuis votre navigateur avec l'application DB Browser for SQLite."
+    },
+    "pt-BR": {
+      "shortDescription": "Crie, abra e edite arquivos de banco de dados SQLite pelo navegador com o aplicativo de desktop completo DB Browser for SQLite."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Build, test and ship your code automatically every time you push, with pipelines you can follow step by step.",
+  "category": "development",
+  "developedBy": {
+    "label": "Jenkins",
+    "url": "https://www.jenkins.io/"
+  },
+  "links": {
+    "github": "https://github.com/jenkinsci/jenkins",
+    "website": "https://www.jenkins.io/",
+    "docs": ["https://www.jenkins.io/doc/book/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Compila, testa e rilascia il tuo codice in automatico a ogni push, con pipeline che puoi seguire passo dopo passo."
+    },
+    "es": {
+      "shortDescription": "Compila, prueba y publica tu código automáticamente cada vez que haces push, con pipelines que puedes seguir paso a paso."
+    },
+    "de": {
+      "shortDescription": "Baue, teste und veröffentliche deinen Code automatisch bei jedem Push, mit Pipelines, die du Schritt für Schritt verfolgst."
+    },
+    "fr": {
+      "shortDescription": "Compilez, testez et publiez votre code automatiquement à chaque push, avec des pipelines à suivre étape par étape."
+    },
+    "pt-BR": {
+      "shortDescription": "Compile, teste e publique seu código automaticamente a cada push, com pipelines que você acompanha passo a passo."
+    }
+  }
+}

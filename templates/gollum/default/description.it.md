@@ -1,0 +1,1 @@
+Gollum è un wiki semplice che conserva ogni pagina con tutta la sua cronologia, così vedi chi ha cambiato cosa e annulli qualsiasi modifica dal browser. Scrivi le pagine in Markdown o in altri formati diffusi, organizzale in cartelle e allega file e immagini. Il wiki è privato: accedi come admin con la password che trovi nelle Variabili dell'App.

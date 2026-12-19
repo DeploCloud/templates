@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Upload, organize and download your files from any browser, in a private space protected by a password.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Sven-Hendrik Haase",
+    "url": "https://github.com/svenstaro"
+  },
+  "links": {
+    "github": "https://github.com/svenstaro/miniserve"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Carica, organizza e scarica i tuoi file da qualsiasi browser, in uno spazio privato protetto da una password."
+    },
+    "es": {
+      "shortDescription": "Sube, organiza y descarga tus archivos desde cualquier navegador, en un espacio privado protegido con contraseña."
+    },
+    "de": {
+      "shortDescription": "Lade deine Dateien aus jedem Browser hoch, ordne sie und lade sie herunter, in einem privaten, passwortgeschützten Bereich."
+    },
+    "fr": {
+      "shortDescription": "Envoyez, rangez et téléchargez vos fichiers depuis n'importe quel navigateur, dans un espace privé protégé par mot de passe."
+    },
+    "pt-BR": {
+      "shortDescription": "Envie, organize e baixe seus arquivos de qualquer navegador, em um espaço privado protegido por senha."
+    }
+  }
+}

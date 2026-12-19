@@ -1,0 +1,1 @@
+PgHero zeigt dir, wie es deiner PostgreSQL-Datenbank geht: langsame und laufende Abfragen, fehlende, ungenutzte oder doppelte Indizes, Tabellengrößen, Verbindungen und Wartung. Gib vor dem Deployment die Verbindungsadresse der Datenbank ein, die du überwachen willst. Melde dich als admin mit dem Passwort aus den Variablen der App an.

@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "shortDescription": "Ask anything and get answers written from a live web search, with every source cited.",
+  "category": "ai",
+  "developedBy": {
+    "label": "ItzCrazyKns",
+    "url": "https://github.com/ItzCrazyKns"
+  },
+  "links": {
+    "github": "https://github.com/ItzCrazyKns/Vane"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Fai qualsiasi domanda e ricevi risposte scritte da una ricerca sul web in tempo reale, con ogni fonte citata."
+    },
+    "es": {
+      "shortDescription": "Pregunta lo que quieras y recibe respuestas escritas a partir de una búsqueda web en directo, con cada fuente citada."
+    },
+    "de": {
+      "shortDescription": "Frag, was du willst, und erhalte Antworten aus einer aktuellen Websuche, mit Angabe jeder Quelle."
+    },
+    "fr": {
+      "shortDescription": "Posez n'importe quelle question et obtenez des réponses rédigées à partir d'une recherche web en direct, sources citées."
+    },
+    "pt-BR": {
+      "shortDescription": "Pergunte qualquer coisa e receba respostas escritas a partir de uma pesquisa na web em tempo real, com cada fonte citada."
+    }
+  }
+}

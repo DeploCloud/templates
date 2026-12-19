@@ -1,0 +1,1 @@
+Heimdall ti dà un'unica pagina iniziale con un riquadro per ogni app web e sito che usi. Aggiungili dalla pagina stessa, scegli tra centinaia di app conosciute per averne l'icona e le statistiche dal vivo, e ordinali in schede. Puoi anche impostarla come pagina iniziale del browser e cercare sul web da lì. Accedi come admin con la password che trovi nelle Variabili dell'App.

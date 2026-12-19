@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse privately from any device with a Chromium browser free of Google services, your profile kept between visits.",
+  "category": "security",
+  "developedBy": {
+    "label": "ungoogled-software",
+    "url": "https://github.com/ungoogled-software"
+  },
+  "links": {
+    "github": "https://github.com/ungoogled-software/ungoogled-chromium",
+    "website": "https://ungoogled-software.github.io/",
+    "docs": ["https://ungoogled-software.github.io/ungoogled-chromium-wiki/faq"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Naviga in privato da qualsiasi dispositivo con un browser Chromium senza servizi Google, con il tuo profilo salvato tra una visita e l'altra."
+    },
+    "es": {
+      "shortDescription": "Navega en privado desde cualquier dispositivo con un navegador Chromium sin servicios de Google y tu perfil guardado entre visitas."
+    },
+    "de": {
+      "shortDescription": "Surfe privat von jedem Gerät aus mit einem Chromium-Browser ohne Google-Dienste, dein Profil bleibt zwischen den Besuchen erhalten."
+    },
+    "fr": {
+      "shortDescription": "Naviguez en privé depuis n'importe quel appareil avec un navigateur Chromium sans services Google, votre profil conservé entre les visites."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue com privacidade de qualquer dispositivo com um navegador Chromium sem serviços do Google, com seu perfil salvo entre as visitas."
+    }
+  }
+}

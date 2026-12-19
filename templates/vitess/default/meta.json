@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "A MySQL-compatible database for your other apps, with a web console to see its tables and health.",
+  "category": "database",
+  "developedBy": {
+    "label": "Vitess",
+    "url": "https://vitess.io"
+  },
+  "links": {
+    "github": "https://github.com/vitessio/vitess",
+    "website": "https://vitess.io",
+    "docs": [
+      "https://vitess.io/docs/24.0/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un database compatibile con MySQL per le tue altre App, con una console web per vederne tabelle e stato."
+    },
+    "es": {
+      "shortDescription": "Una base de datos compatible con MySQL para tus otras Apps, con una consola web para ver sus tablas y su estado."
+    },
+    "de": {
+      "shortDescription": "Eine MySQL-kompatible Datenbank für deine anderen Apps, mit einer Webkonsole für Tabellen und Zustand."
+    },
+    "fr": {
+      "shortDescription": "Une base de données compatible MySQL pour vos autres Apps, avec une console web pour voir ses tables et son état."
+    },
+    "pt-BR": {
+      "shortDescription": "Um banco de dados compatível com MySQL para suas outras Apps, com um console web para ver tabelas e estado."
+    }
+  }
+}

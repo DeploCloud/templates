@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "A hard-to-detect Chromium browser that your Playwright and Puppeteer scripts drive from anywhere.",
+  "category": "automation",
+  "developedBy": {
+    "label": "CloakHQ",
+    "url": "https://github.com/CloakHQ"
+  },
+  "links": {
+    "github": "https://github.com/CloakHQ/CloakBrowser",
+    "website": "https://cloakbrowser.dev",
+    "docs": ["https://github.com/CloakHQ/CloakBrowser#cdp-server-mode"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un browser Chromium difficile da rilevare, che i tuoi script Playwright e Puppeteer comandano da ovunque."
+    },
+    "es": {
+      "shortDescription": "Un navegador Chromium difícil de detectar que tus scripts de Playwright y Puppeteer controlan desde cualquier lugar."
+    },
+    "de": {
+      "shortDescription": "Ein schwer erkennbarer Chromium-Browser, den deine Playwright- und Puppeteer-Skripte von überall aus steuern."
+    },
+    "fr": {
+      "shortDescription": "Un navigateur Chromium difficile à détecter, que vos scripts Playwright et Puppeteer pilotent depuis n'importe où."
+    },
+    "pt-BR": {
+      "shortDescription": "Um navegador Chromium difícil de detectar, que seus scripts Playwright e Puppeteer controlam de qualquer lugar."
+    }
+  }
+}

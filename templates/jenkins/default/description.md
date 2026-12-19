@@ -1,0 +1,1 @@
+Jenkins builds, tests and ships your code automatically every time you push, with pipelines you can watch step by step and thousands of plugins for your tools. Sign in as admin with the password from the App's Variables, then pick "Install suggested plugins" to get Git and pipelines ready. Installing the plugins takes a few minutes the first time.

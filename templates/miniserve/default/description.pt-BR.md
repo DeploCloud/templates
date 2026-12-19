@@ -1,0 +1,1 @@
+O miniserve dá a você um cantinho privado na web para seus arquivos. Envie arquivos de qualquer navegador, crie e apague pastas, pesquise por nome e baixe um único arquivo ou uma pasta inteira em um só arquivo compactado. Um arquivo novo com o mesmo nome de um que já existe fica ao lado dele em vez de substituí-lo. Entre como admin com a senha das Variáveis do App.

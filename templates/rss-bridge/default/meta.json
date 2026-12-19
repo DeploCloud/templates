@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Get a feed for sites that do not offer one, from social networks to video channels, and follow them in any feed reader.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "RSS-Bridge community",
+    "url": "https://github.com/RSS-Bridge"
+  },
+  "links": {
+    "github": "https://github.com/RSS-Bridge/rss-bridge",
+    "docs": [
+      "https://rss-bridge.github.io/rss-bridge/index.html"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Ottieni un feed per i siti che non lo offrono, dai social network ai canali video, e seguili in qualsiasi lettore di feed."
+    },
+    "es": {
+      "shortDescription": "Consigue un feed de los sitios que no lo ofrecen, de las redes sociales a los canales de video, y síguelos en cualquier lector de feeds."
+    },
+    "de": {
+      "shortDescription": "Hol dir einen Feed für Seiten, die keinen anbieten, von sozialen Netzwerken bis zu Videokanälen, und folge ihnen in jedem Feedreader."
+    },
+    "fr": {
+      "shortDescription": "Obtenez un flux pour les sites qui n'en proposent pas, des réseaux sociaux aux chaînes vidéo, et suivez-les dans n'importe quel lecteur de flux."
+    },
+    "pt-BR": {
+      "shortDescription": "Tenha um feed dos sites que não oferecem um, de redes sociais a canais de vídeo, e acompanhe tudo em qualquer leitor de feeds."
+    }
+  }
+}

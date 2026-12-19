@@ -1,0 +1,1 @@
+RSS-Bridge makes a feed for sites that do not offer one, such as social networks, video channels and online shops, from hundreds of ready-made bridges. Pick a site, fill in what you want to follow and copy the feed link into your feed reader. On first visit, enter the token from the App's Variables: every feed link you get already includes it, so it works in any feed reader.

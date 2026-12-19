@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Edit, mix and clean up audio with the full Audacity editor, right in your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Audacity Team",
+    "url": "https://www.audacityteam.org/"
+  },
+  "links": {
+    "github": "https://github.com/audacity/audacity",
+    "website": "https://www.audacityteam.org/",
+    "docs": ["https://support.audacityteam.org/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Modifica, mixa e ripulisci l'audio con l'editor Audacity completo, direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Edita, mezcla y limpia audio con el editor Audacity completo, directamente en el navegador."
+    },
+    "de": {
+      "shortDescription": "Bearbeite, mische und bereinige Audio mit dem vollständigen Audacity-Editor, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Montez, mixez et nettoyez vos fichiers audio avec l'éditeur Audacity complet, directement dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Edite, mixe e limpe áudio com o editor Audacity completo, direto no navegador."
+    }
+  }
+}

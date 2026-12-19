@@ -1,0 +1,1 @@
+Prometheus records your apps' metrics over time, like requests, errors and response times, so you can search them and draw graphs right in the browser. It starts by tracking its own activity, and your apps can send their metrics to it with OpenTelemetry. Sign in as admin with the password from the App's Variables.

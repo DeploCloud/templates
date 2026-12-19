@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Know what food is at home, plan meals and shopping lists, and keep track of chores and household tasks.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Bernd Bestel",
+    "url": "https://github.com/berrnd"
+  },
+  "links": {
+    "github": "https://github.com/grocy/grocy",
+    "website": "https://grocy.info"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sai sempre quale cibo hai in casa, pianifica pasti e liste della spesa e tieni traccia delle faccende domestiche."
+    },
+    "es": {
+      "shortDescription": "Sabe qué comida tienes en casa, planifica comidas y listas de la compra y lleva el control de las tareas del hogar."
+    },
+    "de": {
+      "shortDescription": "Wisse, welche Lebensmittel du zu Hause hast, plane Mahlzeiten und Einkaufslisten und behalte Hausarbeiten im Blick."
+    },
+    "fr": {
+      "shortDescription": "Sachez quels aliments vous avez chez vous, planifiez repas et listes de courses, et suivez les tâches ménagères."
+    },
+    "pt-BR": {
+      "shortDescription": "Saiba quais alimentos você tem em casa, planeje refeições e listas de compras e acompanhe as tarefas domésticas."
+    }
+  }
+}

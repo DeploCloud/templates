@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "Download videos and music from YouTube and hundreds of other sites, from a single link to whole channels.",
+  "category": "media",
+  "developedBy": {
+    "label": "alexta69",
+    "url": "https://github.com/alexta69"
+  },
+  "links": {
+    "github": "https://github.com/alexta69/metube",
+    "docs": [
+      "https://github.com/alexta69/metube/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scarica video e musica da YouTube e da centinaia di altri siti, da un singolo link a interi canali."
+    },
+    "es": {
+      "shortDescription": "Descarga videos y música de YouTube y de cientos de otros sitios, desde un solo enlace hasta canales completos."
+    },
+    "de": {
+      "shortDescription": "Lade Videos und Musik von YouTube und Hunderten anderer Seiten herunter, vom einzelnen Link bis zu ganzen Kanälen."
+    },
+    "fr": {
+      "shortDescription": "Téléchargez vidéos et musique depuis YouTube et des centaines d'autres sites, d'un simple lien à des chaînes entières."
+    },
+    "pt-BR": {
+      "shortDescription": "Baixe vídeos e músicas do YouTube e de centenas de outros sites, de um único link a canais inteiros."
+    }
+  }
+}

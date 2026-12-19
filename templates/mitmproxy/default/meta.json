@@ -1,0 +1,69 @@
+{
+  "name": "Default",
+  "shortDescription": "See, edit and replay every request your apps and webhooks send to your site, live in your browser.",
+  "category": "development",
+  "developedBy": {
+    "label": "mitmproxy",
+    "url": "https://github.com/mitmproxy"
+  },
+  "links": {
+    "github": "https://github.com/mitmproxy/mitmproxy",
+    "website": "https://mitmproxy.org",
+    "docs": ["https://docs.mitmproxy.org/stable/"]
+  },
+  "inputs": [
+    {
+      "env": "MITM_UPSTREAM",
+      "label": "Site to inspect",
+      "help": "The address every request is forwarded to, with https:// in front, for example https://api.example.com.",
+      "secret": false
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda, modifica e rinvia ogni richiesta che app e webhook mandano al tuo sito, in diretta nel browser.",
+      "inputs": {
+        "MITM_UPSTREAM": {
+          "label": "Sito da ispezionare",
+          "help": "L'indirizzo a cui viene inoltrata ogni richiesta, con https:// davanti, per esempio https://api.example.com."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Mira, edita y reenvía cada petición que tus apps y webhooks envían a tu sitio, en directo en tu navegador.",
+      "inputs": {
+        "MITM_UPSTREAM": {
+          "label": "Sitio que inspeccionar",
+          "help": "La dirección a la que se reenvía cada petición, con https:// delante, por ejemplo https://api.example.com."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Sieh, bearbeite und wiederhole jede Anfrage, die deine Apps und Webhooks an deine Website senden, live im Browser.",
+      "inputs": {
+        "MITM_UPSTREAM": {
+          "label": "Zu untersuchende Website",
+          "help": "Die Adresse, an die jede Anfrage weitergeleitet wird, mit https:// davor, zum Beispiel https://api.example.com."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Voyez, modifiez et rejouez chaque requête que vos applications et webhooks envoient à votre site, en direct dans le navigateur.",
+      "inputs": {
+        "MITM_UPSTREAM": {
+          "label": "Site à inspecter",
+          "help": "L'adresse vers laquelle chaque requête est transmise, précédée de https://, par exemple https://api.example.com."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Veja, edite e reenvie cada requisição que seus apps e webhooks enviam ao seu site, ao vivo no navegador.",
+      "inputs": {
+        "MITM_UPSTREAM": {
+          "label": "Site a inspecionar",
+          "help": "O endereço para onde cada requisição é encaminhada, com https:// na frente, por exemplo https://api.example.com."
+        }
+      }
+    }
+  }
+}

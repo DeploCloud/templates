@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Reach your servers and desktops from the browser through one secure gateway, with access rules and recorded sessions.",
+  "category": "security",
+  "developedBy": {
+    "label": "Warptech Industries",
+    "url": "https://github.com/warp-tech"
+  },
+  "links": {
+    "github": "https://github.com/warp-tech/warpgate",
+    "website": "https://warpgate.null.page",
+    "docs": [
+      "https://warpgate.null.page/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raggiungi server e desktop dal browser attraverso un unico gateway sicuro, con regole di accesso e sessioni registrate."
+    },
+    "es": {
+      "shortDescription": "Accede a tus servidores y escritorios desde el navegador a través de una única pasarela segura, con reglas de acceso y sesiones grabadas."
+    },
+    "de": {
+      "shortDescription": "Erreiche deine Server und Desktops im Browser über ein einziges sicheres Gateway, mit Zugriffsregeln und aufgezeichneten Sitzungen."
+    },
+    "fr": {
+      "shortDescription": "Accédez à vos serveurs et postes de travail depuis le navigateur via une passerelle sécurisée unique, avec règles d'accès et sessions enregistrées."
+    },
+    "pt-BR": {
+      "shortDescription": "Acesse seus servidores e desktops pelo navegador por meio de um único gateway seguro, com regras de acesso e sessões gravadas."
+    }
+  }
+}

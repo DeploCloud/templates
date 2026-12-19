@@ -1,0 +1,1 @@
+TiddlyWiki is a personal notebook made of small linked notes that you write, tag and connect into your own wiki. Use it for a journal, a to-do list, research notes or a knowledge base, and find anything again through search, tags and links. Every change is saved automatically. Sign in as admin with the password from the App's Variables.

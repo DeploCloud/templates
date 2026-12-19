@@ -1,0 +1,1 @@
+pgweb lets you explore a PostgreSQL database from your browser: browse tables and their data, run SQL queries and export the results to CSV, JSON or XML. Sign in as admin with the password from the App's Variables, then enter the connection details of the database you want to open. Nothing is saved between visits, so each one starts with a fresh connection.

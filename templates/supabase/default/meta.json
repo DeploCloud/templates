@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "A complete backend for your apps: a database with an instant API, user sign-in, file storage and live updates.",
+  "category": "development",
+  "developedBy": {
+    "label": "Supabase",
+    "url": "https://supabase.com/"
+  },
+  "links": {
+    "github": "https://github.com/supabase/supabase",
+    "website": "https://supabase.com/",
+    "docs": ["https://supabase.com/docs"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un backend completo per le tue applicazioni: database con API immediata, accesso degli utenti, archiviazione di file e aggiornamenti live."
+    },
+    "es": {
+      "shortDescription": "Un backend completo para tus aplicaciones: base de datos con API instantánea, inicio de sesión, almacenamiento de archivos y tiempo real."
+    },
+    "de": {
+      "shortDescription": "Ein komplettes Backend für deine Anwendungen: Datenbank mit sofortiger API, Nutzeranmeldung, Dateispeicher und Live-Updates."
+    },
+    "fr": {
+      "shortDescription": "Un backend complet pour vos applications : base de données avec API instantanée, connexion des utilisateurs, fichiers et temps réel."
+    },
+    "pt-BR": {
+      "shortDescription": "Um backend completo para seus aplicativos: banco de dados com API instantânea, login de usuários, armazenamento de arquivos e tempo real."
+    }
+  }
+}

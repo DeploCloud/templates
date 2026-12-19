@@ -1,0 +1,1 @@
+O Jenkins compila, testa e publica seu código automaticamente a cada push, com pipelines que você acompanha passo a passo e milhares de plugins para as suas ferramentas. Entre como admin com a senha que está nas Variáveis da App e depois escolha "Install suggested plugins" para deixar o Git e as pipelines prontos. Na primeira vez, a instalação dos plugins leva alguns minutos.

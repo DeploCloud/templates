@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "One start page with a tile for each of your web apps and sites, with live stats for many popular apps.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "LinuxServer.io",
+    "url": "https://www.linuxserver.io/"
+  },
+  "links": {
+    "github": "https://github.com/linuxserver/Heimdall",
+    "website": "https://heimdall.site/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Una pagina iniziale con un riquadro per ognuna delle tue app web e dei tuoi siti, con statistiche dal vivo per molte app famose."
+    },
+    "es": {
+      "shortDescription": "Una página de inicio con un mosaico para cada una de tus apps web y sitios, con estadísticas en vivo de muchas apps populares."
+    },
+    "de": {
+      "shortDescription": "Eine Startseite mit einer Kachel für jede deiner Web-Apps und Websites, mit Live-Statistiken für viele beliebte Apps."
+    },
+    "fr": {
+      "shortDescription": "Une page d'accueil avec une tuile pour chacune de vos applis web et de vos sites, et des statistiques en direct pour de nombreuses applis."
+    },
+    "pt-BR": {
+      "shortDescription": "Uma página inicial com um bloco para cada um dos seus apps web e sites, com estatísticas ao vivo de muitos apps populares."
+    }
+  }
+}

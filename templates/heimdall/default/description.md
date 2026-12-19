@@ -1,0 +1,1 @@
+Heimdall gives you one start page with a tile for every web app and site you use. Add them from the page itself, pick from hundreds of known apps to get their icon and live stats, and sort them into tabs. You can also set it as your browser's home page and search the web from it. Sign in as admin with the password from the App's Variables.

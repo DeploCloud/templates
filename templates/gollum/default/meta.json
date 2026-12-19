@@ -1,0 +1,32 @@
+{
+  "name": "Default",
+  "shortDescription": "A simple wiki that keeps every page with its full history, written and edited right in your browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Gollum",
+    "url": "https://github.com/gollum"
+  },
+  "links": {
+    "github": "https://github.com/gollum/gollum",
+    "docs": [
+      "https://github.com/gollum/gollum/wiki"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Un wiki semplice che conserva ogni pagina con tutta la sua cronologia, da scrivere e modificare direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Un wiki sencillo que guarda cada página con todo su historial, para escribir y editar directamente en el navegador."
+    },
+    "de": {
+      "shortDescription": "Ein einfaches Wiki, das jede Seite mit ihrem vollständigen Verlauf speichert und direkt im Browser bearbeitet wird."
+    },
+    "fr": {
+      "shortDescription": "Un wiki simple qui garde chaque page avec tout son historique, à rédiger et modifier directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Um wiki simples que guarda cada página com todo o histórico, para escrever e editar direto no navegador."
+    }
+  }
+}

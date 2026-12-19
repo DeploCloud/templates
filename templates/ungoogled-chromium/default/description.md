@@ -1,0 +1,1 @@
+Ungoogled Chromium is the Chromium web browser with its ties to Google's services removed, opened in a tab of the browser you already use. Browse privately from any device, keep a separate profile for work or research, and pick up where you left off: bookmarks, extensions and downloads stay between visits. Sign in as admin with the password from the App's Variables.

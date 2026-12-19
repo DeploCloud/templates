@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your other apps a very fast shared cache and key-value store that keeps its data across restarts.",
+  "category": "database",
+  "developedBy": {
+    "label": "DragonflyDB",
+    "url": "https://www.dragonflydb.io/"
+  },
+  "links": {
+    "github": "https://github.com/dragonflydb/dragonfly",
+    "website": "https://www.dragonflydb.io/",
+    "docs": ["https://www.dragonflydb.io/docs/development/sdks"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai alle tue altre app una cache condivisa e un archivio chiave-valore molto veloci, che conservano i dati anche dopo un riavvio."
+    },
+    "es": {
+      "shortDescription": "Da a tus otras aplicaciones una caché compartida y un almacén clave-valor muy rápidos, que conservan los datos tras un reinicio."
+    },
+    "de": {
+      "shortDescription": "Gib deinen anderen Apps einen sehr schnellen gemeinsamen Cache und Key-Value-Speicher, der seine Daten über Neustarts behält."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos autres applications un cache partagé et un stockage clé-valeur très rapides, qui conservent leurs données au redémarrage."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus outros aplicativos um cache compartilhado e um armazenamento chave-valor muito rápidos, que mantêm os dados após reiniciar."
+    }
+  }
+}

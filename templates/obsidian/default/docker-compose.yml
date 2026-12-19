@@ -1,0 +1,21 @@
+services:
+  obsidian:
+    image: lscr.io/linuxserver/obsidian:v1.15.1-ls157@sha256:02c1c641a7dfb0e73e619d59d23516a394f255ace8731a6cccedafa73d8439fe
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+      RESTART_APP: ${RESTART_APP}
+    volumes:
+      - obsidian-config:/config
+
+volumes:
+  obsidian-config: {}

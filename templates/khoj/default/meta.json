@@ -1,0 +1,71 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with an AI assistant that answers from your own documents and the web, researches for you and runs scheduled tasks.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Khoj",
+    "url": "https://khoj.dev"
+  },
+  "links": {
+    "github": "https://github.com/khoj-ai/khoj",
+    "website": "https://khoj.dev",
+    "docs": [
+      "https://docs.khoj.dev/features/chat"
+    ]
+  },
+  "inputs": [
+    {
+      "env": "OPENAI_API_KEY",
+      "label": "OpenAI API key",
+      "help": "Create one at platform.openai.com, under API keys.",
+      "secret": true
+    }
+  ],
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta con un assistente AI che risponde dai tuoi documenti e dal web, fa ricerche per te ed esegue attività programmate.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chiave API di OpenAI",
+          "help": "Creane una su platform.openai.com, nella sezione API keys."
+        }
+      }
+    },
+    "es": {
+      "shortDescription": "Chatea con un asistente de IA que responde a partir de tus documentos y de la web, investiga por ti y ejecuta tareas programadas.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clave API de OpenAI",
+          "help": "Crea una en platform.openai.com, en el apartado API keys."
+        }
+      }
+    },
+    "de": {
+      "shortDescription": "Chatte mit einem KI-Assistenten, der aus deinen Dokumenten und dem Web antwortet, für dich recherchiert und geplante Aufgaben ausführt.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "OpenAI-API-Schlüssel",
+          "help": "Erstelle einen auf platform.openai.com unter API keys."
+        }
+      }
+    },
+    "fr": {
+      "shortDescription": "Discutez avec un assistant IA qui répond à partir de vos documents et du web, fait des recherches pour vous et exécute des tâches planifiées.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Clé API OpenAI",
+          "help": "Créez-en une sur platform.openai.com, dans la section API keys."
+        }
+      }
+    },
+    "pt-BR": {
+      "shortDescription": "Converse com um assistente de IA que responde com base nos seus documentos e na web, pesquisa para você e executa tarefas agendadas.",
+      "inputs": {
+        "OPENAI_API_KEY": {
+          "label": "Chave de API da OpenAI",
+          "help": "Crie uma em platform.openai.com, na seção API keys."
+        }
+      }
+    }
+  }
+}

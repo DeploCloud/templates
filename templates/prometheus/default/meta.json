@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Record your apps' metrics over time, then search them and draw graphs in the browser.",
+  "category": "monitoring",
+  "developedBy": {
+    "label": "Prometheus",
+    "url": "https://github.com/prometheus"
+  },
+  "links": {
+    "github": "https://github.com/prometheus/prometheus",
+    "website": "https://prometheus.io/",
+    "docs": ["https://prometheus.io/docs/prometheus/latest/querying/basics/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Registra nel tempo le metriche delle tue app, poi cercale e disegna i grafici direttamente nel browser."
+    },
+    "es": {
+      "shortDescription": "Registra a lo largo del tiempo las métricas de tus apps, luego búscalas y crea gráficos en el navegador."
+    },
+    "de": {
+      "shortDescription": "Zeichne die Metriken deiner Apps über die Zeit auf, durchsuche sie und erstelle Diagramme direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Enregistrez au fil du temps les métriques de vos apps, puis recherchez-les et tracez des graphiques dans le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Registre as métricas das suas apps ao longo do tempo, depois pesquise e crie gráficos direto no navegador."
+    }
+  }
+}

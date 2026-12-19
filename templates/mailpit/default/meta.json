@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Catch the emails your apps send and read them in a private web inbox, to test mail before it reaches real people.",
+  "category": "development",
+  "developedBy": {
+    "label": "Ralph Slooten",
+    "url": "https://github.com/axllent"
+  },
+  "links": {
+    "github": "https://github.com/axllent/mailpit",
+    "website": "https://mailpit.axllent.org",
+    "docs": [
+      "https://mailpit.axllent.org/docs/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Intercetta le email inviate dalle tue app e leggile in una casella web privata, per provarle prima che arrivino a persone reali."
+    },
+    "es": {
+      "shortDescription": "Atrapa los correos que envían tus apps y léelos en una bandeja web privada, para probarlos antes de que lleguen a personas reales."
+    },
+    "de": {
+      "shortDescription": "Fang die E-Mails deiner Apps ab und lies sie in einem privaten Web-Postfach, bevor sie echte Menschen erreichen."
+    },
+    "fr": {
+      "shortDescription": "Interceptez les e-mails de vos applications et lisez-les dans une boîte web privée, avant qu'ils n'atteignent de vraies personnes."
+    },
+    "pt-BR": {
+      "shortDescription": "Capture os e-mails que seus apps enviam e leia tudo em uma caixa de entrada privada na web, antes que cheguem a pessoas reais."
+    }
+  }
+}

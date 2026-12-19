@@ -1,0 +1,1 @@
+O OpenClaw é um assistente de IA pessoal com quem você conversa pelo navegador, e ele também pode responder nos seus apps de mensagens, usar ferramentas e executar tarefas para você. Ao abrir o endereço, entre como admin com a senha que está nas Variáveis da App. Depois adicione a chave do seu provedor de IA em Settings, Models, e o assistente estará pronto para responder.

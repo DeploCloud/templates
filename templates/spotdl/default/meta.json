@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Search for any song and save it as a tagged audio file, with lyrics and album art, to play offline.",
+  "category": "media",
+  "developedBy": {
+    "label": "spotDL",
+    "url": "https://github.com/spotDL"
+  },
+  "links": {
+    "github": "https://github.com/spotDL/spotify-downloader",
+    "docs": ["https://spotdl.readthedocs.io/en/latest/usage/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Cerca qualsiasi canzone e salvala come file audio con tag, testo e copertina dell'album, da ascoltare offline."
+    },
+    "es": {
+      "shortDescription": "Busca cualquier canción y guárdala como archivo de audio etiquetado, con letra y portada del álbum, para escucharla sin conexión."
+    },
+    "de": {
+      "shortDescription": "Suche jeden Song und speichere ihn als getaggte Audiodatei mit Songtext und Albumcover, um ihn offline zu hören."
+    },
+    "fr": {
+      "shortDescription": "Cherchez n'importe quel morceau et enregistrez-le en fichier audio étiqueté, avec paroles et pochette, pour l'écouter hors ligne."
+    },
+    "pt-BR": {
+      "shortDescription": "Busque qualquer música e salve como arquivo de áudio com tags, letra e capa do álbum, para ouvir offline."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Play classic console and arcade games right in your browser with a gamepad, and pick up where you left off.",
+  "category": "media",
+  "developedBy": {
+    "label": "libretro",
+    "url": "https://www.libretro.com/"
+  },
+  "links": {
+    "github": "https://github.com/libretro/RetroArch",
+    "website": "https://www.retroarch.com/",
+    "docs": [
+      "https://docs.libretro.com/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Gioca ai classici di console e sala giochi direttamente nel browser con un gamepad, e riprendi da dove avevi lasciato."
+    },
+    "es": {
+      "shortDescription": "Juega a clásicos de consola y arcade directamente en el navegador con un mando, y retoma la partida donde la dejaste."
+    },
+    "de": {
+      "shortDescription": "Spiele Konsolen- und Arcade-Klassiker direkt im Browser mit einem Gamepad und mach dort weiter, wo du aufgehört hast."
+    },
+    "fr": {
+      "shortDescription": "Jouez aux classiques des consoles et de l'arcade directement dans le navigateur avec une manette, et reprenez où vous en étiez."
+    },
+    "pt-BR": {
+      "shortDescription": "Jogue clássicos de console e fliperama direto no navegador com um controle e continue de onde parou."
+    }
+  }
+}

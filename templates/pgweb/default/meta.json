@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Browse your PostgreSQL tables, run SQL queries and export the results, all from a web page.",
+  "category": "database",
+  "developedBy": {
+    "label": "Dan Sosedoff",
+    "url": "https://github.com/sosedoff"
+  },
+  "links": {
+    "github": "https://github.com/sosedoff/pgweb",
+    "website": "https://sosedoff.github.io/pgweb/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sfoglia le tabelle del tuo PostgreSQL, esegui query SQL ed esporta i risultati, tutto da una pagina web."
+    },
+    "es": {
+      "shortDescription": "Explora las tablas de tu PostgreSQL, ejecuta consultas SQL y exporta los resultados, todo desde una página web."
+    },
+    "de": {
+      "shortDescription": "Durchstöbere deine PostgreSQL-Tabellen, führe SQL-Abfragen aus und exportiere die Ergebnisse, alles auf einer Webseite."
+    },
+    "fr": {
+      "shortDescription": "Parcourez vos tables PostgreSQL, exécutez des requêtes SQL et exportez les résultats, le tout depuis une page web."
+    },
+    "pt-BR": {
+      "shortDescription": "Navegue pelas tabelas do seu PostgreSQL, execute consultas SQL e exporte os resultados, tudo em uma página web."
+    }
+  }
+}

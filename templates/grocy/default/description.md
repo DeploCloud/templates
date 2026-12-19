@@ -1,0 +1,1 @@
+Grocy keeps track of the food and supplies you have at home, with best-before dates, so you know what to use first and what to buy. Plan meals from your recipes, build shopping lists from what is missing, and stay on top of chores, tasks, batteries and household equipment. Open the address and sign in as admin with the password from the App's Variables.

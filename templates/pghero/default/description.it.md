@@ -1,0 +1,1 @@
+PgHero ti mostra come sta il tuo database PostgreSQL: query lente e in corso, indici mancanti, inutilizzati o duplicati, dimensioni delle tabelle, connessioni e manutenzione. Prima di fare il deploy, inserisci l'indirizzo di connessione del database che vuoi tenere d'occhio. Accedi come admin con la password che trovi nelle Variabili dell'App.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write, link and organize your notes in Obsidian right from your browser, with your vaults, plugins and themes kept safe.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Obsidian",
+    "url": "https://github.com/obsidianmd"
+  },
+  "links": {
+    "github": "https://github.com/obsidianmd/obsidian-releases",
+    "website": "https://obsidian.md/",
+    "docs": ["https://help.obsidian.md/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi, collega e organizza i tuoi appunti in Obsidian direttamente dal browser, con vault, plugin e temi sempre al sicuro."
+    },
+    "es": {
+      "shortDescription": "Escribe, enlaza y organiza tus notas en Obsidian desde el navegador, con tus bóvedas, plugins y temas siempre a salvo."
+    },
+    "de": {
+      "shortDescription": "Schreibe, verknüpfe und ordne deine Notizen in Obsidian direkt im Browser, mit Vaults, Plugins und Themes sicher gespeichert."
+    },
+    "fr": {
+      "shortDescription": "Rédigez, reliez et organisez vos notes dans Obsidian depuis votre navigateur, avec coffres, plugins et thèmes bien conservés."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva, conecte e organize suas anotações no Obsidian direto do navegador, com cofres, plugins e temas sempre guardados."
+    }
+  }
+}

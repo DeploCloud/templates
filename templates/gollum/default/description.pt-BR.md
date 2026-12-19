@@ -1,0 +1,1 @@
+O Gollum é um wiki simples que guarda cada página com todo o histórico, para você ver quem mudou o quê e desfazer qualquer edição pelo navegador. Escreva páginas em Markdown ou em outros formatos comuns, organize tudo em pastas e anexe arquivos e imagens. O wiki é privado: entre como admin com a senha que está nas Variáveis do App.

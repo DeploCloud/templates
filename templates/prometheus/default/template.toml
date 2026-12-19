@@ -1,0 +1,28 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+
+[[config.domains]]
+serviceName = "prometheus"
+port = 9090
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "prometheus.yml"
+content = """global:
+  scrape_interval: 15s
+storage:
+  tsdb:
+    out_of_order_time_window: 30m
+scrape_configs:
+  - job_name: prometheus
+    basic_auth:
+      username: admin
+      password_file: /web/password
+    static_configs:
+      - targets: ["localhost:9090"]
+"""
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"

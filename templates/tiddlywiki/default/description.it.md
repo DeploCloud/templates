@@ -1,0 +1,1 @@
+TiddlyWiki è un taccuino personale fatto di piccole note collegate che scrivi, etichetti e unisci nel tuo wiki. Usalo come diario, lista di cose da fare, raccolta di appunti di ricerca o base di conoscenza, e ritrova tutto con la ricerca, le etichette e i link. Ogni modifica viene salvata in automatico. Accedi come admin con la password che trovi nelle Variabili dell'App.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Chat with your own AI assistant in the browser and connect it to your messaging apps and tools.",
+  "category": "ai",
+  "developedBy": {
+    "label": "OpenClaw",
+    "url": "https://github.com/openclaw"
+  },
+  "links": {
+    "github": "https://github.com/openclaw/openclaw",
+    "website": "https://openclaw.ai",
+    "docs": ["https://docs.openclaw.ai/web/control-ui"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Chatta nel browser con il tuo assistente AI personale e collegalo alle tue app di messaggistica e ai tuoi strumenti."
+    },
+    "es": {
+      "shortDescription": "Chatea en el navegador con tu propio asistente de IA y conéctalo a tus apps de mensajería y herramientas."
+    },
+    "de": {
+      "shortDescription": "Chatte im Browser mit deinem eigenen KI-Assistenten und verbinde ihn mit deinen Messenger-Apps und Tools."
+    },
+    "fr": {
+      "shortDescription": "Discutez dans le navigateur avec votre propre assistant IA et connectez-le à vos applications de messagerie et outils."
+    },
+    "pt-BR": {
+      "shortDescription": "Converse pelo navegador com seu próprio assistente de IA e conecte-o aos seus apps de mensagens e ferramentas."
+    }
+  }
+}

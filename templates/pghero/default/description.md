@@ -1,0 +1,1 @@
+PgHero shows how your PostgreSQL database is doing: slow and running queries, indexes that are missing, unused or duplicated, table sizes, connections and maintenance. Before you deploy, enter the connection address of the database you want to watch. Sign in as admin with the password from the App's Variables.

@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Model, sculpt, animate and render in 3D with the full Blender app, right from your browser on any computer.",
+  "category": "media",
+  "developedBy": {
+    "label": "Blender Foundation",
+    "url": "https://www.blender.org/about/foundation/"
+  },
+  "links": {
+    "github": "https://github.com/blender/blender",
+    "website": "https://www.blender.org/",
+    "docs": ["https://docs.blender.org/manual/en/latest/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Modella, scolpisci, anima e crea render in 3D con l'app Blender completa, direttamente dal browser su qualsiasi computer."
+    },
+    "es": {
+      "shortDescription": "Modela, esculpe, anima y renderiza en 3D con la app Blender completa, directamente desde el navegador en cualquier computadora."
+    },
+    "de": {
+      "shortDescription": "Modelliere, forme, animiere und rendere in 3D mit der vollständigen Blender-App, direkt im Browser auf jedem Computer."
+    },
+    "fr": {
+      "shortDescription": "Modélisez, sculptez, animez et faites vos rendus 3D avec l'app Blender complète, depuis le navigateur de n'importe quel ordinateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Modele, esculpa, anime e renderize em 3D com o app Blender completo, direto do navegador em qualquer computador."
+    }
+  }
+}

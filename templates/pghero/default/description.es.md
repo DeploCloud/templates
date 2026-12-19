@@ -1,0 +1,1 @@
+PgHero te muestra cómo está tu base de datos PostgreSQL: consultas lentas y en curso, índices que faltan, sin usar o duplicados, tamaño de las tablas, conexiones y mantenimiento. Antes de hacer deploy, escribe la dirección de conexión de la base de datos que quieres vigilar. Inicia sesión como admin con la contraseña de las Variables de la App.

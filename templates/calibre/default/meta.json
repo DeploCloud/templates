@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Organize your ebook library, edit book details and covers, and convert books for any e-reader, all from your browser.",
+  "category": "media",
+  "developedBy": {
+    "label": "Kovid Goyal",
+    "url": "https://github.com/kovidgoyal"
+  },
+  "links": {
+    "github": "https://github.com/kovidgoyal/calibre",
+    "website": "https://calibre-ebook.com",
+    "docs": ["https://manual.calibre-ebook.com/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Organizza la tua libreria di ebook, modifica dati e copertine dei libri e convertili per qualsiasi e-reader, tutto dal browser."
+    },
+    "es": {
+      "shortDescription": "Organiza tu biblioteca de ebooks, edita los datos y portadas de tus libros y conviértelos para cualquier lector, todo desde el navegador."
+    },
+    "de": {
+      "shortDescription": "Organisiere deine E-Book-Bibliothek, bearbeite Buchdaten und Cover und konvertiere Bücher für jeden E-Reader, alles im Browser."
+    },
+    "fr": {
+      "shortDescription": "Organisez votre bibliothèque numérique, modifiez infos et couvertures des livres et convertissez-les pour toute liseuse, depuis le navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Organize sua biblioteca de e-books, edite dados e capas dos livros e converta-os para qualquer leitor digital, tudo pelo navegador."
+    }
+  }
+}

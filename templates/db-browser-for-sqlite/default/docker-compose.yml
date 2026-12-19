@@ -1,0 +1,18 @@
+services:
+  sqlitebrowser:
+    image: lscr.io/linuxserver/sqlitebrowser:3.13.1-r1-ls239@sha256:f119d0c1d835e347f069b7d085ab750626056ff53e8e6355bb1a1d71c56410a4
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - sqlitebrowser-config:/config
+
+volumes:
+  sqlitebrowser-config: {}

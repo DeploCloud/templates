@@ -1,0 +1,1 @@
+Grocy tiene traccia del cibo e delle scorte che hai in casa, con le date di scadenza, così sai cosa usare per primo e cosa comprare. Pianifica i pasti dalle tue ricette, crea liste della spesa con ciò che manca e tieni sotto controllo faccende, attività, batterie ed elettrodomestici. Apri l'indirizzo e accedi come admin con la password che trovi nelle Variabili dell'App.

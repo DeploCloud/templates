@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Run long business processes as workflows that survive failures and restarts, and follow every run in a web dashboard.",
+  "category": "automation",
+  "developedBy": {
+    "label": "Temporal Technologies",
+    "url": "https://temporal.io/"
+  },
+  "links": {
+    "github": "https://github.com/temporalio/temporal",
+    "website": "https://temporal.io/",
+    "docs": [
+      "https://docs.temporal.io/develop"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Esegui i processi aziendali lunghi come workflow che resistono a errori e riavvii, e segui ogni esecuzione in una dashboard web."
+    },
+    "es": {
+      "shortDescription": "Ejecuta procesos de negocio largos como flujos de trabajo que resisten fallos y reinicios, y sigue cada ejecución en un panel web."
+    },
+    "de": {
+      "shortDescription": "Führe lange Geschäftsprozesse als Workflows aus, die Fehler und Neustarts überstehen, und verfolge jeden Lauf in einem Web-Dashboard."
+    },
+    "fr": {
+      "shortDescription": "Exécutez vos longs processus métier en workflows qui survivent aux pannes et redémarrages, et suivez-les dans un tableau de bord web."
+    },
+    "pt-BR": {
+      "shortDescription": "Execute processos de negócio longos como workflows que sobrevivem a falhas e reinícios, e acompanhe cada execução em um painel web."
+    }
+  }
+}

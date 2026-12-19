@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your scraping scripts and AI agents a fast headless browser they can drive with Puppeteer or Playwright.",
+  "category": "automation",
+  "developedBy": {
+    "label": "h4ckf0r0day",
+    "url": "https://github.com/h4ckf0r0day"
+  },
+  "links": {
+    "github": "https://github.com/h4ckf0r0day/obscura",
+    "website": "https://obscura.sh",
+    "docs": ["https://github.com/h4ckf0r0day/obscura/blob/main/docs/Connect-Puppeteer-or-Playwright.md"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai ai tuoi script di scraping e ai tuoi agenti AI un browser headless veloce da pilotare con Puppeteer o Playwright."
+    },
+    "es": {
+      "shortDescription": "Dales a tus scripts de scraping y agentes de IA un navegador headless rápido que puedes controlar con Puppeteer o Playwright."
+    },
+    "de": {
+      "shortDescription": "Gib deinen Scraping-Skripten und KI-Agenten einen schnellen Headless-Browser, den sie mit Puppeteer oder Playwright steuern."
+    },
+    "fr": {
+      "shortDescription": "Offrez à vos scripts de scraping et à vos agents d'IA un navigateur headless rapide, piloté avec Puppeteer ou Playwright."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê aos seus scripts de scraping e agentes de IA um navegador headless rápido para controlar com Puppeteer ou Playwright."
+    }
+  }
+}

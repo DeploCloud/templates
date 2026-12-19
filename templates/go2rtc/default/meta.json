@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Watch your IP cameras live in any browser with almost no delay, from RTSP, ONVIF, HomeKit and many camera brands.",
+  "category": "media",
+  "developedBy": {
+    "label": "AlexxIT",
+    "url": "https://github.com/AlexxIT"
+  },
+  "links": {
+    "github": "https://github.com/AlexxIT/go2rtc",
+    "website": "https://go2rtc.org",
+    "docs": [
+      "https://go2rtc.org/internal/streams/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Guarda le tue telecamere IP dal vivo in qualsiasi browser quasi senza ritardo, da RTSP, ONVIF, HomeKit e molte marche."
+    },
+    "es": {
+      "shortDescription": "Mira tus cámaras IP en vivo en cualquier navegador casi sin retraso, desde RTSP, ONVIF, HomeKit y muchas marcas."
+    },
+    "de": {
+      "shortDescription": "Sieh deine IP-Kameras live in jedem Browser fast ohne Verzögerung, über RTSP, ONVIF, HomeKit und viele Kameramarken."
+    },
+    "fr": {
+      "shortDescription": "Regardez vos caméras IP en direct dans n'importe quel navigateur, presque sans délai, via RTSP, ONVIF, HomeKit et bien des marques."
+    },
+    "pt-BR": {
+      "shortDescription": "Assista às suas câmeras IP ao vivo em qualquer navegador quase sem atraso, via RTSP, ONVIF, HomeKit e muitas marcas."
+    }
+  }
+}

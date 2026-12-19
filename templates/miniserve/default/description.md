@@ -1,0 +1,1 @@
+miniserve gives you a private spot on the web for your files. Upload files from any browser, create and delete folders, search by name, and download a single file or a whole folder as one archive. A new file with the same name as an existing one is kept beside it instead of replacing it. Sign in as admin with the password from the App's Variables.

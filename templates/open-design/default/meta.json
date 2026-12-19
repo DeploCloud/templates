@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your prompts into prototypes, websites, dashboards and slide decks with the AI provider you already use.",
+  "category": "ai",
+  "developedBy": {
+    "label": "Open Design",
+    "url": "https://open-design.ai"
+  },
+  "links": {
+    "github": "https://github.com/nexu-io/open-design",
+    "website": "https://open-design.ai",
+    "docs": ["https://open-design.ai/help/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma i tuoi prompt in prototipi, siti web, dashboard e presentazioni con il provider di AI che usi già."
+    },
+    "es": {
+      "shortDescription": "Convierte tus prompts en prototipos, sitios web, dashboards y presentaciones con el proveedor de IA que ya usas."
+    },
+    "de": {
+      "shortDescription": "Mach aus deinen Prompts Prototypen, Websites, Dashboards und Präsentationen mit dem KI-Anbieter, den du schon nutzt."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos prompts en prototypes, sites web, tableaux de bord et présentations avec le fournisseur d'IA que vous utilisez déjà."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme seus prompts em protótipos, sites, dashboards e apresentações com o provedor de IA que você já usa."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+MeTube downloads videos and music from YouTube and hundreds of other sites. Paste a link, pick the quality or audio only, and save the finished file to your device straight from the list. It also takes whole playlists and channels, and can follow a channel to fetch its new uploads on its own. Sign in as admin with the password from the App's Variables.

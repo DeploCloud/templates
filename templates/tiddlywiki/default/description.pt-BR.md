@@ -1,0 +1,1 @@
+O TiddlyWiki é um caderno pessoal feito de pequenas notas ligadas que você escreve, marca com tags e conecta na sua própria wiki. Use como diário, lista de tarefas, anotações de pesquisa ou base de conhecimento, e encontre tudo de novo pela busca, pelas tags e pelos links. Cada alteração é salva automaticamente. Entre como admin com a senha que você encontra nas Variáveis do App.

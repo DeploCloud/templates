@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Add fast full-text search and live analytics to your apps and data through a simple web API.",
+  "category": "database",
+  "developedBy": {
+    "label": "Elastic",
+    "url": "https://www.elastic.co/"
+  },
+  "links": {
+    "github": "https://github.com/elastic/elasticsearch",
+    "website": "https://www.elastic.co/elasticsearch",
+    "docs": ["https://www.elastic.co/docs/reference/elasticsearch/rest-apis"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Aggiungi una ricerca full-text veloce e analisi in tempo reale alle tue app e ai tuoi dati tramite una semplice API web."
+    },
+    "es": {
+      "shortDescription": "Añade búsqueda de texto completo rápida y análisis en tiempo real a tus apps y datos mediante una sencilla API web."
+    },
+    "de": {
+      "shortDescription": "Ergänze deine Apps und Daten um schnelle Volltextsuche und Live-Auswertungen über eine einfache Web-API."
+    },
+    "fr": {
+      "shortDescription": "Ajoutez une recherche plein texte rapide et des analyses en temps réel à vos apps et à vos données via une simple API web."
+    },
+    "pt-BR": {
+      "shortDescription": "Adicione busca de texto completo rápida e análises em tempo real aos seus apps e dados por meio de uma API web simples."
+    }
+  }
+}

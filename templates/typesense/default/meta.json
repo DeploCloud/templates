@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Give your website or app fast search that forgives typos, with filters, facets and AI-ready vector search.",
+  "category": "database",
+  "developedBy": {
+    "label": "Typesense",
+    "url": "https://typesense.org"
+  },
+  "links": {
+    "github": "https://github.com/typesense/typesense",
+    "website": "https://typesense.org",
+    "docs": [
+      "https://typesense.org/docs/30.2/api/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Dai al tuo sito o alla tua app una ricerca veloce che perdona gli errori di battitura, con filtri, faccette e ricerca vettoriale per l'AI."
+    },
+    "es": {
+      "shortDescription": "Dale a tu sitio web o app una búsqueda rápida que perdona errores tipográficos, con filtros, facetas y búsqueda vectorial lista para IA."
+    },
+    "de": {
+      "shortDescription": "Gib deiner Website oder App eine schnelle Suche, die Tippfehler verzeiht, mit Filtern, Facetten und Vektorsuche für KI."
+    },
+    "fr": {
+      "shortDescription": "Offrez à votre site ou à votre app une recherche rapide qui pardonne les fautes de frappe, avec filtres, facettes et recherche vectorielle pour l'IA."
+    },
+    "pt-BR": {
+      "shortDescription": "Dê ao seu site ou app uma busca rápida que perdoa erros de digitação, com filtros, facetas e busca vetorial pronta para IA."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "shortDescription": "Keep your notes, journal and ideas in a personal wiki of small linked notes you can search, tag and connect.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "TiddlyWiki",
+    "url": "https://github.com/TiddlyWiki"
+  },
+  "links": {
+    "github": "https://github.com/TiddlyWiki/TiddlyWiki5",
+    "website": "https://tiddlywiki.com/"
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Raccogli note, diario e idee in un wiki personale di piccole note collegate da cercare, etichettare e connettere."
+    },
+    "es": {
+      "shortDescription": "Guarda tus notas, tu diario y tus ideas en una wiki personal de pequeñas notas enlazadas que puedes buscar, etiquetar y conectar."
+    },
+    "de": {
+      "shortDescription": "Bewahre Notizen, Tagebuch und Ideen in einem persönlichen Wiki aus kleinen verlinkten Notizen auf, die du durchsuchen und verschlagworten kannst."
+    },
+    "fr": {
+      "shortDescription": "Gardez vos notes, votre journal et vos idées dans un wiki personnel de petites notes liées, faciles à chercher et à classer."
+    },
+    "pt-BR": {
+      "shortDescription": "Guarde suas notas, seu diário e suas ideias em uma wiki pessoal de pequenas notas ligadas que você pode buscar, marcar e conectar."
+    }
+  }
+}

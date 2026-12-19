@@ -1,0 +1,1 @@
+Prometheus zeichnet die Metriken deiner Apps über die Zeit auf, etwa Anfragen, Fehler und Antwortzeiten, damit du sie direkt im Browser durchsuchen und als Diagramme darstellen kannst. Zu Beginn erfasst es seine eigene Aktivität, und deine Apps können ihm ihre Metriken über OpenTelemetry senden. Melde dich als admin mit dem Passwort aus den Variablen der App an.

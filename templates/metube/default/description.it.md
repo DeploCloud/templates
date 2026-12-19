@@ -1,0 +1,1 @@
+MeTube scarica video e musica da YouTube e da centinaia di altri siti. Incolla un link, scegli la qualità o solo l'audio e salva il file finito sul tuo dispositivo direttamente dall'elenco. Accetta anche intere playlist e canali, e può seguire un canale per scaricarne da solo i nuovi video. Accedi come admin con la password che trovi nelle Variabili dell'App.

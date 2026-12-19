@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Sync your Anki flashcards, review progress and media across all your devices, on an address of your own.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "Ankitects",
+    "url": "https://github.com/ankitects"
+  },
+  "links": {
+    "github": "https://github.com/ankitects/anki",
+    "website": "https://apps.ankiweb.net",
+    "docs": ["https://docs.ankiweb.net/sync-server.html"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Sincronizza flashcard, progressi di studio e file multimediali di Anki su tutti i tuoi dispositivi, su un indirizzo tutto tuo."
+    },
+    "es": {
+      "shortDescription": "Sincroniza tus tarjetas de Anki, tu progreso de repaso y tus archivos multimedia en todos tus dispositivos, en una dirección propia."
+    },
+    "de": {
+      "shortDescription": "Synchronisiere deine Anki-Karteikarten, deinen Lernfortschritt und deine Medien auf allen Geräten, unter einer eigenen Adresse."
+    },
+    "fr": {
+      "shortDescription": "Synchronisez vos cartes Anki, votre progression de révision et vos médias sur tous vos appareils, à une adresse qui vous appartient."
+    },
+    "pt-BR": {
+      "shortDescription": "Sincronize seus cartões do Anki, seu progresso de revisão e suas mídias em todos os seus dispositivos, em um endereço só seu."
+    }
+  }
+}

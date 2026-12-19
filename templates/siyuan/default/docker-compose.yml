@@ -1,0 +1,14 @@
+services:
+  siyuan:
+    image: b3log/siyuan:v3.9.0@sha256:2fec11cb76d476a25cec446e5267e0bb39de5fef43a87c893d35ed5fa8ab0589
+    restart: unless-stopped
+    expose:
+      - 6806
+    environment:
+      SIYUAN_ACCESS_AUTH_CODE: ${SIYUAN_ACCESS_AUTH_CODE}
+      TZ: ${TZ}
+    volumes:
+      - siyuan-workspace:/siyuan/workspace
+
+volumes:
+  siyuan-workspace: {}

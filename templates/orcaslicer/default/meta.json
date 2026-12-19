@@ -1,0 +1,33 @@
+{
+  "name": "Default",
+  "shortDescription": "Turn your 3D models into ready-to-print files with the full OrcaSlicer app, right in your browser.",
+  "category": "other",
+  "developedBy": {
+    "label": "OrcaSlicer",
+    "url": "https://www.orcaslicer.com/"
+  },
+  "links": {
+    "github": "https://github.com/OrcaSlicer/OrcaSlicer",
+    "website": "https://www.orcaslicer.com/",
+    "docs": [
+      "https://www.orcaslicer.com/wiki/"
+    ]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Trasforma i tuoi modelli 3D in file pronti da stampare con l'app OrcaSlicer completa, direttamente dal browser."
+    },
+    "es": {
+      "shortDescription": "Convierte tus modelos 3D en archivos listos para imprimir con la app OrcaSlicer completa, directamente en el navegador."
+    },
+    "de": {
+      "shortDescription": "Mach aus deinen 3D-Modellen druckfertige Dateien mit der vollständigen OrcaSlicer-App, direkt im Browser."
+    },
+    "fr": {
+      "shortDescription": "Transformez vos modèles 3D en fichiers prêts à imprimer avec l'app OrcaSlicer complète, directement dans votre navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Transforme seus modelos 3D em arquivos prontos para imprimir com o app OrcaSlicer completo, direto no navegador."
+    }
+  }
+}

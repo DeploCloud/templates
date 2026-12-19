@@ -1,0 +1,14 @@
+services:
+  rss-bridge:
+    image: rssbridge/rss-bridge:2026-09-30@sha256:fbb324d75613b90dad7394c385cee361a31f38e04f1ee9089a4758795b1104c3
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      # Every page and feed link needs this token, so strangers cannot make the server fetch sites.
+      RSSBRIDGE_authentication_token: ${RSSBRIDGE_authentication_token}
+    volumes:
+      - rss-bridge-cache:/app/cache
+
+volumes:
+  rss-bridge-cache: {}

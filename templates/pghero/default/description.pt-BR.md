@@ -1,0 +1,1 @@
+O PgHero mostra como está o seu banco de dados PostgreSQL: consultas lentas e em andamento, índices que faltam, sem uso ou duplicados, tamanho das tabelas, conexões e manutenção. Antes de fazer deploy, informe o endereço de conexão do banco de dados que você quer monitorar. Entre como admin com a senha das Variáveis do App.

@@ -1,0 +1,1 @@
+Keep your Anki decks, review progress and media in sync between the desktop and phone apps, stored on an address of your own. There is no page to browse: in each Anki app's sync settings, enter this App's address as the custom sync server, then sign in as admin with the password from the App's Variables. Every device that signs in the same way shares one collection.

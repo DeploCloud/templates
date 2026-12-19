@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Write notes that link to each other paragraph by paragraph, and grow a personal knowledge base you open from any browser.",
+  "category": "productivity",
+  "developedBy": {
+    "label": "SiYuan",
+    "url": "https://github.com/siyuan-note"
+  },
+  "links": {
+    "github": "https://github.com/siyuan-note/siyuan",
+    "website": "https://b3log.org/siyuan/en/",
+    "docs": ["https://siyuan-en.b3log.org/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Scrivi note collegate tra loro paragrafo per paragrafo e fai crescere una base di conoscenza personale da aprire in qualsiasi browser."
+    },
+    "es": {
+      "shortDescription": "Escribe notas enlazadas entre sí párrafo a párrafo y haz crecer una base de conocimiento personal que abres desde cualquier navegador."
+    },
+    "de": {
+      "shortDescription": "Schreibe Notizen, die Absatz für Absatz verknüpft sind, und baue eine persönliche Wissensdatenbank auf, die du in jedem Browser öffnest."
+    },
+    "fr": {
+      "shortDescription": "Rédigez des notes liées paragraphe par paragraphe et enrichissez une base de connaissances personnelle ouverte dans tout navigateur."
+    },
+    "pt-BR": {
+      "shortDescription": "Escreva notas ligadas entre si parágrafo por parágrafo e faça crescer uma base de conhecimento pessoal que você abre em qualquer navegador."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Khoj is a personal AI assistant that answers your questions from your own documents and from the web, digs into research for you and runs tasks on a schedule. Bring an API key from OpenAI and it is ready to chat as soon as it starts. Open the address and sign in as admin with the password from the App's Variables. The first start takes a few minutes while it prepares its data.
