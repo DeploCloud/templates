@@ -1,0 +1,70 @@
+services:
+  garage-node:
+    image: dxflrs/garage:v2.6.0@sha256:4b5a318fc9fe2fbec5d3af590eeafe05d83492e6411266fa0b9e215c20264013
+    restart: unless-stopped
+    expose:
+      - 3900
+      - 3903
+    environment:
+      GARAGE_RPC_SECRET: ${GARAGE_RPC_SECRET}
+      GARAGE_ADMIN_TOKEN: ${GARAGE_ADMIN_TOKEN}
+    volumes:
+      - ./garage.toml:/etc/garage.toml:ro
+      - garage-meta:/var/lib/garage/meta
+      - garage-data:/var/lib/garage/data
+
+  # A fresh install gets its single-node layout; every start writes the web UI sign-in from the App's Variables.
+  garage-setup:
+    image: httpd:2.4.72-alpine@sha256:5f1037c652aeef1cba075073b478cccb3427c3926acf939f838f3eba33425b34
+    restart: "no"
+    environment:
+      GARAGE_ADMIN_TOKEN: ${GARAGE_ADMIN_TOKEN}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - garage-data:/data:ro
+      - garage-webui-auth:/auth
+    depends_on:
+      - garage-node
+    command:
+      - sh
+      - -ec
+      - |
+        api=http://garage-node:3903/v2
+        auth="Authorization: Bearer $$GARAGE_ADMIN_TOKEN"
+        tries=0
+        until status=$$(wget -qO- --header "$$auth" "$$api/GetClusterStatus"); do
+          tries=$$((tries + 1)); [ "$$tries" -lt 90 ] || exit 1; sleep 2
+        done
+        if echo "$$status" | grep -qE '"layoutVersion": ?0[,}]'; then
+          id=$$(echo "$$status" | grep -oE '"id": ?"[0-9a-f]{64}"' | grep -oE '[0-9a-f]{64}' | head -n 1)
+          capacity=$$(df -Pk /data | awk 'NR == 2 { printf "%.0f", $$4 * 1024 }')
+          wget -qO- --header "$$auth" --header "Content-Type: application/json" \
+            --post-data "{\"roles\":[{\"id\":\"$$id\",\"zone\":\"dc1\",\"capacity\":$$capacity,\"tags\":[]}]}" \
+            "$$api/UpdateClusterLayout" > /dev/null
+          wget -qO- --header "$$auth" --header "Content-Type: application/json" \
+            --post-data '{"version":1}' "$$api/ApplyClusterLayout" > /dev/null
+        fi
+        printf "AUTH_USER_PASS='%s'\n" "$$(htpasswd -nbBC 10 admin "$$ADMIN_PASSWORD" | head -n 1)" > /auth/.env
+
+  garage-console:
+    image: khairul169/garage-webui:1.1.0@sha256:17c793551873155065bf9a022dabcde874de808a1f26e648d4b82e168806439c
+    restart: unless-stopped
+    # The web UI reads its sign-in from .env in its working directory.
+    working_dir: /auth
+    expose:
+      - 3909
+    environment:
+      API_BASE_URL: http://garage-node:3903
+      API_ADMIN_KEY: ${GARAGE_ADMIN_TOKEN}
+      S3_ENDPOINT_URL: http://garage-node:3900
+      S3_REGION: garage
+    volumes:
+      - garage-webui-auth:/auth:ro
+    depends_on:
+      garage-setup:
+        condition: service_completed_successfully
+
+volumes:
+  garage-meta: {}
+  garage-data: {}
+  garage-webui-auth: {}

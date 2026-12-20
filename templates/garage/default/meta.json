@@ -1,0 +1,31 @@
+{
+  "name": "Default",
+  "shortDescription": "Run your own lightweight S3-compatible storage, with a web interface to manage buckets, access keys and files.",
+  "category": "storage",
+  "developedBy": {
+    "label": "Deuxfleurs",
+    "url": "https://deuxfleurs.fr"
+  },
+  "links": {
+    "github": "https://github.com/deuxfleurs-org/garage",
+    "website": "https://garagehq.deuxfleurs.fr",
+    "docs": ["https://garagehq.deuxfleurs.fr/documentation/"]
+  },
+  "translations": {
+    "it": {
+      "shortDescription": "Uno storage compatibile S3 leggero e tutto tuo, con un'interfaccia web per gestire bucket, chiavi di accesso e file."
+    },
+    "es": {
+      "shortDescription": "Tu propio almacenamiento ligero compatible con S3, con una interfaz web para gestionar buckets, claves de acceso y archivos."
+    },
+    "de": {
+      "shortDescription": "Dein eigener schlanker S3-kompatibler Speicher, mit einer Weboberfläche für Buckets, Zugriffsschlüssel und Dateien."
+    },
+    "fr": {
+      "shortDescription": "Votre propre stockage léger compatible S3, avec une interface web pour gérer buckets, clés d'accès et fichiers."
+    },
+    "pt-BR": {
+      "shortDescription": "Seu próprio armazenamento leve compatível com S3, com uma interface web para gerenciar buckets, chaves de acesso e arquivos."
+    }
+  }
+}

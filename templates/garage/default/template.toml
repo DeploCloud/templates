@@ -1,0 +1,38 @@
+[variables]
+admin_password = "${password:24}"
+api_domain = "s3.${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "garage-console"
+port = 3_909
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "garage-node"
+port = 3_900
+host = "${api_domain}"
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"
+GARAGE_RPC_SECRET = "${hash:64}"
+GARAGE_ADMIN_TOKEN = "${password:48}"
+
+[[config.mounts]]
+filePath = "garage.toml"
+content = """metadata_dir = "/var/lib/garage/meta"
+data_dir = "/var/lib/garage/data"
+db_engine = "lmdb"
+replication_factor = 1
+rpc_bind_addr = "0.0.0.0:3901"
+rpc_public_addr = "127.0.0.1:3901"
+
+[s3_api]
+s3_region = "garage"
+api_bind_addr = "0.0.0.0:3900"
+
+[admin]
+api_bind_addr = "0.0.0.0:3903"
+"""
