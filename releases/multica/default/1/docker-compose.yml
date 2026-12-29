@@ -1,0 +1,63 @@
+services:
+  multica:
+    image: ghcr.io/multica-ai/multica-web:v0.17.0@sha256:c98dc3d95ecceaf0fbbdc75686209ff781551c4e0a3081f944aba4d5d91e5da4
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      HOSTNAME: 0.0.0.0
+      REMOTE_API_URL: http://multica-backend:8080
+    depends_on:
+      multica-backend:
+        condition: service_healthy
+
+  multica-backend:
+    image: ghcr.io/multica-ai/multica-backend:v0.17.0@sha256:a48bf09544fbe67a1fbd9e7a7e1b378c30e8b493dab3502a2ceef894343eecb0
+    restart: unless-stopped
+    expose:
+      - 8080
+    volumes:
+      - multica-uploads:/app/data/uploads
+    environment:
+      DATABASE_URL: postgres://multica:${POSTGRES_PASSWORD}@multica-db:5432/multica?sslmode=disable
+      PORT: "8080"
+      APP_ENV: production
+      JWT_SECRET: ${JWT_SECRET}
+      FRONTEND_ORIGIN: ${MULTICA_APP_URL}
+      MULTICA_APP_URL: ${MULTICA_APP_URL}
+      ALLOW_SIGNUP: "true"
+      MULTICA_VCS_INTEGRATION_ENABLED: "true"
+      MULTICA_VCS_SECRET_KEY: ${MULTICA_VCS_SECRET_KEY}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USERNAME: ${SMTP_USERNAME}
+      SMTP_PASSWORD: ${SMTP_PASSWORD}
+      SMTP_FROM_EMAIL: ${SMTP_FROM_EMAIL:-${SMTP_USERNAME}}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/health >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 120s
+    depends_on:
+      multica-db:
+        condition: service_healthy
+
+  multica-db:
+    image: pgvector/pgvector:1.0.0-pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+    restart: unless-stopped
+    volumes:
+      - multica-db:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: multica
+      POSTGRES_USER: multica
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U multica -d multica"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  multica-uploads: {}
+  multica-db: {}

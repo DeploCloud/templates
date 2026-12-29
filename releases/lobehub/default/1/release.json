@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lobehub",
+  "variant": "default",
+  "release": 1,
+  "version": "2.3.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.569Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cb49b71a40144b3daa5dbab75c18f787fce88536c1f46262bac265b1cf322cb1",
+    "template.toml": "sha256:7620f9f8e1e2ae529d34cad7563d4a45f183882c31258cca918dc0386e62b938"
+  }
+}

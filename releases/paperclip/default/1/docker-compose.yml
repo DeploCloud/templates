@@ -1,0 +1,22 @@
+services:
+  paperclip:
+    image: ghcr.io/paperclipai/paperclip:2026.1214.0@sha256:c02c4afdcd7557abb4c710fad5c0a8dd0c2d03fe5780e6444ba08775b93c13fc
+    restart: unless-stopped
+    expose:
+      - 3100
+    pids_limit: 2048
+    stop_grace_period: 90s
+    environment:
+      PAPERCLIP_PUBLIC_URL: ${PAPERCLIP_PUBLIC_URL}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      PAPERCLIP_TOOL_ACTION_SIGNING_SECRET: ${PAPERCLIP_TOOL_ACTION_SIGNING_SECRET}
+    volumes:
+      - paperclip-data:/paperclip
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3100/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 300s
+volumes:
+  paperclip-data: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "photocraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.24.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.595Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:037e0f1da36f9c969b7ad64cf6c9bedce78d52d07a09d0c7e201c5da8ee381c9",
+    "template.toml": "sha256:99656498cb3fe20d6ff8db7e0fc6a8300fb9147d56a952cc3a4700bc659fec2b"
+  }
+}

@@ -1,0 +1,20 @@
+[variables]
+access_key = "${uuid}"
+
+[config]
+
+[[config.domains]]
+serviceName = "cobalt"
+port = 9_000
+host = "${domain}"
+
+[config.env]
+API_URL = "https://${domain}/"
+ACCESS_KEY = "${access_key}"
+
+[[config.mounts]]
+filePath = "keys.json"
+content = """{
+  "${access_key}": { "name": "owner", "limit": "unlimited" }
+}
+"""

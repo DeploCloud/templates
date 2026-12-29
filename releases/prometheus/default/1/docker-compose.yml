@@ -1,0 +1,38 @@
+services:
+  prometheus:
+    image: prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
+    restart: unless-stopped
+    expose:
+      - 9090
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --web.config.file=/web/web.yml
+      - --storage.tsdb.path=/prometheus
+      - --web.enable-otlp-receiver
+    volumes:
+      - prometheus-data:/prometheus
+      - prometheus-web:/web:ro
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on:
+      prometheus-auth:
+        condition: service_completed_successfully
+
+  # Prometheus only accepts a bcrypt hash for its sign-in, so it is made here at each start.
+  prometheus-auth:
+    image: httpd:2.4.72-alpine@sha256:5f1037c652aeef1cba075073b478cccb3427c3926acf939f838f3eba33425b34
+    restart: "no"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(htpasswd -nbBC 10 admin "$$ADMIN_PASSWORD" | cut -d: -f2)
+        printf 'basic_auth_users:\n  admin: %s\n' "$$hash" > /web/web.yml
+        printf '%s' "$$ADMIN_PASSWORD" > /web/password
+    volumes:
+      - prometheus-web:/web
+
+volumes:
+  prometheus-data: {}
+  prometheus-web: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "meilisearch",
+  "variant": "default",
+  "release": 1,
+  "version": "1.60.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.572Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:034fe1bed5ebc77963ed1749131981f6ae98de9bd6916b2d5bc56c348521c032",
+    "template.toml": "sha256:ec25c109e8b5d9eb4f57f480a81c92af10048e454cfa79014c8d8bc9479aa07c"
+  }
+}

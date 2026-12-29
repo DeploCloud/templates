@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "apache-airflow",
+  "variant": "default",
+  "release": 1,
+  "version": "3.4.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.533Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8c3662d438333cc7b306fb6bc0fa582302d357e0f1c95924b702d36bc0c5c92a",
+    "template.toml": "sha256:990592f6e5934b1fd2223665d85a0e3f0ac56600942384a9b6c00013775c2523"
+  }
+}

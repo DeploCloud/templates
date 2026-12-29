@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "appsmith",
+  "variant": "default",
+  "release": 1,
+  "version": "2.8.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.536Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:83ed0a622ec106717651cad186e5be2069fb786768dd8e290f34d6264d66275c",
+    "template.toml": "sha256:569c6f9c1ae54cd20bb26c812bf9c47ccb2ef53cf3af51f2d643d1107a1f75c1"
+  }
+}

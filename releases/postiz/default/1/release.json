@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "postiz",
+  "variant": "default",
+  "release": 1,
+  "version": "2.30.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.596Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:654e2bc9b3af2791ce833e7acec7ad8b00e21675642e70ec70a876a2ca3ea615",
+    "template.toml": "sha256:beaf960ea91d2f598600941f10d9db26576f829856138ebe1260af6b8f05b4de"
+  }
+}

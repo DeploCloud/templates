@@ -1,0 +1,6 @@
+services:
+  rsshub:
+    image: diygod/rsshub:chromium-bundled-2026-12-17@sha256:eb11ebf6e5f78e8e6566b334b9a65685a3d30d71deaa64b908c69456a23bc003
+    restart: unless-stopped
+    expose:
+      - 1200

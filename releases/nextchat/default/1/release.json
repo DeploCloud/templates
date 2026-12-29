@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nextchat",
+  "variant": "default",
+  "release": 1,
+  "version": "2.16.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.579Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:509842a5e172689e1f04d62422037fab007fa7bb4f84df6916ca5993f3182148",
+    "template.toml": "sha256:e497fad76e0290f67fde21e1ef7a30d9cbf73ce55b50c0fd9f8f3c15f0aa40ca"
+  }
+}

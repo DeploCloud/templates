@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "appwrite",
+  "variant": "default",
+  "release": 1,
+  "version": "2.6.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.537Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0a45b1bcf5a0eed86c86087bbca4a08221f86925362f0f192bab7f39dc89d427",
+    "template.toml": "sha256:e8d27903296688cd01a30188080a4eeb8684e6a8cc1f6d68e6aa3030efa4cee0"
+  }
+}

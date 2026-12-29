@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "prometheus",
+  "variant": "default",
+  "release": 1,
+  "version": "3.17.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.596Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4a9ae1a17389c2cf0fa93a4a7d745edf0267687b52aba075a223637080748025",
+    "template.toml": "sha256:dbc71656fad471d90f2c8fc121abb3492ccd797b7a479143d757fad692f2d2d2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "odysseus",
+  "variant": "default",
+  "release": 1,
+  "version": "1.0.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.582Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2d5fca9bc94554690ed57287a0c8b269295e395c033b5d6f646b7d996d8f7a8b",
+    "template.toml": "sha256:4bee4bdd2801538ed8a1ffa78fec1d8771d9a10baef2138c841df05959cd5200"
+  }
+}

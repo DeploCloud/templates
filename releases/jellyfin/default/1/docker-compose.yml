@@ -1,0 +1,36 @@
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:12.4@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771
+    restart: unless-stopped
+    expose:
+      - 8096
+    environment:
+      JELLYFIN_PublishedServerUrl: https://${JELLYFIN_HOST}
+    volumes:
+      - config:/config
+      - cache:/cache
+      - media:/media
+
+  files:
+    image: copyparty/min:1.20.29@sha256:caf1430a75ef5742756d076b92d5be8a77a439b54146aacbe0e7526b43fe1072
+    restart: unless-stopped
+    command:
+      - -a
+      - admin:${FILES_PASSWORD}
+      - -v
+      - /w::rwmd,admin
+      - --rp-loc=/files
+      - --xff-src=lan
+      - --rproxy=-1
+      - --hist=/cfg/hists
+    expose:
+      - 3923
+    volumes:
+      - media:/w
+      - files-state:/cfg
+
+volumes:
+  config:
+  cache:
+  media:
+  files-state:

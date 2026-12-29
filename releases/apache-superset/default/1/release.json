@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "apache-superset",
+  "variant": "default",
+  "release": 1,
+  "version": "6.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.534Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:bf165fa47a14adcf2221117aa7823211c89202001ef52c5042df77a81371542e",
+    "template.toml": "sha256:f9426a1ca67c296af4ee254966adb47f5166cbf8d2f9101162ec206ecf370545"
+  }
+}

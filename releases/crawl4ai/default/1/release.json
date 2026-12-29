@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "crawl4ai",
+  "variant": "default",
+  "release": 1,
+  "version": "0.9.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.546Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2329f4071db8bdf249345685ac6675f9a2f2f6d4748137132000f0de470b490a",
+    "template.toml": "sha256:683bf9c6b1f742ff061fee913ee5df91a50c62b34dcbc4a7739514821b627908"
+  }
+}

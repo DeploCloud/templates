@@ -1,0 +1,106 @@
+x-discourse-env: &discourse-env
+  DISCOURSE_HOSTNAME: ${DISCOURSE_HOSTNAME}
+  DISCOURSE_FORCE_HTTPS: "true"
+  DISCOURSE_DEVELOPER_EMAILS: ${ADMIN_EMAIL}
+  DISCOURSE_DB_HOST: discourse-db
+  DISCOURSE_DB_PORT: "5432"
+  DISCOURSE_DB_USERNAME: discourse
+  DISCOURSE_DB_PASSWORD: ${POSTGRES_PASSWORD}
+  DISCOURSE_DB_NAME: discourse
+  DISCOURSE_REDIS_HOST: discourse-redis
+  DISCOURSE_REDIS_PORT: "6379"
+  DISCOURSE_REDIS_PASSWORD: ${REDIS_PASSWORD}
+
+services:
+  discourse-app:
+    image: discourse/discourse:2026.7.7@sha256:1e66e3e449c099b4fdd5c042fa258ae2eb7dcd0bddb90c6a55ffdf890210320b
+    restart: unless-stopped
+    environment:
+      <<: *discourse-env
+      UNICORN_WORKERS: "2"
+    volumes:
+      - discourse-data:/shared
+    expose:
+      - 80
+    depends_on:
+      discourse-init:
+        condition: service_completed_successfully
+      discourse-db:
+        condition: service_healthy
+      discourse-redis:
+        condition: service_healthy
+
+  # Migrates the database and creates the first administrator; safe to rerun.
+  discourse-init:
+    image: discourse/discourse:2026.7.7@sha256:1e66e3e449c099b4fdd5c042fa258ae2eb7dcd0bddb90c6a55ffdf890210320b
+    restart: "no"
+    environment:
+      <<: *discourse-env
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - discourse-data:/shared
+    command:
+      - bash
+      - -c
+      - |
+        set -e
+        cd /var/www/discourse
+        mkdir -p /shared/log/rails
+        chown -R discourse:www-data /shared/log/rails
+        su discourse -c 'bundle exec rake db:migrate'
+        cat > /tmp/seed-admin.rb <<'RUBY'
+        if User.human_users.where(admin: true).exists?
+          puts "An administrator already exists"
+        else
+          email = ENV.fetch("ADMIN_EMAIL")
+          user = User.find_by_email(email) || User.new(email: email, username: UserNameSuggester.suggest(email))
+          user.password = ENV.fetch("ADMIN_PASSWORD")
+          user.active = true
+          user.approved = true
+          user.save!
+          user.grant_admin!
+          user.change_trust_level!(1) if user.trust_level < 1
+          user.email_tokens.update_all(confirmed: true)
+          user.activate
+          puts "Created administrator #{user.username}"
+        end
+        RUBY
+        su discourse -c 'bundle exec rails runner /tmp/seed-admin.rb'
+    depends_on:
+      discourse-db:
+        condition: service_healthy
+      discourse-redis:
+        condition: service_healthy
+
+  discourse-db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: discourse
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: discourse
+    volumes:
+      - discourse-postgresql-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U discourse -d discourse"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  discourse-redis:
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    command: redis-server --requirepass ${REDIS_PASSWORD}
+    volumes:
+      - discourse-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  discourse-postgresql-data: {}
+  discourse-redis-data: {}
+  discourse-data: {}

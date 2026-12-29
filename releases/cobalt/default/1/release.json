@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cobalt",
+  "variant": "default",
+  "release": 1,
+  "version": "11.7.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.543Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1a91079a0de46de753ece3a898331602569f2c2319c54ffd33c21f05465a20e3",
+    "template.toml": "sha256:1e304f704979f40b0bb4fb63bfb241bbfe244e94cd8eb8c625433f60866ff89d"
+  }
+}

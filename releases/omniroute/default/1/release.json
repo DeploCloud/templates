@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "omniroute",
+  "variant": "default",
+  "release": 1,
+  "version": "3.8.55",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.584Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:46677657047240e74016b4d38e8b2a0e7d962e5e4a97b58bac3c4dc1c72e6c1b",
+    "template.toml": "sha256:62159e7abbbb9007a461a5c993f560b0acd5485366a0537fbd854347ba693812"
+  }
+}

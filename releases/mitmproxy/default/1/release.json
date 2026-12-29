@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mitmproxy",
+  "variant": "default",
+  "release": 1,
+  "version": "12.3.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.577Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:40a3f3c3242b1302fc97e3b53c7528b951f06e1681fdc6af4d2cf051ce196796",
+    "template.toml": "sha256:c0ddf89cc88541a9a52d1a67540feb1ec4333823e51e3e98796ccd25289da626"
+  }
+}

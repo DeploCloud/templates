@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "milvus",
+  "variant": "default",
+  "release": 1,
+  "version": "3.0.8",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.576Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1b060116a2fd26140d6a6735d1d60359be10a56e483d016d8cc975339fb5dc9d",
+    "template.toml": "sha256:23fc99c2c85c4f06e7e7e958d055d14c576f75368d4fa8b9c110233973f15c2f"
+  }
+}

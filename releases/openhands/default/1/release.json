@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openhands",
+  "variant": "default",
+  "release": 1,
+  "version": "1.55.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.590Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3283f5c83023131d179011e26710264259c408eb2eda6df39a66a016fdaa1b3e",
+    "template.toml": "sha256:93b747474755ca61bef5f5be7b65fa6f3fe795aa627fb775290dc983f1037777"
+  }
+}

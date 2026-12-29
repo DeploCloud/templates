@@ -1,0 +1,32 @@
+services:
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:5.3.1_v2.1.3-ls494@sha256:28815c59056685ecaa8a5daa56c632912093f834268f29763bb51c48600167fc
+    restart: unless-stopped
+    # Seeds the first config with the generated Web UI password, then hands over to the image's init.
+    entrypoint:
+      - python3
+      - -c
+      - |
+        import base64, hashlib, os
+        conf = "/config/qBittorrent/qBittorrent.conf"
+        if not os.path.exists(conf):
+            os.makedirs(os.path.dirname(conf), exist_ok=True)
+            salt = os.urandom(16)
+            key = hashlib.pbkdf2_hmac("sha512", os.environ["WEBUI_PASSWORD"].encode(), salt, 100000)
+            auth = 'WebUI\\Username=admin\nWebUI\\Password_PBKDF2="@ByteArray(%s:%s)"\n' % (base64.b64encode(salt).decode(), base64.b64encode(key).decode())
+            text = open("/defaults/qBittorrent.conf").read()
+            text = text.replace("[Preferences]\n", "[Preferences]\n" + auth, 1) if "[Preferences]\n" in text else text + "\n[Preferences]\n" + auth
+            open(conf, "w").write(text)
+        os.execv("/init", ["/init"])
+    expose:
+      - 8080
+    environment:
+      WEBUI_PORT: 8080
+      WEBUI_PASSWORD: ${WEBUI_PASSWORD}
+    volumes:
+      - qbittorrent-config:/config
+      - qbittorrent-downloads:/downloads
+
+volumes:
+  qbittorrent-config: {}
+  qbittorrent-downloads: {}

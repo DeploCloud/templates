@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "litellm",
+  "variant": "default",
+  "release": 1,
+  "version": "1.114.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.567Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:37b9fdf664d55623b56207bf48b1ccf51c3490dcc6680f834ac1a203b72a6ad9",
+    "template.toml": "sha256:0e4b96c6507dcb8502dfc4a8d15563571706f75abc7b8efd666f801dd12a69a4"
+  }
+}

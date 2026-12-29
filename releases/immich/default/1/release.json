@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "immich",
+  "variant": "default",
+  "release": 1,
+  "version": "3.3.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.563Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b5e30d698413a2f17aff6c0c10c4522f06a8fdb440414fedd976632eda5226d2",
+    "template.toml": "sha256:fe225894fab6ca008c175488015bea750cdb4e3779d5ac3ffbe7dad442ce91a5"
+  }
+}

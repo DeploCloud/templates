@@ -1,0 +1,12 @@
+services:
+  photocraft:
+    image: ghcr.io/mikapst/photocraft-web:v0.24.6@sha256:78addb417d267b9530e1490eeb1a828f56f1a056384746c892f93a54ea6e5b9f
+    restart: unless-stopped
+    expose:
+      - 8080
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

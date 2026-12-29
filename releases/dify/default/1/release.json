@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "dify",
+  "variant": "default",
+  "release": 1,
+  "version": "1.20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.547Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:098a2da916eaa184b96005d3fabc27b5b89678c8bd381bebabc86f8f7ce4100c",
+    "template.toml": "sha256:436a11c5dd170792aff531c9568fb16906a182ba54a4e96f09d48ec04994b2f0"
+  }
+}

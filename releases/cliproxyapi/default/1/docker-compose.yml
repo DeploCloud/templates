@@ -1,0 +1,23 @@
+services:
+  cliproxyapi:
+    image: eceasy/cli-proxy-api:v8.1.31@sha256:27cdb192e540f4886da2835cdb13c308f64e2f5b01e5b168a7c0cfbd4482c8aa
+    restart: unless-stopped
+    expose:
+      - 8317
+    # Seed config.yaml into the volume once so edits made from the management panel survive redeploys.
+    command:
+      - sh
+      - -c
+      - |
+        mkdir -p /data/auths /data/plugins
+        [ -f /data/config.yaml ] || cp /etc/cliproxyapi/config.yaml /data/config.yaml
+        exec /CLIProxyAPI/CLIProxyAPI --config /data/config.yaml
+    environment:
+      MANAGEMENT_PASSWORD: ${MANAGEMENT_PASSWORD}
+      TZ: ${TZ}
+    volumes:
+      - cliproxyapi-data:/data
+      - ./config.yaml:/etc/cliproxyapi/config.yaml:ro
+
+volumes:
+  cliproxyapi-data: {}

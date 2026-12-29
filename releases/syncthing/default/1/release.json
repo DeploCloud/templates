@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "syncthing",
+  "variant": "default",
+  "release": 1,
+  "version": "2.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.607Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6980bce06ef7acdfc797a2f021b72272ce5a38fcb496e5f0016ee1cc6f2ccf6b",
+    "template.toml": "sha256:26ba9ea35aebf482d46bee758ce63ea0b33f180554ebd2adc542450ae0249507"
+  }
+}

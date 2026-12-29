@@ -1,0 +1,35 @@
+services:
+  langflow:
+    image: langflowai/langflow:1.14.1@sha256:dc6cfd3439a5996644bfccc0a4ef6cc14c6a1006378a8ebb6a6b4d3353ae1f33
+    restart: unless-stopped
+    depends_on:
+      langflow-db:
+        condition: service_healthy
+    expose:
+      - 7860
+    environment:
+      LANGFLOW_AUTO_LOGIN: ${LANGFLOW_AUTO_LOGIN}
+      LANGFLOW_SUPERUSER: ${LANGFLOW_SUPERUSER}
+      LANGFLOW_SUPERUSER_PASSWORD: ${LANGFLOW_SUPERUSER_PASSWORD}
+      LANGFLOW_DATABASE_URL: ${LANGFLOW_DATABASE_URL}
+    volumes:
+      - langflow-data:/app/data
+
+  langflow-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: langflow
+      POSTGRES_USER: langflow
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U langflow -d langflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - langflow-db:/var/lib/postgresql
+
+volumes:
+  langflow-data: {}
+  langflow-db: {}

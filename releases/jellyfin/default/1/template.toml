@@ -1,0 +1,21 @@
+[variables]
+files_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "jellyfin"
+port = 8_096
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "files"
+port = 3_923
+host = "${domain}"
+path = "/files"
+
+[config.env]
+JELLYFIN_HOST = "${domain}"
+FILES_PASSWORD = "${files_password}"

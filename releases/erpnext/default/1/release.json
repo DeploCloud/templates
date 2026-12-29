@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "erpnext",
+  "variant": "default",
+  "release": 1,
+  "version": "16.64.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.550Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:806bcbd0a85460cac5449c9b37a2b57416eb5095a056cd848d61f3a2f40f27e0",
+    "template.toml": "sha256:342c3f91938fbefc2fa846a518841ea5b8a32f0d60a8cd4d1cea0e23ac3b7c2b"
+  }
+}

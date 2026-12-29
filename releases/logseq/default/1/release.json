@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "logseq",
+  "variant": "default",
+  "release": 1,
+  "version": "0.10.12",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.570Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d032770f5d1d0757ae10000638928fcc7955bb1433db726cc29fb3fcdf66eead",
+    "template.toml": "sha256:9d44c6badffd469c3de9f306931d6ea59f3a258add3bbf67fe6bbb30ab40e85f"
+  }
+}

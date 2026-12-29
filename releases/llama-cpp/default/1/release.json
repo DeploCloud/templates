@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "llama-cpp",
+  "variant": "default",
+  "release": 1,
+  "version": "1.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.568Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d9648fda8ed8a1880aa84a4642a4a1f9b3a18577799d62a6dd9e88cf16b5d8db",
+    "template.toml": "sha256:a3b6371d5281e2aa4b4f172856f522641f322b6e475be03e14d3c8ad714bfadb"
+  }
+}

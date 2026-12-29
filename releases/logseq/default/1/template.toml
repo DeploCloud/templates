@@ -1,0 +1,8 @@
+[config]
+env = {}
+mounts = []
+
+[[config.domains]]
+serviceName = "logseq"
+port = 80
+host = "${domain}"

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "clickhouse",
+  "variant": "default",
+  "release": 1,
+  "version": "26.10.6.18",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.541Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:73b6460c1f6a2d310ca3b83003ac9e181290e94b9227f87dc5152fe4b09393cd",
+    "template.toml": "sha256:2d42607130835744edbc01211b30640f0636f696fbfb09ce631bdc39c09a0c27"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gogs",
+  "variant": "default",
+  "release": 1,
+  "version": "0.14.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.555Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a88f3aa6c6e91c4d3e23b1017905cc973e2749aa5f4d392ee88d88d7fb706340",
+    "template.toml": "sha256:fae9f0c10eef268d1b65fad1cfd3d5700eff388642c2aebc5eb3c6acc0dfc5c7"
+  }
+}

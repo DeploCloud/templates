@@ -1,0 +1,79 @@
+services:
+  outline:
+    image: outlinewiki/outline:1.13.0@sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4
+    restart: unless-stopped
+    expose:
+      - 3000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      dex:
+        condition: service_started
+    environment:
+      NODE_ENV: production
+      URL: ${OUTLINE_URL}
+      PORT: 3000
+      FORCE_HTTPS: "false"
+      SECRET_KEY: ${OUTLINE_SECRET_KEY}
+      UTILS_SECRET: ${OUTLINE_UTILS_SECRET}
+      DATABASE_URL: postgres://outline:${OUTLINE_POSTGRES_PASSWORD}@postgres:5432/outline
+      PGSSLMODE: disable
+      REDIS_URL: redis://redis:6379
+      OIDC_CLIENT_ID: outline
+      OIDC_CLIENT_SECRET: ${OUTLINE_OIDC_CLIENT_SECRET}
+      OIDC_AUTH_URI: ${OUTLINE_URL}/dex/auth
+      OIDC_TOKEN_URI: http://dex:5556/dex/token
+      OIDC_USERINFO_URI: http://dex:5556/dex/userinfo
+      OIDC_DISPLAY_NAME: Email and password
+      FILE_STORAGE: local
+      FILE_STORAGE_LOCAL_ROOT_DIR: /var/lib/outline/data
+      PROXY_HEADERS_TRUSTED: "true"
+    volumes:
+      - outline-data:/var/lib/outline/data
+
+  dex:
+    image: ghcr.io/dexidp/dex:v2.46.1@sha256:65b72ca0f4b0bf6d4ada84ec21da8851782563404ac7b8f926923d27ceced9ab
+    restart: unless-stopped
+    command: ["dex", "serve", "/etc/dex/config.yaml"]
+    expose:
+      - 5556
+    environment:
+      OUTLINE_ADMIN_EMAIL: ${OUTLINE_ADMIN_EMAIL}
+      OUTLINE_ADMIN_PASSWORD: ${OUTLINE_ADMIN_PASSWORD}
+      OUTLINE_OIDC_CLIENT_SECRET: ${OUTLINE_OIDC_CLIENT_SECRET}
+    volumes:
+      - ./dex/config.yaml:/etc/dex/config.yaml:ro
+
+  postgres:
+    image: postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: outline
+      POSTGRES_USER: outline
+      POSTGRES_PASSWORD: ${OUTLINE_POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U outline -d outline"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - outline-postgres:/var/lib/postgresql
+
+  redis:
+    image: redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - outline-redis:/data
+
+volumes:
+  outline-data: {}
+  outline-postgres: {}
+  outline-redis: {}

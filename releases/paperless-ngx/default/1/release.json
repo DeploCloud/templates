@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "paperless-ngx",
+  "variant": "default",
+  "release": 1,
+  "version": "3.3.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.593Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:142e3170b44dbfcb84f4b79f8a2d0125d9d504d56bf9be4f5b1cf464083cae8c",
+    "template.toml": "sha256:028091f20c3e407dd35a7ff049b350b6fec5ba5eb96fb32f78bb4c0256e99d06"
+  }
+}

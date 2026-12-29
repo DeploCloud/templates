@@ -1,0 +1,169 @@
+services:
+  hyperswitch-gateway:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - hyperswitch-router
+      - hyperswitch-control-center
+
+  hyperswitch-router:
+    image: juspaydotin/hyperswitch-router:v1.131.0-standalone@sha256:b1cbfe400f8d4a721ce4d89071423e151ed9d08d4231c6bab527f2035f3a22f7
+    restart: unless-stopped
+    command: /local/bin/router -f /local/config/docker_compose.toml
+    expose:
+      - 8080
+    environment:
+      ROUTER__MASTER_DATABASE__HOST: hyperswitch-db
+      ROUTER__MASTER_DATABASE__PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      ROUTER__REPLICA_DATABASE__HOST: hyperswitch-db
+      ROUTER__REPLICA_DATABASE__PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      ROUTER__ACCOUNTS_DATABASE__HOST: hyperswitch-db
+      ROUTER__ACCOUNTS_DATABASE__PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      ROUTER__GLOBAL_DATABASE__HOST: hyperswitch-db
+      ROUTER__GLOBAL_DATABASE__PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      ROUTER__ANALYTICS__SQLX__HOST: hyperswitch-db
+      ROUTER__ANALYTICS__SQLX__PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      ROUTER__REDIS__HOST: hyperswitch-redis
+      ROUTER__SECRETS__ADMIN_API_KEY: ${HYPERSWITCH_ADMIN_API_KEY}
+      ROUTER__SECRETS__JWT_SECRET: ${HYPERSWITCH_JWT_SECRET}
+      ROUTER__SECRETS__MASTER_ENC_KEY: ${HYPERSWITCH_MASTER_ENC_KEY}
+      ROUTER__API_KEYS__HASH_KEY: ${HYPERSWITCH_API_KEYS_HASH_KEY}
+      ROUTER__USER_AUTH_METHODS__ENCRYPTION_KEY: ${HYPERSWITCH_USER_AUTH_METHODS_KEY}
+      ROUTER__PAYMENT_METHOD_AUTH__PM_AUTH_KEY: ${HYPERSWITCH_PM_AUTH_KEY}
+      ROUTER__USER__BASE_URL: https://${HYPERSWITCH_DOMAIN}
+      ROUTER__MULTITENANCY__TENANTS__PUBLIC__BASE_URL: https://${HYPERSWITCH_DOMAIN}/api
+      ROUTER__MULTITENANCY__TENANTS__PUBLIC__MTLS_BASE_URL: https://${HYPERSWITCH_DOMAIN}/api
+      ROUTER__MULTITENANCY__TENANTS__PUBLIC__USER__CONTROL_CENTER_URL: https://${HYPERSWITCH_DOMAIN}
+      ROUTER__SUPERPOSITION__ENDPOINT: http://hyperswitch-superposition:8080
+      ROUTER__SUPERPOSITION__BACKUP_FILE_PATH: /local/config/superposition_seed.toml
+      ROUTER__LOG__CONSOLE__LEVEL: INFO
+      ROUTER__LOG__TELEMETRY__METRICS_ENABLED: "false"
+    volumes:
+      - hyperswitch-config:/local/config
+      - hyperswitch-files:/local/bin/files
+    healthcheck:
+      test: ["CMD-SHELL", "curl --fail http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    depends_on:
+      hyperswitch-db:
+        condition: service_healthy
+      hyperswitch-redis:
+        condition: service_healthy
+      hyperswitch-superposition:
+        condition: service_healthy
+      hyperswitch-migrations:
+        condition: service_completed_successfully
+
+  hyperswitch-control-center:
+    image: juspaydotin/hyperswitch-control-center:v1.40.0@sha256:631e4c9235656b5bf9896c185836cff0e5676fb11941a4be22276ad95cbff258
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment:
+      default__endpoints__api_url: https://${HYPERSWITCH_DOMAIN}/api
+    depends_on:
+      hyperswitch-router:
+        condition: service_healthy
+
+  # The router reads its settings from this service, as upstream runs it.
+  hyperswitch-superposition:
+    image: ghcr.io/juspay/superposition-demo:0.113.0@sha256:51f3a310016879b7419ab64e6b6dbc81c739cdf5985f8f4cc19ba6f9384b2c6d
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      API_HOSTNAME: http://localhost:8080
+      REDIS_URL: redis://hyperswitch-redis:6379
+    volumes:
+      - hyperswitch-superposition:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    depends_on:
+      hyperswitch-redis:
+        condition: service_healthy
+
+  # Applies the release's database migrations, seeds the settings service and installs the router config.
+  hyperswitch-migrations:
+    image: debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+    restart: "no"
+    environment:
+      HYPERSWITCH_VERSION: v1.131.0
+      DIESEL_VERSION: v2.3.5
+      DATABASE_URL: postgresql://db_user:${HYPERSWITCH_DB_PASSWORD}@hyperswitch-db:5432/hyperswitch_db
+      SUPERPOSITION_URL: http://hyperswitch-superposition:8080
+    volumes:
+      - hyperswitch-config:/config
+      - hyperswitch-files:/files
+    command:
+      - bash
+      - -euo
+      - pipefail
+      - -c
+      - |
+        chown 999:999 /files
+        if [ "$$(cat /config/.version 2>/dev/null)" = "$$HYPERSWITCH_VERSION" ]; then
+          echo "Hyperswitch $$HYPERSWITCH_VERSION is already set up"
+          exit 0
+        fi
+        apt-get update -qq
+        apt-get install -y -qq --no-install-recommends ca-certificates curl xz-utils jq python3 postgresql-client
+        curl --proto '=https' --tlsv1.2 -LsSf "https://github.com/diesel-rs/diesel/releases/download/$$DIESEL_VERSION/diesel_cli-installer.sh" | sh
+        mkdir -p /tmp/hyperswitch
+        cd /tmp/hyperswitch
+        curl -fsSL --retry 3 "https://github.com/juspay/hyperswitch/archive/refs/tags/$$HYPERSWITCH_VERSION.tar.gz" | tar -xz --strip-components=1 --wildcards '*/migrations/*' '*/config/*' '*/scripts/seed_superposition.sh'
+        "$$HOME/.cargo/bin/diesel" migration --database-url "$$DATABASE_URL" run --migration-dir migrations
+        # The router refuses to start without this row, and no migration creates it.
+        psql "$$DATABASE_URL" -v ON_ERROR_STOP=1 -c "INSERT INTO configs (key, config) VALUES ('payment_callback', '{\"mode\":\"enforced\"}') ON CONFLICT (key) DO NOTHING"
+        SEED_FILE=config/superposition_seed.toml bash scripts/seed_superposition.sh || echo "Seeding did not finish, built-in defaults apply"
+        cp config/docker_compose.toml config/superposition_seed.toml config/payment_required_fields_v2.toml /config/
+        echo "$$HYPERSWITCH_VERSION" > /config/.version
+        rm -rf /tmp/hyperswitch
+    depends_on:
+      hyperswitch-db:
+        condition: service_healthy
+      hyperswitch-superposition:
+        condition: service_healthy
+
+  hyperswitch-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: db_user
+      POSTGRES_PASSWORD: ${HYPERSWITCH_DB_PASSWORD}
+      POSTGRES_DB: hyperswitch_db
+    volumes:
+      - hyperswitch-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U db_user -d hyperswitch_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  hyperswitch-redis:
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    restart: unless-stopped
+    volumes:
+      - hyperswitch-redis:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -q PONG"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  hyperswitch-db: {}
+  hyperswitch-config: {}
+  hyperswitch-files: {}
+  hyperswitch-redis: {}
+  hyperswitch-superposition: {}

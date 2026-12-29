@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "penpot",
+  "variant": "default",
+  "release": 1,
+  "version": "2.20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.594Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2c5f0ea640ac8edf4feefb1661773a9d49cdc44aab4a892fd95b01803b1dde32",
+    "template.toml": "sha256:630ce45aa94b4288f88e6c186371d2da0451cde9d1b0bd9e5b5b21c90ad74316"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tooljet",
+  "variant": "default",
+  "release": 1,
+  "version": "3.20.257",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.608Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0019254f311951f978f8f22d9c5730d72e5d6b22e459cc4f2968a87e90655840",
+    "template.toml": "sha256:ba5d68a37c872393618a7c1fc5649e85f9cdc6ba5f36c4531b4bbfa70b3232c1"
+  }
+}

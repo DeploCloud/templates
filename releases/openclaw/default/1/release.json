@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openclaw",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.588Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6479c6841f61a9312ee79b8c924178a84d166c0d945d72ed85d4ef8c8af5c36e",
+    "template.toml": "sha256:25fbc609546bb19671aca3dda3e31c48a3639fb82dc21663a3ed5028b9477dff"
+  }
+}

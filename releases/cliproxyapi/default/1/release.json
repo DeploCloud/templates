@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cliproxyapi",
+  "variant": "default",
+  "release": 1,
+  "version": "8.1.31",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.542Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c757acf46b4cf8513757adce580a2f4ee342e4a4e78ca733f86643c9b069f6f4",
+    "template.toml": "sha256:6efd3c68a48dd6b2d3c8689be4f03cbd9749119b6e36970618d3e4d24cfbe8c1"
+  }
+}

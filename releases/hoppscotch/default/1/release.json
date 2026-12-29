@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hoppscotch",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.560Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2a7b82d099bdd33e5f53fffeea4aa8bf50c42c659636c9999495b6c37a05ca4f",
+    "template.toml": "sha256:8df8eb49adb71b42b3b4e67ce0223450d277b31963da7f6cc8ebc66809c4350a"
+  }
+}

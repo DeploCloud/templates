@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "jellyfin",
+  "variant": "default",
+  "release": 1,
+  "version": "12.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.564Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5f0dcec460d29bcdf06520a8aa8e200174170f924931ccc487fb05ad81af5956",
+    "template.toml": "sha256:e079ad4fa1e4e129d08079bd0e9268d30f84e54b972c3a792e1f858a0f0abec2"
+  }
+}

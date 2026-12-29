@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "chatwoot",
+  "variant": "default",
+  "release": 1,
+  "version": "4.19.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.540Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7dd0c9f551b1094ce70ecd10f27f1981359016404eeb7a13dbe343540227b95d",
+    "template.toml": "sha256:3fd2da94589d3a31b099259671201b4c5148e28447182440353e807a2b7ec317"
+  }
+}

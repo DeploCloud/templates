@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nocodb",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.09.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.580Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8c25ae6de6f220d2b5ce93ad09a74800d882aa14918b167fffd7584a0c0ffb91",
+    "template.toml": "sha256:8484da87562ba287eabadb3af03af79c27c29d18543edbfd457f77614488ec48"
+  }
+}

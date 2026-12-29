@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mastodon",
+  "variant": "default",
+  "release": 1,
+  "version": "5.0.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:02:51.571Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0cc3c776bb463f318c0706db56861b68d8d546dbfe5ae786278c5d3d14e30e49",
+    "template.toml": "sha256:548daa0c430be1a646d5c3b86edb31bd1ffe826300b5cc60e110829c8c604504"
+  }
+}
