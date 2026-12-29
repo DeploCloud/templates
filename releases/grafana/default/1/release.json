@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "grafana",
+  "variant": "default",
+  "release": 1,
+  "version": "13.4.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T20:00:24.875Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:da5288af4839e48b0d56c8716a485304aa532108753d2ac0fe0b0f961d79f2b4",
+    "template.toml": "sha256:e1b56fe18fc777cd2eeda087df773ce9e7c30c1331e2303fb7872d44be39b442"
+  }
+}

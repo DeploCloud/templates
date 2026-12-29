@@ -1,0 +1,16 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "umami"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+APP_SECRET = "${hash:64}"
+TWO_FACTOR_ENCRYPTION_KEY = "${hash:64}"
+DB_PASSWORD = "${db_password}"
+ADMIN_PASSWORD = "${password:16}"

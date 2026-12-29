@@ -1,0 +1,62 @@
+services:
+  umami:
+    image: ghcr.io/umami-software/umami:3.5.1@sha256:3a7d6bc4a873db874c0674fd38cddb2507d416dc7beccacd19e2d196d02222a0
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      DATABASE_URL: postgresql://umami:${DB_PASSWORD}@umami-db:5432/umami
+      APP_SECRET: ${APP_SECRET}
+      TWO_FACTOR_ENCRYPTION_KEY: ${TWO_FACTOR_ENCRYPTION_KEY}
+    depends_on:
+      umami-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:3000/api/heartbeat"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 120s
+
+  # Swaps the built-in admin/umami password for the generated one, only while it is unchanged.
+  umami-init:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: "no"
+    environment:
+      PGHOST: umami-db
+      PGUSER: umami
+      PGDATABASE: umami
+      PGPASSWORD: ${DB_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    command:
+      - /bin/sh
+      - -c
+      - |
+        psql -v ON_ERROR_STOP=1 -v pw="$$ADMIN_PASSWORD" <<'SQL'
+        CREATE EXTENSION IF NOT EXISTS pgcrypto;
+        UPDATE "user" SET password = crypt(:'pw', gen_salt('bf', 10))
+        WHERE username = 'admin' AND password = '$$2b$$10$$BUli0c.muyCW1ErNJc3jL.vFRFtFJWrT8/GcR4A.sUdCznaXiqFXa';
+        SQL
+    depends_on:
+      umami:
+        condition: service_healthy
+    healthcheck:
+      disable: true
+
+  umami-db:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    volumes:
+      - umami-db-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  umami-db-data:

@@ -1,0 +1,14 @@
+services:
+  gotify:
+    image: gotify/server:3.2.0@sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GOTIFY_DEFAULTUSER_NAME: ${GOTIFY_DEFAULTUSER_NAME}
+      GOTIFY_DEFAULTUSER_PASS: ${GOTIFY_DEFAULTUSER_PASS}
+    volumes:
+      - gotify-data:/app/data
+
+volumes:
+  gotify-data: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gitea",
+  "variant": "default",
+  "release": 1,
+  "version": "28.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T20:00:24.873Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:eb57e196e93fdb62d7cba768c559f1d481346b3d273a7d3f6e672d440a596afa",
+    "template.toml": "sha256:468da4959145b0fbfdef031da0438bdb11e613f8cd08450e9f8979191639f123"
+  }
+}

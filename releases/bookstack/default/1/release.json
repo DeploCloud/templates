@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "bookstack",
+  "variant": "default",
+  "release": 1,
+  "version": "26.12.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T20:00:24.860Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7b5210537f6a490de0d7c2189326c980c7cb8290bc1b37c7efbbb9eea27926b9",
+    "template.toml": "sha256:024a0234310b2f1c73c7b27ba33c193f7d6aac5b25c82b900e1c72596b5b5370"
+  }
+}

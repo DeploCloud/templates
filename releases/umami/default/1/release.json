@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "umami",
+  "variant": "default",
+  "release": 1,
+  "version": "3.5.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T20:00:24.881Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:60871651e327bad859af7c3cdc6fedebddaa7f7778e569d5ec44dc17f64f86f5",
+    "template.toml": "sha256:cbc8b8263e86a4029468dfbd04c4c825e910de9cff79e453c70ca469bdf9075b"
+  }
+}

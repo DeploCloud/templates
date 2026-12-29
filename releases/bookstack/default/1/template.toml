@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+db_root_password = "${password:32}"
+app_key = "${password:32}"
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "bookstack"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+APP_URL = "https://${domain}"
+APP_KEY = "${app_key}"
+DB_HOST = "db"
+DB_DATABASE = "bookstack"
+DB_USERNAME = "bookstack"
+DB_PASSWORD = "${db_password}"
+DB_ROOT_PASSWORD = "${db_root_password}"
+ADMIN_EMAIL = "${email}"
+ADMIN_PASSWORD = "${admin_password}"

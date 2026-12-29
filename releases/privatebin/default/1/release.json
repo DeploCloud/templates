@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "privatebin",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T20:00:24.880Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:57ed6faba6e7dcda76c8d58576fd4e1b0770a93c50c59a61942eaeee52d954d4",
+    "template.toml": "sha256:1be69c48c835c9bd7eb72e6311f0f3f402b8b182c3b548be1fb586f4c69db66b"
+  }
+}
