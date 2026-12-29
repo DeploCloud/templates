@@ -1,0 +1,87 @@
+name: Try releases
+
+# Tests plan.json and check.sh files that are not on main yet. It signs and publishes nothing: see tools/store-release/try.sh.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Shown as the name of the run
+        required: true
+      files:
+        description: The releases/ files, as a tar.gz in base64
+        required: true
+
+run-name: Try ${{ inputs.name }}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      parts: ${{ steps.check.outputs.parts }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Add the files to try
+        env:
+          FILES: ${{ inputs.files }}
+        run: echo "$FILES" | base64 -d | tar xz releases
+
+      - name: Find the apps that need a release
+        id: check
+        run: node tools/store-release/cli.mjs check
+
+      - name: Build the releases
+        run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"
+
+  test:
+    name: Test ${{ matrix.part }}
+    needs: check
+    if: needs.check.outputs.parts != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.check.outputs.parts) }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Add the files to try
+        env:
+          FILES: ${{ inputs.files }}
+        run: echo "$FILES" | base64 -d | tar xz releases
+
+      - name: Build the releases
+        run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"
+
+      - name: Test the updates
+        env:
+          PART: ${{ matrix.part }}
+        run: node tools/store-release/cli.mjs upgrade-test "$RUNNER_TEMP/built" "$PART"
