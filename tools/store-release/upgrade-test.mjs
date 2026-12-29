@@ -11,6 +11,8 @@ import { ROOT, readRelease, readStack } from "./release.mjs";
 
 const COPIER = "busybox:1.37@sha256:5b0da975d434fb4475a57a353c505122dffbe8b066b7414a3a4391e20bc41028";
 const DOMAIN = "app.example.com";
+// Refuses to start on an example.com domain.
+const DOMAINS = { fluxer: "app.deplo.test" };
 const PASSED = ["PATH", "HOME", "DOCKER_HOST", "DOCKER_CONFIG", "DOCKER_CONTEXT"];
 const system = Object.fromEntries(PASSED.filter((name) => process.env[name]).map((name) => [name, process.env[name]]));
 const running = new Set();
@@ -46,8 +48,8 @@ const dotenv = (env) => Object.entries(env).map(([key, value]) => `${key}="${val
 
 // One installed app: a compose project with the variables and config files Deplo would give it.
 class App {
-  constructor(project, directory, checks, env = {}) {
-    Object.assign(this, { project, directory, checks, env, files: new Map() });
+  constructor(project, directory, checks, env = {}, domain = DOMAIN) {
+    Object.assign(this, { project, directory, checks, env, domain, files: new Map() });
     running.add(project);
   }
 
@@ -64,7 +66,7 @@ class App {
   // Like the panel: a variable that exists keeps its value, and so does a config file that has not changed.
   // Every deploy writes the config files again, over what the app wrote in them.
   install(stack) {
-    const fresh = generate(stack.blueprint, DOMAIN);
+    const fresh = generate(stack.blueprint, this.domain);
     this.env = { ...fresh.env, ...this.env };
     mkdirSync(this.directory, { recursive: true });
     for (const { path, content, source } of fresh.mounts) {
@@ -173,7 +175,7 @@ class App {
 
   // The same app again, on a copy of everything it has written.
   async copy(project) {
-    const twin = new App(project, `${this.directory}-copy`, this.checks);
+    const twin = new App(project, `${this.directory}-copy`, this.checks, {}, this.domain);
     Object.assign(twin, { env: { ...this.env }, files: new Map(this.files), route: this.route });
     mkdirSync(twin.directory);
     const label = `label=com.docker.compose.project=${this.project}`;
@@ -209,7 +211,7 @@ export async function upgradeTest(built, previous, checks, env = {}) {
   const release = readRelease(built, null);
   const work = mkdtempSync(join(tmpdir(), "managedtest-"));
   const project = `managedtest-${release.template}-${release.variant}-${randomBytes(3).toString("hex")}`;
-  const app = new App(project, join(work, "app"), resolve(checks), env);
+  const app = new App(project, join(work, "app"), resolve(checks), env, DOMAINS[release.template]);
   let twin;
   try {
     const next = readStack(built);
