@@ -1,6 +1,6 @@
 services:
   n8n:
-    image: docker.n8n.io/n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4
+    image: docker.n8n.io/n8nio/n8n:2.50.21@sha256:6883eff5bdbad2c821ee7be3bde9098a5f54e9b37cfd75548e4391a5d0d428dc
     restart: always
     expose:
       - 5678
@@ -26,7 +26,7 @@ services:
       retries: 5
       start_period: 600s
   n8n-runners:
-    image: n8nio/runners:3.7.6@sha256:1f05131bfb134baeb44e393528e178e5d3e85457fa1b47312c089198035f0c44
+    image: n8nio/runners:2.50.21@sha256:6ecf63b7782e5d6dd13141905e06b307bd467f92ee6d1e13bea0ecfe400008d3
     restart: always
     read_only: true
     tmpfs:

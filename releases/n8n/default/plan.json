@@ -1,15 +1,8 @@
 {
-  "version": "3.7.6",
+  "version": "2.50.21",
   "minDeplo": "1.0.0-rc.11",
-  "auto": false,
+  "auto": true,
   "security": false,
-  "message": {
-    "en": "n8n 3 removes some older nodes and changes a few defaults, so some workflows may need a fix first. Before you update, open Settings > Migration Report in n8n and work through what it lists. Workflows that start from Slack need the signing secret in their Slack credential, and community nodes n8n has not verified stop working. The report is no longer there after the update.",
-    "it": "n8n 3 rimuove alcuni nodi vecchi e cambia qualche impostazione predefinita, quindi alcuni workflow potrebbero richiedere una correzione. Prima di aggiornare, apri Settings > Migration Report in n8n e sistema ciò che elenca. I workflow che partono da Slack hanno bisogno del signing secret nella credenziale Slack, e i nodi della community non verificati da n8n smettono di funzionare. Dopo l'aggiornamento il report non c'è più.",
-    "es": "n8n 3 elimina algunos nodos antiguos y cambia varios valores predeterminados, así que puede que algunos workflows necesiten un arreglo. Antes de actualizar, abre Settings > Migration Report en n8n y corrige lo que aparece en la lista. Los workflows que empiezan desde Slack necesitan el signing secret en su credencial de Slack, y los nodos de la comunidad que n8n no ha verificado dejan de funcionar. El informe ya no está disponible después de actualizar.",
-    "de": "n8n 3 entfernt einige ältere Nodes und ändert ein paar Standardwerte, daher müssen manche Workflows vorher angepasst werden. Öffne vor dem Update in n8n Settings > Migration Report und arbeite die Liste ab. Workflows, die über Slack starten, brauchen das Signing Secret in ihren Slack-Zugangsdaten, und Community-Nodes, die n8n nicht geprüft hat, funktionieren nicht mehr. Nach dem Update gibt es den Bericht nicht mehr.",
-    "fr": "n8n 3 supprime d'anciens nœuds et change quelques réglages par défaut : certains workflows peuvent donc demander une correction. Avant la mise à jour, ouvrez Settings > Migration Report dans n8n et traitez les points signalés. Les workflows déclenchés par Slack ont besoin du signing secret dans leur identifiant Slack, et les nœuds de la communauté non vérifiés par n8n cessent de fonctionner. Le rapport n'est plus disponible après la mise à jour.",
-    "pt-BR": "O n8n 3 remove alguns nós antigos e muda alguns padrões, então certos workflows podem precisar de ajustes. Antes de atualizar, abra Settings > Migration Report no n8n e resolva o que estiver na lista. Workflows que começam pelo Slack precisam do signing secret na credencial do Slack, e os nós da comunidade que o n8n não verificou param de funcionar. O relatório deixa de existir depois da atualização."
-  },
+  "message": null,
   "steps": { "before": [], "after": [] }
 }
