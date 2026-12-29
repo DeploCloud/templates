@@ -1,0 +1,20 @@
+services:
+  calibre:
+    image: lscr.io/linuxserver/calibre:v9.21.0-ls439@sha256:dc3f07af6c3e015b8e7a81355aa03de6c9041cd0d35548d123d454a8f9ac9d7a
+    restart: unless-stopped
+    expose:
+      - 8080
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - calibre-config:/config
+
+volumes:
+  calibre-config: {}

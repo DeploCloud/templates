@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "signoz",
+  "variant": "default",
+  "release": 1,
+  "version": "0.156.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.121Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7006b0a89c28273a79ebad597137b28c137c77ef29276c6dfd4f3be702b99429",
+    "template.toml": "sha256:904557901bfb23358d798b28172cc5375f827455aa374953abc588c083b89e9b"
+  }
+}

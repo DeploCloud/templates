@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "anki-sync-server",
+  "variant": "default",
+  "release": 1,
+  "version": "26.08",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.081Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:940e62f359a14b94b542280d4e4bf2dbd2c0150885f8173f6f28ac711431e846",
+    "template.toml": "sha256:bd0881ae4ebdc875fe520dd440e24dc2174f51fa8e0d77c91e63e050b4e3a850"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "drawdb",
+  "variant": "default",
+  "release": 1,
+  "version": "1.9.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.092Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:04dbd359921152ab421c56516b8d08727301d3a64f34c960b41c96bb8b605391",
+    "template.toml": "sha256:cbc3729e4d0452711def21f42f27fab920c3e0ef5ff7e67a2d712489ad44e2e3"
+  }
+}

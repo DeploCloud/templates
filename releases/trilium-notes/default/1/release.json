@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "trilium-notes",
+  "variant": "default",
+  "release": 1,
+  "version": "0.108.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.126Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:affe8f5d9f2d1695dac7a0df67734d53e95f284f5f53fa5853acc264fedb765e",
+    "template.toml": "sha256:2741175bf6fe57616a1bddda8244d8561e8ea8a026ce160392841c20a43e6b9b"
+  }
+}

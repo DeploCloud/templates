@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gopeed",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.095Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1c598ce9e4e12263ba7c9f54c15cf66c30b7df460fad859b64566fb7d75d9bfa",
+    "template.toml": "sha256:f0c0b891c04a17a6a72f5040ca3f2bcb2cb02a39b6fc60eee24d9c508bc67daa"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "frigate",
+  "variant": "default",
+  "release": 1,
+  "version": "0.18.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.094Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5a1fb1dd45d269c1bcbe118d7188156cf2e0ec98bb9dfcfe59e990485fce857e",
+    "template.toml": "sha256:58c4a899b19a6b2caf9318191db48999c8505412657b2e4afe28b9f701aec05e"
+  }
+}

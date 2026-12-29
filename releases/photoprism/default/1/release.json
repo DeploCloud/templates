@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "photoprism",
+  "variant": "default",
+  "release": 1,
+  "version": "261029",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.117Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a4e5fb7b4267a066f29f08b1ec9cac63667c2b47015eebac235cc92e66687551",
+    "template.toml": "sha256:9a42364dbef055183c4af19c764d7699766258b412d2ea09c4a9b704d4568ac1"
+  }
+}

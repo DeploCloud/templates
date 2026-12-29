@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "huly",
+  "variant": "default",
+  "release": 1,
+  "version": "0.7.426",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.098Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:94680772da1c10763399685235f70d227f9bdbe30915be616637bf31845f0ed7",
+    "template.toml": "sha256:ff847689e30980d8cd676c0efa94f15fed77f2d26d99f36c5f601e25c32c2339"
+  }
+}

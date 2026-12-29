@@ -1,0 +1,40 @@
+services:
+  vane:
+    image: itzcrazykns1337/vane:v1.12.2@sha256:61f2bbf3386ff3df08911fb3de0e1893b04702a4d49ef13fbadbda937b47ab7c
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      # Docker sets HOSTNAME to the container id; Next.js would bind only to that address.
+      HOSTNAME: 0.0.0.0
+    volumes:
+      - vane-data:/home/vane/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://127.0.0.1:3000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  # Vane has no accounts of its own, so this asks for the admin password first.
+  sign-in:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    expose:
+      - 80
+    command:
+      - sh
+      - -c
+      - |
+        printf 'admin:{PLAIN}%s\n' "$$ADMIN_PASSWORD" > /etc/nginx/htpasswd
+        exec nginx -g 'daemon off;'
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - ./sign-in.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      vane:
+        condition: service_healthy
+
+volumes:
+  vane-data: {}

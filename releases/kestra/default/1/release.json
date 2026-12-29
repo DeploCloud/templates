@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kestra",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0.16",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.102Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6345ff37d43b4068d185fe63f14f3843ea8cb3dc301a3766a0db237d0a0a8de8",
+    "template.toml": "sha256:92c66cfe16d9a596698e8bb5edf71c27f3cc05fe8279e4b94587b81e27645ba0"
+  }
+}

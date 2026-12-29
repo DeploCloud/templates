@@ -1,0 +1,39 @@
+services:
+  opengym:
+    image: ghcr.io/duartesantos8/opengym-web:1.4.7@sha256:082c6734871eed56d9f870cc6184d7bbf40e0e790cf2d151912bf0139f6ea681
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      NGINX_PORT: "8080"
+      BACKEND: opengym-api
+      PORT: "3000"
+    depends_on:
+      opengym-api:
+        condition: service_healthy
+
+  opengym-api:
+    image: ghcr.io/duartesantos8/opengym-api:1.4.7@sha256:8f66d869af24b6c41cdb847f4ade24a42eae0d415389a6e2a51e9899fd2f4056
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      PORT: "3000"
+      DATA_DIR: /data
+      TRUST_PROXY: "1"
+      RP_ID: ${RP_ID}
+      ORIGIN: ${ORIGIN}
+      RP_NAME: ${RP_NAME}
+      FIRST_USER_ADMIN: ${FIRST_USER_ADMIN}
+      INVITE_ONLY: ${INVITE_ONLY}
+    volumes:
+      - opengym-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider -q http://127.0.0.1:3000/api/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+volumes:
+  opengym-data: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mindsdb",
+  "variant": "default",
+  "release": 1,
+  "version": "26.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.109Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2ef2bbc5fc60fb6691265bafed42be0292915a8e5a1869165de2c89664638ad9",
+    "template.toml": "sha256:2ec49c4f0abc6d7806219e99a81f2de4004b751242c5658b969aa6278bf78970"
+  }
+}

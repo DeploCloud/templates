@@ -1,0 +1,65 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+
+[[config.domains]]
+serviceName = "frigate"
+port = 8_971
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+ADMIN_PASSWORD = "${admin_password}"
+
+[[config.mounts]]
+filePath = "config.yml"
+content = """mqtt:
+  enabled: false
+
+tls:
+  enabled: false
+
+auth:
+  cookie_secure: true
+
+detectors:
+  ov:
+    type: openvino
+    device: CPU
+
+model:
+  width: 300
+  height: 300
+  input_tensor: nhwc
+  input_pixel_format: bgr
+  path: /openvino-model/ssdlite_mobilenet_v2.xml
+  labelmap_path: /openvino-model/coco_91cl_bkgr.txt
+
+cameras: {}
+
+version: 0.18-0
+"""
+
+# Frigate creates admin with a random password on first start; this swaps in ADMIN_PASSWORD once.
+[[config.mounts]]
+filePath = "admin-password.py"
+content = """import base64, hashlib, os, secrets, sqlite3, time
+
+done = "/config/.admin-password-set"
+salt = secrets.token_hex(16)
+digest = hashlib.pbkdf2_hmac("sha256", os.environ["ADMIN_PASSWORD"].encode(), salt.encode(), 600000)
+stored = "$".join(["pbkdf2_sha256", "600000", salt, base64.b64encode(digest).decode()])
+
+while not os.path.exists(done):
+    time.sleep(2)
+    try:
+        db = sqlite3.connect("file:/config/frigate.db?mode=rw", uri=True, timeout=30)
+        with db:
+            changed = db.execute('UPDATE "user" SET password_hash = ? WHERE username = ?', (stored, "admin")).rowcount
+        db.close()
+        if changed:
+            open(done, "w").close()
+    except sqlite3.Error:
+        pass
+"""

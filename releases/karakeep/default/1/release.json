@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "karakeep",
+  "variant": "default",
+  "release": 1,
+  "version": "0.36.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.101Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3a751ba155b7a41836fd5339dd21b06a5ae4548f937c7a15d1ff13f4ccfcc54b",
+    "template.toml": "sha256:39a409b82be08f40e621b476dd1f8880167ea8c168db46ba8f02880fc748c009"
+  }
+}

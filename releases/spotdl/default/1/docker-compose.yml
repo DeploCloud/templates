@@ -1,0 +1,45 @@
+services:
+  spotdl:
+    image: spotdl/spotify-downloader:v4.6.0@sha256:e96d433581cb649c39165b812728336bf45cd6ca726aaf35501beb3a027b447d
+    restart: unless-stopped
+    command:
+      - web
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8800"
+      - --keep-alive
+      - --web-use-output-dir
+    expose:
+      - 8800
+    volumes:
+      - spotdl-music:/music
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8800/api/version')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # spotDL has no accounts of its own, so this asks for the admin password first.
+  sign-in:
+    image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    restart: unless-stopped
+    expose:
+      - 80
+    command:
+      - sh
+      - -c
+      - |
+        printf 'admin:{PLAIN}%s\n' "$$ADMIN_PASSWORD" > /etc/nginx/htpasswd
+        exec nginx -g 'daemon off;'
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - ./sign-in.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      spotdl:
+        condition: service_healthy
+
+volumes:
+  spotdl-music: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "harness-open-source",
+  "variant": "default",
+  "release": 1,
+  "version": "3.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.097Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8bfa40f6574b8914fbeda0c6966581a46ce4a8d27b6908c7d9139c978a1cb5d0",
+    "template.toml": "sha256:f8071d9eddcefde5d23ed970ddae7cb7496c7c43bdcf2448090f52b691f555a8"
+  }
+}

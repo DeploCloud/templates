@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "novu",
+  "variant": "default",
+  "release": 1,
+  "version": "3.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.112Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:17065f7a2c318aca3320dfdf33cd220027e1be1e3912729e4e569cd1b1d985ac",
+    "template.toml": "sha256:15f1346cb4e4813b84dd89fac6c656357bc572a7bb2b5929b8e312e25e94ca25"
+  }
+}

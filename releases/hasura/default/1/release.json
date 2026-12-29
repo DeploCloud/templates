@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hasura",
+  "variant": "default",
+  "release": 1,
+  "version": "2.51.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.097Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:df3543f5c69f942cbef512bfb8468759b2795e9858b121f6cee5ef3ab0e669cf",
+    "template.toml": "sha256:f61e859fe4119676b93dfc1a5cf6c3a6a92fb73c87f00b27c7f47728182d807d"
+  }
+}

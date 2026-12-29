@@ -1,0 +1,36 @@
+services:
+  ntfy:
+    image: binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      NTFY_ADMIN_PASSWORD: ${NTFY_ADMIN_PASSWORD}
+      NTFY_BASE_URL: ${NTFY_BASE_URL}
+      NTFY_BEHIND_PROXY: "true"
+      NTFY_CACHE_FILE: /var/lib/ntfy/cache.db
+      NTFY_AUTH_FILE: /var/lib/ntfy/user.db
+      NTFY_AUTH_DEFAULT_ACCESS: deny-all
+      NTFY_ATTACHMENT_CACHE_DIR: /var/lib/ntfy/attachments
+      NTFY_ENABLE_LOGIN: "true"
+      NTFY_REQUIRE_LOGIN: "true"
+      NTFY_UPSTREAM_BASE_URL: https://ntfy.sh
+    # ntfy only takes a bcrypt hash for a predefined user, so the generated password is hashed at start
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        hash=$$(printf '%s\n%s\n' "$$NTFY_ADMIN_PASSWORD" "$$NTFY_ADMIN_PASSWORD" | ntfy user hash) || exit 1
+        export NTFY_AUTH_USERS="admin:$$hash:admin"
+        exec ntfy serve
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:80/v1/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    volumes:
+      - ntfy-data:/var/lib/ntfy
+
+volumes:
+  ntfy-data: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "sillytavern",
+  "variant": "default",
+  "release": 1,
+  "version": "1.19.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.122Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d02b684c27d03bb5b0f17ac3ce2fc5821984fcb544c1a375a743d410e93af45c",
+    "template.toml": "sha256:cdcfad33b6d9033e4bb3b4beb7074f46876ae3599da5154305c884acaa6ab933"
+  }
+}

@@ -1,0 +1,8 @@
+[config]
+env = {}
+mounts = []
+
+[[config.domains]]
+serviceName = "influxdb"
+port = 8_086
+host = "${domain}"

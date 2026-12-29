@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "calibre",
+  "variant": "default",
+  "release": 1,
+  "version": "9.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.087Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:62ef7e3efd0b11506462abdbd6751e17f073d6c0828e316d1fdcfcd8e12f6325",
+    "template.toml": "sha256:16f6652f649dd7533ba1d740dab70b19ea40466fb5b83afed26fbfdce9b06172"
+  }
+}

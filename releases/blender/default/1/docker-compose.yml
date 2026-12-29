@@ -1,0 +1,21 @@
+services:
+  blender:
+    image: lscr.io/linuxserver/blender:5.3.1-ls252@sha256:89466333af73d15f0eeda966182dce48e69ff2b6383f139a5e147fd9446e445b
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+      RESTART_APP: ${RESTART_APP}
+    volumes:
+      - blender-config:/config
+
+volumes:
+  blender-config: {}

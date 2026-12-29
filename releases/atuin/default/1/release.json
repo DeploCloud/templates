@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "atuin",
+  "variant": "default",
+  "release": 1,
+  "version": "18.29.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.083Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5d761297b7c82cc83557c10e56fea01039c3c8000fe2f3b7ecdf82461ba762ef",
+    "template.toml": "sha256:df57cebe744abac97d99157c636f3ca6d187f444396b5743108c507c9b894559"
+  }
+}

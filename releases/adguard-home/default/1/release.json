@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "adguard-home",
+  "variant": "default",
+  "release": 1,
+  "version": "1.0.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.080Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:af8c8b4f78c452313b4ef615e45fc5bde3342546fe98456fef9112a6108b1cf5",
+    "template.toml": "sha256:8aa1a5cf00a57d6fa7111cf4b7b06a07d20c87a4f41434ae18bf7def92dbfc86"
+  }
+}

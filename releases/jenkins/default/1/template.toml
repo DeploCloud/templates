@@ -1,0 +1,39 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+[[config.mounts]]
+filePath = "admin.groovy"
+content = """
+import hudson.init.InitMilestone
+import hudson.security.ACL
+import hudson.security.HudsonPrivateSecurityRealm
+import jenkins.model.Jenkins
+import jenkins.model.JenkinsLocationConfiguration
+
+// The setup wizard creates admin with a random password after init scripts run, so wait for it.
+Thread.start {
+  def j = Jenkins.get()
+  while (j.initLevel != InitMilestone.COMPLETED) sleep(1000)
+  def ctx = ACL.as2(ACL.SYSTEM2)
+  try {
+    def token = new File(j.rootDir, 'secrets/initialAdminPassword')
+    if (token.exists() && j.securityRealm instanceof HudsonPrivateSecurityRealm) {
+      j.securityRealm.createAccount('admin', System.getenv('JENKINS_ADMIN_PASSWORD'))
+      token.delete()
+    }
+    def location = JenkinsLocationConfiguration.get()
+    if (!location.url) location.url = 'https://${domain}/'
+  } finally {
+    ctx.close()
+  }
+}
+"""
+
+[[config.domains]]
+serviceName = "jenkins"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+JENKINS_ADMIN_PASSWORD = "${admin_password}"

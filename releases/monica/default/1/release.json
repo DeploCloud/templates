@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "monica",
+  "variant": "default",
+  "release": 1,
+  "version": "4.1.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.110Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e2d0be49a9a179560fa6d59b2abd2a81474fdf151b82ca42f17e0adfccbb4df7",
+    "template.toml": "sha256:72cef9a3c53b51fe99d073eba61b88cacacfae4bd2787613ec46a935e2d198f9"
+  }
+}

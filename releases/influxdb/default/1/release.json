@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "influxdb",
+  "variant": "default",
+  "release": 1,
+  "version": "2.10.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.099Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6991d0cf887d3cb17aaaea3e0e0f65ec9947ab796ed8d3b449e003f5dcb2c12f",
+    "template.toml": "sha256:01328bd8ce6c6774be56ea983f25f30179d534486f5626bc97395a98e93e3b45"
+  }
+}

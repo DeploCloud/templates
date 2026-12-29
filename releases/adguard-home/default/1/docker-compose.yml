@@ -1,0 +1,54 @@
+services:
+  # First start only: an admin with the generated password, and secure DNS allowed through the address.
+  adguard-setup:
+    image: httpd:2.4.72-alpine@sha256:5f1037c652aeef1cba075073b478cccb3427c3926acf939f838f3eba33425b34
+    restart: "no"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - adguard-conf:/conf
+    command:
+      - sh
+      - -ec
+      - |
+        [ -f /conf/AdGuardHome.yaml ] && exit 0
+        hash=$$(htpasswd -B -C 10 -n -b admin "$$ADMIN_PASSWORD" | head -n 1 | cut -d: -f2-)
+        cat > /conf/AdGuardHome.yaml <<CONF
+        schema_version: 35
+        http:
+          address: 0.0.0.0:3000
+          doh:
+            insecure_enabled: true
+            routes:
+              - 'GET /dns-query'
+              - 'POST /dns-query'
+              - 'GET /dns-query/{ClientID}'
+              - 'POST /dns-query/{ClientID}'
+        users:
+          - name: admin
+            password: '$$hash'
+        dns:
+          trusted_proxies:
+            - '127.0.0.0/8'
+            - '::1/128'
+            - '10.0.0.0/8'
+            - '172.16.0.0/12'
+            - '192.168.0.0/16'
+            - 'fc00::/7'
+        CONF
+
+  adguard:
+    image: adguard/adguardhome:v1.0.2@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - adguard-work:/opt/adguardhome/work
+      - adguard-conf:/opt/adguardhome/conf
+    depends_on:
+      adguard-setup:
+        condition: service_completed_successfully
+
+volumes:
+  adguard-work: {}
+  adguard-conf: {}

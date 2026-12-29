@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "firefly-iii",
+  "variant": "default",
+  "release": 1,
+  "version": "6.7.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.093Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8390c0c5c34c21c9e94b2bb3bd3daa93bad93860f2d8d0b80fa88d3502ca5519",
+    "template.toml": "sha256:60ac8ae49cb1b811c2f57f38ec0f3e132b16905f56104443dc19ec70ebe27eaa"
+  }
+}

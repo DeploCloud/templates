@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "locust",
+  "variant": "default",
+  "release": 1,
+  "version": "2.48.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.109Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8b53d2aa4a95f821f0e99cdbcf3b5983464397dac54b0b6e420c9c83148ed417",
+    "template.toml": "sha256:26c3749216272662b7465800f3d2ebf5b3a82ed6071da5322f22bd61bdf655a0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "khoj",
+  "variant": "default",
+  "release": 1,
+  "version": "1.42.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.103Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fe2d1edf92e247cda269be57a51d3a91a9eb4150c35f6e9c837f210d2b917473",
+    "template.toml": "sha256:9ad42b18590cc87aabcef009e599f6972daf69dcbe71616cc05487eb2321611c"
+  }
+}

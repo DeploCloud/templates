@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "weknora",
+  "variant": "default",
+  "release": 1,
+  "version": "0.9.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.130Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:115defa50f876ea3e196ee42ec4a1832106cfe5c905a55149e9cabee06dfe38b",
+    "template.toml": "sha256:44bc10b11cc2df69d88ee1172743e284dda304e47aaa17f7eb4fd9ad0f01cadc"
+  }
+}

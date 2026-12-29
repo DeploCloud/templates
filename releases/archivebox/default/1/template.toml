@@ -1,0 +1,19 @@
+[variables]
+secret_key = "${hash:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "archivebox"
+port = 5_797
+host = "${domain}"
+
+[config.env]
+BASE_URL = "https://${domain}"
+SERVER_SECURITY_MODE = "safe-onedomain-nojsreplay"
+SECRET_KEY = "${secret_key}"
+PUBLIC_INDEX = "False"
+PERMISSIONS = "private"
+PUBLIC_ADD_VIEW = "False"
+ARCHIVEDOTORG_ENABLED = "False"

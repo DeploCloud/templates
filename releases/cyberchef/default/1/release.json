@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cyberchef",
+  "variant": "default",
+  "release": 1,
+  "version": "11.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.090Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a9a5d07f10211f5582cf2d8cb80fa8386d38b5584da7965aa78629f53eb79c03",
+    "template.toml": "sha256:fb10b4b1d25d1766b9ecc7a736e699d97415403f387d09e5d4095528cbed2b1d"
+  }
+}

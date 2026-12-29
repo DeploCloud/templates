@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "db-browser-for-sqlite",
+  "variant": "default",
+  "release": 1,
+  "version": "3.13.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.091Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:78ae96786c1741454adbae398e8f2a4c6f1e30220595ab1c5beb4dc660620125",
+    "template.toml": "sha256:ad2147191bfa6ea788c1164b6edfc100f354ea65637ea24794ff9fd0a7ec84cb"
+  }
+}

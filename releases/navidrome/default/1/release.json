@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "navidrome",
+  "variant": "default",
+  "release": 1,
+  "version": "0.65.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.110Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:20e01c81305f63a90af0c85d709920089840610093666d315c24a21a29b5bb2c",
+    "template.toml": "sha256:e98cb9542286aac7c9b76a2d06bde7e648dc4d8d9389d97a838e26e67e0ef463"
+  }
+}

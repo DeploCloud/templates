@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "rustfs",
+  "variant": "default",
+  "release": 1,
+  "version": "1.0.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.120Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:61703d9c81053d9aa9488de8234bb80da996ee089a5e09314bdde74140676057",
+    "template.toml": "sha256:a25822e1c4627d04bcb4c395511b099d017226f2e738751a0c0114d2a8e28fb1"
+  }
+}

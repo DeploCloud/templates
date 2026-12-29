@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "swagger-ui",
+  "variant": "default",
+  "release": 1,
+  "version": "5.36.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.125Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:82a552998f71dd5557651f70ddd24d74ccc304a5ec81dd77e0b4f1231d79f1e4",
+    "template.toml": "sha256:1aa079061eef9362457d78667c6dcc81957a01cbb05f4f6e61eeaf05153ed18e"
+  }
+}

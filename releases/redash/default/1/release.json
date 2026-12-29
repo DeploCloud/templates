@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "redash",
+  "variant": "default",
+  "release": 1,
+  "version": "26.9.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T22:14:07.120Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3881d71d07917410120f5a162b2f5d8773948a02941f093b8803b85f20da9cd7",
+    "template.toml": "sha256:5e6a8a56566b39b43226a7b865929ee106f1719bbc3896594e2dc2a57a132410"
+  }
+}

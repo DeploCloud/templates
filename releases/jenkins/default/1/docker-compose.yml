@@ -1,0 +1,14 @@
+services:
+  jenkins:
+    image: jenkins/jenkins:2.580.3-lts-jdk21@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD}
+    volumes:
+      - jenkins-data:/var/jenkins_home
+      - ./admin.groovy:/usr/share/jenkins/ref/init.groovy.d/admin.groovy.override:ro
+
+volumes:
+  jenkins-data: {}
