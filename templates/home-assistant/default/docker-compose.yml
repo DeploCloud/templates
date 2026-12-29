@@ -6,12 +6,21 @@ services:
       - 8123
     environment:
       TZ: ${TZ}
+    # The user and the app change these files: only the missing ones are put in place.
+    entrypoint:
+      - sh
+      - -c
+      - |
+        for name in configuration automations scripts scenes; do
+          [ -e "/config/$$name.yaml" ] || cp "/defaults/$$name.yaml" /config/
+        done
+        exec /init
     volumes:
       - homeassistant-config:/config
-      - ./configuration.yaml:/config/configuration.yaml
-      - ./automations.yaml:/config/automations.yaml
-      - ./scripts.yaml:/config/scripts.yaml
-      - ./scenes.yaml:/config/scenes.yaml
+      - ./configuration.yaml:/defaults/configuration.yaml:ro
+      - ./automations.yaml:/defaults/automations.yaml:ro
+      - ./scripts.yaml:/defaults/scripts.yaml:ro
+      - ./scenes.yaml:/defaults/scenes.yaml:ro
     stop_grace_period: 60s
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8123/"]
