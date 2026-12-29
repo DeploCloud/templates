@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "miniflux",
+  "variant": "default",
+  "release": 2,
+  "version": "2.3.7",
+  "minDeplo": "1.0.0-rc.11",
+  "publishedAt": "2026-12-29T17:15:26.808Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6a0b7c98afa54786ab4deed92a0a6622f0a28e821b7e837e63b124c7649c6f96",
+    "template.toml": "sha256:0cbf2ea50a3f8f2b8e6c443611d734efa58508effd7a002f69eaf11b6489aff0"
+  }
+}

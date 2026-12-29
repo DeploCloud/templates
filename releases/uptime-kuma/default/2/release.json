@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "uptime-kuma",
+  "variant": "default",
+  "release": 2,
+  "version": "2.5.13",
+  "minDeplo": "1.0.0-rc.11",
+  "publishedAt": "2026-12-29T17:15:26.817Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a103e0e2290dfdc167d29167a1304af29f790d00c9d94dacacbd1fb2592836d0",
+    "template.toml": "sha256:18b5f18cc68c7aadb2bb9c57acdad8419f669ddba3ed6a92500069b391046643"
+  }
+}
