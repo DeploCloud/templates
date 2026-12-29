@@ -176,6 +176,61 @@ argument. JSON output is an array of issues with `path`, `field`, and
 and `2` if validation cannot complete.
 The [third-party notices](bin/THIRD_PARTY_NOTICES.txt) are bundled with the executables.
 
+## Managed apps
+
+Deplo keeps some apps up to date by itself. Those are the variants with a
+`releases/<template>/<variant>/plan.json`: each version of theirs is a numbered,
+signed release in `releases/<template>/<variant>/<n>/`, which never changes once
+published. Every other template works as described above.
+
+To publish a new version of a managed app:
+
+1. Read the upstream release notes of every version in between, then change
+   `docker-compose.yml` and `template.toml` under `templates/` as usual. Pin each
+   image by tag and digest.
+2. Describe the update in `plan.json`: always the difference from the last
+   published release, so clear the `steps` and `message` of the one before.
+
+   | Field | Meaning |
+   | --- | --- |
+   | `version` | The app's version, as people know it. Never used twice. |
+   | `minDeplo` | The oldest Deplo that can run this release. |
+   | `auto` | `false` when the user has something to do or decide first. It is then never installed by itself. |
+   | `security` | `true` to skip the three days an update normally waits. |
+   | `message` | What the user has to know, in all six languages, or `null`. Required when `auto` is `false`. |
+   | `steps` | Commands run in a service's container, `before` the old version stops and `after` the new one is healthy. |
+
+3. Run `node tools/store-release/cli.mjs check`, then
+   `node tools/store-release/cli.mjs upgrade-test` (Node 24 and Docker). The test
+   installs the last release, fills it with data through `check.sh`, updates it and
+   looks for the data again, then does the same with the copy taken before the update.
+4. Push to `main`. The **Store release** workflow repeats the test and waits: a
+   maintainer approves it, and the signed release is published. A push made while a
+   run waits is built after that run ends.
+
+For a breaking version, let the steps do what they can. When a database cannot read
+its old files, for example, mount the old volume next to a new one, dump the content
+in `before` and load it in `after`:
+
+```json
+"steps": {
+  "before": [{ "service": "db", "command": "pg_dump -U app -f /var/lib/postgresql/data/dump.sql app", "timeoutSeconds": 600 }],
+  "after": [{ "service": "db", "command": "psql -U app -v ON_ERROR_STOP=1 -f /old/dump.sql app", "timeoutSeconds": 600 }]
+}
+```
+
+When only the user can prepare the change, set `auto` to `false` and say what to do
+in `message`.
+
+`check` refuses what an installed app could not survive: an image without a digest, a
+service or volume that disappears or changes name, another routed service, port or
+path, and a change to a config file that holds a generated value.
+
+To make an app managed, add a `plan.json` that names the version on `main` today, and a
+`check.sh` that takes `seed|verify <base-url> <compose-project>`. It writes data a
+user would miss through the app's own API, and fails when that data is not there. Publish that as
+release 1 before you change the template, so that Deplo recognises the apps already installed.
+
 ## Storefront covers
 
 `storefront/<template>.webp` is the 2400x1200 banner cover for the template's

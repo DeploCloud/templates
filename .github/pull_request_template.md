@@ -7,6 +7,7 @@
 - [ ] The bundled validator passed (`./validate` on macOS and Linux, or `.\validate.cmd` on Windows).
 - [ ] It works with one click: nothing to set up outside the app except a declared input, no alert needed (see [What makes the catalog](../README.md#what-makes-the-catalog)).
 - [ ] Every variant is written in all six languages.
+- [ ] For a [managed app](../README.md#managed-apps): `plan.json` describes this version, and `node tools/store-release/cli.mjs upgrade-test` passed.
 
 ## Deployment verification
 
