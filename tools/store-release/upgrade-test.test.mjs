@@ -31,7 +31,7 @@ volumes:
 const note = (folder = "/www") => `set -eu
 case $1 in
   seed) docker exec "$3-web-1" sh -c 'echo "$PASSWORD kept" > ${folder}/note' ;;
-  verify) wget -qO- "$2/note" | grep -qx "$(docker exec "$3-web-1" printenv PASSWORD) kept" ;;
+  verify) wget -qO- "$2/note" | grep -qxF -- "$(docker exec "$3-web-1" printenv PASSWORD) kept" ;;
 esac
 `;
 
@@ -75,6 +75,10 @@ describe("upgrade test", { concurrency: true }, () => {
   test("a first release passes when a deploy keeps the data", (t) => first(t, "fixture-first", web("data:/www"), note()));
   test("gives an app the .env file its services read", (t) =>
     first(t, "fixture-env", web("data:/www").replace("    init: true\n", "    init: true\n    env_file: .env\n"), note()));
+  test("finds an app that starts again, on another port, before it works", (t) => {
+    const twice = web("data:/www").replace("    init: true\n", "    init: true\n    restart: unless-stopped\n").replace("mkdir -p", "[ -f /www/tried ] || { touch /www/tried; sleep 4; exit 1; }; mkdir -p");
+    return first(t, "fixture-again", twice, note());
+  });
   test("fails when a first release keeps data in the container", (t) =>
     assert.rejects(first(t, "fixture-container", web("data:/data"), note()), /verify http:\S+ managedtest-\S+ exited with 1/));
   test("passes for an app that keeps nothing", (t) =>

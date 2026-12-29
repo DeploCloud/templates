@@ -107,8 +107,6 @@ class App {
   async start() {
     this.log("starting");
     await this.compose(["up", "-d", "--remove-orphans", "--quiet-pull"], { seconds: 1200 });
-    const address = await this.compose(["port", this.route.service, String(this.route.port)]);
-    this.url = `http://${address.trim()}`;
     const deadline = Date.now() + 600_000;
     for (let waiting; ; await sleep(500)) {
       waiting = await this.waiting();
@@ -129,6 +127,9 @@ class App {
       if (!left && State.Status !== "running") return `${name} is ${State.Status} (${State.ExitCode})`;
       if (!left && State.Health && State.Health.Status !== "healthy") return `${name} is ${State.Health.Status}`;
     }
+    // A container that starts again gets another port.
+    const address = await this.compose(["port", this.route.service, String(this.route.port)]).catch(() => "");
+    this.url = `http://${address.trim()}`;
     const answer = await fetch(this.url, { redirect: "manual", signal: AbortSignal.timeout(5000) }).catch(() => null);
     return answer && answer.status < 500 ? null : `${this.url} answers ${answer?.status ?? "nothing"}`;
   }
