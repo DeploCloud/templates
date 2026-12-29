@@ -1,6 +1,6 @@
 name: Try releases
 
-# Tests plan.json and check.sh files that are not on main yet. It signs and publishes nothing: see tools/store-release/try.sh.
+# Tests templates, plan.json and check.sh files that are not on main yet. It signs and publishes nothing: see tools/store-release/try.sh.
 on:
   workflow_dispatch:
     inputs:
@@ -8,7 +8,7 @@ on:
         description: Shown as the name of the run
         required: true
       files:
-        description: The releases/ files, as a tar.gz in base64
+        description: The releases/ and templates/ files, as a tar.gz in base64
         required: true
 
 run-name: Try ${{ inputs.name }}
@@ -40,10 +40,13 @@ jobs:
       - name: Add the files to try
         env:
           FILES: ${{ inputs.files }}
-        # Without the other plan.json files, only these apps are managed here.
+        # Without the other plan.json files, only these apps are managed here. The first release has to be what the
+        # last commit serves, so the templates go in one.
         run: |
           rm releases/*/*/plan.json
-          echo "$FILES" | base64 -d | tar xz releases
+          echo "$FILES" | base64 -d | tar xz releases templates
+          git add templates
+          git -c user.name=try -c user.email=try@localhost commit -q --allow-empty -m "Templates to try"
 
       - name: Find the apps that need a release
         id: check
@@ -79,10 +82,13 @@ jobs:
       - name: Add the files to try
         env:
           FILES: ${{ inputs.files }}
-        # Without the other plan.json files, only these apps are managed here.
+        # Without the other plan.json files, only these apps are managed here. The first release has to be what the
+        # last commit serves, so the templates go in one.
         run: |
           rm releases/*/*/plan.json
-          echo "$FILES" | base64 -d | tar xz releases
+          echo "$FILES" | base64 -d | tar xz releases templates
+          git add templates
+          git -c user.name=try -c user.email=try@localhost commit -q --allow-empty -m "Templates to try"
 
       - name: Build the releases
         run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"

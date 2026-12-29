@@ -238,7 +238,7 @@ without a single volume has nothing to lose: its `verify` proves that it works. 
 template has `inputs`, `check.sh inputs` prints a `KEY=value` for each. Publish that as
 release 1 before you change the template, so that Deplo recognises the apps already
 installed: `check` refuses a first release that differs from what `main` served before
-the `plan.json`. `tools/store-release/try.sh <template>...` tests such files on GitHub's
+the `plan.json`. `tools/store-release/try.sh <template>...` tests these files and the template on GitHub's
 runners before they are on `main`, and publishes nothing. If release 1 was rejected, re-run that run's failed job to approve it.
 
 ## Storefront covers
