@@ -8,5 +8,6 @@ port = 8069
 host = "${domain}"
 
 [config.env]
+MASTER_PASSWORD = "${password:32}"
 DB_PASSWORD = "${db_password}"
 POSTGRES_PASSWORD = "${db_password}"

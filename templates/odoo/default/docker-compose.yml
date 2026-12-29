@@ -5,16 +5,21 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    environment:
+      MASTER_PASSWORD: ${MASTER_PASSWORD}
+    # Odoo reads its master password only from this file, where it also saves a new one. Without it, it is "admin".
     command:
-      - odoo
-      - --db_host=db
-      - --db_port=5432
-      - --db_user=odoo
-      - --db_password=${DB_PASSWORD}
+      - sh
+      - -c
+      - |
+        grep -q '^admin_passwd' "$$ODOO_RC" || printf '\nadmin_passwd = %s\n' "$$MASTER_PASSWORD" >> "$$ODOO_RC"
+        exec /entrypoint.sh odoo --db_host=db --db_port=5432 --db_user=odoo --db_password="${DB_PASSWORD}"
     expose:
       - 8069
     volumes:
       - odoo-data:/var/lib/odoo
+      - odoo-config:/etc/odoo
+      - odoo-addons:/mnt/extra-addons
 
   db:
     image: postgres:18-alpine@sha256:77f585114c32fbca283dc835b0596f4e52b51b4c6662d7810b2f4084f60a1873
@@ -33,4 +38,6 @@ services:
 
 volumes:
   odoo-data: {}
+  odoo-config: {}
+  odoo-addons: {}
   odoo-database: {}
