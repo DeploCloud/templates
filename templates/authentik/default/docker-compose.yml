@@ -18,6 +18,8 @@ services:
       AUTHENTIK_WEB__BASE_URL: https://${AUTHENTIK_DOMAIN}
     volumes:
       - authentik-data:/data
+      # The image keeps uploaded files here: /data/media is a link to it.
+      - authentik-media:/media
     shm_size: 512mb
   worker:
     image: ghcr.io/goauthentik/server:2026.11.1@sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d
@@ -36,6 +38,7 @@ services:
       AUTHENTIK_WEB__BASE_URL: https://${AUTHENTIK_DOMAIN}
     volumes:
       - authentik-data:/data
+      - authentik-media:/media
     shm_size: 512mb
   db:
     image: postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
@@ -56,4 +59,5 @@ services:
       - authentik-database:/var/lib/postgresql/data
 volumes:
   authentik-data: {}
+  authentik-media: {}
   authentik-database: {}
