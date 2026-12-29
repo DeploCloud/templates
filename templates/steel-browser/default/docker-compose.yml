@@ -2,6 +2,8 @@ services:
   steel-browser:
     image: ghcr.io/steel-dev/steel-browser:latest@sha256:024ff01ae9f92cd953a8d287ce5dee4bbd9bf5e3453f7e472bb581362cee713d
     restart: unless-stopped
+    # The browser locks its saved profile to the hostname, so a changing one locks it out after a redeploy
+    hostname: steel-browser
     expose:
       - 3000
     environment:
