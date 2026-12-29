@@ -6,6 +6,7 @@ port = 9000
 host = "${domain}"
 
 [config.env]
+MEALIE_PASSWORD = "${password:24}"
 BASE_URL = "https://${domain}"
 ALLOW_SIGNUP = "false"
 TZ = "${timezone}"
