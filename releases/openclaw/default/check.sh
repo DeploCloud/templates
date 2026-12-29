@@ -29,12 +29,23 @@ function connect() {
       },
     });
     const waiting = new Map();
-    const call = (method, params) =>
+    const send = (method, params) =>
       new Promise((ok, no) => {
         const id = crypto.randomUUID();
         waiting.set(id, { ok, no, method });
         socket.send(JSON.stringify({ type: "req", id, method, params }));
       });
+    // Just after it starts, the app answers some reads with UNAVAILABLE.
+    const call = async (method, params) => {
+      for (let left = mode === "verify" ? 20 : 0; ; left--) {
+        try {
+          return await send(method, params);
+        } catch (error) {
+          if (!left || error.code !== "UNAVAILABLE") throw error;
+          await new Promise((done) => setTimeout(done, 2000));
+        }
+      }
+    };
     socket.onerror = () => reject(new Error("cannot connect"));
     socket.onclose = (event) => {
       const error = new Error(`the connection closed: ${event.code} ${event.reason}`);
@@ -46,13 +57,13 @@ function connect() {
       if (frame.type === "res") {
         const { ok, no, method } = waiting.get(frame.id);
         waiting.delete(frame.id);
-        frame.ok ? ok(frame.payload) : no(new Error(`${method}: ${JSON.stringify(frame.error)}`));
+        frame.ok ? ok(frame.payload) : no(Object.assign(new Error(`${method}: ${JSON.stringify(frame.error)}`), { code: frame.error?.code }));
       } else if (frame.event === "connect.challenge") {
         const { nonce, ts } = frame.payload;
         const payload = ["v2", deviceId, client.id, client.mode, "operator", scopes.join(","), ts, "", nonce].join("|");
         const signature = crypto.sign(null, Buffer.from(payload), privateKey).toString("base64url");
         const device = { id: deviceId, publicKey: raw.toString("base64url"), signature, signedAt: ts, nonce };
-        call("connect", { minProtocol: 4, maxProtocol: 4, client, role: "operator", scopes, caps: [], device }).then(() => resolve(call), reject);
+        send("connect", { minProtocol: 4, maxProtocol: 4, client, role: "operator", scopes, caps: [], device }).then(() => resolve(call), reject);
       }
     };
   });
