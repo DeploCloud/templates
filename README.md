@@ -206,7 +206,9 @@ To publish a new version of a managed app:
    looks for the data again, then does the same with the copy taken before the update.
 4. Push to `main`. The **Store release** workflow repeats the test and waits: a
    maintainer approves it, and the signed release is published. A push made while a
-   run waits is built after that run ends.
+   run waits is built after that run ends. GitHub keeps only the newest run in the queue:
+   it builds every app that is not published yet, so no app is skipped. A version you
+   replace on `main` before it is published is: wait for it when the next one needs it.
 
 For a breaking version, let the steps do what they can. When a database cannot read
 its old files, for example, mount the old volume next to a new one, dump the content
@@ -224,11 +226,16 @@ in `message`.
 
 `check` refuses what an installed app could not survive: an image without a digest, a
 service or volume that disappears or changes name, another routed service, port or
-path, and a change to a config file that holds a generated value.
+path, and a change to a config file that holds a generated value. Of the server's own
+paths a service may mount only the files of `[[config.mounts]]`. Deplo writes those again
+at every deploy, so the test also refuses an app that keeps something of its own in them.
 
 To make an app managed, add a `plan.json` that names the version on `main` today, and a
 `check.sh` that takes `seed|verify <base-url> <compose-project>`. It writes data a
-user would miss through the app's own API, and fails when that data is not there. Publish that as
+user would miss through the app's own API, and fails when that data is not there. For release 1
+the test deploys the same files twice and looks for the data after the second. An app
+without a single volume has nothing to lose: its `verify` proves that it works. When the
+template has `inputs`, `check.sh inputs` prints a `KEY=value` for each. Publish that as
 release 1 before you change the template, so that Deplo recognises the apps already
 installed: `check` refuses a first release that differs from what `main` served before
 the `plan.json`. If release 1 was rejected, re-run that run's failed job to approve it.

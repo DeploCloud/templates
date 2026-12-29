@@ -1,7 +1,7 @@
 // Proves that an update keeps the data, and that the copy taken before it still works.
 import { execFile, spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
@@ -42,8 +42,8 @@ for (const signal of ["SIGINT", "SIGTERM"])
 
 // One installed app: a compose project with the variables and config files Deplo would give it.
 class App {
-  constructor(project, directory, checks) {
-    Object.assign(this, { project, directory, checks, env: {}, files: new Map() });
+  constructor(project, directory, checks, env = {}) {
+    Object.assign(this, { project, directory, checks, env, files: new Map() });
     running.add(project);
   }
 
@@ -58,17 +58,19 @@ class App {
   }
 
   // Like the panel: a variable that exists keeps its value, and so does a config file that has not changed.
+  // Every deploy writes the config files again, over what the app wrote in them.
   install(stack) {
     const fresh = generate(stack.blueprint, DOMAIN);
     this.env = { ...fresh.env, ...this.env };
     mkdirSync(this.directory, { recursive: true });
     for (const { path, content, source } of fresh.mounts) {
-      if (this.files.get(path) === source) continue;
+      const text = this.files.get(path)?.source === source ? this.files.get(path).content : content;
       const file = resolve(this.directory, path);
       if (!file.startsWith(join(this.directory, "/"))) throw new Error(`config file ${path} leaves the app's folder`);
       mkdirSync(dirname(file), { recursive: true });
-      writeFileSync(file, content);
-      this.files.set(path, source);
+      writeFileSync(`${file}.new`, text);
+      renameSync(`${file}.new`, file);
+      this.files.set(path, { source, content: text });
     }
     this.route = stack.blueprint.domains[0];
     writeFileSync(join(this.directory, "compose.yml"), stack.compose);
@@ -146,6 +148,18 @@ class App {
     return run("sh", [this.checks, what, this.url, this.project], { seconds: 300 });
   }
 
+  // What the app wrote in a config file is gone with the next deploy.
+  assertFilesKept() {
+    for (const [path, { content }] of this.files)
+      if (readFileSync(resolve(this.directory, path), "utf8") !== content)
+        throw new Error(`the app writes in its config file ${path}, which every update puts back`);
+  }
+
+  // Nothing to lose: no volume of its own, nor one its images ask for.
+  async keepsNothing() {
+    return (await this.containers()).every(({ Mounts }) => Mounts.every(({ Type }) => Type !== "volume"));
+  }
+
   async stop() {
     this.log("stopping");
     await this.compose(["down"]);
@@ -185,11 +199,11 @@ async function failing(app, work) {
 }
 
 // `built` and `previous` are release directories; `previous` null means release 1, which is started and seeded.
-export async function upgradeTest(built, previous, checks) {
+export async function upgradeTest(built, previous, checks, env = {}) {
   const release = readRelease(built, null);
   const work = mkdtempSync(join(tmpdir(), "managedtest-"));
   const project = `managedtest-${release.template}-${release.variant}-${randomBytes(3).toString("hex")}`;
-  const app = new App(project, join(work, "app"), resolve(checks));
+  const app = new App(project, join(work, "app"), resolve(checks), env);
   let twin;
   try {
     const next = readStack(built);
@@ -198,8 +212,16 @@ export async function upgradeTest(built, previous, checks) {
     await failing(app, async () => {
       await app.start();
       const blind = await app.check("verify").then(() => true, () => false);
-      if (blind) throw new Error("check.sh verify passes on an empty app, so it proves nothing");
+      if (blind && !(await app.keepsNothing())) throw new Error("check.sh verify passes on an empty app, so it proves nothing");
+      if (blind) app.log("keeps no data: the check only proves that it works");
       await app.check("seed");
+      await app.check("verify");
+      app.assertFilesKept();
+      if (previous) return;
+      // What only lives in a container is lost by the first update: a deploy of the same release shows it.
+      await app.stop();
+      app.install(first);
+      await app.start();
       await app.check("verify");
     });
     if (!previous) return;
@@ -234,13 +256,39 @@ export async function upgradeTest(built, previous, checks) {
   }
 }
 
+// What a user types before Deploy: `check.sh inputs` prints a KEY=value for each input of meta.json.
+async function typed(root, id, checks) {
+  const { inputs = [] } = JSON.parse(readFileSync(join(root, "templates", id, "meta.json"), "utf8"));
+  if (!inputs.length) return {};
+  const lines = (await run("sh", [checks, "inputs"])).split("\n").filter(Boolean);
+  const env = Object.fromEntries(lines.map((line) => [line.slice(0, line.indexOf("=")), line.slice(line.indexOf("=") + 1)]));
+  const missing = inputs.filter((input) => !env[input.env]).map((input) => input.env);
+  if (missing.length) throw new Error(`check.sh inputs gives no ${missing.join(", ")}`);
+  return env;
+}
+
+const images = (directory) => Object.values(readStack(directory).services).map(({ image }) => image);
+const pulled = (image) => spawnSync("docker", ["image", "inspect", image], { env: system }).status === 0;
+
 export async function testBuilt(directories, root = ROOT) {
+  const failures = [];
   for (const directory of directories) {
     const { template, variant, release, version } = readRelease(directory, null);
     const home = join(root, "releases", template, variant);
     console.log(`${template}/${variant} release ${release} (${version})`);
     const started = Date.now();
-    await upgradeTest(directory, release > 1 ? join(home, String(release - 1)) : null, join(home, "check.sh"));
-    console.log(`  passed in ${Math.round((Date.now() - started) / 1000)} s`);
+    const previous = release > 1 ? join(home, String(release - 1)) : null;
+    const added = new Set([directory, ...(previous ? [previous] : [])].flatMap(images).filter((image) => !pulled(image)));
+    try {
+      const checks = join(home, "check.sh");
+      await upgradeTest(directory, previous, checks, await typed(root, `${template}/${variant}`, checks));
+      console.log(`  passed in ${Math.round((Date.now() - started) / 1000)} s`);
+    } catch (error) {
+      console.log("  failed");
+      failures.push(`${template}/${variant} release ${release}: ${error.message}`);
+    }
+    // A batch of apps does not fit on one disk.
+    if (added.size) spawnSync("docker", ["image", "rm", ...added], { env: system });
   }
+  if (failures.length) throw new Error(failures.join("\n\n"));
 }

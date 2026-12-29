@@ -8,11 +8,15 @@ import { testBuilt } from "./upgrade-test.mjs";
 const USAGE = `usage: node tools/store-release/cli.mjs <command>
   check                verify every published release and say which apps need a new one
   build <dir>          write the releases that are needed to <dir>, unsigned
-  upgrade-test [<dir>] test the releases in <dir>, or the ones that are needed now
+  upgrade-test [<dir> [<i>/<n>]]
+                       test the releases in <dir> (part i of n), or the ones that are needed now
   sign <dir>           sign the releases in <dir> with the key in STORE_SIGNING_KEY
   verify <dir>         verify the signed releases in <dir>`;
 
-const [command, directory] = process.argv.slice(2);
+// How many jobs share the tests: GitHub runs 20 at once.
+const JOBS = 20;
+
+const [command, directory, part] = process.argv.slice(2);
 
 function report(results) {
   for (const { id, last, next, plan, problems, notes } of results) {
@@ -28,14 +32,16 @@ async function main() {
   if (command === "check") {
     const results = check();
     if (!report(results)) return false;
-    const needed = results.some(({ next }) => next);
-    if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `needed=${needed}\n`);
+    const needed = results.filter(({ next }) => next).length;
+    const jobs = Math.min(needed, JOBS);
+    const parts = Array.from({ length: jobs }, (_, i) => `${i + 1}/${jobs}`);
+    if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `needed=${needed > 0}\nparts=${JSON.stringify(parts)}\n`);
   } else if (command === "build" && directory) {
     for (const release of build(directory)) console.log(release);
   } else if (command === "upgrade-test") {
     const temporary = directory ? null : mkdtempSync(join(tmpdir(), "store-release-"));
     try {
-      await testBuilt(directory ? found(directory) : build(temporary));
+      await testBuilt(directory ? share(found(directory)) : build(temporary));
     } finally {
       if (temporary) rmSync(temporary, { recursive: true });
     }
@@ -47,6 +53,13 @@ async function main() {
     for (const release of found(directory)) console.log(`verified ${release}: ${readRelease(release).version}`);
   } else throw new Error(USAGE);
   return true;
+}
+
+function share(releases) {
+  if (!part) return releases;
+  const [i, n] = part.split("/").map(Number);
+  if (!(i >= 1 && i <= n)) throw new Error(`${part} is not a part, like 1/${JOBS}`);
+  return releases.filter((_, at) => at % n === i - 1);
 }
 
 function found(directory) {

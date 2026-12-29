@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { createHash, createPrivateKey, createPublicKey, sign as ed25519Sign, verify as ed25519Verify } from "node:crypto";
+import { createHash, createPrivateKey, createPublicKey, randomUUID, sign as ed25519Sign, verify as ed25519Verify } from "node:crypto";
 import { cpSync, existsSync, globSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -42,12 +42,15 @@ export function managed(root = ROOT) {
     .sort();
 }
 
+// Where a stack's relative paths point. Random, so that no absolute path can pass for one of them.
+const HOME = `/${randomUUID()}`;
+
 export function readStack(directory) {
   const [compose, config] = FILES.map((name) => readFileSync(join(directory, name)));
   const model = JSON.parse(
     execFileSync(
       "docker",
-      ["compose", "--profile", "*", "-p", "x", "-f", "-", "config", "--format", "json", "--no-interpolate", "--no-env-resolution"],
+      ["compose", "--profile", "*", "-p", "x", "--project-directory", HOME, "-f", "-", "config", "--format", "json", "--no-interpolate", "--no-env-resolution"],
       { input: compose, stdio: ["pipe", "pipe", "pipe"] },
     ),
   );
@@ -106,6 +109,11 @@ const HOST_KEYS = ["privileged", "cap_add", "devices", "device_cgroup_rules", "c
 
 const mountedVolumes = (stack) =>
   new Set(Object.values(stack.services).flatMap((service) => (service.volumes ?? []).map((volume) => volume.type === "volume" && volume.source)));
+// A [[config.mounts]] file, or a folder of them: Deplo writes those in the app's own folder.
+const ownFile = (stack, { type, source }) =>
+  type === "bind" &&
+  source.startsWith(`${HOME}/`) &&
+  stack.blueprint.mounts.some(({ path }) => `${join(HOME, path)}/`.startsWith(`${source}/`));
 const routes = (stack) => stack.blueprint.domains.map(({ service, port, path }) => ({ service, port, path }));
 
 // Why `next` cannot follow `previous`, the last published stack (null for release 1).
@@ -117,7 +125,7 @@ export function refusals(plan, next, previous) {
   for (const [name, service] of Object.entries(next.services)) {
     const ways = HOST_KEYS.filter((key) => service[key] !== undefined);
     if (service.security_opt?.some((option) => !/^no-new-privileges(:true)?$/.test(option))) ways.push("security_opt");
-    if (service.volumes?.some(({ type }) => type !== "volume" && type !== "tmpfs")) ways.push("a path of the server");
+    if (service.volumes?.some((volume) => volume.type !== "volume" && volume.type !== "tmpfs" && !ownFile(next, volume))) ways.push("a path of the server");
     if (ways.length) problems.push(`service ${name} reaches the server it runs on: ${ways.join(", ")}`);
   }
   for (const [name, volume] of Object.entries(next.volumes))

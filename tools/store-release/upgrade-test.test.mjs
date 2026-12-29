@@ -67,6 +67,35 @@ describe("upgrade test", { concurrency: true }, () => {
     await assert.rejects(testBuilt(repo.build(), repo.root), /passes on an empty app/);
   });
 
+  const first = async (t, id, compose, checks, config = CONFIG, meta = {}) => {
+    const repo = repository(t);
+    repo.template(`${id}/default`, compose, config, plan(), checks, meta);
+    await testBuilt(repo.build(), repo.root);
+  };
+  test("a first release passes when a deploy keeps the data", (t) => first(t, "fixture-first", web("data:/www"), note()));
+  test("fails when a first release keeps data in the container", (t) =>
+    assert.rejects(first(t, "fixture-container", web("data:/data"), note()), /verify http:\S+ managedtest-\S+ exited with 1/));
+  test("passes for an app that keeps nothing", (t) =>
+    first(t, "fixture-nothing", web("data:/www").replace(/    volumes: .*\n/, "").replace(/volumes:\n  data: {}\n/, ""), 'wget -qO- "$2/" | grep -qx up\n'));
+  test("fails when the app writes in a config file", (t) =>
+    assert.rejects(
+      first(
+        t,
+        "fixture-config",
+        web("data:/www").replace('"data:/www"', '"data:/www", "./app.conf:/app.conf"'),
+        note().replace("/note' ;;", "/note; echo mine >> /app.conf' ;;"),
+        `${CONFIG}[[config.mounts]]\nfilePath = "app.conf"\ncontent = """shipped\n"""\n`,
+      ),
+      /writes in its config file app\.conf/,
+    ));
+
+  const asks = { inputs: [{ env: "SITE" }] };
+  const site = (answer) => `[ "$1" != inputs ] || { echo "${answer}"; exit; }\n[ "$(docker exec "$3-web-1" printenv SITE)" = kept.example.com ]\n${note()}`;
+  test("gives an app the values its user types", (t) =>
+    first(t, "fixture-input", web("data:/www"), site("SITE=kept.example.com"), `${CONFIG}SITE = ""\n`, asks));
+  test("fails when check.sh leaves out one of them", (t) =>
+    assert.rejects(first(t, "fixture-noinput", web("data:/www"), site("OTHER=1"), `${CONFIG}SITE = ""\n`, asks), /gives no SITE/));
+
   // Postgres 18 does not read the files of 17: the content has to be dumped before and loaded after.
   const database = (major, volumes) => `services:
   web:

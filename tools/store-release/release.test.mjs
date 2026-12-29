@@ -134,6 +134,10 @@ test("the updates an installed app could not survive are refused", (t) => {
   refused(/web uses an image without a digest/, { compose: COMPOSE.replace(IMAGE, "busybox:1") });
   refused(/web uses an image without a digest/, { compose: COMPOSE.replace(IMAGE, `\${IMAGE}@sha256:${"a".repeat(64)}`) });
   refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "/srv:/data") });
+  refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "./other.conf:/data") });
+  refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "./:/data") });
+  refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "../fixed.conf:/data") });
+  refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "/fixed.conf:/data") });
   refused(/reaches the server it runs on: privileged/, { compose: COMPOSE.replace(`image: ${IMAGE}`, `image: ${IMAGE}\n    privileged: true`) });
   refused(/volume other is not the app's own/, { compose: COMPOSE.replace("other: {}", "other: {external: true}") });
   refused(/drops or renames service db/, { compose: COMPOSE.replace("  db:", "  database:") });
@@ -152,6 +156,8 @@ test("the updates an installed app could not survive are refused", (t) => {
 
   const config = CONFIG.replace("listen 80", "listen 81").replace("[config.env]", '[config.env]\nNEW = "1"');
   const steps = { before: [step("db")], after: [step("cache")] };
+  repo.template(ID, COMPOSE.replace('"other:/data"', '"other:/data", "./fixed.conf:/etc/fixed.conf:ro"'), config, plan({ version: "2.0.0" }));
+  assert.deepEqual(check(repo)[0].problems, []);
   repo.template(ID, COMPOSE.replace("volumes:\n  data", `  cache:\n    image: ${IMAGE}\nvolumes:\n  data`), config, plan({ version: "2.0.0", steps }));
   assert.deepEqual(check(repo)[0].problems, []);
 });

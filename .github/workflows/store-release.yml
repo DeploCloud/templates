@@ -13,15 +13,17 @@ concurrency:
   group: store-release
 
 jobs:
-  test:
-    name: Build and test
+  build:
+    name: Build
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
     permissions:
       contents: read
     outputs:
       needed: ${{ steps.check.outputs.needed }}
+      parts: ${{ steps.check.outputs.parts }}
+      commit: ${{ steps.commit.outputs.sha }}
     steps:
       - name: Check out main
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
@@ -31,6 +33,10 @@ jobs:
           # The first release of an app is compared with the history. Commits only: files come when needed.
           fetch-depth: 0
           filter: blob:none
+
+      - name: Note the commit that is built
+        id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -46,7 +52,7 @@ jobs:
         if: steps.check.outputs.needed == 'true'
         run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"
 
-      # Before the test, which runs images and scripts that must not reach what gets signed.
+      # The tests run images and scripts that must not reach what gets signed: they get jobs of their own.
       - name: Upload the built files
         if: steps.check.outputs.needed == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -56,14 +62,46 @@ jobs:
           if-no-files-found: error
           retention-days: 40
 
+  test:
+    name: Test ${{ matrix.part }}
+    needs: build
+    if: needs.build.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.build.outputs.parts) }}
+    steps:
+      - name: Check out the commit that was built
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ needs.build.outputs.commit }}
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Download the built files
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: releases
+          path: ${{ runner.temp }}/built
+
       - name: Test the updates
-        if: steps.check.outputs.needed == 'true'
-        run: node tools/store-release/cli.mjs upgrade-test "$RUNNER_TEMP/built"
+        env:
+          PART: ${{ matrix.part }}
+        run: node tools/store-release/cli.mjs upgrade-test "$RUNNER_TEMP/built" "$PART"
 
   sign:
     name: Sign and publish
-    needs: test
-    if: needs.test.outputs.needed == 'true'
+    needs: [build, test]
+    if: needs.build.outputs.needed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: store-signing

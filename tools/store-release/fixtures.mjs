@@ -35,7 +35,8 @@ export function repository(test) {
       writeFileSync(join(root, path), typeof text === "string" ? text : JSON.stringify(text));
     },
     // The template's files and the plan for its next release.
-    template(id, compose, config, next, checks = "exit 1\n") {
+    template(id, compose, config, next, checks = "exit 1\n", meta = {}) {
+      repo.write(`templates/${id}/meta.json`, meta);
       repo.write(`templates/${id}/docker-compose.yml`, compose);
       repo.write(`templates/${id}/template.toml`, config);
       repo.write(`releases/${id}/plan.json`, next);
