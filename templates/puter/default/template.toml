@@ -73,11 +73,13 @@ content = """{
 }
 """
 
-# Puter makes the admin with a random password on its first start: swap in ADMIN_PASSWORD, then start it again
+# Puter makes the admin with a random password on its first start: swap in ADMIN_PASSWORD, then start it again.
+# Until then /tmp/ready is missing and the app is not healthy.
 [[config.mounts]]
 filePath = "start.sh"
 content = """set -e
 cd /opt/puter
+rm -f /tmp/ready
 run="node -r ./dist/src/backend/telemetry.js ./dist/src/backend/index.js"
 if ! node /etc/puter/admin.js; then
   $run &
@@ -93,6 +95,7 @@ if ! node /etc/puter/admin.js; then
   wait "$pid" || true
   node /etc/puter/admin.js || true
 fi
+touch /tmp/ready
 exec $run
 """
 

@@ -13,7 +13,7 @@ services:
       - ./admin.js:/etc/puter/admin.js:ro
       - puter-data:/var/puter
     healthcheck:
-      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:4100/version || exit 1"]
+      test: ["CMD-SHELL", "test -f /tmp/ready && wget -q -O /dev/null http://127.0.0.1:4100/version || exit 1"]
       interval: 30s
       timeout: 5s
       retries: 3
