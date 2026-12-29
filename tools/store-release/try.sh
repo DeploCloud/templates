@@ -18,7 +18,7 @@ echo "run $run"
 while [ "$(gh run view "$run" --json status -q .status)" != completed ]; do sleep 15; done
 # Only the lines of the tool: its result for each app, and at the end why one failed.
 for job in $(gh run view "$run" --json jobs -q '.jobs[].databaseId'); do
-  gh api "repos/{owner}/{repo}/actions/jobs/$job/logs" | cut -c30- | grep -E '^  (passed|failed)| release [0-9]+ \(|refused:|^sh |^[a-z0-9/-]+ release [0-9]+: ' || true
+  gh api "repos/{owner}/{repo}/actions/jobs/$job/logs" | cut -c30- | grep -v ': at release ' | grep -E '^  (passed|failed)| release [0-9]+ \(|refused:|^sh |^[a-z0-9/-]+ release [0-9]+: ' || true
   gh api "repos/{owner}/{repo}/actions/jobs/$job/logs" | cut -c30- | sed -n '/release [0-9]*: /,/^##\[error\]/p' | cut -c1-500 | head -n 90
 done
 gh run view "$run" --json conclusion -q .conclusion
