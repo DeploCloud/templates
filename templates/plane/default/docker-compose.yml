@@ -72,7 +72,7 @@ services:
     env_file: .env
     volumes:
       - plane-migrator-logs:/code/plane/logs
-    restart: unless-stopped
+    restart: on-failure
   plane-db:
     image: postgres:15.7-alpine@sha256:468d34fefd6338031787c7b8e94078975b3aaf4d66c7ead25c39cd3ba46a15c6
     command: postgres -c max_connections=1000
