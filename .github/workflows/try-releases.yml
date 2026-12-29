@@ -40,7 +40,10 @@ jobs:
       - name: Add the files to try
         env:
           FILES: ${{ inputs.files }}
-        run: echo "$FILES" | base64 -d | tar xz releases
+        # Without the other plan.json files, only these apps are managed here.
+        run: |
+          rm releases/*/*/plan.json
+          echo "$FILES" | base64 -d | tar xz releases
 
       - name: Find the apps that need a release
         id: check
@@ -76,7 +79,10 @@ jobs:
       - name: Add the files to try
         env:
           FILES: ${{ inputs.files }}
-        run: echo "$FILES" | base64 -d | tar xz releases
+        # Without the other plan.json files, only these apps are managed here.
+        run: |
+          rm releases/*/*/plan.json
+          echo "$FILES" | base64 -d | tar xz releases
 
       - name: Build the releases
         run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"
