@@ -6,6 +6,7 @@ x-mautic: &mautic
     - mautic-logs:/var/www/html/var/logs
     - mautic-files:/var/www/html/docroot/media/files
     - mautic-images:/var/www/html/docroot/media/images
+    - mautic-themes:/var/www/html/docroot/themes
     - ./parameters_local.php:/var/www/html/config/parameters_local.php
   environment: &mautic-env
     MAUTIC_DB_HOST: mautic-db
@@ -75,4 +76,5 @@ volumes:
   mautic-logs: {}
   mautic-files: {}
   mautic-images: {}
+  mautic-themes: {}
   mautic-db: {}
