@@ -1,4 +1,5 @@
 // A throwaway copy of the repository's layout, with a signing key of its own.
+import { execFileSync } from "node:child_process";
 import { generateKeyPairSync } from "node:crypto";
 import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -40,6 +41,11 @@ export function repository(test) {
       repo.write(`releases/${id}/plan.json`, next);
       repo.write(`releases/${id}/check.sh`, checks);
     },
+    git: (...args) => execFileSync("git", ["-C", root, "-c", "user.name=test", "-c", "user.email=test@example.com", ...args], { stdio: "pipe" }),
+    commit() {
+      repo.git("add", ".");
+      repo.git("commit", "-qm", "test");
+    },
     build: () => build(join(root, `build-${++builds}`), { root, keys }),
     publish() {
       for (const directory of repo.build()) {
@@ -48,6 +54,8 @@ export function repository(test) {
       }
     },
   };
+  repo.git("init", "-q", "-b", "main");
+  repo.git("commit", "-q", "--allow-empty", "-m", "start");
   repo.write("keys/active.pub", publicKey.export({ type: "spki", format: "pem" }));
   repo.write("keys/reserve.pub", generateKeyPairSync("ed25519").publicKey.export({ type: "spki", format: "pem" }));
   return repo;

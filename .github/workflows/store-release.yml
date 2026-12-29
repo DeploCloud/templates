@@ -28,6 +28,9 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+          # The first release of an app is compared with the history. Commits only: files come when needed.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0

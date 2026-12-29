@@ -170,6 +170,21 @@ function publicKeys(directory) {
     .map((name) => createPublicKey(readFileSync(join(directory, name))));
 }
 
+// Release 1 is how Deplo recognises the apps already installed, so it must be what they got: the files main
+// served before the app became managed. A template that is new with its plan.json has no such apps.
+function adoptionProblems(root, id) {
+  const git = (...args) => execFileSync("git", ["-C", root, ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+  if (git("rev-parse", "--is-shallow-repository") === "true") return ["the first release needs the full git history"];
+  const added = git("log", "-1", "--first-parent", "-m", "--diff-filter=A", "--format=%H %P", "--", `releases/${id}/plan.json`);
+  const before = added ? added.split(" ")[1] : "HEAD";
+  if (!before) return [];
+  return FILES.filter((name) => {
+    const path = `templates/${id}/${name}`;
+    const served = git("ls-tree", "--format=%(objectname)", before, "--", path);
+    return served && served !== git("hash-object", "--no-filters", path);
+  }).map((name) => `the first release must be the version already installed: ${name} is not the one of ${before.slice(0, 8)}`);
+}
+
 // Every published release of every managed variant, verified, plus what is ready to publish.
 export function check({ root = ROOT, keys = KEYS } = {}) {
   return managed(root).map((id) => {
@@ -194,6 +209,7 @@ export function check({ root = ROOT, keys = KEYS } = {}) {
       if (published.some(({ version }) => version === plan.version))
         result.problems.push(`the files changed, but version ${plan.version} is already published`);
       if (result.problems.length) return result;
+      if (!last) result.problems.push(...adoptionProblems(root, id));
       const previous = last && readStack(join(directory, String(last.release)));
       result.problems.push(...refusals(plan, readStack(source), previous));
       if (last && plan.steps.before.length + plan.steps.after.length && same(plan.steps, last.steps))

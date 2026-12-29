@@ -229,7 +229,9 @@ path, and a change to a config file that holds a generated value.
 To make an app managed, add a `plan.json` that names the version on `main` today, and a
 `check.sh` that takes `seed|verify <base-url> <compose-project>`. It writes data a
 user would miss through the app's own API, and fails when that data is not there. Publish that as
-release 1 before you change the template, so that Deplo recognises the apps already installed.
+release 1 before you change the template, so that Deplo recognises the apps already
+installed: `check` refuses a first release that differs from what `main` served before
+the `plan.json`. If release 1 was rejected, re-run that run's failed job to approve it.
 
 ## Storefront covers
 

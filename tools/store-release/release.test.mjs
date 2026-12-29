@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { generateKeyPairSync } from "node:crypto";
 import { cpSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -153,6 +153,31 @@ test("the updates an installed app could not survive are refused", (t) => {
   assert.deepEqual(check(repo)[0].problems, []);
 });
 
+test("the first release is what was installed before the app became managed", (t) => {
+  const repo = repository(t);
+  const problems = (root = repo.root) => check({ root, keys: repo.keys })[0].problems.join("\n");
+  repo.write(`templates/${ID}/docker-compose.yml`, COMPOSE);
+  repo.write(`templates/${ID}/template.toml`, CONFIG);
+  repo.commit();
+  repo.template(ID, COMPOSE, CONFIG, plan());
+  assert.equal(problems(), "");
+  repo.template(ID, `${COMPOSE}# new\n`, CONFIG, plan());
+  assert.match(problems(), /docker-compose\.yml is not the one of HEAD/);
+  repo.commit();
+  assert.match(problems(), /docker-compose\.yml is not the one of [0-9a-f]{8}/);
+
+  repo.template(ID, COMPOSE, CONFIG, plan());
+  repo.commit();
+  assert.equal(problems(), "");
+  repo.template(ID, `${COMPOSE}# release 2, pushed before release 1 is approved\n`, CONFIG, plan({ version: "2.0.0" }));
+  repo.commit();
+  assert.match(problems(), /the first release must be the version already installed/);
+  assert.throws(() => repo.build(), /the first release must be/);
+
+  repo.git("clone", "-q", "--depth", "1", `file://${repo.root}`, join(repo.root, "shallow"));
+  assert.match(problems(join(repo.root, "shallow")), /needs the full git history/);
+});
+
 test("a plan says everything the panel needs", (t) => {
   const repo = repository(t);
   const refused = (expected, more) => {
@@ -177,8 +202,7 @@ test("a plan says everything the panel needs", (t) => {
 
 test("the command line", (t) => {
   const cli = join(import.meta.dirname, "cli.mjs");
-  const output = execFileSync(process.execPath, [cli, "check"], { encoding: "utf8" });
-  assert.doesNotMatch(output, /refused/);
+  assert.match(spawnSync(process.execPath, [cli, "check"], { encoding: "utf8" }).stdout, /^n8n\/default: /m);
   const repo = repository(t);
   repo.template(ID, COMPOSE, CONFIG, plan());
   const [directory] = repo.build();
