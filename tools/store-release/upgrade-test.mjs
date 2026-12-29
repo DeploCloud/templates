@@ -40,6 +40,10 @@ for (const signal of ["SIGINT", "SIGTERM"])
     process.exit(1);
   });
 
+// The .env Deplo writes next to the stack, for a service with `env_file: .env`.
+const ESCAPED = { "\\": "\\\\", '"': '\\"', $: "\\$", "\n": "\\n", "\r": "\\r" };
+const dotenv = (env) => Object.entries(env).map(([key, value]) => `${key}="${value.replace(/[\\"$\n\r]/g, (char) => ESCAPED[char])}"\n`).join("");
+
 // One installed app: a compose project with the variables and config files Deplo would give it.
 class App {
   constructor(project, directory, checks, env = {}) {
@@ -73,6 +77,7 @@ class App {
       this.files.set(path, { source, content: text });
     }
     this.route = stack.blueprint.domains[0];
+    writeFileSync(join(this.directory, ".env"), dotenv(this.env));
     writeFileSync(join(this.directory, "compose.yml"), stack.compose);
     writeFileSync(join(this.directory, "override.yml"), this.override(stack.services));
   }

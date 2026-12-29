@@ -73,6 +73,8 @@ describe("upgrade test", { concurrency: true }, () => {
     await testBuilt(repo.build(), repo.root);
   };
   test("a first release passes when a deploy keeps the data", (t) => first(t, "fixture-first", web("data:/www"), note()));
+  test("gives an app the .env file its services read", (t) =>
+    first(t, "fixture-env", web("data:/www").replace("    init: true\n", "    init: true\n    env_file: .env\n"), note()));
   test("fails when a first release keeps data in the container", (t) =>
     assert.rejects(first(t, "fixture-container", web("data:/data"), note()), /verify http:\S+ managedtest-\S+ exited with 1/));
   test("passes for an app that keeps nothing", (t) =>
