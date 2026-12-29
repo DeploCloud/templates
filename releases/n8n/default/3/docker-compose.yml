@@ -1,0 +1,44 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4
+    restart: always
+    expose:
+      - 5678
+    environment:
+      N8N_HOST: "${N8N_HOST}"
+      N8N_PORT: "${N8N_PORT}"
+      N8N_PROTOCOL: http
+      NODE_ENV: production
+      WEBHOOK_URL: "https://${N8N_HOST}/"
+      GENERIC_TIMEZONE: "${GENERIC_TIMEZONE}"
+      N8N_SECURE_COOKIE: "true"
+      N8N_PROXY_HOPS: "1"
+      N8N_RUNNERS_MODE: external
+      N8N_RUNNERS_BROKER_LISTEN_ADDRESS: 0.0.0.0
+      N8N_RUNNERS_AUTH_TOKEN: "${N8N_RUNNERS_AUTH_TOKEN}"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    # It answers 200 while its migrations still run: only readiness says they are done.
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:5678/healthz/readiness"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 600s
+  n8n-runners:
+    image: n8nio/runners:3.7.6@sha256:1f05131bfb134baeb44e393528e178e5d3e85457fa1b47312c089198035f0c44
+    restart: always
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      N8N_RUNNERS_TASK_BROKER_URI: http://n8n:5679
+      N8N_RUNNERS_AUTH_TOKEN: "${N8N_RUNNERS_AUTH_TOKEN}"
+    depends_on:
+      - n8n
+volumes:
+  n8n_data: null
