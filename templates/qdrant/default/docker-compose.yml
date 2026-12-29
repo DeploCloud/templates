@@ -9,6 +9,7 @@ services:
       QDRANT__SERVICE__API_KEY: ${QDRANT__SERVICE__API_KEY}
     volumes:
       - qdrant-data:/qdrant/storage
+      - qdrant-snapshots:/qdrant/snapshots
     healthcheck:
       test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333'"]
       interval: 10s
@@ -17,3 +18,4 @@ services:
 
 volumes:
   qdrant-data: {}
+  qdrant-snapshots: {}

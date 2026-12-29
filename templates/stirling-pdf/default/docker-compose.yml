@@ -12,7 +12,9 @@ services:
     volumes:
       - stirling-pdf-config:/configs
       - stirling-pdf-storage:/storage
+      - stirling-pdf-files:/customFiles
 
 volumes:
   stirling-pdf-config: {}
   stirling-pdf-storage: {}
+  stirling-pdf-files: {}
