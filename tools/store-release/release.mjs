@@ -101,6 +101,9 @@ function planProblems(plan) {
 const PLAN = ["auto", "message", "minDeplo", "security", "steps", "version"];
 const RELEASE = [...PLAN, "files", "publishedAt", "release", "template", "type", "variant"].sort();
 
+// Signed files run on every server that has the app: none of them may leave its containers.
+const HOST_KEYS = ["privileged", "cap_add", "devices", "device_cgroup_rules", "cgroup_parent", "network_mode", "pid", "ipc", "uts", "userns_mode", "ports", "build"];
+
 const mountedVolumes = (stack) =>
   new Set(Object.values(stack.services).flatMap((service) => (service.volumes ?? []).map((volume) => volume.type === "volume" && volume.source)));
 const routes = (stack) => stack.blueprint.domains.map(({ service, port, path }) => ({ service, port, path }));
@@ -111,6 +114,14 @@ export function refusals(plan, next, previous) {
   for (const [name, service] of Object.entries(next.services))
     if (service.build || !/^[^$]+@sha256:[0-9a-f]{64}$/.test(service.image ?? ""))
       problems.push(`service ${name} uses an image without a digest`);
+  for (const [name, service] of Object.entries(next.services)) {
+    const ways = HOST_KEYS.filter((key) => service[key] !== undefined);
+    if (service.security_opt?.some((option) => !/^no-new-privileges(:true)?$/.test(option))) ways.push("security_opt");
+    if (service.volumes?.some(({ type }) => type !== "volume" && type !== "tmpfs")) ways.push("a path of the server");
+    if (ways.length) problems.push(`service ${name} reaches the server it runs on: ${ways.join(", ")}`);
+  }
+  for (const [name, volume] of Object.entries(next.volumes))
+    if (volume?.external || volume?.driver_opts || (volume?.name && volume.name !== `x_${name}`)) problems.push(`volume ${name} is not the app's own`);
   if (!next.blueprint.domains.length) problems.push("template.toml routes no service");
   for (const { service } of next.blueprint.domains)
     if (!next.services[service]) problems.push(`template.toml routes ${service}, which is not a service`);

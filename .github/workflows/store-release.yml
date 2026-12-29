@@ -70,11 +70,17 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check out main
+      # An approval can come long after the test: the key only ever meets the tool of the commit that was approved.
+      - name: Check out the approved commit
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          ref: main
+          ref: ${{ github.sha }}
           persist-credentials: false
+
+      - name: Take what was published since
+        run: |
+          git fetch --depth 1 origin main
+          git checkout FETCH_HEAD -- releases
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -107,10 +113,12 @@ jobs:
           gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add releases
-          git commit -m "chore(releases): publish signed releases"
           for _ in 1 2 3 4 5; do
+            git fetch --depth 1 origin main
+            git checkout --force --detach FETCH_HEAD
+            cp -R "$RUNNER_TEMP/built/." releases/
+            git add releases
+            git commit -m "chore(releases): publish signed releases"
             git push origin HEAD:main && exit 0
-            git pull --rebase origin main
           done
           exit 1

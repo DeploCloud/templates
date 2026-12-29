@@ -133,6 +133,9 @@ test("the updates an installed app could not survive are refused", (t) => {
   const step = (service, more) => ({ service, command: "true", timeoutSeconds: 5, ...more });
   refused(/web uses an image without a digest/, { compose: COMPOSE.replace(IMAGE, "busybox:1") });
   refused(/web uses an image without a digest/, { compose: COMPOSE.replace(IMAGE, `\${IMAGE}@sha256:${"a".repeat(64)}`) });
+  refused(/db reaches the server it runs on: a path of the server/, { compose: COMPOSE.replace("other:/data", "/srv:/data") });
+  refused(/reaches the server it runs on: privileged/, { compose: COMPOSE.replace(`image: ${IMAGE}`, `image: ${IMAGE}\n    privileged: true`) });
+  refused(/volume other is not the app's own/, { compose: COMPOSE.replace("other: {}", "other: {external: true}") });
   refused(/drops or renames service db/, { compose: COMPOSE.replace("  db:", "  database:") });
   refused(/drops or renames volume other/, { compose: COMPOSE.replaceAll("other:", "renamed:") });
   refused(/redefines volume other/, { compose: COMPOSE.replace("other: {}", "other: {name: elsewhere}") });
