@@ -13,6 +13,10 @@ session() {
   auth=$(grep -io '^set-cookie: auth=[^;]*' "$headers" | cut -d = -f 2-)
 }
 json="Content-Type: application/json"
+# The page answers before the API behind it does.
+for _ in $(seq 60); do
+  case $(curl -s -m 10 -o /dev/null -w '%{http_code}' "$url/api/auth/can-register") in 5* | 000) sleep 2 ;; *) break ;; esac
+done
 case $1 in
 seed)
   api auth/register -H "$json" --data '{"provider": "LOCAL", "email": "keeper@example.com", "password": "Kept-by-Deplo-2026", "company": "Kept company"}' >/dev/null
