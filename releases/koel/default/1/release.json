@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "koel",
+  "variant": "default",
+  "release": 1,
+  "version": "10.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.747Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:784663474c03c0c7f5ec3be51ddf759ed932a00dbd07a734da442a942521d11a",
+    "template.toml": "sha256:5c07c767aca774cf463d98f83e496dba64ada1eac29d68ccc426bdea781ed89f"
+  }
+}

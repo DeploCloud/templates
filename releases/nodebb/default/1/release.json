@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nodebb",
+  "variant": "default",
+  "release": 1,
+  "version": "4.17.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.754Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:01664d5acebf0570f3209edd75034d67edde678b41d1a61b5b182b96beee0171",
+    "template.toml": "sha256:e76a34f97758d5d51d3aa4628432f1779e485d0edd96f9d0242c294394c221ed"
+  }
+}

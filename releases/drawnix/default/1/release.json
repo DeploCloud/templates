@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "drawnix",
+  "variant": "default",
+  "release": 1,
+  "version": "0.4.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.738Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ee678b63d7705b3d4035ef05f1126ae7aca07ab10cdddacdfb6fd19564aa7d98",
+    "template.toml": "sha256:6d44a127add8cfe6dae61b137df1a5a836702a695d84b658999a5cf04cca79c5"
+  }
+}

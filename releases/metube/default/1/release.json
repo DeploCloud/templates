@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "metube",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.12.17",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.752Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5e11e1b4f03289f536667f0ecdc484900ce363775e0f92f9ff7b30ce5d27d38c",
+    "template.toml": "sha256:15c72dc2e8172e9a5cd880850567f5ff310fe7467208742e4f0d6bb3fce9c2b4"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lemmy",
+  "variant": "default",
+  "release": 1,
+  "version": "0.19.22",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.748Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:201fe63546dc20c0e959456be509ccd847851758468c7fb5389ae1d2678a3e15",
+    "template.toml": "sha256:93b43d0ddc3d6f7f183647bb58d328459cdd8fc5ad783d69bb643528204b0f2e"
+  }
+}

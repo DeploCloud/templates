@@ -1,0 +1,20 @@
+services:
+  shotcut:
+    image: lscr.io/linuxserver/shotcut:v26.11.15-ls156@sha256:ff9e2ef307f1a66de141e36cb84d66d32fbfdcc7c004bbe1284f9a21cbba7e47
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - shotcut-config:/config
+
+volumes:
+  shotcut-config: {}

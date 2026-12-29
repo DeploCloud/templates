@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "qdrant",
+  "variant": "default",
+  "release": 1,
+  "version": "1.20.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.760Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:45d65d0b87d2abedd13126af8bf5ce6c7850bcb840576bb79e7c7cd3158b2251",
+    "template.toml": "sha256:7c8f5bbbc392f42674277a7920ab00dfb3f9e4647c7c60e18247993b78291072"
+  }
+}

@@ -1,0 +1,52 @@
+services:
+  wekan:
+    image: ghcr.io/wekan/wekan:v13.72@sha256:53e69e84f76cbe305e396c1f7ce2d5816825f749a4c9d388924d931591bdbe01
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ROOT_URL: ${ROOT_URL}
+      MONGO_URL: ${MONGO_URL}
+      WRITABLE_PATH: /data
+      PORT: "8080"
+      # FerretDB has no change streams, so WeKan must poll
+      METEOR_REACTIVITY_ORDER: polling
+      DEFAULT_METEOR_REACTIVITY_ORDER: polling
+      DDP_TRANSPORT: sockjs
+      HTTP_FORWARDED_COUNT: ${HTTP_FORWARDED_COUNT}
+      WITH_API: "true"
+      CARDS_LOADING: auto
+      BROWSER_POLICY_ENABLED: "true"
+      BIGEVENTS_PATTERN: NONE
+      CARD_OPENED_WEBHOOK_ENABLED: "false"
+      MAIL_URL: ${MAIL_URL}
+      MAIL_FROM: ${MAIL_FROM}
+    volumes:
+      - wekan-files:/data
+    depends_on:
+      wekan-ferretdb:
+        condition: service_healthy
+
+  wekan-ferretdb:
+    image: ghcr.io/wekan/ferretdb-sqlite:v1.136.0@sha256:5eb43dcae6cf8f7de04d7b8997b0ca87ea081a6c3afb2d1e6d4d86a97b83ef57
+    restart: unless-stopped
+    # the replica set keeps the oplog that WeKan's admin backups read
+    command: ["--repl-set-name=rs0", "--log-level=error"]
+    environment:
+      # no MPTCP listener, as in the upstream compose
+      GODEBUG: multipathtcp=0
+    expose:
+      - 27017
+    volumes:
+      - wekan-ferretdb:/state
+    healthcheck:
+      # the image has no real shell; its built-in mongosh fails until the server answers
+      test: ["CMD", "mongosh", "mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000", "--quiet", "--eval", "1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+
+volumes:
+  wekan-files: {}
+  wekan-ferretdb: {}

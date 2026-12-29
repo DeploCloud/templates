@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "orcaslicer",
+  "variant": "default",
+  "release": 1,
+  "version": "2.5.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.758Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:092ed4140d350867abca91461fcb46ef4de52f53827893ee1dd30a73db3ed59c",
+    "template.toml": "sha256:3cabfe230a03ed09e769417c7c79a8ac719098dbc8d61be84dd8a29bc20aceed"
+  }
+}

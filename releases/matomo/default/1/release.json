@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "matomo",
+  "variant": "default",
+  "release": 1,
+  "version": "5.14.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.751Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:04ba4a06ce17d31f19ec79941cc93b2b74cfb873e9edf8beebab70a525555af6",
+    "template.toml": "sha256:2032cf5ea36c2c3c847b3bf49acdfb8b91bb0f8a4a96a4f971d00ede06c4d987"
+  }
+}

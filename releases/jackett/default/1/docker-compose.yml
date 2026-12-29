@@ -1,0 +1,31 @@
+services:
+  jackett:
+    image: lscr.io/linuxserver/jackett:v0.25.212-ls70@sha256:469e20253ef0951977417342d32cf8c117ad47b3562cda744df38ce7df9cbe94
+    restart: unless-stopped
+    # first start only: seed the generated admin password (Jackett hashes it with its API key), then hand over to the image's init
+    entrypoint:
+      - bash
+      - -c
+      - |
+        conf=/config/Jackett/ServerConfig.json
+        if [ ! -f "$$conf" ]; then
+          mkdir -p /config/Jackett
+          key=$$(tr -dc a-z0-9 < /dev/urandom | head -c 32)
+          s="$$JACKETT_PASSWORD$$key"
+          hash=$$(for ((i=0; i<$${#s}; i++)); do printf '%s\0' "$${s:i:1}"; done | sha512sum | cut -d' ' -f1)
+          jq -n --arg k "$$key" --arg h "$$hash" '{APIKey: $$k, AdminPassword: $$h}' > "$$conf.tmp" && mv "$$conf.tmp" "$$conf" || exit 1
+        fi
+        exec /init
+    expose:
+      - 9117
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      AUTO_UPDATE: ${AUTO_UPDATE}
+      JACKETT_PASSWORD: ${JACKETT_PASSWORD}
+    volumes:
+      - jackett-config:/config
+
+volumes:
+  jackett-config: {}

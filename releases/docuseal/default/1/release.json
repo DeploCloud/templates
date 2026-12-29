@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "docuseal",
+  "variant": "default",
+  "release": 1,
+  "version": "3.3.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.737Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c94aa43f3093c4e391474a209997365bbd5424b73663398d5d4304c39ecb24f8",
+    "template.toml": "sha256:cd9ad06a3511f0d923cd9d6bd81458996fd740358d468492b9acc88ce391c7f0"
+  }
+}

@@ -1,0 +1,27 @@
+services:
+  marimo:
+    image: ghcr.io/marimo-team/marimo:0.26.1-sql@sha256:5a339839c02f6d440ac33e3371a411883b402bb8f1fafbe25315e15a35373f23
+    restart: unless-stopped
+    command:
+      - sh
+      - -c
+      - exec marimo -q edit --headless --token --token-password "$$MARIMO_TOKEN_PASSWORD" --allow-origins "$$MARIMO_PUBLIC_ORIGIN" --port 8080 --host 0.0.0.0 /app/data
+    expose:
+      - 8080
+    environment:
+      MARIMO_TOKEN_PASSWORD: ${MARIMO_TOKEN_PASSWORD}
+      MARIMO_PUBLIC_ORIGIN: ${MARIMO_PUBLIC_ORIGIN}
+      MARIMO_SERVER_SESSION_SECRET: ${MARIMO_SERVER_SESSION_SECRET}
+    volumes:
+      - marimo-data:/app/data
+      - marimo-home:/home/appuser
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  marimo-data: {}
+  marimo-home: {}

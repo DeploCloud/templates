@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "home-assistant",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.10.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.744Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e75e117d0878ac48ae990032af1593ec31f16251151c92f324a73cb6e07b3567",
+    "template.toml": "sha256:84f3b048e2184d24f0dbef7ea73d2d78bfb381500c3555d330643677353f1d2a"
+  }
+}

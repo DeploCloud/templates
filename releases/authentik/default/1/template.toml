@@ -1,0 +1,12 @@
+[config]
+
+[[config.domains]]
+serviceName = "authentik"
+port = 9_000
+host = "${domain}"
+
+[config.env]
+AUTHENTIK_DOMAIN = "${domain}"
+AUTHENTIK_SECRET_KEY = "${secret:64}"
+POSTGRES_PASSWORD = "${password:32}"
+ADMIN_PASSWORD = "${password:16}"

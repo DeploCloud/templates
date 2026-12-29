@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "peertube",
+  "variant": "default",
+  "release": 1,
+  "version": "9.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.759Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:45ae0616cd419709d6965277d3dc1ce925c54b29dce76076c06731a01d2c2c2d",
+    "template.toml": "sha256:d9105515397b7ea7aadae779d414367dc7d360bb4757515cbf5fcb991c0adc0d"
+  }
+}

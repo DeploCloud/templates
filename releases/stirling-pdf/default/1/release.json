@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "stirling-pdf",
+  "variant": "default",
+  "release": 1,
+  "version": "3.6.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.767Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5e5d93bd5c038ca20f8f4a8c8bad1b05591721ea1c94cc9fcc424a7905bb7419",
+    "template.toml": "sha256:21160a9159bb45448bcef6022a6085fecedc6d848d4f94e549943d9cefb6f4c5"
+  }
+}

@@ -1,0 +1,20 @@
+services:
+  audacity:
+    image: lscr.io/linuxserver/audacity:4.0.2-ls295@sha256:70f16ee3319d506b8e663cf469a0a2288392cc5aa60744ce77363785027e84d8
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - audacity-config:/config
+
+volumes:
+  audacity-config: {}

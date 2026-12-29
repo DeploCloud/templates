@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openobserve",
+  "variant": "default",
+  "release": 1,
+  "version": "1.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.756Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:70fe4b3341f50d542b0da9b22defc761929f028c5c800be6a97944e2c039b1e1",
+    "template.toml": "sha256:5bb7af093c5b62b24f4f0ef960812b50f3c0de3263a4477c0035e6041d70ba5a"
+  }
+}

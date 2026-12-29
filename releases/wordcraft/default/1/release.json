@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wordcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.774Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cdaa9c133cca6df016c43fd9b3c4eb3da6a927355824463bdb69410f2b23bd63",
+    "template.toml": "sha256:1efaf46eb55b2a4d6b4ad3882686cb20df028ecff7b51698bc21b13c2fb3fa15"
+  }
+}

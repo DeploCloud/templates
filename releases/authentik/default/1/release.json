@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "authentik",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.730Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f1469e215cecc3e0f0fa53dfc20631c32285f8d73269ed22086976f0d1ec75cb",
+    "template.toml": "sha256:1f1413169850ecd6e7598120ff51c1f9506df834032bff9f6e0c6e1ffe24120b"
+  }
+}

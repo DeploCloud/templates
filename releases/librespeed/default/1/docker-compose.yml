@@ -1,0 +1,19 @@
+services:
+  librespeed:
+    image: ghcr.io/librespeed/speedtest:6.3.3@sha256:01c83d98e8226823b016f14212bfe477aafe9d185af4d75724833f0ce6b268a7
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      MODE: standalone
+      TELEMETRY: "true"
+      PASSWORD: ${STATS_PASSWORD}
+      ENABLE_ID_OBFUSCATION: "true"
+      REDACT_IP_ADDRESSES: "true"
+      OBFUSCATION_SALT: ${OBFUSCATION_SALT}
+      GDPR_EMAIL: ${GDPR_EMAIL}
+    volumes:
+      - librespeed-db:/database
+
+volumes:
+  librespeed-db: {}

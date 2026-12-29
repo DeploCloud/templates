@@ -1,0 +1,92 @@
+services:
+  windmill-server:
+    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      BASE_URL: ${BASE_URL}
+      MODE: server
+    volumes:
+      - windmill-logs:/tmp/windmill/logs
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/api/version"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    depends_on:
+      windmill-db:
+        condition: service_healthy
+
+  # replaces the built-in admin@windmill.dev / changeme password with the generated one, once
+  windmill-init:
+    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    restart: "no"
+    command:
+      - /bin/bash
+      - -c
+      - >-
+        token=$$(curl -fsS -X POST http://windmill-server:8000/api/auth/login
+        -H 'Content-Type: application/json'
+        -d '{"email":"admin@windmill.dev","password":"changeme"}') || exit 0;
+        curl -fsS -X POST http://windmill-server:8000/api/users/setpassword
+        -H "Authorization: Bearer $$token" -H 'Content-Type: application/json'
+        -d "{\"password\":\"$$ADMIN_PASSWORD\"}"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    depends_on:
+      windmill-server:
+        condition: service_healthy
+
+  windmill-worker:
+    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      BASE_URL: ${BASE_URL}
+      MODE: worker
+      WORKER_GROUP: default
+    volumes:
+      - windmill-worker-cache:/tmp/windmill/cache
+      - windmill-logs:/tmp/windmill/logs
+    depends_on:
+      windmill-db:
+        condition: service_healthy
+
+  windmill-worker-native:
+    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      BASE_URL: ${BASE_URL}
+      MODE: worker
+      WORKER_GROUP: native
+      NATIVE_MODE: "true"
+      SLEEP_QUEUE: "200"
+    volumes:
+      - windmill-logs:/tmp/windmill/logs
+    depends_on:
+      windmill-db:
+        condition: service_healthy
+
+  windmill-db:
+    image: postgres:18.7@sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f
+    restart: unless-stopped
+    shm_size: 1g
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: windmill
+    volumes:
+      - windmill-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d windmill"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  windmill-db: {}
+  windmill-logs: {}
+  windmill-worker-cache: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "bentopdf",
+  "variant": "default",
+  "release": 1,
+  "version": "2.8.11",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.730Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:483652b6f0dc1075bed75277b5eafed7cd977b19ae694cc5174ce3d74abad0aa",
+    "template.toml": "sha256:ee3b9c75d0017f7a382bc1029c4233cdb0d491efa07d24e416318ebbd1aa36ab"
+  }
+}

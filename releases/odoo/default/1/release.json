@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "odoo",
+  "variant": "default",
+  "release": 1,
+  "version": "20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.755Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a38dce52381d9197f30a055aa51916dc505c8a9a7096895f0beae34706fb6e08",
+    "template.toml": "sha256:7ddbd782542b0ce4cb98939cdd339d75929240b1ce265410443f06aead6d13be"
+  }
+}

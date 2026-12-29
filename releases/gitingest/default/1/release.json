@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gitingest",
+  "variant": "default",
+  "release": 1,
+  "version": "0.3.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.741Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e51b7c51b2abb39845f3d370fc28c7be6f77c42e402c59e902e17ebc94885092",
+    "template.toml": "sha256:54f8c64d0b527c290edc9e3c9b394bfa7fd4ae86fada55ac493c2e6b64160e57"
+  }
+}

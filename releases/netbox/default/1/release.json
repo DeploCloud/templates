@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "netbox",
+  "variant": "default",
+  "release": 1,
+  "version": "4.7.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.753Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:79444b798747b7ac96df49cfd11e94dd30b2047908da93bc1bb1176368b87b76",
+    "template.toml": "sha256:f18bba9b1bd47463417b687d63852b0de81c1dc853006e2a7b1721ec11064687"
+  }
+}

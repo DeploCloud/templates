@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "flarum",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.740Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:02ccad5c3aa8d78e2aaa26476d0764a1cdfddef6f5bdc303cf216f9cdd150712",
+    "template.toml": "sha256:deecf0cc558a5cdff33155ce722db08ea71db34d07ee552553189fc7fe38d70e"
+  }
+}

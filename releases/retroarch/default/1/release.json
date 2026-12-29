@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "retroarch",
+  "variant": "default",
+  "release": 1,
+  "version": "1.22.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.762Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9faa43e23ab9f2b4030e6b3edcbe7d17c71150e4f2b0cb3e854e3a8db9a1f081",
+    "template.toml": "sha256:deda29c14ac50968e0592666caa82a5a37d6fa6402d68eba2e4b38716efed357"
+  }
+}

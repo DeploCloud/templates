@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "go2rtc",
+  "variant": "default",
+  "release": 1,
+  "version": "1.11.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.742Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:75e2a0deacec12e18dc3f8ad84902d679fba6d1ef5eca57d68693ac0c8e75df3",
+    "template.toml": "sha256:c3b62b36810472ec0e4a529cf9f1df1bfd502a4cf7a56ba35ee8a48fb939d9da"
+  }
+}

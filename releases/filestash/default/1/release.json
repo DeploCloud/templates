@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "filestash",
+  "variant": "default",
+  "release": 1,
+  "version": "0.6.20261218",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.740Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9d4b9a62ed691e3f036ab6a4968206c1d7a102c957a44bc687e86c391cd21225",
+    "template.toml": "sha256:a10e9c7af833c285ef7cc5a3fc365a5ce6c85f0f13d5b71b76843ee281bc143e"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "audacity",
+  "variant": "default",
+  "release": 1,
+  "version": "4.0.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.728Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:60e1291d80b295839138e3d641402e18790356883ea0470b0fd3c8d6d73ff6fd",
+    "template.toml": "sha256:b17cd57fd421d8fd8b08ab89321ae65a47fc18b8ad8a0643ce1b80de2a6b0392"
+  }
+}

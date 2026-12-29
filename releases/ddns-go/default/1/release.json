@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ddns-go",
+  "variant": "default",
+  "release": 1,
+  "version": "6.18.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.736Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1c4f655a097b7342ef4f35cdfedc23e9ac342a7b4b9835046fa035362b1f9daf",
+    "template.toml": "sha256:004572eef497875bd9edbcc4146fc83075870ab94b83c96dfe16737469140403"
+  }
+}

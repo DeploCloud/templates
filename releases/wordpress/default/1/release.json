@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wordpress",
+  "variant": "default",
+  "release": 1,
+  "version": "7.1.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.775Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:89cdf636d4391914606581bda6791bd327bca0fd6c27256bdb2c3de1fd95c977",
+    "template.toml": "sha256:318f5b5bacee9a5eb243bafaa0b6cd48b4a6ef7b4e0d0fbe37fc41898ea70d87"
+  }
+}

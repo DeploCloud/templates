@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "librespeed",
+  "variant": "default",
+  "release": 1,
+  "version": "6.3.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.748Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:dd01712cd2cba329a44d12757ffe756fb6b0556f87d3fcdc8f772437bdc08dca",
+    "template.toml": "sha256:31b6df217addb0d0b282c36bdde3fa3dd937cd27931d087cfb4548cb77a35b8f"
+  }
+}

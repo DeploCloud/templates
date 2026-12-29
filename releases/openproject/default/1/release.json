@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openproject",
+  "variant": "default",
+  "release": 1,
+  "version": "18.0.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.757Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:227048b030366b103f7d19b521257158a56445fa3528889a7269eb1216b41d19",
+    "template.toml": "sha256:9bf4402bf36268b210ce2634277dafd8550562d9f78459bd9a223bcc8f1f7f9c"
+  }
+}

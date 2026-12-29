@@ -1,0 +1,24 @@
+services:
+  victoriametrics:
+    image: victoriametrics/victoria-metrics:v1.158.0@sha256:ba4d76cc1259e3cd11333778b303a9ba3e0929c7d6331888596abb056b31e4af
+    restart: unless-stopped
+    expose:
+      - 8428
+    command:
+      - --storageDataPath=/storage
+      - --httpListenAddr=:8428
+      - --retentionPeriod=${VM_RETENTION_PERIOD}
+      # Records its own activity so the query page has data on the first visit.
+      - --selfScrapeInterval=10s
+      - --httpAuth.username=${VM_AUTH_USERNAME}
+      - --httpAuth.password=${VM_AUTH_PASSWORD}
+    volumes:
+      - victoriametrics-data:/storage
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8428/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  victoriametrics-data: {}

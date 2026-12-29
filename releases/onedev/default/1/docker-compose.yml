@@ -1,0 +1,22 @@
+services:
+  onedev:
+    image: 1dev/server:17.2.12@sha256:ae99b1e70b571598e9a3778a0ff1abda7411518585b3062d8d689e35ba927262
+    restart: unless-stopped
+    expose:
+      - 6610
+    environment:
+      initial_user: ${ONEDEV_ADMIN_USER}
+      initial_password: ${ONEDEV_ADMIN_PASSWORD}
+      initial_email: ${ONEDEV_ADMIN_EMAIL}
+      initial_server_url: ${ONEDEV_SERVER_URL}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:6610/readyz || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 300s
+    volumes:
+      - onedev-data:/opt/onedev
+
+volumes:
+  onedev-data: {}

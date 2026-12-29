@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "grav",
+  "variant": "default",
+  "release": 1,
+  "version": "2.2.47",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.743Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b971e6e01c88283d8b3cd12343438747557177badee68e38e72142727f597e34",
+    "template.toml": "sha256:c54f7ab5a9abaf0432771d02e145915ca0c784022a1d73d9628f7f678e4a7cf6"
+  }
+}

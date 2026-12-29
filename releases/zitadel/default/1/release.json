@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "zitadel",
+  "variant": "default",
+  "release": 1,
+  "version": "4.22.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.776Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ccd9c63239fcfc50c5793698255d00c959b0e007192a294e3e32f5aa499588be",
+    "template.toml": "sha256:f63942a06425059bcd98be3ff6d5a1587effd66b1a6b7b0ade4be92b76bf48a0"
+  }
+}

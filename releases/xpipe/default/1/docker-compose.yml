@@ -1,0 +1,21 @@
+services:
+  xpipe:
+    image: ghcr.io/xpipe-io/xpipe-webtop:main@sha256:425cca447a077d19c688538d05ee03a396b2b5da741ab311be9107116099ea12
+    restart: unless-stopped
+    hostname: xpipe-webtop
+    expose:
+      - 3000
+    shm_size: "256mb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      LC_ALL: ${LC_ALL}
+      XPIPE_VPN: ${XPIPE_VPN}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - xpipe-config:/config
+
+volumes:
+  xpipe-config: {}

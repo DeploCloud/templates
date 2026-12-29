@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "semaphore-ui",
+  "variant": "default",
+  "release": 1,
+  "version": "2.20.26",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.764Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:bbfacfacdeb2e9a0c036bc364ce5331f351662f5971db9b772e9d9cf8fb0272a",
+    "template.toml": "sha256:48f909ccc680d674611a9a3bf3c9a8f0d76ee0fe594c66b696b84c61461b3ca9"
+  }
+}

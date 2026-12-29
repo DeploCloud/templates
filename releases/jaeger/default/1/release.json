@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "jaeger",
+  "variant": "default",
+  "release": 1,
+  "version": "2.23.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.745Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a718d955e376d9ed23ffce9b55b9486d6dd350901c9eadcfdbd2e35dbb46104a",
+    "template.toml": "sha256:e6a65e8787cc3746a437d544cb8ccd1dd05d04d87000a0850d5e9b492665aec4"
+  }
+}

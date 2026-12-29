@@ -1,0 +1,18 @@
+services:
+  transfer-sh:
+    image: dutchcoders/transfer.sh:v1.7.0@sha256:818d39da93a55bbc21a4cc4887d6fc1fec5998a3a7b342ce64fbd5d0bf185203
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PROVIDER: local
+      BASEDIR: /data
+      HTTP_AUTH_USER: "${HTTP_AUTH_USER}"
+      HTTP_AUTH_PASS: "${HTTP_AUTH_PASS}"
+      PURGE_DAYS: "${PURGE_DAYS}"
+      PURGE_INTERVAL: "${PURGE_INTERVAL}"
+    volumes:
+      - transfer-sh-data:/data
+
+volumes:
+  transfer-sh-data: {}

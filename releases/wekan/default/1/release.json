@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wekan",
+  "variant": "default",
+  "release": 1,
+  "version": "13.72",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.773Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:11dab068fc94d32746cbd4e0b13f6c01e590b266b74b528dbcd2b851a27d5ea2",
+    "template.toml": "sha256:f8a36ae254d24f24a9a54dad9cdaae3a0c135e2825987f733defc374031d7889"
+  }
+}

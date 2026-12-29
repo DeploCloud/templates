@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "victoriametrics",
+  "variant": "default",
+  "release": 1,
+  "version": "1.158.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.772Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d3b513e499ed2198b770168b9a375acdb0af19dfc6e201bcdb33065d0c29fe62",
+    "template.toml": "sha256:ac2883dd08d4387a190638366bda9caff6cfe3c902d01b4e0fea81318781bd17"
+  }
+}

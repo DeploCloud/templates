@@ -1,0 +1,21 @@
+services:
+  retroarch:
+    image: lscr.io/linuxserver/retroarch:1.22.2ppa1.1-1ubuntu24.04.1-ls102@sha256:91d36fd605e1e8be7b206a5bf704470efac67393be8c6c2b9b7004abbf5b8e60
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+      RESTART_APP: ${RESTART_APP}
+    volumes:
+      - retroarch-config:/config
+
+volumes:
+  retroarch-config: {}

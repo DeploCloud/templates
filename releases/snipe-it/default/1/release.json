@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "snipe-it",
+  "variant": "default",
+  "release": 1,
+  "version": "8.8.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.766Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e1364ca691e1439436ab0e4cec6feff2f8563acbb3ab86e2286fc6117c677655",
+    "template.toml": "sha256:73c3f639a5a597294a6ed494215111d8cc5208149081d00d5e543a143def0b93"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "marimo",
+  "variant": "default",
+  "release": 1,
+  "version": "0.26.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.750Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:09209186de456fa701363d568fb77dbb631c6cf3870b56e01a97836bd3a5cc5f",
+    "template.toml": "sha256:d2ddb01b40cbe21c5dab4751378b83915931d23543b65137fdbce1a7574b311b"
+  }
+}

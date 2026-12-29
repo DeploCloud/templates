@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "juicefs",
+  "variant": "default",
+  "release": 1,
+  "version": "1.4.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.746Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2b24f24f356b8c035a524e1c0bb89c7ce86203237198fa925edcf146dd2a6ff6",
+    "template.toml": "sha256:72e45e4e5c4cbe66d9a6b520b16aa7084ce4af070bf1a923052b0f62345f238e"
+  }
+}

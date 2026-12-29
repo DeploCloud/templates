@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "chartdb",
+  "variant": "default",
+  "release": 1,
+  "version": "1.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.734Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7c78e26fa04f84ca6029d78077634ce5c2360c5f67f33875968cbaf05683db8c",
+    "template.toml": "sha256:36ca475c180da589449ec981caffd3093316a977542f24ff3988494997813c4f"
+  }
+}

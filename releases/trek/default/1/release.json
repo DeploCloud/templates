@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "trek",
+  "variant": "default",
+  "release": 1,
+  "version": "5.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.770Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cafb1d714741b90ce3b73ad482b1198c8651765d5855dc0949bb2ea283842b96",
+    "template.toml": "sha256:94fed83e480d71df0a83ab23effc8847f99cd69d8e1247b127a22610d8870aec"
+  }
+}

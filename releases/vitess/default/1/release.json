@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "vitess",
+  "variant": "default",
+  "release": 1,
+  "version": "24.0.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.772Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c918977a08d536ca2925a745edcc7b0407887ab6083c6af461a380702f4b3f89",
+    "template.toml": "sha256:0129d0fe2cf666647739bd1a8c1eccb9a4e0ffccdc43fba670208eb5c44ee11a"
+  }
+}

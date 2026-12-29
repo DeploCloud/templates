@@ -1,0 +1,28 @@
+services:
+  qloapps:
+    image: webkul/qloapps_docker:1.8.0@sha256:444e4231af5edc7e2cebd45be3e204de4bd426c621dad41e228dfb6b9147d981
+    restart: unless-stopped
+    command: ["bash", "/qloapps-setup.sh"]
+    expose:
+      - 80
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      USER_PASSWORD: ${USER_PASSWORD}
+      QLO_DOMAIN: ${QLO_DOMAIN}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - qloapps-app:/home/qloapps/www/QloApps
+      - qloapps-mysql:/var/lib/mysql
+      - ./qloapps-setup.sh:/qloapps-setup.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "test ! -d /home/qloapps/www/QloApps/install && mysqladmin ping --silent && curl -sS -o /dev/null http://127.0.0.1/"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 600s
+
+volumes:
+  qloapps-app: {}
+  qloapps-mysql: {}

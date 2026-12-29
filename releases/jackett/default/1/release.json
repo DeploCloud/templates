@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "jackett",
+  "variant": "default",
+  "release": 1,
+  "version": "0.25.212",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.745Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d061eee8628650fc6fcb30b7b99966776bf93e1dfedf97f6cec6dfaa8790f373",
+    "template.toml": "sha256:a5c6869cbd456aede068bb537da65e3f3f849a95c919130111cda8a56610a1fd"
+  }
+}

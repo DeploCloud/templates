@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "documenso",
+  "variant": "default",
+  "release": 1,
+  "version": "2.23.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.737Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:bb06d020741120504c3552e09150d54adcd93bbf5e6ba81fb95e517885c1b8ed",
+    "template.toml": "sha256:3d7573ce062805e10ac10fa14c2b8006013c02ce622d0f61ae9719ef95668565"
+  }
+}

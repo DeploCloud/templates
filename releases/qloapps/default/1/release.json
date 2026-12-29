@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "qloapps",
+  "variant": "default",
+  "release": 1,
+  "version": "1.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.761Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4d5ad526857d2c79ce3553b7d46c5b7b7f3d281beb59f9080d133adb87058bf9",
+    "template.toml": "sha256:1f7fd1b16b24374ce48cdc4d7d59aadd44d7bdc0519777349abcf4b6b5fab6d1"
+  }
+}

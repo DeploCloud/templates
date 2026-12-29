@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "audiobookshelf",
+  "variant": "default",
+  "release": 1,
+  "version": "2.39.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.729Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fd336696ca2e27c9bffe90ffc658f341fc67e013ca8ccd7fd9c7b83f382d90ea",
+    "template.toml": "sha256:6e13f594af6c869726eac91931ebe7b892a5792ab88c2927e00daad1050f8e0e"
+  }
+}

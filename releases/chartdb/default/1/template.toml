@@ -1,0 +1,11 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "chartdb"
+port = 80
+host = "${domain}"
+
+[config.env]
+HIDE_CHARTDB_CLOUD = "true"
+DISABLE_ANALYTICS = "true"

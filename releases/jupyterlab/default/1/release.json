@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "jupyterlab",
+  "variant": "default",
+  "release": 1,
+  "version": "4.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.747Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:453c7a04b8e6ed2e2f905551da492514b4e299e363871ba763bd48e550849f9e",
+    "template.toml": "sha256:1c075240e3799b646d55820a4b6ce8885f351f4160ca528c5f3d69424d27532e"
+  }
+}

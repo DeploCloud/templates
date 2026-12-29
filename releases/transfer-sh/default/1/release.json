@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "transfer-sh",
+  "variant": "default",
+  "release": 1,
+  "version": "1.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-29T23:39:59.769Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8a09b528bf2f1d5cc52856c668f19b54139d56b89b21d2349e47dc41624b7fb6",
+    "template.toml": "sha256:31c09ceca16c231e9038e0c15156e6a0fd58f7c1c5c06e8c372ae4621d7f2663"
+  }
+}

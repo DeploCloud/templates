@@ -1,0 +1,16 @@
+services:
+  openobserve:
+    image: public.ecr.aws/zinclabs/openobserve:v1.2.0@sha256:896361d533cac56ef346d940b1ddd6664e04d5f9606bd80b4a2e28069a33020e
+    restart: unless-stopped
+    expose:
+      - 5080
+    environment:
+      ZO_ROOT_USER_EMAIL: ${ZO_ROOT_USER_EMAIL}
+      ZO_ROOT_USER_PASSWORD: ${ZO_ROOT_USER_PASSWORD}
+      ZO_DATA_DIR: ${ZO_DATA_DIR}
+      ZO_WEB_URL: ${ZO_WEB_URL}
+    volumes:
+      - openobserve-data:/data
+
+volumes:
+  openobserve-data: {}

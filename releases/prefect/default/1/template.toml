@@ -1,0 +1,15 @@
+[variables]
+admin_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "prefect"
+port = 4_200
+host = "${domain}"
+
+[config.env]
+ADMIN_PASSWORD = "${admin_password}"
+PREFECT_SERVER_UI_API_URL = "https://${domain}/api"
+PREFECT_UI_URL = "https://${domain}"
