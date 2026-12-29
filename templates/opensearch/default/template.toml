@@ -1,6 +1,6 @@
 [variables]
 admin_password = "Os1-${password:32}"
-dashboards_password = "${password:32}"
+dashboards_password = "Od1-${password:32}"
 
 [config]
 
