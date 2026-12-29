@@ -11,7 +11,7 @@ api() {
   curl -fsS -m 30 -b "$jar" -c "$jar" -H "Host: 127.0.0.1:8080" "$url/api/v2/$path" "$@"
 }
 kept() { api "torrents/info?category=Kept" | jq -re '.[] | select(.name == "kept.txt") | .hash'; }
-shared() { api "torrents/info?category=Kept" | jq -e '.[] | select(.name == "kept.txt" and .progress == 1 and (.state | test("^(checking|queuedUP|stalledUP|uploading|forcedUP)")))' >/dev/null; }
+shared() { api "torrents/info?category=Kept" | jq -e '.[] | select(.name == "kept.txt" and .progress == 1 and (.state | test("^(queuedUP|stalledUP|uploading|forcedUP)")))' >/dev/null; }
 api auth/login -d username=admin --data-urlencode "password=$password" >/dev/null || { echo "cannot log in" >&2; exit 1; }
 case $1 in
 seed)
