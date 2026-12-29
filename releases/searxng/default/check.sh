@@ -7,9 +7,12 @@ case $1 in
 seed)
   # The app reads the file again when it is told to reload.
   docker exec "$3-searxng-1" sh -c 'printf "\ngeneral:\n  instance_name: Kept search\n" >>/etc/searxng/settings.yml && kill -HUP 1'
-  for _ in $(seq 30); do
-    [ "$(name 2>/dev/null)" != "Kept search" ] || break
-    sleep 2
+  # Until the old worker leaves, both answer.
+  seen=0
+  for _ in $(seq 60); do
+    if [ "$(name 2>/dev/null)" = "Kept search" ]; then seen=$((seen + 1)); else seen=0; fi
+    [ "$seen" -lt 5 ] || break
+    sleep 1
   done
   ;;
 verify)
