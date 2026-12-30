@@ -1,6 +1,6 @@
 services:
   openwa:
-    image: ghcr.io/rmyndharis/openwa:0.40.0@sha256:1398b22a353d62ec5e802767ab3358183716d4cbb4fe40a2d7b9c3a41e58b947
+    image: ghcr.io/rmyndharis/openwa:0.43.1@sha256:f07dc622e7bb733354027a400efe9ef616ddbdb55dc1f1375db2d7c8af0ecbff
     restart: unless-stopped
     stop_grace_period: 90s
     expose:

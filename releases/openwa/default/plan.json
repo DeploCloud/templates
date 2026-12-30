@@ -1,8 +1,15 @@
 {
-  "version": "0.40.0",
+  "version": "0.43.1",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Your WhatsApp sessions stay connected. If other programs send messages through OpenWA, check them after the update: when WhatsApp refuses or delays a request, OpenWA now answers with an error instead of reporting success.",
+    "it": "Le tue sessioni WhatsApp restano collegate. Se altri programmi inviano messaggi tramite OpenWA, controllali dopo l'aggiornamento: quando WhatsApp rifiuta o ritarda una richiesta, OpenWA ora risponde con un errore invece di segnalare che è andata bene.",
+    "es": "Tus sesiones de WhatsApp siguen conectadas. Si otros programas envían mensajes con OpenWA, revísalos después de la actualización: cuando WhatsApp rechaza o retrasa una petición, OpenWA ahora responde con un error en lugar de decir que todo fue bien.",
+    "de": "Deine WhatsApp-Sitzungen bleiben verbunden. Wenn andere Programme über OpenWA Nachrichten senden, prüfe sie nach dem Update: Lehnt WhatsApp eine Anfrage ab oder verzögert sie, meldet OpenWA jetzt einen Fehler statt eines Erfolgs.",
+    "fr": "Vos sessions WhatsApp restent connectées. Si d'autres programmes envoient des messages avec OpenWA, vérifiez-les après la mise à jour : quand WhatsApp refuse ou retarde une demande, OpenWA répond maintenant par une erreur au lieu d'annoncer une réussite.",
+    "pt-BR": "Suas sessões do WhatsApp continuam conectadas. Se outros programas enviam mensagens pelo OpenWA, confira-os depois da atualização: quando o WhatsApp recusa ou atrasa um pedido, o OpenWA agora responde com um erro em vez de dizer que deu certo."
+  },
   "steps": { "before": [], "after": [] }
 }
