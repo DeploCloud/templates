@@ -132,7 +132,8 @@ class App {
     // A container that starts again gets another port.
     const address = await this.compose(["port", this.route.service, String(this.route.port)]).catch(() => "");
     this.url = `http://${address.trim()}`;
-    const answer = await fetch(this.url, { redirect: "manual", signal: AbortSignal.timeout(5000) }).catch(() => null);
+    // Some apps are busy for seconds after their first start, homarr saves 31,000 icons.
+    const answer = await fetch(this.url, { redirect: "manual", signal: AbortSignal.timeout(15_000) }).catch(() => null);
     return answer && answer.status < 500 ? null : `${this.url} answers ${answer?.status ?? "nothing"}`;
   }
 
