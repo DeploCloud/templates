@@ -1,8 +1,15 @@
 {
-  "version": "9.1.0",
+  "version": "10.0.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "2FAuth 10 is a big update that closes many security holes. After the update, open Admin > Users and look for accounts or administrators you do not recognize. If you sign in with a passkey, open Settings > WebAuthn and create your recovery codes, so you can still get in if you lose it.",
+    "it": "2FAuth 10 è un aggiornamento importante che chiude molte falle di sicurezza. Dopo l'aggiornamento, apri Admin > Users e controlla che non ci siano account o amministratori che non riconosci. Se accedi con una passkey, apri Settings > WebAuthn e crea i codici di recupero, così potrai entrare anche se la perdi.",
+    "es": "2FAuth 10 es una actualización importante que cierra muchos fallos de seguridad. Después de actualizar, abre Admin > Users y comprueba que no haya cuentas ni administradores que no reconozcas. Si inicias sesión con una passkey, abre Settings > WebAuthn y crea tus códigos de recuperación, así podrás entrar aunque la pierdas.",
+    "de": "2FAuth 10 ist ein großes Update, das viele Sicherheitslücken schließt. Öffne nach dem Update Admin > Users und prüfe, ob dort Konten oder Administratoren stehen, die du nicht kennst. Wenn du dich mit einem Passkey anmeldest, öffne Settings > WebAuthn und erstelle deine Wiederherstellungscodes, damit du auch ohne ihn wieder hineinkommst.",
+    "fr": "2FAuth 10 est une mise à jour importante qui corrige de nombreuses failles de sécurité. Après la mise à jour, ouvrez Admin > Users et vérifiez qu'il n'y a aucun compte ni administrateur inconnu. Si vous vous connectez avec une passkey, ouvrez Settings > WebAuthn et créez vos codes de récupération pour pouvoir entrer même si vous la perdez.",
+    "pt-BR": "O 2FAuth 10 é uma atualização grande que corrige muitas falhas de segurança. Depois de atualizar, abra Admin > Users e veja se há contas ou administradores que você não reconhece. Se você entra com uma passkey, abra Settings > WebAuthn e crie seus códigos de recuperação, assim você consegue entrar mesmo se a perder."
+  },
   "steps": { "before": [], "after": [] }
 }

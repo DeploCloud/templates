@@ -13,3 +13,5 @@ host = "${domain}"
 APP_KEY = "${app_key}"
 APP_URL = "https://${domain}"
 TRUSTED_PROXIES = "*"
+# No mail server is set up, so a verification email would never arrive.
+ENFORCE_EMAIL_VERIFICATION = "false"
