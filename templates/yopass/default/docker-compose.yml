@@ -1,6 +1,6 @@
 services:
   yopass:
-    image: jhaals/yopass:17.0.0@sha256:fdcd796d6a5ff89b8d131e5075d044fa94fcdf3386580dc8642bdf0195dfcf11
+    image: jhaals/yopass:17.1.0@sha256:12cd15c90a2294ab831712ee92e998f74cb9b8b52e0feb521762ee93972500f2
     restart: unless-stopped
     expose:
       - 1337
