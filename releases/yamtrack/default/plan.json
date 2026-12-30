@@ -1,8 +1,15 @@
 {
-  "version": "0.26.3",
+  "version": "0.27.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Imports from Trakt by username or sign-in now need your own Trakt Client ID in the TRAKT_API variable, while importing the zip file from Trakt works without it. Notifications to a service on your own network are blocked until you add its address to the NOTIFICATION_ALLOWED_HOSTS variable. If you ever shared your calendar link, click Regenerate in Settings > Integrations after the update, then update your calendar and webhook addresses.",
+    "it": "Le importazioni da Trakt con nome utente o accesso ora richiedono un tuo Client ID di Trakt nella variabile TRAKT_API, mentre l'importazione del file zip di Trakt funziona senza. Le notifiche verso un servizio nella tua rete sono bloccate finché non aggiungi il suo indirizzo nella variabile NOTIFICATION_ALLOWED_HOSTS. Se hai mai condiviso il link del calendario, dopo l'aggiornamento premi Regenerate in Settings > Integrations, poi aggiorna gli indirizzi del calendario e dei webhook.",
+    "es": "Para importar desde Trakt con nombre de usuario o inicio de sesión ahora necesitas tu propio Client ID de Trakt en la variable TRAKT_API; importar el archivo zip de Trakt funciona sin él. Las notificaciones a un servicio de tu propia red quedan bloqueadas hasta que añadas su dirección en la variable NOTIFICATION_ALLOWED_HOSTS. Si alguna vez compartiste el enlace del calendario, pulsa Regenerate en Settings > Integrations después de actualizar y cambia las direcciones del calendario y de los webhooks.",
+    "de": "Importe aus Trakt per Benutzername oder Anmeldung brauchen jetzt deine eigene Trakt Client ID in der Variable TRAKT_API, der Import der Zip-Datei von Trakt geht auch ohne. Benachrichtigungen an einen Dienst in deinem eigenen Netz sind gesperrt, bis du seine Adresse in die Variable NOTIFICATION_ALLOWED_HOSTS einträgst. Wenn du deinen Kalenderlink je geteilt hast, klicke nach dem Update unter Settings > Integrations auf Regenerate und trage danach die neuen Adressen für Kalender und Webhooks ein.",
+    "fr": "Les imports depuis Trakt par nom d'utilisateur ou connexion demandent maintenant votre propre Client ID Trakt dans la variable TRAKT_API ; l'import du fichier zip de Trakt marche sans. Les notifications vers un service de votre propre réseau sont bloquées tant que vous n'ajoutez pas son adresse dans la variable NOTIFICATION_ALLOWED_HOSTS. Si vous avez déjà partagé le lien de votre calendrier, cliquez sur Regenerate dans Settings > Integrations après la mise à jour, puis changez les adresses du calendrier et des webhooks.",
+    "pt-BR": "Importar do Trakt por nome de usuário ou login agora exige seu próprio Client ID do Trakt na variável TRAKT_API; importar o arquivo zip do Trakt funciona sem ele. Notificações para um serviço da sua própria rede ficam bloqueadas até você colocar o endereço dele na variável NOTIFICATION_ALLOWED_HOSTS. Se você já compartilhou o link do calendário, clique em Regenerate em Settings > Integrations depois da atualização e troque os endereços do calendário e dos webhooks."
+  },
   "steps": { "before": [], "after": [] }
 }
