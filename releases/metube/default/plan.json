@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.17",
+  "version": "2026.12.25",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
-  "security": false,
+  "security": true,
   "message": null,
   "steps": { "before": [], "after": [] }
 }
