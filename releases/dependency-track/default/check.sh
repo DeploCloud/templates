@@ -37,7 +37,7 @@ verify)
   project=$(call "v1/project/lookup?name=Kept%20project&version=1.0" | jq -re .uuid) || { echo "the project is gone" >&2; exit 1; }
   call "v1/component/project/$project" | jq -e 'any(.[]; .name == "kept-library" and .version == "1.2.3")' >/dev/null || { echo "its component is gone" >&2; exit 1; }
   rule=$(call v1/notification/rule | jq -re '.[] | select(.name == "Kept rule") | .uuid') || { echo "the rule is gone" >&2; exit 1; }
-  docker exec "$3-dependency-track-db-1" sh -c 'printf "HTTP/1.1 200 OK\r\nContent-Length: 0\r\nConnection: close\r\n\r\n" | timeout 60 nc -l -p 9999' >"$work/request" &
+  docker exec "$3-dependency-track-db-1" timeout 60 nc -l -p 9999 -e sh -c 'while read -r line && [ ${#line} -gt 1 ]; do echo "$line" >&2; done; printf "HTTP/1.1 200 OK\r\nContent-Length: 0\r\nConnection: close\r\n\r\n"' >"$work/request" 2>&1 &
   sleep 2
   type=application/x-www-form-urlencoded
   call "v1/notification/publisher/test/$rule" -X POST >/dev/null
