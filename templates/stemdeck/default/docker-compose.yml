@@ -1,6 +1,6 @@
 services:
   stemdeck:
-    image: ghcr.io/stemdeckapp/stemdeck:0.22.6@sha256:4625e75b2c65c69ecfa3fdc243950db298ab88ebcc3a899e7d6b68c2a4bd1728
+    image: ghcr.io/stemdeckapp/stemdeck:0.23.2@sha256:fc386f066c9bc313e958b8b79b07259bab7555496f496f86940860b004c43d15
     restart: unless-stopped
     expose:
       - 8000
