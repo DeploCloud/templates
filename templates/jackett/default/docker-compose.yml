@@ -1,6 +1,6 @@
 services:
   jackett:
-    image: lscr.io/linuxserver/jackett:v0.25.212-ls70@sha256:469e20253ef0951977417342d32cf8c117ad47b3562cda744df38ce7df9cbe94
+    image: lscr.io/linuxserver/jackett:v0.25.360-ls82@sha256:298f143e1bc6e16153e662a63ef91ed72d9f033140afe9b123188af24517b0d3
     restart: unless-stopped
     # first start only: seed the generated admin password (Jackett hashes it with its API key), then hand over to the image's init
     entrypoint:
