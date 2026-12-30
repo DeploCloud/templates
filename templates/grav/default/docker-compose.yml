@@ -1,6 +1,6 @@
 services:
   grav:
-    image: getgrav/grav:php8.3@sha256:f40c8201780e91b681da9ed12dfe13fabe22413ac7382ba534db37c5311d7b06
+    image: getgrav/grav:php8.3@sha256:054caf5ba6026a0495db388821f9169823fe8ce03843306eba44f7364f334dbf
     restart: unless-stopped
     expose:
       - 80

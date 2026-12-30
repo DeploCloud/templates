@@ -7,4 +7,4 @@ port = 80
 host = "${domain}"
 
 [config.env]
-GRAV_VERSION = "2.2.47"
+GRAV_VERSION = "2.2.48"
