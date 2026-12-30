@@ -1,8 +1,15 @@
 {
-  "version": "8.8.3",
+  "version": "8.8.7",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "From this version Snipe-IT only answers at the address written in its variable APP_URL. Any other address you added shows an error instead of the app. Before you update, check that APP_URL is the address you and your devices use.",
+    "it": "Da questa versione Snipe-IT risponde solo all'indirizzo scritto nella sua variabile APP_URL. Ogni altro indirizzo che hai aggiunto mostra un errore al posto dell'app. Prima di aggiornare, controlla che APP_URL sia l'indirizzo che usi tu e che usano i tuoi dispositivi.",
+    "es": "Desde esta versión, Snipe-IT solo responde en la dirección escrita en su variable APP_URL. Cualquier otra dirección que hayas añadido muestra un error en lugar de la aplicación. Antes de actualizar, comprueba que APP_URL sea la dirección que usáis tú y tus dispositivos.",
+    "de": "Ab dieser Version antwortet Snipe-IT nur noch unter der Adresse, die in der Variable APP_URL steht. Jede andere Adresse, die du hinzugefügt hast, zeigt einen Fehler statt der App. Prüfe vor dem Update, ob APP_URL die Adresse ist, die du und deine Geräte verwenden.",
+    "fr": "À partir de cette version, Snipe-IT ne répond plus qu'à l'adresse inscrite dans sa variable APP_URL. Toute autre adresse que vous avez ajoutée affiche une erreur à la place de l'application. Avant la mise à jour, vérifiez que APP_URL est bien l'adresse que vous et vos appareils utilisez.",
+    "pt-BR": "A partir desta versão, o Snipe-IT só responde no endereço escrito na variável APP_URL. Qualquer outro endereço que você adicionou mostra um erro no lugar do aplicativo. Antes de atualizar, confira se APP_URL é o endereço que você e seus dispositivos usam."
+  },
   "steps": { "before": [], "after": [] }
 }

@@ -7,7 +7,7 @@ trap 'rm -rf "$work"' EXIT
 web() {
   path=$1
   shift
-  curl -fsS -m 90 -b "$work/jar" -c "$work/jar" -H "X-Forwarded-Proto: https" "$url/$path" "$@"
+  curl -fsS -m 90 -b "$work/jar" -c "$work/jar" -H "X-Forwarded-Proto: https" -H "X-Forwarded-Host: app.example.com" "$url/$path" "$@"
 }
 csrf() { web "$1" | grep -o 'name="_token"[^>]*value="[^"]*"' | head -n 1 | sed 's/.*value="//; s/"$//'; }
 api() {

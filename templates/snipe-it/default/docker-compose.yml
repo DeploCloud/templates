@@ -1,6 +1,6 @@
 services:
   snipe-it:
-    image: snipe/snipe-it:v8.8.3@sha256:eb6d78c1bdae46d15177b149fcc14d7cd795d9f6c17e53dc4d87e04da9653218
+    image: snipe/snipe-it:v8.8.7@sha256:9e28c4fb0da8d4f55f542eab2ebb854fa6010efa0517d70a6a2be86cbbf31846
     restart: unless-stopped
     expose:
       - 80
