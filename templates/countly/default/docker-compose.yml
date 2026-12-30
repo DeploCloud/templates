@@ -11,7 +11,7 @@ services:
       - countly-frontend
 
   countly-api:
-    image: countly/api:25.03.61@sha256:99c86486ad114eac71fffe946de163f96338692afcfcdd2ce4e0f652d207105d
+    image: countly/api:25.03.63@sha256:319997b871d6986ec939cc0c45e6d4290942cbdab3de206207c4d41f656478f8
     restart: unless-stopped
     expose:
       - 3001
@@ -26,7 +26,7 @@ services:
         condition: service_healthy
 
   countly-frontend:
-    image: countly/frontend:25.03.61@sha256:5638bdc82c935b4b309a481f6825063a6d947c1a3224a8c7f0209af1ef650928
+    image: countly/frontend:25.03.63@sha256:bb0c2af592ed9f46371bd578192c7f7ea9f39b68a1b226a18863e71a1669119e
     restart: unless-stopped
     expose:
       - 6001
