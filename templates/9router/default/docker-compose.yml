@@ -1,6 +1,6 @@
 services:
   9router:
-    image: decolua/9router:0.6.3@sha256:b85b40e1f1685a77e2594e634124e6ff6bb934668bbd4bbbade646d8dd2ff5f4
+    image: decolua/9router:0.6.5@sha256:3bca9fc1dfde6986ec6b018b079c66a49848d2b372d68501c6a9793ee3790bb5
     restart: unless-stopped
     expose:
       - 20128
