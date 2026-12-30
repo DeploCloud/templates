@@ -1,0 +1,41 @@
+[variables]
+postgres_password = "${password:32}"
+rabbitmq_password = "${password:32}"
+api_key = "fc-${hash:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "firecrawl-gateway"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = """
+{
+	admin off
+	auto_https off
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+:80 {
+	@unauthorized {
+		not path /
+		not method OPTIONS
+		not header Authorization "Bearer {$FIRECRAWL_API_KEY}"
+	}
+	respond @unauthorized "Unauthorized" 401
+	reverse_proxy firecrawl:3002
+}
+"""
+
+[config.env]
+FIRECRAWL_API_KEY = "${api_key}"
+POSTGRES_PASSWORD = "${postgres_password}"
+RABBITMQ_PASSWORD = "${rabbitmq_password}"
+OPENAI_API_KEY = ""
+OPENAI_BASE_URL = ""
+MODEL_NAME = ""

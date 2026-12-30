@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "ddns-go",
+  "variant": "default",
+  "release": 3,
+  "version": "7.0.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.759Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "DDNS-GO gets a completely new look, so buttons and settings may be in another place. Your account, your domains and all your settings stay as they are. There is nothing to set up again.",
+    "it": "DDNS-GO ha un aspetto tutto nuovo, quindi pulsanti e impostazioni possono trovarsi in un altro punto. Il tuo account, i tuoi domini e tutte le impostazioni restano come sono. Non devi configurare nulla di nuovo.",
+    "es": "DDNS-GO estrena un aspecto completamente nuevo, así que los botones y los ajustes pueden estar en otro sitio. Tu cuenta, tus dominios y todos tus ajustes se quedan como están. No tienes que configurar nada otra vez.",
+    "de": "DDNS-GO sieht ganz neu aus, deshalb können Knöpfe und Einstellungen an einer anderen Stelle sein. Dein Konto, deine Domains und alle Einstellungen bleiben, wie sie sind. Du musst nichts neu einrichten.",
+    "fr": "DDNS-GO change complètement d'apparence, les boutons et les réglages peuvent donc se trouver ailleurs. Votre compte, vos domaines et tous vos réglages restent tels quels. Vous n'avez rien à configurer de nouveau.",
+    "pt-BR": "O DDNS-GO ganhou um visual totalmente novo, então botões e configurações podem estar em outro lugar. Sua conta, seus domínios e todas as suas configurações continuam como estão. Não é preciso configurar nada de novo."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:81983e565f6903ce174d96ee3ae2e7e2bd60cca2669d4b564fbca059ec5f93b5",
+    "template.toml": "sha256:004572eef497875bd9edbcc4146fc83075870ab94b83c96dfe16737469140403"
+  }
+}

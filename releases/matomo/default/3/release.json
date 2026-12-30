@@ -1,0 +1,33 @@
+{
+  "type": "deplo-store-release",
+  "template": "matomo",
+  "variant": "default",
+  "release": 3,
+  "version": "6.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.766Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Matomo now leaves out spam and robots by itself, so you may see fewer visits than before, and it measures the time spent on a page more precisely. Plugins you added from the Marketplace may be turned off: open the plugin settings and update them. If your site has a very large number of visits, the update can take a while.",
+    "it": "Matomo ora esclude da solo spam e robot, quindi potresti vedere meno visite di prima, e misura con più precisione il tempo passato su una pagina. I plugin che hai aggiunto dal Marketplace potrebbero essere disattivati: apri le impostazioni dei plugin e aggiornali. Se il tuo sito ha moltissime visite, l'aggiornamento può richiedere un po' di tempo.",
+    "es": "Matomo ahora descarta por sí solo el spam y los robots, así que puede que veas menos visitas que antes, y mide con más precisión el tiempo en cada página. Los plugins que añadiste desde el Marketplace pueden quedar desactivados: abre los ajustes de plugins y actualízalos. Si tu sitio tiene muchísimas visitas, la actualización puede tardar un rato.",
+    "de": "Matomo filtert Spam und Bots jetzt von selbst heraus, deshalb siehst du vielleicht weniger Besuche als bisher. Außerdem misst es die Zeit auf einer Seite genauer. Plugins aus dem Marketplace können ausgeschaltet sein: Öffne die Plugin-Einstellungen und aktualisiere sie. Wenn deine Website sehr viele Besuche hat, kann das Update eine Weile dauern.",
+    "fr": "Matomo écarte maintenant lui-même le spam et les robots : vous verrez peut-être moins de visites qu'avant. Il mesure aussi plus précisément le temps passé sur une page. Les plugins ajoutés depuis la Marketplace peuvent être désactivés : ouvrez les réglages des plugins et mettez-les à jour. Si votre site a un très grand nombre de visites, la mise à jour peut prendre un moment.",
+    "pt-BR": "O Matomo agora descarta sozinho spam e robôs, então talvez você veja menos visitas do que antes, e mede com mais precisão o tempo em cada página. Os plugins que você adicionou pelo Marketplace podem ficar desativados: abra as configurações de plugins e atualize-os. Se o seu site tem muitas visitas, a atualização pode demorar um pouco."
+  },
+  "steps": {
+    "before": [],
+    "after": [
+      {
+        "service": "matomo",
+        "command": "set -e; cd /var/www/html; version() { php -r 'require $argv[1]; echo Piwik\\Version::VERSION;' \"$1/core/Version.php\"; }; if php -r 'exit(version_compare($argv[1], $argv[2], \"<\") ? 0 : 1);' \"$(version .)\" \"$(version /usr/src/matomo)\"; then old=$(mktemp); php -r 'require $argv[1]; foreach (Piwik\\Manifest::$files as $file => $_) echo $file, \"\\n\";' config/manifest.inc.php >\"$old\"; tar cf - -C /usr/src/matomo . | tar xf -; while IFS= read -r file; do plugin=${file#plugins/}; if [ ! -e \"/usr/src/matomo/$file\" ] && { [ \"$plugin\" = \"$file\" ] || [ -d \"/usr/src/matomo/plugins/${plugin%%/*}\" ]; }; then rm -f -- \"$file\"; fi; done <\"$old\"; rm -f -- \"$old\"; chown -R www-data:www-data .; apache2ctl graceful; if [ -s config/config.ini.php ] && ! grep -q installation_in_progress config/config.ini.php; then su -s /bin/sh www-data -c '/usr/local/bin/php console core:update --yes'; fi; fi",
+        "timeoutSeconds": 14400
+      }
+    ]
+  },
+  "files": {
+    "docker-compose.yml": "sha256:75fa18a112114cca61038184f0c2e29203c96f939aebed331445743ad067d0a3",
+    "template.toml": "sha256:2032cf5ea36c2c3c847b3bf49acdfb8b91bb0f8a4a96a4f971d00ede06c4d987"
+  }
+}

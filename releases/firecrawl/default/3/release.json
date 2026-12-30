@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "firecrawl",
+  "variant": "default",
+  "release": 3,
+  "version": "2.11.995",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.760Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:317957be2b879501f9c15dae95246612ebdb448387d287014f5d5d3ea37f6c20",
+    "template.toml": "sha256:5af5a060fa3d514512903c9eef48c3a81d43770b8ba169bf316823e403a4ea33"
+  }
+}

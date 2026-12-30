@@ -1,0 +1,21 @@
+[variables]
+master_key = "sk-${hash:64}"
+salt_key = "sk-${hash:64}"
+admin_password = "${password:16}"
+db_password = "${password:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "litellm"
+port = 4000
+host = "${domain}"
+
+[config.env]
+LITELLM_MASTER_KEY = "${master_key}"
+LITELLM_SALT_KEY = "${salt_key}"
+UI_USERNAME = "admin"
+UI_PASSWORD = "${admin_password}"
+POSTGRES_PASSWORD = "${db_password}"
+PROXY_BASE_URL = "https://${domain}"

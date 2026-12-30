@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "gitea",
+  "variant": "default",
+  "release": 3,
+  "version": "29.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.762Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Gitea 29 is a big update with many security fixes. Everyone has to sign in again, and your server can be busier than usual for a while after the update. If a script or another service opens Gitea with an access token written in the web address, change it before you update, because tokens in the address are now ignored.",
+    "it": "Gitea 29 è un grande aggiornamento con molte correzioni di sicurezza. Tutti devono accedere di nuovo, e per un po' dopo l'aggiornamento il server può essere più occupato del solito. Se uno script o un altro servizio apre Gitea con un token di accesso scritto nell'indirizzo web, modificalo prima di aggiornare, perché i token nell'indirizzo ora vengono ignorati.",
+    "es": "Gitea 29 es una actualización grande con muchas correcciones de seguridad. Todos tienen que volver a iniciar sesión, y tu servidor puede estar más ocupado de lo normal durante un rato después de actualizar. Si un script u otro servicio abre Gitea con un token de acceso escrito en la dirección web, cámbialo antes de actualizar, porque los tokens en la dirección ahora se ignoran.",
+    "de": "Gitea 29 ist ein großes Update mit vielen Sicherheitskorrekturen. Alle müssen sich neu anmelden, und dein Server kann nach dem Update eine Weile stärker beschäftigt sein als sonst. Wenn ein Skript oder ein anderer Dienst Gitea mit einem Zugriffstoken in der Webadresse öffnet, ändere das vor dem Update, denn Token in der Adresse werden jetzt ignoriert.",
+    "fr": "Gitea 29 est une grosse mise à jour avec de nombreuses corrections de sécurité. Tout le monde doit se reconnecter, et votre serveur peut être plus occupé que d'habitude pendant un moment après la mise à jour. Si un script ou un autre service ouvre Gitea avec un jeton d'accès écrit dans l'adresse web, modifiez-le avant la mise à jour, car les jetons dans l'adresse sont maintenant ignorés.",
+    "pt-BR": "O Gitea 29 é uma grande atualização com muitas correções de segurança. Todos precisam entrar de novo, e seu servidor pode ficar mais ocupado que o normal por um tempo depois da atualização. Se um script ou outro serviço abre o Gitea com um token de acesso escrito no endereço web, mude isso antes de atualizar, porque os tokens no endereço agora são ignorados."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:752dc6731e038c131c3ef77ea871863f16091838145bf5ef6e1fe0c04512130a",
+    "template.toml": "sha256:468da4959145b0fbfdef031da0438bdb11e613f8cd08450e9f8979191639f123"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "clickhouse",
+  "variant": "default",
+  "release": 3,
+  "version": "26.12.12.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.758Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This big update makes ClickHouse stricter: a few queries can give a different result or stop with an error. Extra accounts you created may also need new permissions for some features. Make a backup first, then try the queries your apps use.",
+    "it": "Questo grande aggiornamento rende ClickHouse più severo: qualche query può dare un risultato diverso o fermarsi con un errore. Anche gli account che hai aggiunto possono aver bisogno di nuovi permessi per alcune funzioni. Fai prima un backup, poi prova le query che usano le tue app.",
+    "es": "Esta gran actualización hace que ClickHouse sea más estricto: algunas consultas pueden dar otro resultado o detenerse con un error. Las cuentas que hayas añadido también pueden necesitar permisos nuevos para algunas funciones. Haz antes una copia de seguridad y después prueba las consultas que usan tus aplicaciones.",
+    "de": "Dieses große Update macht ClickHouse strenger: Einige Abfragen können ein anderes Ergebnis liefern oder mit einem Fehler abbrechen. Auch Konten, die du zusätzlich angelegt hast, brauchen für manche Funktionen vielleicht neue Rechte. Mach vorher ein Backup und probiere danach die Abfragen deiner Apps aus.",
+    "fr": "Cette grande mise à jour rend ClickHouse plus strict : quelques requêtes peuvent donner un autre résultat ou s'arrêter avec une erreur. Les comptes que vous avez ajoutés peuvent aussi avoir besoin de nouveaux droits pour certaines fonctions. Faites d'abord une sauvegarde, puis essayez les requêtes de vos applications.",
+    "pt-BR": "Esta grande atualização deixa o ClickHouse mais rigoroso: algumas consultas podem dar outro resultado ou parar com um erro. As contas que você criou também podem precisar de novas permissões para alguns recursos. Faça um backup antes e depois teste as consultas que os seus aplicativos usam."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:caf5ef59a2c8e40f16ff29cb920226d4c6f6237a8508c515314ffd79647cf4bb",
+    "template.toml": "sha256:2d42607130835744edbc01211b30640f0636f696fbfb09ce631bdc39c09a0c27"
+  }
+}

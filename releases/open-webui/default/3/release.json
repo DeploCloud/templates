@@ -1,0 +1,33 @@
+{
+  "type": "deplo-store-release",
+  "template": "open-webui",
+  "variant": "default",
+  "release": 3,
+  "version": "0.14.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.769Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Before you update, delete private memories saved in shared folders, because everyone who can open the folder will see them. Also check that WebUI URL in Admin Panel > Settings > General is empty or exactly the address of your app, otherwise chats will not open. AI connections and tools that people added in their own settings are removed, chats are converted at the first start, which can take a while, and everyone has to sign in again.",
+    "it": "Prima di aggiornare, elimina i ricordi privati salvati nelle cartelle condivise, perché li vedrà chiunque possa aprire la cartella. Controlla anche che WebUI URL in Admin Panel > Settings > General sia vuoto o corrisponda esattamente all'indirizzo della tua app, altrimenti le chat non si aprono. Le connessioni AI e gli strumenti aggiunti dalle persone nelle proprie impostazioni vengono rimossi, le chat vengono convertite al primo avvio, che può richiedere un po' di tempo, e tutti devono accedere di nuovo.",
+    "es": "Antes de actualizar, borra los recuerdos privados guardados en carpetas compartidas, porque los verá cualquiera que pueda abrir la carpeta. Comprueba también que WebUI URL en Admin Panel > Settings > General esté vacío o sea exactamente la dirección de tu app; si no, los chats no se abrirán. Las conexiones de IA y las herramientas que cada persona añadió en sus propios ajustes se eliminan, los chats se convierten en el primer inicio, que puede tardar un rato, y todos tienen que volver a iniciar sesión.",
+    "de": "Lösche vor dem Update private Erinnerungen in geteilten Ordnern, denn alle, die den Ordner öffnen können, sehen sie danach. Prüfe auch, dass WebUI URL unter Admin Panel > Settings > General leer ist oder genau der Adresse deiner App entspricht, sonst lassen sich Chats nicht öffnen. KI-Verbindungen und Werkzeuge aus den eigenen Einstellungen der Nutzer werden entfernt, die Chats werden beim ersten Start umgewandelt, was etwas dauern kann, und alle müssen sich neu anmelden.",
+    "fr": "Avant la mise à jour, supprimez les souvenirs privés enregistrés dans des dossiers partagés, car tous ceux qui peuvent ouvrir le dossier les verront. Vérifiez aussi que WebUI URL dans Admin Panel > Settings > General est vide ou correspond exactement à l'adresse de votre application, sinon les conversations ne s'ouvriront pas. Les connexions d'IA et les outils ajoutés par chacun dans ses propres réglages sont retirés, les conversations sont converties au premier démarrage, ce qui peut prendre un moment, et tout le monde doit se reconnecter.",
+    "pt-BR": "Antes de atualizar, apague as memórias particulares salvas em pastas compartilhadas, porque todos que podem abrir a pasta vão vê-las. Confira também se WebUI URL em Admin Panel > Settings > General está vazio ou é exatamente o endereço do seu app, senão os chats não abrem. As conexões de IA e as ferramentas que cada pessoa adicionou nas próprias configurações são removidas, os chats são convertidos na primeira inicialização, o que pode demorar um pouco, e todos precisam entrar de novo."
+  },
+  "steps": {
+    "before": [],
+    "after": [
+      {
+        "service": "open-webui",
+        "command": "[ ! -s /app/backend/data/webui.db ] || python3 -c \"import json, sqlite3; db = sqlite3.connect('/app/backend/data/webui.db', timeout=60); key = 'models.default_metadata'; row = db.execute('select value from config where key = ?', (key,)).fetchone(); meta = json.loads(row[0]) if row else None; meta = meta or {}; meta['capabilities'] = {'file_context': True, **(meta.get('capabilities') or {})}; db.execute('update config set value = ? where key = ?', (json.dumps(meta), key)); db.commit()\"",
+        "timeoutSeconds": 120
+      }
+    ]
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4da5dbc3dc36ee490175eaf9415e1844a64a852922a6da4a402c44316bfa7a4d",
+    "template.toml": "sha256:b91ce737ab8d5aba4d9584126cde3985f34fb100d6de94942674406ceb96881d"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "formbricks",
+  "variant": "default",
+  "release": 3,
+  "version": "6.3.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.760Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Formbricks is offline for several minutes while it updates its database and permissions. For 7 days, or until the next update, Go back in Deplo returns the old version and its data, but what you added after the update is lost. Later you need a backup for that, so make one first. Accounts that sign in through another service can no longer use a password. If you use the Formbricks API, use an API key and check your scripts after the update.",
+    "it": "Formbricks resta offline per diversi minuti mentre aggiorna database e permessi. Per 7 giorni, o fino all'aggiornamento successivo, con Torna indietro in Deplo riprendi la versione vecchia e i suoi dati, ma perdi ciò che hai aggiunto dopo l'aggiornamento. Più tardi serve un backup, quindi fanne uno prima. Gli account che accedono con un altro servizio non possono più usare una password. Se usi l'API di Formbricks, usa una chiave API e controlla i tuoi script dopo l'aggiornamento.",
+    "es": "Formbricks estará sin conexión varios minutos mientras actualiza su base de datos y sus permisos. Durante 7 días, o hasta la próxima actualización, Volver atrás en Deplo recupera la versión antigua y sus datos, pero pierdes lo que añadiste después de actualizar. Más tarde necesitas una copia de seguridad, así que haz una antes. Las cuentas que entran con otro servicio ya no pueden usar una contraseña. Si usas la API de Formbricks, utiliza una clave de API y revisa tus scripts después de actualizar.",
+    "de": "Formbricks ist mehrere Minuten offline, während es Datenbank und Rechte aktualisiert. 7 Tage lang, oder bis zum nächsten Update, holt Zurückkehren in Deplo die alte Version und ihre Daten zurück, aber alles, was nach dem Update dazukam, geht verloren. Später brauchst du dafür ein Backup, mach also vorher eins. Konten, die sich über einen anderen Dienst anmelden, können kein Passwort mehr benutzen. Wenn du die API von Formbricks nutzt, verwende einen API-Schlüssel und prüfe deine Skripte nach dem Update.",
+    "fr": "Formbricks reste hors ligne plusieurs minutes pendant la mise à jour de sa base de données et de ses droits. Pendant 7 jours, ou jusqu'à la prochaine mise à jour, Revenir en arrière dans Deplo rétablit l'ancienne version et ses données, mais vous perdez ce que vous avez ajouté après la mise à jour. Plus tard, il faut une sauvegarde, faites-en donc une avant. Les comptes qui se connectent avec un autre service ne peuvent plus utiliser de mot de passe. Si vous utilisez l'API de Formbricks, servez-vous d'une clé d'API et vérifiez vos scripts après la mise à jour.",
+    "pt-BR": "O Formbricks fica fora do ar por vários minutos enquanto atualiza o banco de dados e as permissões. Por 7 dias, ou até a próxima atualização, Voltar atrás no Deplo recupera a versão antiga e os dados dela, mas você perde o que adicionou depois de atualizar. Mais tarde é preciso um backup, então faça um antes. Contas que entram por outro serviço não podem mais usar senha. Se você usa a API do Formbricks, use uma chave de API e confira seus scripts depois da atualização."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f6f0e0680c7ef59aa4dccb066a6bcb07c13dc25a63c77b0e32a649d17ba228e3",
+    "template.toml": "sha256:a87510fa00287a71cc30b3b033d8214ca3080946181c6d19b9a874c91e5d795b"
+  }
+}

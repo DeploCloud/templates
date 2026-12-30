@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "tooljet",
+  "variant": "default",
+  "release": 3,
+  "version": "4.0.20",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.772Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "ToolJet 4 is a big update. On phones, pages with automatic layout now stack everything in one column and your old phone layout is not kept, so open your apps on a phone and check them. If your apps use their own JavaScript, test them too: a script can no longer change the results of a query directly, and people who can only view an app can no longer read the built-in ToolJet database from a script.",
+    "it": "ToolJet 4 è un grande aggiornamento. Sul telefono le pagine con disposizione automatica ora mettono tutto in una sola colonna e la vecchia disposizione non viene conservata, quindi apri le tue app da un telefono e controllale. Se le tue app usano JavaScript proprio, prova anche quello: uno script non può più modificare direttamente i risultati di una query, e chi può solo vedere un'app non può più leggere da uno script il database integrato di ToolJet.",
+    "es": "ToolJet 4 es una actualización grande. En el móvil, las páginas con diseño automático ahora ponen todo en una sola columna y tu diseño móvil anterior no se conserva, así que abre tus apps en un móvil y revísalas. Si tus apps usan su propio JavaScript, pruébalo también: un script ya no puede cambiar directamente los resultados de una consulta, y quien solo puede ver una app ya no puede leer desde un script la base de datos integrada de ToolJet.",
+    "de": "ToolJet 4 ist ein großes Update. Auf dem Handy ordnen Seiten mit automatischem Layout jetzt alles in einer Spalte an, und dein altes Handy-Layout bleibt nicht erhalten. Öffne deine Apps deshalb auf einem Handy und prüfe sie. Wenn deine Apps eigenes JavaScript nutzen, teste auch das: Ein Skript kann die Ergebnisse einer Abfrage nicht mehr direkt ändern, und wer eine App nur ansehen darf, kann die eingebaute ToolJet-Datenbank nicht mehr per Skript lesen.",
+    "fr": "ToolJet 4 est une grosse mise à jour. Sur téléphone, les pages en disposition automatique empilent maintenant tout dans une seule colonne et votre ancienne disposition mobile n'est pas conservée, alors ouvrez vos apps sur un téléphone et vérifiez-les. Si vos apps utilisent leur propre JavaScript, testez-le aussi : un script ne peut plus modifier directement les résultats d'une requête, et les personnes qui peuvent seulement voir une app ne peuvent plus lire la base de données intégrée de ToolJet depuis un script.",
+    "pt-BR": "O ToolJet 4 é uma grande atualização. No celular, as páginas com layout automático agora empilham tudo em uma só coluna e o seu layout antigo de celular não é mantido, então abra seus apps em um celular e confira. Se os seus apps usam JavaScript próprio, teste isso também: um script não pode mais alterar diretamente os resultados de uma consulta, e quem só pode ver um app não pode mais ler o banco de dados integrado do ToolJet por um script."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8d337609fa472ffaa5d7faeede616729a9d44e846255fe26a1f7751d5ac10bb7",
+    "template.toml": "sha256:ba5d68a37c872393618a7c1fc5649e85f9cdc6ba5f36c4531b4bbfa70b3232c1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "kestra",
+  "variant": "default",
+  "release": 3,
+  "version": "2.1.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.765Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Kestra 2.1 changes a few rules, so check your flows before you update. If a namespace ends with a dot or has two dots in a row, move its flows, files and stored values to another namespace, because they stop working there. If an expression in a flow creates its own variable with a name Kestra uses, such as flow, inputs or labels, give it another name.",
+    "it": "Kestra 2.1 cambia alcune regole, quindi controlla i tuoi flow prima di aggiornare. Se un namespace finisce con un punto o contiene due punti di fila, sposta i suoi flow, file e valori salvati in un altro namespace, perché lì smettono di funzionare. Se un'espressione in un flow crea una propria variabile con un nome usato da Kestra, come flow, inputs o labels, dalle un altro nome.",
+    "es": "Kestra 2.1 cambia algunas reglas, así que revisa tus flows antes de actualizar. Si un namespace termina en punto o tiene dos puntos seguidos, mueve sus flows, archivos y valores guardados a otro namespace, porque ahí dejan de funcionar. Si una expresión de un flow crea su propia variable con un nombre que usa Kestra, como flow, inputs o labels, ponle otro nombre.",
+    "de": "Kestra 2.1 ändert einige Regeln, prüfe deine Flows also vor dem Update. Wenn ein Namespace mit einem Punkt endet oder zwei Punkte hintereinander enthält, verschiebe seine Flows, Dateien und gespeicherten Werte in einen anderen Namespace, denn dort funktionieren sie nicht mehr. Wenn ein Ausdruck in einem Flow eine eigene Variable mit einem Namen anlegt, den Kestra selbst nutzt, etwa flow, inputs oder labels, gib ihr einen anderen Namen.",
+    "fr": "Kestra 2.1 change quelques règles, vérifiez donc vos flows avant la mise à jour. Si un namespace se termine par un point ou contient deux points de suite, déplacez ses flows, ses fichiers et ses valeurs enregistrées vers un autre namespace, car ils n'y fonctionnent plus. Si une expression d'un flow crée sa propre variable avec un nom utilisé par Kestra, comme flow, inputs ou labels, donnez-lui un autre nom.",
+    "pt-BR": "O Kestra 2.1 muda algumas regras, então revise seus flows antes de atualizar. Se um namespace termina com ponto ou tem dois pontos finais seguidos, mova os flows, arquivos e valores salvos dele para outro namespace, porque ali eles param de funcionar. Se uma expressão em um flow cria a própria variável com um nome que o Kestra usa, como flow, inputs ou labels, dê outro nome a ela."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ba243ffebcf364cc6b4a1df88945988ad93d0213ed2ddbf413b3e76632503e90",
+    "template.toml": "sha256:92c66cfe16d9a596698e8bb5edf71c27f3cc05fe8279e4b94587b81e27645ba0"
+  }
+}

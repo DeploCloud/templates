@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "opencode",
+  "variant": "default",
+  "release": 3,
+  "version": "2.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.771Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "If you saved values under Settings, Secrets, copy them somewhere safe first, because this update deletes them. OpenCode also reads web pages with a new tool, so if you set up your own agents, check that they can still open web pages. Your sessions, files and provider keys stay.",
+    "it": "Se hai salvato dei valori in Impostazioni, Secrets, copiali prima in un posto sicuro, perché questo aggiornamento li cancella. OpenCode inoltre legge le pagine web con uno strumento nuovo: se hai creato agenti tuoi, controlla che riescano ancora ad aprirle. Le tue sessioni, i file e le chiavi dei provider restano.",
+    "es": "Si guardaste valores en Ajustes, Secrets, cópialos antes en un lugar seguro, porque esta actualización los borra. OpenCode también lee las páginas web con una herramienta nueva, así que, si creaste tus propios agentes, comprueba que todavía pueden abrirlas. Tus sesiones, tus archivos y las claves de tus proveedores se conservan.",
+    "de": "Wenn du unter Einstellungen, Secrets Werte gespeichert hast, kopiere sie vorher an einen sicheren Ort, denn dieses Update löscht sie. OpenCode liest Webseiten außerdem mit einem neuen Werkzeug: Wenn du eigene Agenten eingerichtet hast, prüfe, ob sie noch Webseiten öffnen können. Deine Sitzungen, Dateien und Anbieterschlüssel bleiben erhalten.",
+    "fr": "Si vous avez enregistré des valeurs dans Paramètres, Secrets, copiez-les d'abord en lieu sûr, car cette mise à jour les supprime. OpenCode lit aussi les pages web avec un nouvel outil : si vous avez créé vos propres agents, vérifiez qu'ils peuvent encore les ouvrir. Vos sessions, vos fichiers et les clés de vos fournisseurs sont conservés.",
+    "pt-BR": "Se você salvou valores em Configurações, Secrets, copie-os antes para um lugar seguro, porque esta atualização os apaga. O OpenCode também passa a ler páginas da web com uma ferramenta nova: se você criou seus próprios agentes, confira se eles ainda conseguem abri-las. Suas sessões, seus arquivos e as chaves dos provedores continuam lá."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:37dd9a448a80594ce62cc0eb831095029f2f2e8db8baef8c46020241010bee78",
+    "template.toml": "sha256:ce9ccfa6197fb4a8504d4e4614aae3f0fd85b7c0c313f3144f062e67c96a752b"
+  }
+}

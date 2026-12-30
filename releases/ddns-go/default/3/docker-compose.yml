@@ -1,0 +1,19 @@
+services:
+  ddns-go:
+    image: jeessy/ddns-go:v7.0.5@sha256:c49898c2ed7ddd8e8701277445e861a51864d4af3f7d22d83aa7fab46f97e8ad
+    restart: unless-stopped
+    expose:
+      - 9876
+    environment:
+      TZ: UTC
+    volumes:
+      - ddns-go-data:/root
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:9876/login"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  ddns-go-data: {}

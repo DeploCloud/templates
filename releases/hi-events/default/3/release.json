@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "hi-events",
+  "variant": "default",
+  "release": 3,
+  "version": "2.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.763Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Attendees can now pass their ticket to someone else, in every event where they could already edit their details. You can turn this off in the event settings. Passing on a ticket or changing its email address needs a code sent by email, so the app must be able to send emails. If another program uses Hi.Events, check it after the update. To be extra safe, the makers also suggest changing JWT_SECRET in the app's variables: everybody then has to sign in again.",
+    "it": "Ora i partecipanti possono cedere il biglietto a un'altra persona, in tutti gli eventi in cui potevano già modificare i propri dati. Puoi disattivarlo nelle impostazioni dell'evento. Per cedere un biglietto o cambiarne l'email serve un codice inviato per posta, quindi l'app deve poter inviare email. Se un altro programma usa Hi.Events, controllalo dopo l'aggiornamento. Per maggiore sicurezza, gli autori consigliano anche di cambiare JWT_SECRET nelle variabili dell'app: tutti dovranno accedere di nuovo.",
+    "es": "Ahora los asistentes pueden pasar su entrada a otra persona, en todos los eventos donde ya podían editar sus datos. Puedes desactivarlo en los ajustes del evento. Para pasar una entrada o cambiar su correo hace falta un código enviado por correo, así que la app debe poder enviar correos. Si otro programa usa Hi.Events, revísalo después de la actualización. Para mayor seguridad, sus autores también recomiendan cambiar JWT_SECRET en las variables de la app: todos tendrán que volver a iniciar sesión.",
+    "de": "Teilnehmer können ihr Ticket jetzt an jemand anderen weitergeben, und zwar bei allen Events, bei denen sie ihre Daten schon bisher ändern konnten. Du kannst das in den Einstellungen des Events ausschalten. Für die Weitergabe oder eine neue E-Mail-Adresse braucht es einen Code per E-Mail, die App muss also E-Mails senden können. Wenn ein anderes Programm Hi.Events nutzt, prüfe es nach dem Update. Zur Sicherheit empfehlen die Entwickler außerdem, JWT_SECRET in den Variablen der App zu ändern: Alle müssen sich dann neu anmelden.",
+    "fr": "Les participants peuvent maintenant céder leur billet à quelqu'un d'autre, pour tous les événements où ils pouvaient déjà modifier leurs informations. Vous pouvez le désactiver dans les réglages de l'événement. Pour céder un billet ou changer son adresse e-mail, il faut un code envoyé par e-mail : l'application doit donc pouvoir envoyer des e-mails. Si un autre programme utilise Hi.Events, vérifiez-le après la mise à jour. Par prudence, ses auteurs conseillent aussi de changer JWT_SECRET dans les variables de l'application : tout le monde devra se reconnecter.",
+    "pt-BR": "Agora os participantes podem passar o ingresso para outra pessoa, em todos os eventos em que já podiam editar seus dados. Você pode desativar isso nas configurações do evento. Para passar um ingresso ou trocar o e-mail dele é preciso um código enviado por e-mail, então o aplicativo precisa conseguir enviar e-mails. Se outro programa usa o Hi.Events, confira se ele funciona depois da atualização. Por precaução, os autores também recomendam trocar o JWT_SECRET nas variáveis do aplicativo: todos terão que entrar de novo."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e7410636fb9b7bb7768686269eb4786c31e7be2a4bc843e7439972b4af160181",
+    "template.toml": "sha256:e2537c3d11cb982a7b208c09f67ad7f3f067ac3f0c1b70e9efb711a7edaca6a4"
+  }
+}

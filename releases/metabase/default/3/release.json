@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "metabase",
+  "variant": "default",
+  "release": 3,
+  "version": "0.66.4.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T23:20:13.767Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Metabase has a refreshed look: buttons, icons and the panel that summarizes a chart have changed. If you connected an AI provider, Metabot now reads the results of your questions and sends them to that provider. You can turn this off in the AI section of the admin settings. If another program or website uses Metabase, check that it still works after the update.",
+    "it": "Metabase ha un aspetto rinnovato: sono cambiati i pulsanti, le icone e il pannello che riassume un grafico. Se hai collegato un fornitore di IA, ora Metabot legge i risultati delle tue domande e li invia a quel fornitore. Puoi disattivarlo nella sezione IA delle impostazioni di amministrazione. Se un altro programma o sito usa Metabase, controlla che funzioni ancora dopo l'aggiornamento.",
+    "es": "Metabase tiene un aspecto renovado: han cambiado los botones, los iconos y el panel que resume un gráfico. Si conectaste un proveedor de IA, Metabot ahora lee los resultados de tus preguntas y los envía a ese proveedor. Puedes desactivarlo en la sección de IA de los ajustes de administración. Si otro programa o sitio web usa Metabase, comprueba que siga funcionando después de la actualización.",
+    "de": "Metabase sieht frischer aus: Schaltflächen, Symbole und die Leiste zum Zusammenfassen eines Diagramms haben sich geändert. Wenn du einen KI-Anbieter verbunden hast, liest Metabot jetzt die Ergebnisse deiner Fragen und sendet sie an diesen Anbieter. Das kannst du im KI-Bereich der Admin-Einstellungen ausschalten. Wenn ein anderes Programm oder eine Website Metabase nutzt, prüfe nach dem Update, ob alles noch funktioniert.",
+    "fr": "Metabase change d'apparence : les boutons, les icônes et le panneau qui résume un graphique sont différents. Si vous avez relié un fournisseur d'IA, Metabot lit désormais les résultats de vos questions et les envoie à ce fournisseur. Vous pouvez le désactiver dans la section IA des réglages d'administration. Si un autre programme ou site utilise Metabase, vérifiez qu'il fonctionne toujours après la mise à jour.",
+    "pt-BR": "O Metabase está com um visual renovado: mudaram os botões, os ícones e o painel que resume um gráfico. Se você conectou um provedor de IA, o Metabot agora lê os resultados das suas perguntas e os envia a esse provedor. Você pode desativar isso na seção de IA das configurações de administração. Se outro programa ou site usa o Metabase, confira se ele continua funcionando depois da atualização."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5706f0b1bc1d6f0a8018a7d9faa9b276824aee4a2b42d38dca0ad623d66d2587",
+    "template.toml": "sha256:d9296c82de6b75b2bed69607214eb0a5a8203f4cf342936668d023189f6d6981"
+  }
+}
