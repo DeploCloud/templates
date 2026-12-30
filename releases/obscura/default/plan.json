@@ -1,8 +1,15 @@
 {
-  "version": "0.2.9",
+  "version": "0.3.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Pages now count as opened a little earlier, before everything on them has loaded. If your own scripts control the browser directly, make them wait until the page has finished loading, and try them once after this update.",
+    "it": "Ora una pagina risulta aperta un po' prima, quando non tutto è ancora caricato. Se i tuoi script comandano il browser direttamente, falli aspettare la fine del caricamento della pagina e provali una volta dopo questo aggiornamento.",
+    "es": "Ahora una página se da por abierta un poco antes, cuando todavía no se ha cargado todo. Si tus propios scripts controlan el navegador directamente, haz que esperen a que la página termine de cargar y pruébalos una vez después de esta actualización.",
+    "de": "Eine Seite gilt jetzt etwas früher als geöffnet, noch bevor alles darauf geladen ist. Wenn deine eigenen Skripte den Browser direkt steuern, lass sie warten, bis die Seite fertig geladen ist, und probiere sie nach diesem Update einmal aus.",
+    "fr": "Une page est maintenant considérée comme ouverte un peu plus tôt, avant que tout soit chargé. Si vos propres scripts pilotent directement le navigateur, faites-les attendre la fin du chargement de la page et essayez-les une fois après cette mise à jour.",
+    "pt-BR": "Agora uma página é considerada aberta um pouco antes, quando nem tudo foi carregado. Se os seus próprios scripts controlam o navegador diretamente, faça com que esperem a página terminar de carregar e teste-os uma vez depois desta atualização."
+  },
   "steps": { "before": [], "after": [] }
 }
