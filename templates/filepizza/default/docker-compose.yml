@@ -1,6 +1,6 @@
 services:
   filepizza:
-    image: kern/filepizza:714aa8f@sha256:a13cef1d4e7e41fa6565ae215c7ade26c521d40d0eaea4501464c415a1bbf9bd
+    image: kern/filepizza:85c9001@sha256:814091314115d06e4abc0c87c192681e83d54c6791ccc05ea8136c793c0f3c9e
     restart: unless-stopped
     expose:
       - 3000
