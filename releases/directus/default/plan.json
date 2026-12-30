@@ -1,8 +1,15 @@
 {
-  "version": "12.7.0",
+  "version": "12.8.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If you wrote your own instructions for outside AI tools in the Directus AI settings (MCP system prompt), copy them first: this update deletes them. Flows that change users, files, comments or other Directus system data now follow the same rules as the app, for example deleting a file entry also deletes the file. Check those flows after the update.",
+    "it": "Se hai scritto istruzioni tue per gli strumenti AI esterni nelle impostazioni AI di Directus (prompt di sistema MCP), copiale prima: questo aggiornamento le cancella. I flussi che modificano utenti, file, commenti o altri dati di sistema di Directus ora seguono le stesse regole dell'app, per esempio eliminare la voce di un file elimina anche il file. Controlla quei flussi dopo l'aggiornamento.",
+    "es": "Si escribiste tus propias instrucciones para herramientas de IA externas en los ajustes de IA de Directus (prompt del sistema MCP), cópialas antes: esta actualización las borra. Los flujos que cambian usuarios, archivos, comentarios u otros datos del sistema de Directus siguen ahora las mismas reglas que la app; por ejemplo, borrar la entrada de un archivo borra también el archivo. Revisa esos flujos después de actualizar.",
+    "de": "Wenn du in den KI-Einstellungen von Directus eigene Anweisungen für externe KI-Werkzeuge geschrieben hast (MCP-System-Prompt), kopiere sie vorher: Dieses Update löscht sie. Flows, die Benutzer, Dateien, Kommentare oder andere Systemdaten von Directus ändern, folgen jetzt denselben Regeln wie die App. Wird zum Beispiel ein Dateieintrag gelöscht, verschwindet auch die Datei. Prüfe diese Flows nach dem Update.",
+    "fr": "Si vous avez écrit vos propres instructions pour des outils d'IA externes dans les réglages IA de Directus (prompt système MCP), copiez-les avant : cette mise à jour les supprime. Les flux qui modifient des utilisateurs, des fichiers, des commentaires ou d'autres données système de Directus suivent maintenant les mêmes règles que l'application. Par exemple, supprimer l'entrée d'un fichier supprime aussi le fichier. Vérifiez ces flux après la mise à jour.",
+    "pt-BR": "Se você escreveu suas próprias instruções para ferramentas de IA externas nas configurações de IA do Directus (prompt de sistema MCP), copie-as antes: esta atualização as apaga. Os fluxos que alteram usuários, arquivos, comentários ou outros dados de sistema do Directus agora seguem as mesmas regras do aplicativo. Por exemplo, excluir o registro de um arquivo também exclui o arquivo. Confira esses fluxos depois da atualização."
+  },
   "steps": { "before": [], "after": [] }
 }
