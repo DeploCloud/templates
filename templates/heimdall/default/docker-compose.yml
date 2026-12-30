@@ -1,6 +1,6 @@
 services:
   heimdall:
-    image: lscr.io/linuxserver/heimdall:v2.8.6-ls378@sha256:172e2b8aee7f439594e63ac324c09bff61cb1aa1a5b0cd769392d89a56f9ab99
+    image: lscr.io/linuxserver/heimdall:v2.8.9-ls379@sha256:0f00529a3cc34bcf5f05b0f2d6908e91af61d05239e49b9825c9bb74ae78c032
     restart: unless-stopped
     environment:
       PUID: ${PUID}
