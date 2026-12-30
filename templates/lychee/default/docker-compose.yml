@@ -6,6 +6,8 @@ x-lychee: &lychee
     - lychee-storage:/app/storage/app
     - lychee-logs:/app/storage/logs
     - lychee-tmp:/app/storage/tmp
+    # The owner's custom CSS and JavaScript.
+    - lychee-dist:/app/public/dist
 
 x-lychee-env: &lychee-env
   APP_KEY: ${APP_KEY}
@@ -81,4 +83,5 @@ volumes:
   lychee-storage: {}
   lychee-logs: {}
   lychee-tmp: {}
+  lychee-dist: {}
   lychee-db: {}
