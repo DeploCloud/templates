@@ -61,6 +61,8 @@ server {
     location /openapi { proxy_pass http://$dify_api; }
     location /files { proxy_pass http://$dify_api; }
     location /mcp { proxy_pass http://$dify_api; }
+    location /.well-known/oauth-protected-resource { proxy_pass http://$dify_api; }
+    location /.well-known/oauth-authorization-server { proxy_pass http://$dify_api; }
     location /triggers { proxy_pass http://$dify_api; }
     location /callbacks/human-input/v2/im/ { proxy_pass http://$dify_api; }
     location / { proxy_pass http://$dify_web; }

@@ -81,7 +81,7 @@ services:
       - dify-plugin-storage:/app/plugin_daemon/storage
 
   dify-api:
-    image: langgenius/dify-api:1.20.0@sha256:9acb839cd797532ee2fd7a357c9bca0c15710ace99ceca3702ea990239d5c8b7
+    image: langgenius/dify-api:1.21.1@sha256:e7d9b9d287abba816d9cbfe070194af7d0c59d291d667f11ed8485363b262942
     restart: unless-stopped
     expose:
       - 5001
@@ -106,7 +106,7 @@ services:
       - default
 
   dify-api-websocket:
-    image: langgenius/dify-api:1.20.0@sha256:9acb839cd797532ee2fd7a357c9bca0c15710ace99ceca3702ea990239d5c8b7
+    image: langgenius/dify-api:1.21.1@sha256:e7d9b9d287abba816d9cbfe070194af7d0c59d291d667f11ed8485363b262942
     restart: unless-stopped
     expose:
       - 5001
@@ -125,7 +125,7 @@ services:
       - default
 
   dify-worker:
-    image: langgenius/dify-api:1.20.0@sha256:9acb839cd797532ee2fd7a357c9bca0c15710ace99ceca3702ea990239d5c8b7
+    image: langgenius/dify-api:1.21.1@sha256:e7d9b9d287abba816d9cbfe070194af7d0c59d291d667f11ed8485363b262942
     restart: unless-stopped
     environment:
       <<: *dify-env
@@ -141,7 +141,7 @@ services:
       - default
 
   dify-worker-beat:
-    image: langgenius/dify-api:1.20.0@sha256:9acb839cd797532ee2fd7a357c9bca0c15710ace99ceca3702ea990239d5c8b7
+    image: langgenius/dify-api:1.21.1@sha256:e7d9b9d287abba816d9cbfe070194af7d0c59d291d667f11ed8485363b262942
     restart: unless-stopped
     environment:
       <<: *dify-env
@@ -152,7 +152,7 @@ services:
       - default
 
   dify-web:
-    image: langgenius/dify-web:1.20.0@sha256:70bfcf68a607a38d65fdc3b84a00386bd76413ffb293e2ab1fe5e6768f6b3efc
+    image: langgenius/dify-web:1.21.1@sha256:c736a87326839b6c24432a2bdbe6f9221bb48e9c3f5f1d1ef74dbcf8b9e0d660
     restart: unless-stopped
     expose:
       - 3000
@@ -264,7 +264,7 @@ services:
       - default
 
   dify-plugin-daemon:
-    image: langgenius/dify-plugin-daemon:0.6.15-local@sha256:14aebd55ff37456dcf4ab8e5a92617eeef767e0e239a13c86083287ee1c1a338
+    image: langgenius/dify-plugin-daemon:0.6.17-local@sha256:3dab8af5bfe6182f7f79b96e7014ba34b0f7814ddc134247b85aa37a7a24d57f
     restart: unless-stopped
     environment:
       DB_HOST: dify-db
@@ -306,7 +306,7 @@ services:
       - default
 
   dify-agent-backend:
-    image: langgenius/dify-agent-backend:1.20.0@sha256:16bb6ccb40e647436064b1e16d030b668efacdb4c972ed46da6ffa15c2f8318b
+    image: langgenius/dify-agent-backend:1.21.1@sha256:05f7642b4d9ed93a534567e7c55f67dd363d22a1380bda810d14d1480103dad2
     restart: unless-stopped
     environment:
       DIFY_AGENT_API_TOKEN: ${AGENT_API_TOKEN}
@@ -331,7 +331,7 @@ services:
       - agent_sandbox_network
 
   dify-agent-sandbox:
-    image: langgenius/dify-agent-local-sandbox:1.20.0@sha256:06647550dd4c53b18ad73e6e831391e841fae9c8f23e28a48c74e254b8e797a1
+    image: langgenius/dify-agent-local-sandbox:1.21.1@sha256:3478cb7bb7bbb94380eb02d968f1b03f4e037ddc8b2ee4758964499255e47710
     restart: unless-stopped
     command: ["shellctl", "serve", "--listen", "0.0.0.0:5004", "--require-auth-token"]
     environment:
