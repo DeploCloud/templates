@@ -1,6 +1,6 @@
 services:
   teable:
-    image: ghcr.io/teableio/teable:release.2026-12-15T09-06-48Z.4352@sha256:f83e60106b92320a6f69ac437be8ae1a3f39c4013e754b2ab2e644838f7345fa
+    image: ghcr.io/teableio/teable:release.2026-12-30T12-41-50Z.4572@sha256:c4d0aec661aba89a9964bac968cdbcda1544d7d1be486e04632fd3b27b50b0bc
     restart: unless-stopped
     expose:
       - 3000
