@@ -1,6 +1,6 @@
 services:
   uptrace:
-    image: uptrace/uptrace:2.1.0@sha256:a8de46695a475c812d195e5dd80a103200c7f0d8ac5107732d13756057783176
+    image: uptrace/uptrace:2.2.0@sha256:19130bbea14a450fd342e6e2122db0df4432cacde18221e58311c1b3049a85ab
     restart: unless-stopped
     expose:
       - 80
@@ -26,6 +26,8 @@ services:
     volumes:
       - uptrace-state:/var/lib/uptrace
       - ./uptrace.yml:/etc/uptrace/config.yml
+    # A full stop can take 45 seconds.
+    stop_grace_period: 60s
     depends_on:
       uptrace-clickhouse:
         condition: service_healthy
