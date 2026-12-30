@@ -1,13 +1,13 @@
 services:
   web:
-    image: makeplane/plane-frontend:v1.4.2@sha256:22fd2434fb8d6658439f669ab72f999ce0773abe587663da21a77d70bd63ff61
+    image: makeplane/plane-frontend:v1.5.3@sha256:bcc142874c9aafc9d44e21348cce55482f5fbc896bf1d09c136dea70eaa04445
     depends_on:
       - api
       - worker
     env_file: .env
     restart: unless-stopped
   space:
-    image: makeplane/plane-space:v1.4.2@sha256:f8f842f05f41a16e9fe8c4f5e17a3bb175338ccdc094620e58ae49764ffbd671
+    image: makeplane/plane-space:v1.5.3@sha256:6566e53bae230d5046bc961043eb2599d20e68fc911bb43c6f5a3082dc47c947
     depends_on:
       - api
       - worker
@@ -15,21 +15,21 @@ services:
     env_file: .env
     restart: unless-stopped
   admin:
-    image: makeplane/plane-admin:v1.4.2@sha256:6e1bb1d800d3c7ce84a09f810d5588db8613b35d4464e722a1bec12556ca0ebb
+    image: makeplane/plane-admin:v1.5.3@sha256:1fddfeb4deb2f48f0cfa1c5f94da50bb152ee4454440f0c4e69702f6c43ec9fa
     depends_on:
       - api
       - web
     env_file: .env
     restart: unless-stopped
   live:
-    image: makeplane/plane-live:v1.4.2@sha256:cbb630ccaea24bb9998040cb45c11619a7501e8b6c75d449df2f8fd9b9cddbd0
+    image: makeplane/plane-live:v1.5.3@sha256:cad30d244c8bedd366fa3f8cded6db9840f6197fb749d44f9ac5275f32417eea
     depends_on:
       - api
       - web
     env_file: .env
     restart: unless-stopped
   api:
-    image: makeplane/plane-backend:v1.4.2@sha256:90032ce088708889b60c00d491897916f4deb882facda27db59fd10fb68729ef
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     command: ./bin/docker-entrypoint-api.sh
     depends_on:
       - plane-db
@@ -40,7 +40,7 @@ services:
       - plane-api-logs:/code/plane/logs
     restart: unless-stopped
   worker:
-    image: makeplane/plane-backend:v1.4.2@sha256:90032ce088708889b60c00d491897916f4deb882facda27db59fd10fb68729ef
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     command: ./bin/docker-entrypoint-worker.sh
     depends_on:
       - api
@@ -52,7 +52,7 @@ services:
       - plane-worker-logs:/code/plane/logs
     restart: unless-stopped
   beat-worker:
-    image: makeplane/plane-backend:v1.4.2@sha256:90032ce088708889b60c00d491897916f4deb882facda27db59fd10fb68729ef
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     command: ./bin/docker-entrypoint-beat.sh
     depends_on:
       - api
@@ -64,7 +64,7 @@ services:
       - plane-beat-logs:/code/plane/logs
     restart: unless-stopped
   migrator:
-    image: makeplane/plane-backend:v1.4.2@sha256:90032ce088708889b60c00d491897916f4deb882facda27db59fd10fb68729ef
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     command: ./bin/docker-entrypoint-migrator.sh
     depends_on:
       - plane-db
@@ -114,7 +114,7 @@ services:
       - plane-uploads:/export
     restart: unless-stopped
   proxy:
-    image: makeplane/plane-proxy:v1.4.2@sha256:47e651c56749c287710cc26f82dc5d1046a2af76a332aa048ab7adb881cc4cd0
+    image: makeplane/plane-proxy:v1.5.3@sha256:8b363d89c35954f28974ea1c2c65de12102ffe92cda9bfa111dd28299454573a
     depends_on:
       - web
       - api
