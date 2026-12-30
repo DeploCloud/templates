@@ -1,5 +1,5 @@
 x-securo-backend: &securo-backend
-  image: ghcr.io/securo-finance/securo-backend:0.27.0@sha256:95085ceaf5287244d96e7714d5c6ff2d7d67323a1164cfb1be53e562d749fbf4
+  image: ghcr.io/securo-finance/securo-backend:0.29.0@sha256:17f8778c0a28a6f0af4510d495115af6fe444de4ea84407dbc731860c617793d
   restart: unless-stopped
   working_dir: /app
   environment:
@@ -28,7 +28,7 @@ x-securo-backend: &securo-backend
 
 services:
   securo:
-    image: ghcr.io/securo-finance/securo-frontend:0.27.0@sha256:16950b86d88100cc6795ea5d786c60b1e7a6964e557f117c1052e3dac6c08cee
+    image: ghcr.io/securo-finance/securo-frontend:0.29.0@sha256:71216d5f185c940724069b6713e80a65701f2a85e0ce719fe451edd776a3d8cc
     restart: unless-stopped
     expose:
       - 8080
