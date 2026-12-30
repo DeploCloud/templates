@@ -1,6 +1,6 @@
 services:
   ddns-go:
-    image: jeessy/ddns-go:v6.18.6@sha256:fd4819c69ef15b283503ad191fc0b075e5760df6ec8a76bda426e6655458353c
+    image: jeessy/ddns-go:v7.0.5@sha256:c49898c2ed7ddd8e8701277445e861a51864d4af3f7d22d83aa7fab46f97e8ad
     restart: unless-stopped
     expose:
       - 9876

@@ -24,9 +24,9 @@ seed)
   ;;
 verify)
   login
-  # The page hands its settings to its script as a text of JSON.
-  app "" | sed -n 's/^ *reloadConf(\("\[.*\]"\));$/\1/p' |
-    jq -e 'fromjson | any(.[]; .DnsID == "https://kept.example.com/update" and .DnsSecret == "kept-secret" and .Ipv4Domains == "kept.example.com")' >/dev/null ||
+  # The page hands its settings to its script: version 6 as a text of JSON, version 7 as JSON.
+  app "" | sed -n 's/^ *reloadConf(\("\[.*\]"\));$/\1/p; s/^ *window\.__DDNS_GO_BOOT__ = \(.*\);$/\1/p' |
+    jq -e 'if type == "string" then fromjson else .dnsConf end | any(.[]; .DnsID == "https://kept.example.com/update" and .DnsSecret == "kept-secret" and .Ipv4Domains == "kept.example.com")' >/dev/null ||
     { echo "the domain and its secret are gone" >&2; exit 1; }
   ;;
 esac
