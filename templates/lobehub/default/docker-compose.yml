@@ -1,6 +1,6 @@
 services:
   lobehub:
-    image: lobehub/lobehub:2.3.4@sha256:33fe4f6721c82dbda67d2d17ec96aeb4c32b3dc8d6611b70c970788353c29959
+    image: lobehub/lobehub:2.3.12@sha256:46dc722608f5f69380b9a06db5aea16edc3bca1be308b12ae8e68b04d8043745
     restart: unless-stopped
     expose:
       - 3210
@@ -36,7 +36,7 @@ services:
         condition: service_completed_successfully
 
   lobehub-keys:
-    image: lobehub/lobehub:2.3.4@sha256:33fe4f6721c82dbda67d2d17ec96aeb4c32b3dc8d6611b70c970788353c29959
+    image: lobehub/lobehub:2.3.12@sha256:46dc722608f5f69380b9a06db5aea16edc3bca1be308b12ae8e68b04d8043745
     restart: "no"
     user: "0:0"
     entrypoint:
