@@ -33,6 +33,8 @@ form() {
   echo "the page $1 has no $2 and no $4" >&2
   exit 1
 }
+# Seconds after a change the app writes its permissions again, delete first: a read in between is refused.
+read_again() { web "$1" --retry 5 --retry-delay 2 --retry-all-errors; }
 login() { web api/auth/sign-in/email -H "Origin: https://app.example.com" -H "Content-Type: application/json" --data '{"email": "keeper@example.com", "password": "Kept-by-Deplo-2026"}' >/dev/null; }
 for _ in $(seq 60); do
   web health >/dev/null 2>&1 && ready=1 && break
@@ -57,9 +59,9 @@ seed)
   curl -fsS -m 60 "$url/api/v2/client/$workspace/responses" -H "Content-Type: application/json" --data "{\"surveyId\": \"$survey\", \"finished\": true, \"data\": {\"kept\": \"Kept answer\"}}" >/dev/null
   ;;
 verify)
-  survey=$(web "api/v3/surveys?workspaceId=$workspace" | jq -re '.data[] | select(.name == "Kept survey") | .id') || { echo "the survey is gone" >&2; exit 1; }
-  web "api/v3/surveys/$survey" | grep -q "Kept question" || { echo "the survey lost its question" >&2; exit 1; }
-  web "api/v3/responses?workspaceId=$workspace&surveyId=$survey" | grep -q "Kept answer" || { echo "the answer is gone" >&2; exit 1; }
+  survey=$(read_again "api/v3/surveys?workspaceId=$workspace" | jq -re '.data[] | select(.name == "Kept survey") | .id') || { echo "the survey is gone" >&2; exit 1; }
+  read_again "api/v3/surveys/$survey" | grep -q "Kept question" || { echo "the survey lost its question" >&2; exit 1; }
+  read_again "api/v3/responses?workspaceId=$workspace&surveyId=$survey" | grep -q "Kept answer" || { echo "the answer is gone" >&2; exit 1; }
   # Version 6.3 encrypts the token with the app's key.
   token=$(docker exec "$db" psql -U postgres -d formbricks -Atc "SELECT config->'key'->>'access_token' FROM \"Integration\" WHERE id = 'kept'")
   token=$(docker exec -e TOKEN="$token" "$app" node -e '
