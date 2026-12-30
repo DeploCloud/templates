@@ -1,6 +1,6 @@
 services:
   khoj:
-    image: ghcr.io/khoj-ai/khoj:1.42.10@sha256:41aa881c957a035207c11da239dc436d0f8a0c6a72b372651c5a48e08127043a
+    image: ghcr.io/khoj-ai/khoj:2.0.0@sha256:735d8e214be0775180a30d395cb0f45a93dc28e16d6d76b392d7ce6a1149ed69
     restart: unless-stopped
     # Single-user mode: the sign-in service below is the only way in.
     command: --host=0.0.0.0 --port=42110 -v --anonymous-mode --non-interactive

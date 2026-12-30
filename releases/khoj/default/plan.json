@@ -1,8 +1,15 @@
 {
-  "version": "1.42.10",
+  "version": "2.0.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Khoj can no longer run a chat model by itself. If you used its built-in offline model, choose another model in the admin panel after the update. Khoj also remembers helpful details from your chats now: you can turn this off in the settings. The desktop app does not work with this version, so use your browser.",
+    "it": "Khoj non può più far girare da solo un modello di chat. Se usavi il suo modello offline integrato, dopo l'aggiornamento scegline un altro nel pannello di amministrazione. Ora Khoj ricorda anche i dettagli utili delle tue chat: puoi disattivarlo nelle impostazioni. L'app per computer non funziona con questa versione, quindi usa il browser.",
+    "es": "Khoj ya no puede ejecutar un modelo de chat por sí mismo. Si usabas su modelo integrado sin conexión, elige otro en el panel de administración después de la actualización. Ahora Khoj también recuerda detalles útiles de tus chats: puedes desactivarlo en los ajustes. La app de escritorio no funciona con esta versión, así que usa el navegador.",
+    "de": "Khoj kann kein Chatmodell mehr selbst ausführen. Wenn du das eingebaute Offline-Modell genutzt hast, wähle nach dem Update im Adminbereich ein anderes. Khoj merkt sich jetzt auch hilfreiche Details aus deinen Chats: Das kannst du in den Einstellungen ausschalten. Die Desktop-App funktioniert mit dieser Version nicht, nutze also deinen Browser.",
+    "fr": "Khoj ne peut plus faire tourner lui-même un modèle de chat. Si vous utilisiez son modèle hors ligne intégré, choisissez-en un autre dans le panneau d'administration après la mise à jour. Khoj retient aussi maintenant des détails utiles de vos discussions : vous pouvez désactiver cela dans les paramètres. L'app de bureau ne marche pas avec cette version, utilisez donc votre navigateur.",
+    "pt-BR": "O Khoj não consegue mais rodar um modelo de chat sozinho. Se você usava o modelo offline integrado, escolha outro no painel de administração depois da atualização. Agora o Khoj também lembra detalhes úteis das suas conversas: você pode desligar isso nas configurações. O app de computador não funciona com esta versão, então use o navegador."
+  },
   "steps": { "before": [], "after": [] }
 }
