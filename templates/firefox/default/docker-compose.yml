@@ -1,6 +1,6 @@
 services:
   firefox:
-    image: lscr.io/linuxserver/firefox:1162.0.1build1-1xtradeb1.2404.1-ls145@sha256:f796854d01af4bd48abe17fadb004d143f92f85d20f478490a1df7c292685070
+    image: lscr.io/linuxserver/firefox:1162.0.3build1-1xtradeb1.2404.1-ls148@sha256:0626248255c667be6143ab19b2cc24a17b57cdc6603686025a2ea3e4b77690df
     restart: unless-stopped
     expose:
       - 3000
