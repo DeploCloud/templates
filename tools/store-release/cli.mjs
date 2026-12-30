@@ -14,8 +14,8 @@ const USAGE = `usage: node tools/store-release/cli.mjs <command>
   sign <dir>           sign the releases in <dir> with the key in STORE_SIGNING_KEY
   verify <dir>         verify the signed releases in <dir>`;
 
-// How many jobs share the tests: GitHub runs 20 at once.
-const JOBS = 20;
+// How many jobs share the tests: GitHub runs 20 at once, and short ones are cheap to run again.
+const JOBS = 40;
 
 const [command, directory, part] = process.argv.slice(2);
 
