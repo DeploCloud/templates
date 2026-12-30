@@ -76,7 +76,7 @@ filePath = "localstack-bootstrap.sh"
 content = """#!/bin/bash
 set -euo pipefail
 
-awsl() { awslocal --endpoint-url=http://localhost:4566 --region us-east-1 "$@" > /dev/null; }
+awsl() { awslocal --endpoint-url=http://localhost:4566 --region=us-east-1 "$@" > /dev/null; }
 ACCOUNT=us-east-1:000000000000
 
 for topic in payments syncing-server auth files analytics revisions-server scheduler; do
