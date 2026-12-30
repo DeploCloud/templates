@@ -1,6 +1,6 @@
 services:
   photocraft:
-    image: ghcr.io/mikapst/photocraft-web:v0.24.6@sha256:78addb417d267b9530e1490eeb1a828f56f1a056384746c892f93a54ea6e5b9f
+    image: ghcr.io/mikapst/photocraft-web:v0.25.0@sha256:7d74cd7d30d2c588b45a04213384b2f9222b0268b73a7b5c23f8086326e9de72
     restart: unless-stopped
     expose:
       - 8080
