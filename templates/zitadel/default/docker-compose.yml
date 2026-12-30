@@ -1,6 +1,6 @@
 services:
   zitadel:
-    image: ghcr.io/zitadel/zitadel:v4.22.1@sha256:51439038cac3dfeaf866581875ef38152538cc9068f66eed8066581f303cb228
+    image: ghcr.io/zitadel/zitadel:v4.23.2@sha256:4faf6b9c782592d2292f608baa730b9f93d24bba0104d0eb77475e7f6be95323
     restart: unless-stopped
     # root so it can write the login client token into the shared bootstrap volume
     user: "0"
@@ -40,7 +40,7 @@ services:
         condition: service_healthy
 
   zitadel-login:
-    image: ghcr.io/zitadel/zitadel-login:v4.22.1@sha256:a2a4cf615afddd950d775678c3dcde034f627ffecbfe325f8c9659972703e209
+    image: ghcr.io/zitadel/zitadel-login:v4.23.2@sha256:a1fb209813750e6ca03b04d204c90c854d9b41ad3faa9951895ad9dc493873bf
     restart: unless-stopped
     user: "0"
     expose:

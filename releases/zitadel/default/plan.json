@@ -1,8 +1,15 @@
 {
-  "version": "4.22.1",
+  "version": "4.23.2",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
-  "security": false,
-  "message": null,
+  "security": true,
+  "message": {
+    "en": "This update closes serious security holes. If you do not want strangers to create their own organization on your server, open Default settings, Login Behavior and Security, and turn off \"Organization Registration allowed\".",
+    "it": "Questo aggiornamento chiude gravi falle di sicurezza. Se non vuoi che degli estranei creino una propria organizzazione sul tuo server, apri le impostazioni predefinite, vai a comportamento di accesso e sicurezza e disattiva la registrazione delle organizzazioni.",
+    "es": "Esta actualización cierra fallos de seguridad graves. Si no quieres que personas desconocidas creen su propia organización en tu servidor, abre los ajustes predeterminados, entra en comportamiento de inicio de sesión y seguridad y desactiva el registro de organizaciones.",
+    "de": "Dieses Update schließt schwere Sicherheitslücken. Wenn Fremde auf deinem Server keine eigene Organisation anlegen sollen, öffne die Standardeinstellungen, gehe zu Anmeldeverhalten und Sicherheit und schalte die Registrierung von Organisationen aus.",
+    "fr": "Cette mise à jour corrige de graves failles de sécurité. Si vous ne voulez pas que des inconnus créent leur propre organisation sur votre serveur, ouvrez les paramètres par défaut, puis comportement de connexion et sécurité, et désactivez l'inscription des organisations.",
+    "pt-BR": "Esta atualização corrige falhas graves de segurança. Se você não quer que estranhos criem a própria organização no seu servidor, abra as configurações padrão, entre em comportamento de login e segurança e desative o registro de organizações."
+  },
   "steps": { "before": [], "after": [] }
 }
