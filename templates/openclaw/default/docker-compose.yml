@@ -1,6 +1,6 @@
 services:
   openclaw:
-    image: ghcr.io/openclaw/openclaw:2026.11.5@sha256:9c74476e3e79b5a1595fd5cf904286eaba3471c10c640aaa9a361a89b41d0882
+    image: ghcr.io/openclaw/openclaw:2026.11.35@sha256:99129decfcf140ddd6436473cf4900e741be8abde81417b5cdef07b183483352
     restart: unless-stopped
     expose:
       - 18789
