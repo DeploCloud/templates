@@ -1,8 +1,15 @@
 {
-  "version": "2026.10.12",
+  "version": "2026.12.21",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
-  "security": false,
-  "message": null,
+  "security": true,
+  "message": {
+    "en": "This update closes a hole that let someone with an upload link for one file read other files too. If you had turned off row level security on the Storage tables yourself, it is turned on again.",
+    "it": "Questo aggiornamento chiude una falla per cui chi aveva un link per caricare un file poteva leggerne anche altri. Se avevi disattivato tu la row level security sulle tabelle di Storage, viene riattivata.",
+    "es": "Esta actualización cierra un fallo por el que alguien con un enlace para subir un archivo podía leer también otros. Si habías desactivado tú la row level security en las tablas de Storage, se vuelve a activar.",
+    "de": "Dieses Update schließt eine Lücke, durch die jemand mit einem Upload-Link für eine Datei auch andere Dateien lesen konnte. Falls du die Row Level Security der Storage-Tabellen selbst ausgeschaltet hattest, wird sie wieder eingeschaltet.",
+    "fr": "Cette mise à jour corrige une faille qui permettait à une personne ayant un lien d'envoi pour un fichier d'en lire aussi d'autres. Si vous aviez désactivé vous-même la row level security sur les tables de Storage, elle est réactivée.",
+    "pt-BR": "Esta atualização corrige uma falha que permitia a quem tinha um link de envio para um arquivo ler também outros. Se você mesmo tinha desativado a row level security nas tabelas do Storage, ela é ativada de novo."
+  },
   "steps": { "before": [], "after": [] }
 }

@@ -1,6 +1,6 @@
 services:
   api-keys:
-    image: supabase/studio:2026.10.12-sha-3699278@sha256:948770ec467f00e6ae34c35018ef7cb23d7b30eb806b42c2cc0d7bcfdcf8a7a8
+    image: supabase/studio:2026.12.21-sha-0ceff90@sha256:468e5fb2f34a4348db1d5e72a8fd08df661b6ad57db1aa634dbb849becbd5198
     restart: "no"
     entrypoint: ["node", "/keys.js"]
     environment:
@@ -10,7 +10,7 @@ services:
       - supabase-keys:/keys
 
   studio:
-    image: supabase/studio:2026.10.12-sha-3699278@sha256:948770ec467f00e6ae34c35018ef7cb23d7b30eb806b42c2cc0d7bcfdcf8a7a8
+    image: supabase/studio:2026.12.21-sha-0ceff90@sha256:468e5fb2f34a4348db1d5e72a8fd08df661b6ad57db1aa634dbb849becbd5198
     restart: unless-stopped
     healthcheck:
       test:
@@ -58,7 +58,7 @@ services:
       - supabase-keys:/keys:ro
 
   api-gw:
-    image: envoyproxy/envoy:v1.39.1@sha256:57e14a549d7bd43c8d3f6d03e8cfa653e037d4b38e133acd9b54f38c524401b4
+    image: envoyproxy/envoy:v1.39.6@sha256:1fde8efee875e4e4f6a39a90fe49d9338e1caacce5762034ef9fb4bbb9ad6aed
     restart: unless-stopped
     expose:
       - 8000
@@ -88,7 +88,7 @@ services:
           - kong
 
   auth:
-    image: supabase/gotrue:v2.197.0@sha256:1736a63078f5922b198c4cbe50f80ab9a2d3b54fe8b7b6cfb2e9dc5dbbc12c6b
+    image: supabase/gotrue:v2.200.0@sha256:d802683e59043f37d2e08be01cdbdc496f0003d971b0baff6963060180cc601e
     restart: unless-stopped
     healthcheck:
       test:
@@ -163,7 +163,7 @@ services:
     command: ["postgrest"]
 
   realtime:
-    image: supabase/realtime:v2.143.3@sha256:768b559241dd234c4e8852c5c0f504e598b80f1df2ad4dd78d5486fbed2f17a2
+    image: supabase/realtime:v2.190.20@sha256:c03efad6d4911c7e55aeeb295528371a627a3ae6be88a19144f3ed243650c6bc
     restart: unless-stopped
     depends_on:
       db:
@@ -207,7 +207,7 @@ services:
           - realtime-dev.supabase-realtime
 
   storage:
-    image: supabase/storage-api:v1.81.0@sha256:98ffec5d0678803783c30e404c27f4ec65e97efbe014088f2a86b4b8b54b9f54
+    image: supabase/storage-api:v1.112.8@sha256:7f7f2b14b0e47b30fecc79fc46603f56d411c930a474109429c68b7da5ed4ba4
     restart: unless-stopped
     depends_on:
       db:
@@ -259,7 +259,7 @@ services:
       - supabase-keys:/keys:ro
 
   imgproxy:
-    image: darthsim/imgproxy:v3.31.4@sha256:73c5dda13199745b0d2d00e4149d4a589c5b2e205dbf335ca05eca8276b54712
+    image: darthsim/imgproxy:v4.0.28@sha256:ad2742dd009b8b19d4056b0caa2299ca1f89151edb3a6a8060e2e59555470cae
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "imgproxy", "health"]
@@ -276,7 +276,7 @@ services:
       - supabase-storage:/var/lib/storage
 
   meta:
-    image: supabase/postgres-meta:v0.100.0@sha256:145325b7e39f8ef4931d6e8cfd3f6f4d655de09d72a2ccc96d9513542c2202bd
+    image: supabase/postgres-meta:v1.1.1@sha256:8bd2a35fe2d514effadade36b0500de6f950812bacc5bc3ac688545246de678e
     restart: unless-stopped
     depends_on:
       db:
