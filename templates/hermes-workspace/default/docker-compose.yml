@@ -7,9 +7,12 @@ services:
     depends_on:
       hermes-workspace-agent:
         condition: service_healthy
+      hermes-workspace-init:
+        condition: service_completed_successfully
     volumes:
       - hermes-home:/home/workspace/.hermes
       - hermes-workspace-files:/workspace
+      - hermes-workspace-state:/app/.runtime
     environment:
       HERMES_HOME: /home/workspace/.hermes
       HERMES_WORKSPACE_DIR: /workspace
@@ -18,6 +21,15 @@ services:
       HERMES_PASSWORD: ${HERMES_PASSWORD}
       COOKIE_SECURE: "1"
       TRUST_PROXY: "1"
+
+  # /app is root-owned in the image, but the app runs as 10010.
+  hermes-workspace-init:
+    image: ghcr.io/outsourc-e/hermes-workspace:main-c631425@sha256:1ec05339750da7caaf1cd0183c8c3b188856918b377407b4ac1dafca67e42d88
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "10010", "/app/.runtime"]
+    volumes:
+      - hermes-workspace-state:/app/.runtime
 
   hermes-workspace-agent:
     image: nousresearch/hermes-agent:v0.23.2@sha256:d6746a084e9341baada483e3d6210444d3c1aeb7c130f0915150065fb2851459
@@ -45,3 +57,4 @@ services:
 volumes:
   hermes-home: {}
   hermes-workspace-files: {}
+  hermes-workspace-state: {}
