@@ -1,8 +1,15 @@
 {
-  "version": "1.39.0",
+  "version": "1.40.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "This update changes how some automations choose torrents, and one delete option can now remove shared files together with a whole group. If you use automations with trackers, groups or deletion, turn them off before updating. Then open the preview of each one and turn it on again when the result is right.",
+    "it": "Questo aggiornamento cambia il modo in cui alcune automazioni scelgono i torrent, e un'opzione di eliminazione ora può cancellare i file condivisi insieme a un intero gruppo. Se usi automazioni con tracker, gruppi o eliminazione, disattivale prima di aggiornare. Poi apri l'anteprima di ognuna e riattivala quando il risultato è giusto.",
+    "es": "Esta actualización cambia cómo eligen los torrents algunas automatizaciones, y una opción de borrado ahora puede eliminar archivos compartidos junto con un grupo entero. Si usas automatizaciones con trackers, grupos o borrado, desactívalas antes de actualizar. Después abre la vista previa de cada una y actívala de nuevo cuando el resultado sea correcto.",
+    "de": "Dieses Update ändert, wie manche Automatisierungen Torrents auswählen, und eine Löschoption kann jetzt gemeinsam genutzte Dateien mit einer ganzen Gruppe entfernen. Wenn du Automatisierungen mit Trackern, Gruppen oder Löschen nutzt, schalte sie vor dem Update aus. Öffne danach die Vorschau jeder Automatisierung und schalte sie wieder ein, wenn das Ergebnis stimmt.",
+    "fr": "Cette mise à jour change la façon dont certaines automatisations choisissent les torrents, et une option de suppression peut maintenant effacer des fichiers partagés avec un groupe entier. Si vous utilisez des automatisations avec trackers, groupes ou suppression, désactivez-les avant la mise à jour. Ouvrez ensuite l'aperçu de chacune et réactivez-la quand le résultat est bon.",
+    "pt-BR": "Esta atualização muda como algumas automações escolhem os torrents, e uma opção de exclusão agora pode apagar arquivos compartilhados junto com um grupo inteiro. Se você usa automações com trackers, grupos ou exclusão, desative-as antes de atualizar. Depois abra a prévia de cada uma e ative de novo quando o resultado estiver certo."
+  },
   "steps": { "before": [], "after": [] }
 }
