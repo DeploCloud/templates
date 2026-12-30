@@ -21,7 +21,7 @@ x-lago-env: &lago-env
   LAGO_SMTP_PASSWORD: ${LAGO_SMTP_PASSWORD}
 
 x-lago-backend: &lago-backend
-  image: getlago/api:v1.57.0@sha256:24678b61b372e5ca02f9bb4687c9aec012f8ba8a3539d28c4cbe989f131f3aed
+  image: getlago/api:v1.59.0@sha256:5791c67c305f0cf58ea7a562528a6e51183461f8d066afcf762dbe4a33b388d2
   restart: unless-stopped
   environment: *lago-env
   volumes:
@@ -37,7 +37,7 @@ x-lago-backend: &lago-backend
 
 services:
   lago-front:
-    image: getlago/front:v1.57.0@sha256:17458dbd65597dc5ec3f76fd781f12df119856140999e0fbb119fd3dd2464fe0
+    image: getlago/front:v1.59.0@sha256:3301c3f53fa49bbcc34cbacaa00b683180a485788116322e1090c86b2a7830f4
     restart: unless-stopped
     read_only: true
     tmpfs:
@@ -83,7 +83,7 @@ services:
 
   # One-shot: the webhook signing key the API reads from config/keys/private.pem.
   lago-keys:
-    image: getlago/api:v1.57.0@sha256:24678b61b372e5ca02f9bb4687c9aec012f8ba8a3539d28c4cbe989f131f3aed
+    image: getlago/api:v1.59.0@sha256:5791c67c305f0cf58ea7a562528a6e51183461f8d066afcf762dbe4a33b388d2
     restart: "no"
     user: "0:0"
     command:
@@ -98,7 +98,7 @@ services:
 
   # One-shot: migrations, then the first organization and admin only while no user exists.
   lago-migrate:
-    image: getlago/api:v1.57.0@sha256:24678b61b372e5ca02f9bb4687c9aec012f8ba8a3539d28c4cbe989f131f3aed
+    image: getlago/api:v1.59.0@sha256:5791c67c305f0cf58ea7a562528a6e51183461f8d066afcf762dbe4a33b388d2
     restart: "no"
     command:
       - bash
