@@ -1,8 +1,15 @@
 {
-  "version": "3.6.2",
+  "version": "3.6.3",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If a script of yours blacks out text through the address /api/v1/security/redact, change it before you update: that address is gone and /api/v1/security/redact-execute replaces it, with different settings. Automatic redaction now shows an error when it cannot remove the text completely. If you only use Stirling PDF in the browser, there is nothing to do.",
+    "it": "Se un tuo script oscura il testo tramite l'indirizzo /api/v1/security/redact, modificalo prima di aggiornare: quell'indirizzo non esiste più e al suo posto c'è /api/v1/security/redact-execute, con impostazioni diverse. L'oscuramento automatico ora mostra un errore quando non riesce a togliere del tutto il testo. Se usi Stirling PDF solo dal browser, non devi fare nulla.",
+    "es": "Si un script tuyo oculta texto con la dirección /api/v1/security/redact, cámbialo antes de actualizar: esa dirección ya no existe y la sustituye /api/v1/security/redact-execute, con ajustes distintos. La censura automática ahora muestra un error cuando no puede eliminar el texto por completo. Si solo usas Stirling PDF en el navegador, no tienes que hacer nada.",
+    "de": "Wenn ein Skript von dir Text über die Adresse /api/v1/security/redact schwärzt, passe es vor dem Update an: Diese Adresse gibt es nicht mehr, an ihre Stelle tritt /api/v1/security/redact-execute mit anderen Einstellungen. Das automatische Schwärzen zeigt jetzt einen Fehler, wenn der Text nicht vollständig entfernt werden kann. Wenn du Stirling PDF nur im Browser nutzt, musst du nichts tun.",
+    "fr": "Si un de vos scripts masque du texte avec l'adresse /api/v1/security/redact, modifiez-le avant la mise à jour : cette adresse n'existe plus et /api/v1/security/redact-execute la remplace, avec d'autres réglages. Le masquage automatique affiche maintenant une erreur quand il ne peut pas retirer tout le texte. Si vous utilisez Stirling PDF seulement dans le navigateur, vous n'avez rien à faire.",
+    "pt-BR": "Se um script seu oculta texto pelo endereço /api/v1/security/redact, altere-o antes de atualizar: esse endereço não existe mais e foi substituído por /api/v1/security/redact-execute, com configurações diferentes. A ocultação automática agora mostra um erro quando não consegue remover o texto por completo. Se você só usa o Stirling PDF no navegador, não precisa fazer nada."
+  },
   "steps": { "before": [], "after": [] }
 }
