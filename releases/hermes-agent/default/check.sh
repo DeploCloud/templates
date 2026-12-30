@@ -13,7 +13,8 @@ api() {
 api auth/password-login --data "{\"provider\": \"basic\", \"username\": \"admin\", \"password\": \"$password\"}" | jq -e .ok >/dev/null || { echo "cannot log in" >&2; exit 1; }
 case $1 in
 seed)
-  api api/sessions/import --data '{"request_id": "2f3c6c1e-7f0b-4f0e-9f57-6f1f5a4f0a01", "expected_revision": 0, "sessions": [{"id": "kept-session", "source": "cli", "title": "Kept conversation", "started_at": 1767323045, "messages": [
+  # Answers 503 until the gateway next to the dashboard is up.
+  api api/sessions/import --retry 20 --retry-delay 3 --data '{"request_id": "2f3c6c1e-7f0b-4f0e-9f57-6f1f5a4f0a01", "expected_revision": 0, "sessions": [{"id": "kept-session", "source": "cli", "title": "Kept conversation", "started_at": 1767323045, "messages": [
     {"role": "user", "content": "Kept question", "timestamp": 1767323045}, {"role": "assistant", "content": "Kept answer", "timestamp": 1767323046}
   ]}]}' | jq -e .ok >/dev/null
   api api/profiles/default/soul -X PUT --data '{"content": "Kept character"}' >/dev/null

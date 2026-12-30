@@ -26,8 +26,8 @@ seed)
   login
   added=$(api admin/client/add --data '{"name": "Kept server"}')
   server=$(echo "$added" | jq -re .uuid)
-  # What the agent on a watched server sends.
-  api "clients/v2/rpc?token=$(echo "$added" | jq -re .token)" --data '{"jsonrpc": "2.0", "id": 1, "method": "agent.report",
+  # What the agent on a watched server sends, without the login: with it the app sees a user and refuses.
+  curl -fsS -m 30 -H "Content-Type: application/json" "$url/api/clients/v2/rpc?token=$(echo "$added" | jq -re .token)" --data '{"jsonrpc": "2.0", "id": 1, "method": "agent.report",
     "params": {"report": {"cpu": {"usage": 42}, "ram": {"total": 2000, "used": 1000}, "disk": {"total": 2000, "used": 1000}, "uptime": 60, "process": 7}}}' >/dev/null
   api admin/ping/add --data "{\"name\": \"Kept ping\", \"target\": \"example.com\", \"type\": \"tcp\", \"interval\": 60, \"clients\": [\"$server\"]}" >/dev/null
   picture | curl -fsS -m 30 -b "$jar" -X PUT --data-binary @- "$url/api/admin/update/favicon" >/dev/null
