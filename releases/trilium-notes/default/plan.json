@@ -1,8 +1,15 @@
 {
-  "version": "0.108.1",
+  "version": "0.109.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If you use Trilium on your computer or phone, update those apps to version 0.109 too, because older ones can no longer sync with this server. You will have to log in again. If you use codes from an authenticator app, turn them off and set them up again after the update.",
+    "it": "Se usi Trilium sul computer o sul telefono, aggiorna anche quelle app alla versione 0.109, perché quelle più vecchie non si sincronizzano più con questo server. Dovrai accedere di nuovo. Se usi i codici di un'app di autenticazione, dopo l'aggiornamento disattivali e configurali di nuovo.",
+    "es": "Si usas Trilium en tu ordenador o teléfono, actualiza también esas apps a la versión 0.109, porque las anteriores ya no se sincronizan con este servidor. Tendrás que iniciar sesión de nuevo. Si usas códigos de una app de autenticación, desactívalos y configúralos otra vez después de actualizar.",
+    "de": "Wenn du Trilium auf deinem Computer oder Handy nutzt, aktualisiere auch diese Apps auf Version 0.109, denn ältere synchronisieren nicht mehr mit diesem Server. Du musst dich neu anmelden. Wenn du Codes aus einer Authenticator-App nutzt, schalte sie nach dem Update aus und richte sie neu ein.",
+    "fr": "Si vous utilisez Trilium sur votre ordinateur ou votre téléphone, mettez aussi ces apps à jour vers la version 0.109, car les plus anciennes ne se synchronisent plus avec ce serveur. Vous devrez vous reconnecter. Si vous utilisez les codes d'une app d'authentification, désactivez-les puis configurez-les de nouveau après la mise à jour.",
+    "pt-BR": "Se você usa o Trilium no computador ou no celular, atualize também esses apps para a versão 0.109, porque os mais antigos não sincronizam mais com este servidor. Você vai precisar entrar de novo. Se usa códigos de um app autenticador, desative e configure tudo de novo depois da atualização."
+  },
   "steps": { "before": [], "after": [] }
 }
