@@ -1,6 +1,6 @@
 services:
   windmill-server:
-    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    image: ghcr.io/windmill-labs/windmill:1.923.0@sha256:5dfb9f27efffa778bdfa588d7e28e306761eafd41828a5bc358b32beef37bf98
     restart: unless-stopped
     expose:
       - 8000
@@ -22,7 +22,7 @@ services:
 
   # replaces the built-in admin@windmill.dev / changeme password with the generated one, once
   windmill-init:
-    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    image: ghcr.io/windmill-labs/windmill:1.923.0@sha256:5dfb9f27efffa778bdfa588d7e28e306761eafd41828a5bc358b32beef37bf98
     restart: "no"
     command:
       - /bin/bash
@@ -41,7 +41,7 @@ services:
         condition: service_healthy
 
   windmill-worker:
-    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    image: ghcr.io/windmill-labs/windmill:1.923.0@sha256:5dfb9f27efffa778bdfa588d7e28e306761eafd41828a5bc358b32beef37bf98
     restart: unless-stopped
     environment:
       DATABASE_URL: ${DATABASE_URL}
@@ -56,7 +56,7 @@ services:
         condition: service_healthy
 
   windmill-worker-native:
-    image: ghcr.io/windmill-labs/windmill:1.913.1@sha256:fbc5ce7b65097d61d0574ba9e109bbcb6289df75a0b058dc09a93921a78706b6
+    image: ghcr.io/windmill-labs/windmill:1.923.0@sha256:5dfb9f27efffa778bdfa588d7e28e306761eafd41828a5bc358b32beef37bf98
     restart: unless-stopped
     environment:
       DATABASE_URL: ${DATABASE_URL}
