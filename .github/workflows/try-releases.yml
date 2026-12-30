@@ -50,7 +50,7 @@ jobs:
 
       - name: Find the apps that need a release
         id: check
-        run: node tools/store-release/cli.mjs check
+        run: node tools/store-release/cli.mjs check --tried
 
       - name: Build the releases
         run: node tools/store-release/cli.mjs build "$RUNNER_TEMP/built"

@@ -7,7 +7,7 @@ import { test } from "node:test";
 
 import { generate, parseConfig } from "./blueprint.mjs";
 import { message, plan, repository } from "./fixtures.mjs";
-import { check, readRelease, sign } from "./release.mjs";
+import { check, readRelease, sign, storeProblems } from "./release.mjs";
 
 const IMAGE = `busybox:1@sha256:${"a".repeat(64)}`;
 const COMPOSE = `services:
@@ -207,6 +207,37 @@ test("a plan says everything the panel needs", (t) => {
   repo.template(ID, COMPOSE, CONFIG, plan());
   rmSync(join(repo.root, "releases", ID, "check.sh"));
   assert.match(check(repo)[0].problems.join(), /check\.sh is missing/);
+});
+
+test("the Store shows what has a release or a line in unsigned.json", (t) => {
+  const repo = repository(t);
+  const list = (...ids) => repo.write("releases/unsigned.json", ids);
+  const refused = (...expected) => {
+    const problems = storeProblems(repo.root);
+    assert.equal(problems.length, expected.length, problems.join("\n"));
+    expected.forEach((pattern, i) => assert.match(problems[i], pattern));
+  };
+  repo.template(ID, COMPOSE, CONFIG, plan(), "exit 1\n", { name: "Default" });
+  repo.write("templates/app/meta.json", { name: "Äpp!" });
+  repo.write("templates/other/meta.json", { name: "Other" });
+  repo.write("templates/other/default/meta.json", { name: "Default" });
+  assert.throws(() => storeProblems(repo.root), /unsigned\.json/);
+  repo.write("releases/unsigned.json", {});
+  refused(/must be a list/);
+  list();
+  refused(/^other\/default: .*add releases\/other\/default\/plan\.json/);
+  list("other/default");
+  refused();
+  list("app/default", "other/default");
+  refused();
+  repo.publish();
+  refused(/remove "app\/default": it has a release/);
+  list("gone/default", "other/default", "other/default");
+  refused(/remove "gone\/default": there is no such variant/, /remove "other\/default": it is there twice/);
+  list("other/default");
+  repo.write("templates/app/meta.json", { name: "App (formerly Thing)" });
+  repo.write("templates/other/default/meta.json", { name: "Lite" });
+  refused(/^templates\/app\/meta\.json: .*gives the address "app-formerly-thing": change the name/, /^templates\/other\/default\/meta\.json: .*"lite"/);
 });
 
 test("the command line", (t) => {

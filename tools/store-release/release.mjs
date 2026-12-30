@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { createHash, createPrivateKey, createPublicKey, randomUUID, sign as ed25519Sign, verify as ed25519Verify } from "node:crypto";
 import { cpSync, existsSync, globSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { basename, dirname, join } from "node:path";
 
 import { parseConfig } from "./blueprint.mjs";
 
@@ -238,6 +238,41 @@ export function check({ root = ROOT, keys = KEYS } = {}) {
     }
     return result;
   });
+}
+
+// The address the catalog service gives a template or variant: it comes from the name, not from the folder.
+const slug = (name) =>
+  name
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+// The Store shows a variant once it has a release, or when releases/unsigned.json lists it.
+export function storeProblems(root = ROOT) {
+  const unsigned = json(join(root, "releases/unsigned.json"));
+  if (!Array.isArray(unsigned) || !unsigned.every((id) => typeof id === "string")) return ["releases/unsigned.json must be a list of <template>/<variant>"];
+  const folders = (pattern) => globSync(pattern, { cwd: join(root, "templates") }).map((file) => dirname(file).replaceAll("\\", "/")).sort();
+  const variants = folders("*/*/meta.json");
+  const plans = managed(root);
+  const problems = [];
+  for (const folder of [...folders("*/meta.json"), ...variants]) {
+    const { name } = json(join(root, "templates", folder, "meta.json"));
+    const found = slug(String(name));
+    if (found !== basename(folder))
+      problems.push(`templates/${folder}/meta.json: the name "${name}" gives the address "${found}": change the name, or rename the folder to "${found}"`);
+  }
+  for (const id of variants)
+    if (!plans.includes(id) && !unsigned.includes(id))
+      problems.push(`${id}: the Store would never show it: add releases/${id}/plan.json, or its line in releases/unsigned.json if it cannot be managed`);
+  for (const [i, id] of unsigned.entries()) {
+    const remove = `releases/unsigned.json: remove "${id}"`;
+    if (unsigned.indexOf(id) !== i) problems.push(`${remove}: it is there twice`);
+    else if (!variants.includes(id)) problems.push(`${remove}: there is no such variant`);
+    else if (globSync(`releases/${id}/*/release.json`, { cwd: root }).length) problems.push(`${remove}: it has a release`);
+  }
+  return problems;
 }
 
 // Writes <out>/<template>/<variant>/<n>/ for every variant that needs a release. `sign` dates them.

@@ -2,11 +2,12 @@ import { appendFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-import { build, built, check, readRelease, sign } from "./release.mjs";
+import { build, built, check, readRelease, sign, storeProblems } from "./release.mjs";
 import { testBuilt } from "./upgrade-test.mjs";
 
 const USAGE = `usage: node tools/store-release/cli.mjs <command>
-  check                verify every published release and say which apps need a new one
+  check [--tried]      verify every published release and say which apps need a new one;
+                       --tried skips what the Store shows, for a copy without the other plan.json files
   build <dir>          write the releases that are needed to <dir>, unsigned
   upgrade-test [<dir> [<i>/<n>]]
                        test the releases in <dir> (part i of n), or the ones that are needed now
@@ -31,7 +32,9 @@ function report(results) {
 async function main() {
   if (command === "check") {
     const results = check();
-    if (!report(results)) return false;
+    const store = directory === "--tried" ? [] : storeProblems();
+    for (const problem of store) console.log(`refused: ${problem}`);
+    if (!report(results) || store.length) return false;
     const needed = results.filter(({ next }) => next).length;
     const jobs = Math.min(needed, JOBS);
     const parts = Array.from({ length: jobs }, (_, i) => `${i + 1}/${jobs}`);
