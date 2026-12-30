@@ -1,8 +1,15 @@
 {
-  "version": "0.167.12",
+  "version": "0.167.32",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Infisical now has a completely new look, and the old one is gone. Your secrets, projects, addresses and API keys stay the same. Take a few minutes to find your way around the new menus before you work on something urgent.",
+    "it": "Infisical ha un aspetto completamente nuovo e quello vecchio non c'è più. Segreti, progetti, indirizzi e chiavi API restano gli stessi. Prenditi qualche minuto per orientarti nei nuovi menu prima di lavorare a qualcosa di urgente.",
+    "es": "Infisical tiene un aspecto completamente nuevo y el anterior ya no existe. Tus secretos, proyectos, direcciones y claves de API siguen igual. Tómate unos minutos para conocer los nuevos menús antes de trabajar en algo urgente.",
+    "de": "Infisical sieht jetzt ganz anders aus, und die alte Oberfläche gibt es nicht mehr. Deine Geheimnisse, Projekte, Adressen und API-Schlüssel bleiben gleich. Nimm dir ein paar Minuten für die neuen Menüs, bevor du an etwas Dringendem arbeitest.",
+    "fr": "Infisical a une toute nouvelle apparence et l'ancienne n'existe plus. Vos secrets, projets, adresses et clés d'API restent les mêmes. Prenez quelques minutes pour découvrir les nouveaux menus avant de travailler sur quelque chose d'urgent.",
+    "pt-BR": "O Infisical está com um visual totalmente novo, e o antigo não existe mais. Seus segredos, projetos, endereços e chaves de API continuam iguais. Reserve alguns minutos para conhecer os novos menus antes de trabalhar em algo urgente."
+  },
   "steps": { "before": [], "after": [] }
 }

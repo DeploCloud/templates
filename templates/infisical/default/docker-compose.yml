@@ -1,6 +1,6 @@
 services:
   infisical:
-    image: infisical/infisical:v0.167.12@sha256:f76165b80113fa55952ff683689825ab7c1d1d8237b72247c39171cfe9ba60e9
+    image: infisical/infisical:v0.167.32@sha256:d557edb65d346e072f7ce5e75692a60482438dd9d11b9398c3d6be6c5c470336
     restart: unless-stopped
     expose:
       - 8080
