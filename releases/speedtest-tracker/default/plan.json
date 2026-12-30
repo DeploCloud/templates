@@ -1,8 +1,15 @@
 {
-  "version": "1.16.2",
+  "version": "1.19.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If a dashboard or widget shows your latest result, check it: the old address /api/speedtest/latest now fails for 15 minutes of every hour, and a later version will remove it. Change it to /api/v1/results/latest and give it an API token, which you create in Speedtest Tracker. If you use no dashboard, there is nothing to do.",
+    "it": "Se una dashboard o un widget mostra il tuo ultimo risultato, controllalo: il vecchio indirizzo /api/speedtest/latest ora non risponde per 15 minuti ogni ora e una versione futura lo toglierà. Sostituiscilo con /api/v1/results/latest e aggiungi un token API, che crei in Speedtest Tracker. Se non usi dashboard, non devi fare nulla.",
+    "es": "Si un panel o un widget muestra tu último resultado, revísalo: la dirección antigua /api/speedtest/latest ahora falla durante 15 minutos de cada hora y una versión futura la eliminará. Cámbiala por /api/v1/results/latest y añade un token de API, que creas en Speedtest Tracker. Si no usas ningún panel, no tienes que hacer nada.",
+    "de": "Wenn ein Dashboard oder Widget dein letztes Ergebnis anzeigt, sieh es dir an: Die alte Adresse /api/speedtest/latest fällt jetzt in jeder Stunde 15 Minuten lang aus und verschwindet in einer späteren Version. Ersetze sie durch /api/v1/results/latest und trage dort ein API-Token ein, das du in Speedtest Tracker erstellst. Ohne Dashboard musst du nichts tun.",
+    "fr": "Si un tableau de bord ou un widget affiche votre dernier résultat, vérifiez-le : l'ancienne adresse /api/speedtest/latest ne répond plus pendant 15 minutes chaque heure, et une prochaine version la supprimera. Remplacez-la par /api/v1/results/latest et ajoutez un jeton d'API, à créer dans Speedtest Tracker. Sans tableau de bord, vous n'avez rien à faire.",
+    "pt-BR": "Se um painel ou widget mostra o seu último resultado, confira: o endereço antigo /api/speedtest/latest agora falha por 15 minutos a cada hora, e uma versão futura vai removê-lo. Troque por /api/v1/results/latest e adicione um token de API, que você cria no Speedtest Tracker. Se você não usa nenhum painel, não precisa fazer nada."
+  },
   "steps": { "before": [], "after": [] }
 }

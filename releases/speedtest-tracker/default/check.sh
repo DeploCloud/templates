@@ -1,5 +1,6 @@
 #!/bin/sh
 # A speed test the app runs with a token of the administrator, against the servers of Ookla, and its result.
+# And the token of an InfluxDB server, which newer versions encrypt.
 set -eu
 url=$2
 box=$3-speedtest-tracker-1
@@ -7,6 +8,9 @@ api() {
   path=$1
   shift
   curl -fsS -m 60 -H "Host: app.example.com" -H "Accept: application/json" -H "Authorization: Bearer Kept-by-Deplo-2026" "$url/api/v1/$path" "$@"
+}
+console() {
+  docker exec -w /app/www "$box" s6-setuidgid abc php -r 'require "vendor/autoload.php"; (require "bootstrap/app.php")->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap(); '"$1"
 }
 for _ in $(seq 60); do
   curl -fsS -m 10 -H "Host: app.example.com" "$url/api/healthcheck" -o /dev/null 2>/dev/null && break
@@ -32,7 +36,8 @@ if "redirect" not in answer["components"][0]["effects"]: sys.exit("the administr
 case $1 in
 seed)
   # A token is shown once, in a page only a browser can drive: the console of the app makes one with a known value.
-  docker exec -w /app/www "$box" s6-setuidgid abc php -r 'require "vendor/autoload.php"; (require "bootstrap/app.php")->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap(); App\Models\User::where("email", getenv("ADMIN_EMAIL"))->firstOrFail()->tokens()->create(["name" => "Kept token", "token" => hash("sha256", "Kept-by-Deplo-2026"), "abilities" => ["results:read", "speedtests:run"]]);' >/dev/null
+  console 'App\Models\User::where("email", getenv("ADMIN_EMAIL"))->firstOrFail()->tokens()->create(["name" => "Kept token", "token" => hash("sha256", "Kept-by-Deplo-2026"), "abilities" => ["results:read", "speedtests:run"]]);
+    $settings = app(App\Settings\DataIntegrationSettings::class); $settings->influxdb_v2_token = "kept-secret"; $settings->save();' >/dev/null
   for _ in 1 2; do
     id=$(api speedtests/run -X POST | jq -re .data.id)
     status=
@@ -47,5 +52,6 @@ seed)
   ;;
 verify)
   api results | jq -e '.data | any(.status == "completed" and .download > 0 and .upload > 0 and .ping > 0)' >/dev/null || { echo "the result of the speed test is gone" >&2; exit 1; }
+  [ "$(console 'echo app(App\Settings\DataIntegrationSettings::class)->influxdb_v2_token;')" = kept-secret ] || { echo "the token of InfluxDB is gone" >&2; exit 1; }
   ;;
 esac
