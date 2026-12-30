@@ -1,6 +1,6 @@
 services:
   ackee:
-    image: electerious/ackee:3.7.2@sha256:4b4cad27a032a1eb06b33106098a620c8155677ddb641af16c052b5b5a63de08
+    image: electerious/ackee:3.7.3@sha256:8cbd8cbdec5294fd9d6648d8e1acab37e7024a7ce50c8a0ac03e15b4d690cf3f
     restart: unless-stopped
     expose:
       - 3000
