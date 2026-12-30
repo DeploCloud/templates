@@ -1,6 +1,6 @@
 services:
   ente-museum:
-    image: ghcr.io/ente/server:c2e571c599222ef6f8349dcc638bf23e0d885e21@sha256:f8c33e9bc1d5b7079dcda51522dd9f4fb28d93bef8655d95be54a978acc43408
+    image: ghcr.io/ente/server:0ff1d2c49460a197e041035aceab44a4a1b1a132@sha256:a6017ea58c2499bc0c5818d368093e1e8e68fcc8c261c6c49cdcc981a03996e4
     restart: unless-stopped
     expose:
       - 8080
@@ -38,7 +38,7 @@ services:
         condition: service_healthy
 
   ente-web:
-    image: ghcr.io/ente/web:ce7e41f9f91a5de65f80663331f0ab00737f18cd@sha256:01d8dfb3495d69d7d32ed962866307e4ae05a8d4ea55b4411afdc0d342f12c16
+    image: ghcr.io/ente/web:57ff85529dafac5aafb5b7053a63bd4aff08eda5@sha256:a8b8e56656658031b9768bced5eac842dee40c5e12c9827b739640fb6387eda5
     restart: unless-stopped
     expose:
       - 3000
