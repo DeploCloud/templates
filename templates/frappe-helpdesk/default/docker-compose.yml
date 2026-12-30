@@ -1,6 +1,6 @@
 services:
   frappe-helpdesk:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     command:
       - nginx-entrypoint.sh
@@ -24,7 +24,7 @@ services:
       - frappe-helpdesk-websocket
 
   frappe-helpdesk-backend:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     environment:
       FORWARDED_ALLOW_IPS: "*"
@@ -36,7 +36,7 @@ services:
         condition: service_completed_successfully
 
   frappe-helpdesk-configurator:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: "no"
     entrypoint:
       - bash
@@ -50,6 +50,8 @@ services:
         bench set-config -g redis_queue "redis://$$REDIS_QUEUE";
         bench set-config -g redis_socketio "redis://$$REDIS_QUEUE";
         bench set-config -gp socketio_port $$SOCKETIO_PORT;
+        bench set-config -g webserver_host frappe-helpdesk-backend;
+        bench set-config -gp webserver_port 8000;
         bench set-config -g chromium_path /usr/lib/chromium/chromium-headless-shell;
     environment:
       DB_HOST: frappe-helpdesk-db
@@ -69,7 +71,7 @@ services:
         condition: service_healthy
 
   frappe-helpdesk-create-site:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: "no"
     entrypoint:
       - bash
@@ -98,7 +100,7 @@ services:
         condition: service_completed_successfully
 
   frappe-helpdesk-websocket:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     command:
       - node
@@ -114,7 +116,7 @@ services:
         condition: service_completed_successfully
 
   frappe-helpdesk-queue-short:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     command:
       - bench
@@ -132,7 +134,7 @@ services:
         condition: service_completed_successfully
 
   frappe-helpdesk-queue-long:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     command:
       - bench
@@ -150,7 +152,7 @@ services:
         condition: service_completed_successfully
 
   frappe-helpdesk-scheduler:
-    image: ghcr.io/frappe/helpdesk:v16.3.0@sha256:e05c8ed3cae16486d242c8bafba7d1ddeaedf1b57efca8f27c7b95914aa2531c
+    image: ghcr.io/frappe/helpdesk:v16.4.0@sha256:73c99c57b0c9d82624b9153b4cfa4ef322b78ff66f01ef86de20f8292327ad26
     restart: unless-stopped
     command:
       - bench
