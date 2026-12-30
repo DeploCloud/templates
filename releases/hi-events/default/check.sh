@@ -1,6 +1,6 @@
 #!/bin/sh
-# An account and its organizer with an event, its cover picture and a ticket whose name holds the picture's checksum,
-# through the app's own API.
+# An account and its organizer with an event, its cover picture, a ticket whose name holds the picture's checksum and
+# somebody who has one, through the app's own API.
 set -eu
 url=$2
 picture=$(mktemp)
@@ -30,11 +30,14 @@ open(sys.argv[1], "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(
   api "events/$event/images" -F "image=@$picture;filename=kept.png;type=image/png" -F type=EVENT_COVER >/dev/null
   category=$(api "events/$event/product-categories" | jq -re '.data[0].id')
   json "events/$event/products" --data "{\"title\": \"Kept ticket $(sum)\", \"type\": \"PAID\", \"product_type\": \"TICKET\", \"product_category_id\": $category, \"prices\": [{\"price\": 7}]}" >/dev/null
+  product=$(api "events/$event/products" | jq -ce '.data[0] | {product_id: .id, product_price_id: .prices[0].id}')
+  json "events/$event/attendees" --data "$(echo "$product" | jq -c '. + {email: "guest@example.com", first_name: "Kept", last_name: "Guest", amount_paid: 7, send_confirmation_email: false, locale: "en"}')" >/dev/null
   ;;
 verify)
   login
   event=$(api events | jq -re '.data[] | select(.title == "Kept event") | .id') || { echo "the event is gone" >&2; exit 1; }
   sum=$(sum)
   api "events/$event/products" | jq -e --arg title "Kept ticket $sum" 'any(.data[]; .title == $title)' >/dev/null || { echo "the ticket is gone, or the event's picture is not the same" >&2; exit 1; }
+  api "events/$event/attendees" | jq -e 'any(.data[]; .email == "guest@example.com" and .last_name == "Guest")' >/dev/null || { echo "the attendee is gone" >&2; exit 1; }
   ;;
 esac
