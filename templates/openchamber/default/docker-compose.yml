@@ -1,6 +1,6 @@
 services:
   openchamber:
-    image: ghcr.io/openchamber/openchamber:2.11.0@sha256:2f7282b7e4b811482d9a8be6e95a1377078bc13bb6764e0fcd227d322ce8fc4f
+    image: ghcr.io/openchamber/openchamber:2.12.1@sha256:1b8f5fd146ac1975e59de27015db399c8b888095a9f934023f8283fa488a6762
     restart: unless-stopped
     expose:
       - 3000
@@ -22,7 +22,7 @@ services:
 
   # The image has no .agents folder, so its volume starts root-owned, but OpenChamber runs as uid 1000.
   openchamber-init:
-    image: ghcr.io/openchamber/openchamber:2.11.0@sha256:2f7282b7e4b811482d9a8be6e95a1377078bc13bb6764e0fcd227d322ce8fc4f
+    image: ghcr.io/openchamber/openchamber:2.12.1@sha256:1b8f5fd146ac1975e59de27015db399c8b888095a9f934023f8283fa488a6762
     restart: "no"
     user: "0:0"
     entrypoint: ["chown", "1000:1000", "/home/openchamber/.agents"]
