@@ -1,6 +1,6 @@
 services:
   saleor:
-    image: ghcr.io/saleor/saleor:3.23.50@sha256:354ab37a71b81b301f985b4c84cd36d75c3e446ec7f2db36b5b1a6d7da5bd616
+    image: ghcr.io/saleor/saleor:3.23.56@sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056
     restart: unless-stopped
     command: ["sh", "/saleor-entrypoint.sh", "api"]
     expose:
@@ -35,7 +35,7 @@ services:
         condition: service_healthy
 
   saleor-worker:
-    image: ghcr.io/saleor/saleor:3.23.50@sha256:354ab37a71b81b301f985b4c84cd36d75c3e446ec7f2db36b5b1a6d7da5bd616
+    image: ghcr.io/saleor/saleor:3.23.56@sha256:17896fcbc27764150c6a881a67ec9d657ac332a6d319a5f7e6a7924a5d0a5056
     restart: unless-stopped
     command: ["sh", "/saleor-entrypoint.sh", "worker"]
     environment:
@@ -58,7 +58,7 @@ services:
         condition: service_healthy
 
   saleor-dashboard:
-    image: ghcr.io/saleor/saleor-dashboard:3.23.45@sha256:4b4ba6be92682d110257725ca4995d2dc66b949ae20d15ea5f9fbc1a413a711c
+    image: ghcr.io/saleor/saleor-dashboard:3.23.47@sha256:19eb2f6bb231e5dea4c60efd6562a7c9bf53cfbfcf0b894ea0ee83e935624c74
     restart: unless-stopped
     expose:
       - 80
