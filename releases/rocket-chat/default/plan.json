@@ -3,6 +3,13 @@
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": true,
-  "message": null,
+  "message": {
+    "en": "This update closes a hole that let a signed-in user read another user's private data, including the codes used for sign-in in two steps. After it, administrators should turn two-factor authentication off and on again in their account, and anyone who connected other apps should connect them again.",
+    "it": "Questo aggiornamento chiude una falla che permetteva a un utente di leggere i dati privati di un altro, compresi i codici dell'accesso in due passaggi. Dopo, gli amministratori dovrebbero disattivare e riattivare l'autenticazione a due fattori nel proprio account, e chi ha collegato altre app dovrebbe ricollegarle.",
+    "es": "Esta actualización cierra un fallo que permitía a un usuario leer los datos privados de otro, incluidos los códigos del inicio de sesión en dos pasos. Después, los administradores deberían desactivar y volver a activar la autenticación de dos factores en su cuenta, y quien haya conectado otras apps debería volver a conectarlas.",
+    "de": "Dieses Update schließt eine Lücke, durch die ein angemeldeter Nutzer private Daten anderer lesen konnte, auch die Codes für die Anmeldung in zwei Schritten. Danach sollten Administratoren die Zwei-Faktor-Authentifizierung in ihrem Konto aus- und wieder einschalten. Wer andere Apps verbunden hat, sollte sie neu verbinden.",
+    "fr": "Cette mise à jour corrige une faille qui permettait à un utilisateur de lire les données privées d'un autre, y compris les codes de la connexion en deux étapes. Ensuite, les administrateurs devraient désactiver puis réactiver l'authentification à deux facteurs dans leur compte, et ceux qui ont relié d'autres apps devraient les relier de nouveau.",
+    "pt-BR": "Esta atualização corrige uma falha que permitia a um usuário ler os dados privados de outro, incluindo os códigos do login em duas etapas. Depois dela, os administradores devem desativar e ativar de novo a autenticação de dois fatores na própria conta, e quem conectou outros apps deve conectá-los novamente."
+  },
   "steps": { "before": [], "after": [] }
 }

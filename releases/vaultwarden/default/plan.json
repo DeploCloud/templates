@@ -3,6 +3,13 @@
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": true,
-  "message": null,
+  "message": {
+    "en": "Your passwords and accounts stay as they are. Keep your Bitwarden apps and browser extensions up to date: accounts created after this update only work with version 2026.10.1 or newer.",
+    "it": "Password e account restano come sono. Tieni aggiornate le app Bitwarden e le estensioni del browser: gli account creati dopo questo aggiornamento funzionano solo con la versione 2026.10.1 o successiva.",
+    "es": "Tus contraseñas y cuentas se quedan como están. Mantén actualizadas las apps de Bitwarden y las extensiones del navegador: las cuentas creadas después de esta actualización solo funcionan con la versión 2026.10.1 o posterior.",
+    "de": "Deine Passwörter und Konten bleiben, wie sie sind. Halte deine Bitwarden-Apps und Browser-Erweiterungen aktuell: Konten, die nach diesem Update erstellt werden, funktionieren nur mit Version 2026.10.1 oder neuer.",
+    "fr": "Vos mots de passe et vos comptes restent tels quels. Gardez à jour vos applications Bitwarden et vos extensions de navigateur : les comptes créés après cette mise à jour ne fonctionnent qu'avec la version 2026.10.1 ou une version plus récente.",
+    "pt-BR": "Suas senhas e contas continuam como estão. Mantenha atualizados os apps do Bitwarden e as extensões do navegador: contas criadas depois desta atualização só funcionam com a versão 2026.10.1 ou mais recente."
+  },
   "steps": { "before": [], "after": [] }
 }
