@@ -33,7 +33,9 @@ seed)
 verify)
   login keeper@example.com Kept-by-Deplo-2026 || { echo "cannot log in" >&2; exit 1; }
   ticket=$(find "HD%20Ticket" subject "Kept ticket" | jq -re '.name') || { echo "the ticket is gone" >&2; exit 1; }
-  find Comment reference_name "$ticket" | jq -e '.content | contains("Kept comment")' >/dev/null || { echo "its comment is gone" >&2; exit 1; }
+  # The file it was sent is written down as a comment too.
+  comments=$(api resource/Comment -G --data-urlencode "filters=[[\"reference_name\",\"=\",\"$ticket\"]]" --data-urlencode 'fields=["*"]')
+  echo "$comments" | jq -e 'any(.data[]; .comment_type == "Comment" and (.content | contains("Kept comment")))' >/dev/null || { echo "its comment is gone: $comments" >&2; exit 1; }
   path=$(find File file_name kept.txt | jq -re .file_url) || { echo "the file is not listed" >&2; exit 1; }
   [ "$(curl -fsS -m 30 -b "$jar" "$url$path")" = "Kept file" ] || { echo "the file is gone" >&2; exit 1; }
   find "HD%20Article" title "Kept article" | jq -e '.content | contains("Kept text")' >/dev/null || { echo "the article is gone" >&2; exit 1; }
