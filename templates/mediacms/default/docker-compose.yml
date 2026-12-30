@@ -1,6 +1,6 @@
 services:
   mediacms:
-    image: mediacms/mediacms:latest@sha256:4f5d8fdf7028316f89c8a3ec227e3bc80c32902cf379093eed721e8d6749b3e0
+    image: mediacms/mediacms:latest@sha256:d1ed0321cb9d940a5a57caa02f6d66fd343383a6ef785453d313ed092918db65
     restart: unless-stopped
     expose:
       - 80
