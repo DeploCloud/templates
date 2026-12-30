@@ -1,7 +1,8 @@
 services:
   twenty-server:
-    image: twentycrm/twenty:v2.51.0@sha256:91793759486e63768b28cc7bebe6c06d73f5a604cdb8cc7d7b54f862542714be
+    image: twentycrm/twenty:v2.77.0@sha256:a41e681d7ecc958840122b70c026d0e2708f82680a6c8ca509418a44cb585765
     restart: unless-stopped
+    stop_grace_period: 120s
     expose:
       - 3000
     environment:
@@ -28,7 +29,7 @@ services:
       retries: 20
 
   twenty-worker:
-    image: twentycrm/twenty:v2.51.0@sha256:91793759486e63768b28cc7bebe6c06d73f5a604cdb8cc7d7b54f862542714be
+    image: twentycrm/twenty:v2.77.0@sha256:a41e681d7ecc958840122b70c026d0e2708f82680a6c8ca509418a44cb585765
     restart: unless-stopped
     command: ["yarn", "worker:prod"]
     environment:

@@ -35,6 +35,8 @@ seed)
     -F 'map={"0": ["variables.file"]}' -F "0=@$file;type=image/png;filename=kept.png" >/dev/null
   ;;
 verify)
+  # The app starts even when its own migration fails, and only writes it in its log.
+  ! docker logs "$3-twenty-server-1" 2>&1 | grep "Upgrade completed with errors" >&2 || exit 1
   login
   ask graphql '{ companies(filter: {name: {eq: "Kept company"}}) { edges { node { name } } } }' | jq -e '.data.companies.edges | length == 1' >/dev/null || { echo "the company is gone" >&2; exit 1; }
   workspace=$(ask metadata '{ currentUser { currentWorkspace { displayName logo } } }' | jq -ce .data.currentUser.currentWorkspace)

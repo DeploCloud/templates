@@ -1,8 +1,15 @@
 {
-  "version": "2.51.0",
+  "version": "2.77.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "This is a big update and Twenty can take several minutes to start again. Your contacts, companies and notes stay. If you connected other programs to Twenty, or sign in with Microsoft, check that they still work after the update.",
+    "it": "È un aggiornamento grande e Twenty può impiegare diversi minuti a ripartire. Contatti, aziende e note restano. Se hai collegato altri programmi a Twenty, o accedi con Microsoft, dopo l'aggiornamento controlla che funzionino ancora.",
+    "es": "Es una actualización grande y Twenty puede tardar varios minutos en volver a arrancar. Tus contactos, empresas y notas se conservan. Si conectaste otros programas a Twenty, o inicias sesión con Microsoft, comprueba después que siguen funcionando.",
+    "de": "Das ist ein großes Update, und Twenty braucht danach vielleicht mehrere Minuten zum Starten. Deine Kontakte, Firmen und Notizen bleiben erhalten. Wenn du andere Programme mit Twenty verbunden hast oder dich mit Microsoft anmeldest, prüfe nach dem Update, ob das noch funktioniert.",
+    "fr": "C'est une grosse mise à jour et Twenty peut mettre plusieurs minutes à redémarrer. Vos contacts, entreprises et notes sont conservés. Si vous avez relié d'autres programmes à Twenty, ou si vous vous connectez avec Microsoft, vérifiez ensuite que tout fonctionne encore.",
+    "pt-BR": "É uma atualização grande e o Twenty pode levar vários minutos para voltar. Seus contatos, empresas e notas continuam lá. Se você conectou outros programas ao Twenty, ou entra com a Microsoft, confira depois se tudo continua funcionando."
+  },
   "steps": { "before": [], "after": [] }
 }
