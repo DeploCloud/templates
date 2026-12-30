@@ -1,6 +1,6 @@
 services:
   firecrawl:
-    image: ghcr.io/firecrawl/firecrawl:2.11.797@sha256:18c21311046714ca1e8e52d216cec91564eeb0c9dc36e5cda984b1be6c81107b
+    image: ghcr.io/firecrawl/firecrawl:2.11.993@sha256:91ee3e6e5703ac035da3dc5d7c7f4d92d6dd46c830cf8f82e042990caff32e6e
     restart: unless-stopped
     expose:
       - 3002
