@@ -1,8 +1,15 @@
 {
-  "version": "3.8.0",
+  "version": "4.0.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "This is a big update of Homelable with new ways to import your devices and a new round view of your map. Your maps stay as they are. You do not have to change anything.",
+    "it": "Questo è un grande aggiornamento di Homelable, con nuovi modi per importare i dispositivi e una nuova vista circolare della mappa. Le tue mappe restano come sono. Non devi cambiare nulla.",
+    "es": "Esta es una gran actualización de Homelable, con nuevas formas de importar tus dispositivos y una nueva vista circular del mapa. Tus mapas se quedan como están. No tienes que cambiar nada.",
+    "de": "Das ist ein großes Update von Homelable mit neuen Wegen, deine Geräte zu importieren, und einer neuen runden Ansicht deiner Karte. Deine Karten bleiben, wie sie sind. Du musst nichts ändern.",
+    "fr": "C'est une grande mise à jour de Homelable, avec de nouvelles façons d'importer vos appareils et une nouvelle vue circulaire de votre carte. Vos cartes restent telles quelles. Vous n'avez rien à changer.",
+    "pt-BR": "Esta é uma grande atualização do Homelable, com novas formas de importar seus dispositivos e uma nova visão circular do mapa. Seus mapas continuam como estão. Você não precisa mudar nada."
+  },
   "steps": { "before": [], "after": [] }
 }
