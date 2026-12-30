@@ -44,7 +44,8 @@ services:
     volumes:
       - uptrace-clickhouse-data:/var/lib/clickhouse
     healthcheck:
-      test: ["CMD", "wget", "--spider", "-q", "localhost:8123/ping"]
+      # On the first start a temporary server answers too, before the database exists: wait for the real one.
+      test: ["CMD-SHELL", "grep -q clickhouse /proc/1/comm && wget --spider -q localhost:8123/ping"]
       interval: 5s
       timeout: 5s
       retries: 30
