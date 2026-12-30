@@ -1,6 +1,6 @@
 services:
   budibase:
-    image: budibase/budibase:v4.0.1@sha256:aa6254657857973841f5ada454dca7f05d518f0c8a48ba73b056556fd4728343
+    image: budibase/budibase:v4.6.0@sha256:5427faba683ecaa4a7dca5546d866292bf45ef53bc9011565b36d3c283ef0a4a
     restart: unless-stopped
     expose:
       - 80
