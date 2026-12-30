@@ -1,8 +1,15 @@
 {
-  "version": "4.20.3",
+  "version": "4.21.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If your team answers customers from Slack, open Super Admin > Settings > Slack before you update and add the signing secret, which you find in your Slack app under Basic Information. Without it, replies written in Slack no longer reach your customers. If you use Facebook Messenger, check in Super Admin > Settings > Messenger that the app secret is filled in too.",
+    "it": "Se il tuo team risponde ai clienti da Slack, prima di aggiornare apri Super Admin > Settings > Slack e aggiungi il signing secret, che trovi nella tua app Slack in Basic Information. Senza, le risposte scritte in Slack non arrivano più ai clienti. Se usi Facebook Messenger, controlla in Super Admin > Settings > Messenger che anche l'app secret sia compilato.",
+    "es": "Si tu equipo responde a los clientes desde Slack, antes de actualizar abre Super Admin > Settings > Slack y añade el signing secret, que encuentras en tu app de Slack en Basic Information. Sin él, las respuestas escritas en Slack ya no llegan a tus clientes. Si usas Facebook Messenger, comprueba en Super Admin > Settings > Messenger que el app secret también esté rellenado.",
+    "de": "Wenn dein Team Kunden aus Slack heraus antwortet, öffne vor dem Update Super Admin > Settings > Slack und trage das Signing Secret ein. Du findest es in deiner Slack-App unter Basic Information. Ohne diesen Wert kommen in Slack geschriebene Antworten nicht mehr bei deinen Kunden an. Wenn du Facebook Messenger nutzt, prüfe unter Super Admin > Settings > Messenger, ob auch das App Secret eingetragen ist.",
+    "fr": "Si votre équipe répond aux clients depuis Slack, ouvrez Super Admin > Settings > Slack avant la mise à jour et ajoutez le signing secret, que vous trouvez dans votre app Slack sous Basic Information. Sans lui, les réponses écrites dans Slack n'arrivent plus à vos clients. Si vous utilisez Facebook Messenger, vérifiez aussi dans Super Admin > Settings > Messenger que l'app secret est rempli.",
+    "pt-BR": "Se a sua equipe responde aos clientes pelo Slack, antes de atualizar abra Super Admin > Settings > Slack e adicione o signing secret, que fica no seu app do Slack em Basic Information. Sem ele, as respostas escritas no Slack não chegam mais aos clientes. Se você usa o Facebook Messenger, confira em Super Admin > Settings > Messenger se o app secret também está preenchido."
+  },
   "steps": { "before": [], "after": [] }
 }
