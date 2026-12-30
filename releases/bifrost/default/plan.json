@@ -1,8 +1,15 @@
 {
-  "version": "2.9.2",
+  "version": "2.10.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "This update changes how Bifrost passes on some AI answers, such as the reasoning of Claude models and the input of custom tools. Your data and settings stay as they are. After the update, check that the apps connected to Bifrost still work.",
+    "it": "Questo aggiornamento cambia il modo in cui Bifrost trasmette alcune risposte dell'IA, come il ragionamento dei modelli Claude e i dati passati agli strumenti personalizzati. I tuoi dati e le tue impostazioni restano come sono. Dopo l'aggiornamento, controlla che le app collegate a Bifrost funzionino ancora.",
+    "es": "Esta actualización cambia la forma en que Bifrost transmite algunas respuestas de la IA, como el razonamiento de los modelos Claude y los datos que reciben las herramientas personalizadas. Tus datos y tu configuración no cambian. Después de la actualización, comprueba que las aplicaciones conectadas a Bifrost siguen funcionando.",
+    "de": "Mit diesem Update gibt Bifrost manche KI-Antworten anders weiter, zum Beispiel die Überlegungen von Claude-Modellen und die Eingaben für eigene Werkzeuge. Deine Daten und Einstellungen bleiben, wie sie sind. Prüfe nach dem Update, ob die mit Bifrost verbundenen Apps noch funktionieren.",
+    "fr": "Cette mise à jour change la façon dont Bifrost transmet certaines réponses de l'IA, comme le raisonnement des modèles Claude et les données envoyées aux outils personnalisés. Vos données et vos réglages restent les mêmes. Après la mise à jour, vérifiez que les applications connectées à Bifrost fonctionnent toujours.",
+    "pt-BR": "Esta atualização muda a forma como o Bifrost repassa algumas respostas da IA, como o raciocínio dos modelos Claude e os dados enviados às ferramentas personalizadas. Seus dados e suas configurações continuam como estão. Depois da atualização, confira se os aplicativos conectados ao Bifrost ainda funcionam."
+  },
   "steps": { "before": [], "after": [] }
 }
