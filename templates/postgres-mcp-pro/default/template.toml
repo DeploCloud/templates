@@ -24,6 +24,9 @@ content = """
 	handle @authorized {
 		reverse_proxy postgres-mcp-pro:8000 {
 			flush_interval -1
+			# the server only answers to local names
+			header_up Host localhost:8000
+			header_up -Origin
 		}
 	}
 	handle {

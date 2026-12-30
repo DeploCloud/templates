@@ -1,8 +1,15 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "This update closes security holes in the read-only mode, so a few unusual queries are now refused. Older versions wrote your database password in the logs of this app. If other people can read those logs, change that password.",
+    "it": "Questo aggiornamento chiude falle di sicurezza nella modalità di sola lettura, quindi alcune query insolite ora vengono rifiutate. Le versioni precedenti scrivevano la password del database nei log di questa app. Se altre persone possono leggere quei log, cambia la password.",
+    "es": "Esta actualización cierra fallos de seguridad del modo de solo lectura, por lo que ahora se rechazan algunas consultas poco habituales. Las versiones anteriores escribían la contraseña de tu base de datos en los registros de esta app. Si otras personas pueden leerlos, cambia esa contraseña.",
+    "de": "Dieses Update schließt Sicherheitslücken im Nur-Lesen-Modus. Einige ungewöhnliche Abfragen werden deshalb jetzt abgelehnt. Ältere Versionen haben dein Datenbankpasswort in die Logs dieser App geschrieben. Wenn andere diese Logs lesen können, ändere das Passwort.",
+    "fr": "Cette mise à jour corrige des failles de sécurité du mode lecture seule : quelques requêtes inhabituelles sont donc désormais refusées. Les anciennes versions écrivaient le mot de passe de votre base de données dans les journaux de cette app. Si d'autres personnes peuvent les lire, changez ce mot de passe.",
+    "pt-BR": "Esta atualização corrige falhas de segurança do modo somente leitura, por isso algumas consultas incomuns agora são recusadas. As versões anteriores gravavam a senha do seu banco de dados nos logs deste app. Se outras pessoas podem ler esses logs, troque essa senha."
+  },
   "steps": { "before": [], "after": [] }
 }

@@ -55,4 +55,7 @@ const change = await query(20, "delete from kept");
 if (!change.includes("Error")) fail(`it may change the table: ${change}`);
 process.exit(0);
 JS
+# The stream stays open, so curl ends at its time limit.
+status=$(curl -s -m 5 -o /dev/null -w '%{http_code}' -H "Host: app.example.com" -H "Origin: https://app.example.com" -H "Authorization: Bearer $token" "$url/sse" || true)
+[ "$status" = 200 ] || { echo "it does not answer on its own domain: $status" >&2; exit 1; }
 [ "$(sql "select text from kept")" = "Kept text" ] || { echo "it changed a database it may only read" >&2; exit 1; }
