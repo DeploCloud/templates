@@ -1,6 +1,6 @@
 services:
   wakapi:
-    image: ghcr.io/muety/wakapi:2.19.1@sha256:4f2a2d0a3cc299e73a9ec2298f43e2beb7a3ff99892c04983d505a98cb6ae7df
+    image: ghcr.io/muety/wakapi:2.20.2@sha256:7da3fc20b49d87fb1c56e1f71651f3d5c735204e43585e69476ac01b08e72869
     restart: unless-stopped
     init: true
     expose:
@@ -18,7 +18,8 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
-      start_period: 30s
+      # The first start of 2.20.1 or later rewrites old data before it answers.
+      start_period: 10m
 
 volumes:
   wakapi-data: {}
