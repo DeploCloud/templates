@@ -1,6 +1,6 @@
 services:
   faraday:
-    image: faradaysec/faraday:5.25.4@sha256:9c34b6f1e81c0f25b754d25c87f8358e532a3f668dc9435b530e0ef49d2c8965
+    image: faradaysec/faraday:5.26.2@sha256:b47a67dd3a39d74c488f9eaf075ada351dc1775f40e9f4b3545245bedc3ea4f9
     restart: unless-stopped
     expose:
       - 5985
@@ -27,7 +27,7 @@ services:
         condition: service_healthy
 
   faraday-worker:
-    image: faradaysec/faraday:5.25.4@sha256:9c34b6f1e81c0f25b754d25c87f8358e532a3f668dc9435b530e0ef49d2c8965
+    image: faradaysec/faraday:5.26.2@sha256:b47a67dd3a39d74c488f9eaf075ada351dc1775f40e9f4b3545245bedc3ea4f9
     restart: unless-stopped
     command: ["faraday-worker"]
     volumes:
@@ -38,7 +38,7 @@ services:
 
   # Celery beat scheduler: run exactly one, never scale it.
   faraday-beat:
-    image: faradaysec/faraday:5.25.4@sha256:9c34b6f1e81c0f25b754d25c87f8358e532a3f668dc9435b530e0ef49d2c8965
+    image: faradaysec/faraday:5.26.2@sha256:b47a67dd3a39d74c488f9eaf075ada351dc1775f40e9f4b3545245bedc3ea4f9
     restart: unless-stopped
     command: ["faraday-beat"]
     volumes:

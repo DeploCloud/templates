@@ -1,8 +1,17 @@
 {
-  "version": "5.25.4",
+  "version": "5.26.2",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": false,
   "message": null,
-  "steps": { "before": [], "after": [] }
+  "steps": {
+    "before": [
+      {
+        "service": "faraday",
+        "command": "f=/home/faraday/.faraday/config/server.ini; grep -q '^forwarded_for_index' $f || sed -i '/^\\[faraday_server\\]/a forwarded_for_index = 1' $f; grep -q '^forwarded_for_index' $f",
+        "timeoutSeconds": 60
+      }
+    ],
+    "after": []
+  }
 }
