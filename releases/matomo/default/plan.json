@@ -1,8 +1,13 @@
 {
-  "version": "5.14.2",
+  "version": "5.14.3",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": false,
   "message": null,
-  "steps": { "before": [], "after": [] }
+  "steps": {
+    "before": [],
+    "after": [
+      { "service": "matomo", "command": "set -e; cd /var/www/html; version() { php -r 'require $argv[1]; echo Piwik\\Version::VERSION;' \"$1/core/Version.php\"; }; if php -r 'exit(version_compare($argv[1], $argv[2], \"<\") ? 0 : 1);' \"$(version .)\" \"$(version /usr/src/matomo)\"; then tar cf - -C /usr/src/matomo . | tar xf -; chown -R www-data:www-data .; apache2ctl graceful; if [ -s config/config.ini.php ] && ! grep -q installation_in_progress config/config.ini.php; then su -s /bin/sh www-data -c '/usr/local/bin/php console core:update --yes'; fi; fi", "timeoutSeconds": 900 }
+    ]
+  }
 }
