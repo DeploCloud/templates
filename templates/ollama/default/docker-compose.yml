@@ -1,6 +1,6 @@
 services:
   open-webui:
-    image: ghcr.io/open-webui/open-webui:v0.12.5@sha256:03443b8de6b617da9d900edd09b4bf1cb0ddbfdcba6afb42c548336a0b821ded
+    image: ghcr.io/open-webui/open-webui:v0.14.3@sha256:49abb55aed2a250949a39c37078a997b8ab3df6a4dee1affc3e52f706349d076
     restart: unless-stopped
     expose:
       - 8080
@@ -9,6 +9,8 @@ services:
       OLLAMA_BASE_URL: http://ollama:11434
       ENABLE_OPENAI_API: "false"
       DEFAULT_MODELS: gemma3:1b
+      # The starter model has no tools, so it cannot open an attached file by itself.
+      DEFAULT_MODEL_METADATA: '{"capabilities": {"file_context": true}}'
     volumes:
       - open-webui:/app/backend/data
     depends_on:
