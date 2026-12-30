@@ -1,6 +1,6 @@
 services:
   frappe-hr:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
     # Wait until the site is fully installed, so the address never shows a half-built site.
     entrypoint:
@@ -29,7 +29,7 @@ services:
       - frappe-hr-websocket
 
   frappe-hr-backend:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
     volumes:
       - sites:/home/frappe/frappe-bench/sites
@@ -39,7 +39,7 @@ services:
         condition: service_completed_successfully
 
   frappe-hr-configurator:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: "no"
     entrypoint:
       - bash
@@ -71,7 +71,7 @@ services:
         condition: service_healthy
 
   frappe-hr-create-site:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: "no"
     entrypoint:
       - bash
@@ -101,11 +101,16 @@ services:
         condition: service_completed_successfully
 
   frappe-hr-websocket:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
+    # Only this container may know the backend's port: in the shared settings Frappe would add it to the links in its emails.
     command:
-      - node
-      - /home/frappe/frappe-bench/apps/frappe/socketio.js
+      - bash
+      - -c
+      - >-
+        echo '{"webserver_host": "frappe-hr-backend", "webserver_port": 8000}' > config.json &&
+        node /usr/local/lib/check-backend.js --realtime &&
+        exec node apps/frappe/socketio.js
     volumes:
       - sites:/home/frappe/frappe-bench/sites
       - logs:/home/frappe/frappe-bench/logs
@@ -114,7 +119,7 @@ services:
         condition: service_completed_successfully
 
   frappe-hr-queue-short:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
     command:
       - bench
@@ -129,7 +134,7 @@ services:
         condition: service_completed_successfully
 
   frappe-hr-queue-long:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
     command:
       - bench
@@ -144,7 +149,7 @@ services:
         condition: service_completed_successfully
 
   frappe-hr-scheduler:
-    image: ghcr.io/frappe/hrms:v15.64.13@sha256:096f2c80f51b567fbb56c9b42fd1de545e830356756173dfd04bc26f0a810cdc
+    image: ghcr.io/frappe/hrms:v15.64.14@sha256:6ca5347b0e07043922eb4de4a83a266b1f4edf7f0777e545bf51da90e2302974
     restart: unless-stopped
     command:
       - bench

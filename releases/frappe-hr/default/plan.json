@@ -1,8 +1,11 @@
 {
-  "version": "15.64.13",
+  "version": "15.64.14",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": false,
   "message": null,
-  "steps": { "before": [], "after": [] }
+  "steps": {
+    "before": [],
+    "after": [{ "service": "frappe-hr-backend", "command": "bench --site all migrate", "timeoutSeconds": 1800 }]
+  }
 }
