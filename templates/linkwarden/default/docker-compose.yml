@@ -1,6 +1,6 @@
 services:
   linkwarden:
-    image: ghcr.io/linkwarden/linkwarden:v2.16.3@sha256:0664c28a039bda8ffa6663389e8536b2fc717219e329f85b83faca7efed3b144
+    image: ghcr.io/linkwarden/linkwarden:v2.18.0@sha256:10136c166f73e45e7db677bec1a8051353fff44dbef45875621719464f52da0d
     restart: unless-stopped
     depends_on:
       db:
@@ -12,8 +12,10 @@ services:
       NEXTAUTH_URL: ${NEXTAUTH_URL}
       NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      STORAGE_FOLDER: storage/data
     volumes:
-      - linkwarden-data:/data
+      # The app's own code is in /data: a volume there would keep the old version running.
+      - linkwarden-data:/data/storage
 
   db:
     image: postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea

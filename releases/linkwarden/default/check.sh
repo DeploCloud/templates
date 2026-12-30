@@ -26,6 +26,9 @@ seed)
   printf 'Kept file' | api "archives/$link?format=2" -F "file=@-;filename=kept.pdf;type=application/pdf" >/dev/null
   ;;
 verify)
+  image=$(docker inspect -f '{{.Config.Image}}' "$3-linkwarden-1")
+  runs=$(docker exec "$3-linkwarden-1" node -p 'require("/data/apps/web/package.json").version')
+  case $image in *":$runs@"*) ;; *) echo "it runs $runs, not the version of its image" >&2; exit 1 ;; esac
   login
   api collections | jq -e 'any(.response[]; .name == "Kept collection")' >/dev/null || { echo "the collection is gone" >&2; exit 1; }
   link=$(api links | jq -ce '.response[] | select(.name == "Kept link" and any(.tags[]; .name == "kept"))') || { echo "the link is gone" >&2; exit 1; }
