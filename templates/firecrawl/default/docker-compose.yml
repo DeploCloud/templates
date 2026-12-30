@@ -111,7 +111,8 @@ services:
     volumes:
       - firecrawl-rabbitmq:/var/lib/rabbitmq
     healthcheck:
-      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      # Through the entrypoint it runs as rabbitmq: as root it can create the cookie first, and the server cannot read it.
+      test: ["CMD", "docker-entrypoint.sh", "rabbitmq-diagnostics", "-q", "check_running"]
       interval: 10s
       timeout: 10s
       retries: 20
