@@ -1,8 +1,15 @@
 {
-  "version": "2.4.3",
+  "version": "3.0.3",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "This is a big update of Baserow, and your tables stay as they are. Only one thing can stop working: an AI service on your own network that you added in a workspace. If you use one, add it again under Admin tools, AI providers after the update.",
+    "it": "Questo è un grande aggiornamento di Baserow e le tue tabelle restano come sono. Solo una cosa può smettere di funzionare: un servizio di IA nella tua rete, aggiunto in uno spazio di lavoro. Se ne usi uno, dopo l'aggiornamento aggiungilo di nuovo negli strumenti di amministrazione, alla voce dei fornitori di IA.",
+    "es": "Esta es una gran actualización de Baserow y tus tablas se quedan como están. Solo una cosa puede dejar de funcionar: un servicio de IA de tu propia red que hayas añadido en un espacio de trabajo. Si usas uno, vuelve a añadirlo después de la actualización en las herramientas de administración, en los proveedores de IA.",
+    "de": "Das ist ein großes Update von Baserow, deine Tabellen bleiben, wie sie sind. Nur eines kann danach nicht mehr funktionieren: ein KI-Dienst in deinem eigenen Netzwerk, den du in einem Arbeitsbereich eingetragen hast. Wenn du so einen nutzt, trage ihn nach dem Update in den Admin-Werkzeugen bei den KI-Anbietern neu ein.",
+    "fr": "C'est une grande mise à jour de Baserow, et vos tables restent telles quelles. Une seule chose peut cesser de marcher : un service d'IA de votre propre réseau, ajouté dans un espace de travail. Si vous en utilisez un, ajoutez-le de nouveau après la mise à jour dans les outils d'administration, parmi les fournisseurs d'IA.",
+    "pt-BR": "Esta é uma grande atualização do Baserow, e suas tabelas continuam como estão. Só uma coisa pode parar de funcionar: um serviço de IA da sua própria rede, adicionado em um espaço de trabalho. Se você usa um, adicione-o de novo depois da atualização nas ferramentas de administração, em provedores de IA."
+  },
   "steps": { "before": [], "after": [] }
 }
