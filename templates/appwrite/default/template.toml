@@ -8,7 +8,7 @@ db_password = "${password:32}"
 usage_password = "${hash:32}"
 
 [config.env]
-_APP_VERSION = "2.6.1"
+_APP_VERSION = "2.8.2"
 _APP_EXIFTOOL_HOST = "http://appwrite-exiftool:8080"
 _APP_STORAGE_S3_PATH_STYLE = ""
 _APP_MAINTENANCE_INACTIVE_INTERVAL = "604800"

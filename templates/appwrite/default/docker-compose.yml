@@ -5,7 +5,7 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     healthcheck:
       test:
         - CMD-SHELL
@@ -23,6 +23,8 @@ services:
       - appwrite-functions:/storage/functions:rw
       - appwrite-sites:/storage/sites:rw
       - appwrite-builds:/storage/builds:rw
+      - appwrite-videos:/storage/videos:rw
+      - appwrite-videos-tmp:/storage/videos-tmp:rw
     depends_on:
       appwrite-postgresql:
         condition: service_healthy
@@ -35,6 +37,22 @@ services:
       appwrite-exiftool:
         condition: service_started
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
+      - _APP_NOTIFICATIONS_PUSH_APNS
+      - _APP_NOTIFICATIONS_PUSH_APNS_KEY
+      - _APP_NOTIFICATIONS_PUSH_FCM
+      - _APP_NOTIFICATIONS_PUSH_FCM_KEY
+      - _APP_ALERTS_USAGE_LAG
+      - _APP_COMPUTE_STREAMING
+      - _APP_CONNECTIONS_STORAGE_CACHE
+      - _APP_DOMAIN_FUNCTIONS_FALLBACK
+      - _APP_MAINTENANCE_RETENTION_ALERTS
+      - _APP_MAINTENANCE_RETENTION_RENDITION
+      - _APP_REVIEWS_SECRET
+      - _APP_STORAGE_CACHE_PERCENT
       - _APP_DNS_EXTERNAL
       - _APP_ALLOWED_INTERNAL_ADDRESSES
       - _APP_ENV
@@ -231,11 +249,11 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/new:1.2.97-self-hosted@sha256:9bd23a4f255578fb7c7a4405fe0af5d8057e6d770b21098527066acd3b9f1dde
+    image: appwrite/new:1.2.401-self-hosted@sha256:15f7232aa71f979f6a0f6a4d4ef139d98a844b07f1f9aebf3b71e14331ddc9c6
     restart: unless-stopped
     environment:
       - VITE_CONSOLE_PROFILE=self-hosted
-      - "VITE_APPWRITE_VERSION=${_APP_VERSION:-}"
+      - VITE_APPWRITE_VERSION=2.8.2
       - APPWRITE_ENDPOINT_SAME_ORIGIN=true
   appwrite-realtime:
     entrypoint: realtime
@@ -244,7 +262,7 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     restart: unless-stopped
     depends_on:
       appwrite-postgresql:
@@ -252,6 +270,21 @@ services:
       appwrite-redis:
         condition: service_healthy
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
+      - _APP_CONSOLE_DOMAIN
+      - _APP_CONSOLE_SCHEMA
+      - _APP_CONSOLE_TRUSTED_PROJECTS
+      - _APP_CONSOLE_URL
+      - _APP_DOMAIN
+      - _APP_LIMIT_REALTIME_CHANNELS
+      - _APP_LIMIT_REALTIME_QUERIES
+      - _APP_LIMIT_REALTIME_SUBSCRIPTIONS
+      - _APP_MIGRATION_HOST
+      - _APP_OPTIONS_FORCE_HTTPS
+      - _APP_REALTIME_BOOT_TIMEOUT
       - _APP_ENV
       - _APP_USAGE_STATS
       - _APP_STATS_USAGE_QUEUE_NAME
@@ -302,7 +335,7 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     depends_on:
       appwrite-postgresql:
         condition: service_healthy
@@ -314,10 +347,27 @@ services:
       - appwrite-functions:/storage/functions:rw
       - appwrite-sites:/storage/sites:rw
       - appwrite-builds:/storage/builds:rw
+      - appwrite-videos:/storage/videos:rw
+      - appwrite-videos-tmp:/storage/videos-tmp:rw
       - appwrite-certificates:/storage/certificates:rw
       - appwrite-config:/storage/config:rw
       - appwrite-imports:/storage/imports:rw
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
+      - _APP_NOTIFICATIONS_PUSH_APNS
+      - _APP_NOTIFICATIONS_PUSH_APNS_KEY
+      - _APP_NOTIFICATIONS_PUSH_FCM
+      - _APP_NOTIFICATIONS_PUSH_FCM_KEY
+      - _APP_ALERTS_USAGE_LAG
+      - _APP_CERTIFICATES_PROVIDER
+      - _APP_CONNECTIONS_STORAGE_CACHE
+      - _APP_MAINTENANCE_RETENTION_RENDITION
+      - _APP_VIDEOS_ENCODE_TIMEOUT
+      - _APP_VIDEOS_SPECIFICATION
+      - _APP_VIDEOS_THREADS
       - _APP_DNS_EXTERNAL
       - _APP_ALLOWED_INTERNAL_ADDRESSES
       - _APP_ENV
@@ -333,7 +383,7 @@ services:
       - _APP_MAINTENANCE_QUEUE_NAME
       - _APP_STATS_RESOURCES_INTERVAL
       - _APP_WORKERS_NUM=1
-      - _APP_WORKER_MAX_COROUTINES=79
+      - _APP_WORKER_MAX_COROUTINES=84
       - _APP_WORKER_PER_CORE
       - _APP_OPENSSL_KEY_V1
       - _APP_EMAIL_SECURITY
@@ -463,6 +513,79 @@ services:
       - _APP_DOCUMENTSDB
       - _APP_VECTORSDB
       - _APP_EMBEDDING
+  appwrite-worker-mails:
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-file: "5"
+        max-size: 10m
+    image: appwrite/appwrite:2.8.2-worker-mails@sha256:504bb7d86245ed2244f4a5d932a4bdb3b0fb5f17e7e8946ee84b52c1f4b33194
+    depends_on:
+      appwrite-redis:
+        condition: service_healthy
+    environment:
+      - _APP_DNS_EXTERNAL
+      - _APP_DNS
+      - _APP_ALLOWED_INTERNAL_ADDRESSES
+      - _APP_MEMORY_LIMIT
+      - _APP_WORKER_MAX_COROUTINES=6
+      - _APP_SYSTEM_EMAIL_NAME
+      - _APP_SYSTEM_EMAIL_ADDRESS
+      - _APP_CONSOLE_DOMAIN
+      - _APP_OPTIONS_FORCE_HTTPS
+      - _APP_REDIS_HOST
+      - _APP_REDIS_PORT
+      - _APP_REDIS_USER
+      - _APP_REDIS_PASS
+      - _APP_CONNECTIONS_QUEUE
+      - _APP_CONNECTIONS_QUEUE_MAILS
+      - _APP_CONNECTIONS_CACHE
+      - _APP_MAILS_QUEUE_NAME
+      - _APP_SMTP_HOST
+      - _APP_SMTP_PORT
+      - _APP_SMTP_SECURE
+      - _APP_SMTP_USERNAME
+      - _APP_SMTP_PASSWORD
+      - _APP_RESEND_API_KEY
+      - _APP_RUST_ASSETS
+      - _APP_MAILS_TEMPLATES_DIR
+      - _APP_EDITION
+      - _APP_REGION
+      - _APP_ENV
+      - _APP_VERSION=2.8.2
+      - _APP_TELEMETRY_ENDPOINT_METRICS
+      - _APP_LOGGING_CONFIG
+      - _APP_LOGGING_SERVICE_IDENTIFIER
+  appwrite-worker-executions:
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-file: "5"
+        max-size: 10m
+    image: appwrite/appwrite:2.8.2-worker-executions@sha256:e6f7d7c0429e92e1386a9615da2fdcfd5f4ad54ff293dceffbd52c4d967491e4
+    depends_on:
+      appwrite-redis:
+        condition: service_healthy
+      appwrite-clickhouse:
+        condition: service_healthy
+    environment:
+      - _APP_ENV
+      - _APP_VERSION=2.8.2
+      - _APP_EDITION
+      - _APP_REGION
+      - _APP_LOGGING_CONFIG
+      - _APP_LOGGING_SERVICE_IDENTIFIER
+      - _APP_MEMORY_LIMIT
+      - _APP_CONNECTIONS_DB_USAGE
+      - _APP_CONNECTIONS_DB_EXECUTIONS
+      - _APP_MAINTENANCE_RETENTION_EXECUTION
+      - _APP_CONNECTIONS_QUEUE_EXECUTIONS
+      - _APP_REDIS_HOST
+      - _APP_REDIS_PORT
+      - _APP_REDIS_USER
+      - _APP_REDIS_PASS
   appwrite-task-scheduler:
     entrypoint: schedule
     restart: unless-stopped
@@ -471,13 +594,19 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     depends_on:
       appwrite-postgresql:
         condition: service_healthy
       appwrite-redis:
         condition: service_healthy
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
+      - _APP_ALERTS_INTERVAL
+      - _APP_MAINTENANCE_INTERVAL
       - _APP_ENV
       - _APP_USAGE_STATS
       - _APP_USAGE_PASS
@@ -522,13 +651,19 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     depends_on:
       appwrite-postgresql:
         condition: service_healthy
       appwrite-redis:
         condition: service_healthy
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
+      - _APP_MAINTENANCE_RETENTION_ALERTS
+      - _APP_MAINTENANCE_RETENTION_RENDITION
       - _APP_ENV
       - _APP_LOGGING_FORMAT
       - _APP_WORKER_PER_CORE
@@ -569,13 +704,17 @@ services:
       options:
         max-file: "5"
         max-size: 10m
-    image: appwrite/appwrite:2.6.1@sha256:1e8dda54b5908874a95d49044f41603de4c4933b8b21ee7de09126f7af56f904
+    image: appwrite/appwrite:2.8.2@sha256:0c32b15e555539fbd67b14ff46fc562610eda7d617bbe5e41658fc7a5f322c01
     depends_on:
       appwrite-postgresql:
         condition: service_healthy
       appwrite-redis:
         condition: service_healthy
     environment:
+      - _APP_MEMORY_LIMIT
+      - _APP_OPENSSL_KEY_V2
+      - _APP_OPENSSL_KEY_CURRENT
+      - _APP_OPENSSL_KEY_OLDEST
       - _APP_ENV
       - _APP_LOGGING_FORMAT
       - _APP_WORKER_PER_CORE
@@ -666,6 +805,8 @@ services:
       start_period: 10s
     command:
       - postgres
+      - -c
+      - max_connections=${_APP_DB_MAX_CONNECTIONS:-500}
     shm_size: 1g
     restart: unless-stopped
   appwrite-redis:
@@ -709,3 +850,5 @@ volumes:
   appwrite-sites: null
   appwrite-builds: null
   appwrite-config: null
+  appwrite-videos: null
+  appwrite-videos-tmp: null
