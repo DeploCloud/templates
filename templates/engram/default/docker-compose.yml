@@ -1,6 +1,6 @@
 services:
   engram:
-    image: ghcr.io/gentleman-programming/engram:3.8.0@sha256:b2ed2761d3199f559f145421ae032ec5b019b0adc6ac2f7eede10b965075f844
+    image: ghcr.io/gentleman-programming/engram:3.9.0@sha256:814834f06d0eee754f22594a48e3c4a3ca02a33bba6d0532e4905ba31e76a53a
     restart: unless-stopped
     command: ["cloud", "serve"]
     expose:
