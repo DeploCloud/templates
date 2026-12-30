@@ -39,7 +39,7 @@ services:
         - "-q"
         - http://localhost:8080/api/v1/health
       timeout: 10s
-    image: signoz/signoz:v0.156.0@sha256:4bcaf7af38b3c33b315bc88917988f90b2601f8e49ef1ff8e541f5f1ffc73fb9
+    image: signoz/signoz:v0.158.0@sha256:1becf39fe9d8103765ded9cb5ef8d75de314d04339a18c740e6b7b43e57f76e0
     restart: unless-stopped
     expose:
       - 8080
