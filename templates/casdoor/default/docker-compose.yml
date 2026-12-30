@@ -1,6 +1,6 @@
 services:
   casdoor:
-    image: casbin/casdoor:4.37.0@sha256:b4b23adefe0e32cc15367a9ff4a0eb4d7eb5871659ba1bf4770d840a702edaea
+    image: casbin/casdoor:4.38.0@sha256:7c7113de5b67a69cdb3cd2986219eb7fa603678ef52d0dc85818759395cf3720
     restart: unless-stopped
     # /files (Local File System storage) starts as a root-owned volume; the image gives uid 1000 sudo to fix it
     entrypoint: ["/bin/sh", "-c", "sudo -n chown casdoor:casdoor /files; exec /server"]
