@@ -1,6 +1,6 @@
 services:
   instatic:
-    image: ghcr.io/corebunch/instatic:1.0.0@sha256:417c4e1a9ade9681012f55252e3ae64c1466406e4caf978b38bb71fd226ae49f
+    image: ghcr.io/corebunch/instatic:1.1.0@sha256:81465407347077e491500646bf0d7a2ef910dd638ed0b6167f44cf85fc3d3f29
     restart: unless-stopped
     expose:
       - 3001
