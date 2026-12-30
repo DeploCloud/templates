@@ -16,6 +16,11 @@ seed)
     --data '{"accessKey": "keeperkeeperkeeper", "secretKey": "Kept-by-Deplo-2026-keeper", "name": "kept", "description": "Kept key"}' >/dev/null
   s3 "$user:$password" kept -X PUT
   s3 "$user:$password" kept/kept.txt -X PUT -H "Content-Type: text/plain" --data "Kept file"
+  # A key tried before it existed stays refused for up to a minute.
+  for _ in $(seq 45); do
+    s3 keeperkeeperkeeper:Kept-by-Deplo-2026-keeper kept/kept.txt >/dev/null 2>&1 && break
+    sleep 2
+  done
   ;;
 verify)
   [ "$(s3 keeperkeeperkeeper:Kept-by-Deplo-2026-keeper kept/kept.txt)" = "Kept file" ] || { echo "the file or its access key is gone" >&2; exit 1; }
