@@ -1,6 +1,6 @@
 services:
   hermes-agent:
-    image: nousresearch/hermes-agent:v0.23.2@sha256:d6746a084e9341baada483e3d6210444d3c1aeb7c130f0915150065fb2851459
+    image: nousresearch/hermes-agent:v1.1.2@sha256:9f8dd7b15c93167a77a9fc0b72eca822d1ff35c322f5cdd0381c3bb18ca3d312
     restart: unless-stopped
     command: ["gateway", "run"]
     shm_size: 1gb
