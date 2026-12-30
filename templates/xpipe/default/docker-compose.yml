@@ -1,6 +1,6 @@
 services:
   xpipe:
-    image: ghcr.io/xpipe-io/xpipe-webtop:main@sha256:425cca447a077d19c688538d05ee03a396b2b5da741ab311be9107116099ea12
+    image: ghcr.io/xpipe-io/xpipe-webtop:main@sha256:228525fc2ac31c88a2e2a9b753cac81be03836e46bcfa8ed656f5102784dd651
     restart: unless-stopped
     hostname: xpipe-webtop
     expose:
