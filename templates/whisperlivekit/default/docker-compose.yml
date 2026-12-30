@@ -1,6 +1,6 @@
 services:
   whisperlivekit:
-    image: ghcr.io/quentinfuxa/whisperlivekit:v0.2.28-cpu-diarization-sortformer@sha256:6b9ee6022eb05f61a13afb0841b88116baff2b55d83fe4d91a10a4ef3cfffa74
+    image: ghcr.io/quentinfuxa/whisperlivekit:v0.2.30-cpu-diarization-sortformer@sha256:15ff6e2f2c7efecab9bdca1e289cf1df0283f3cf5c7826912d8d65fdd5b22b89
     restart: unless-stopped
     command: ["--model", "${WLK_MODEL}", "--language", "${WLK_LANGUAGE}"]
     expose:
