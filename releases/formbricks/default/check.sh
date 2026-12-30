@@ -11,17 +11,27 @@ trap 'rm -f "$jar"' EXIT
 web() {
   path=$1
   shift
-  curl -fsS -m 60 -b "$jar" -c "$jar" -H "X-Forwarded-Proto: https" "$url/$path" "$@"
+  # Version 6.3 refuses what a signed-in person sends without the last header, which every browser adds.
+  curl -fsS -m 60 -b "$jar" -c "$jar" -H "X-Forwarded-Proto: https" -H "Sec-Fetch-Site: same-origin" "$url/$path" "$@"
 }
-# A form of a page: the id of what it calls is in one of the page's scripts.
+# form <page> <action> <fields> <path> <fields>: sends a form of a page. One of the page's scripts has what it calls:
+# an action with an id in version 6.2, a path of the API from version 6.3.
 form() {
   for script in $(web "$1" | grep -oE '/_next/static/[^"\\ ]+\.js' | sort -u); do
-    action=$(web "${script#/}" | grep -oE "[0-9a-f]{40,42}\"[^()]{0,120}\"$2\"" | head -n 1 | cut -d '"' -f 1)
-    [ -z "$action" ] || break
+    text=$(web "${script#/}")
+    action=$(printf '%s\n' "$text" | grep -oE "[0-9a-f]{40,42}\"[^()]{0,120}\"$2\"" | head -n 1 | cut -d '"' -f 1)
+    if [ -n "$action" ]; then
+      answer=$(web "$1" -H "Next-Action: $action" -H "Accept: text/x-component" -H "Content-Type: text/plain;charset=UTF-8" --data "[$3]")
+      case $answer in *serverError* | *validationErrors*) echo "$2: $answer" >&2; exit 1 ;; esac
+      return
+    fi
+    if printf '%s\n' "$text" | grep -qE "[\"'\`]/$4[\"'\`]"; then
+      web "$4" -H "Content-Type: application/json" --data "$5" >/dev/null || { echo "$4 refuses the form of $1" >&2; exit 1; }
+      return
+    fi
   done
-  [ -n "${action:-}" ] || { echo "the page $1 has no $2" >&2; exit 1; }
-  answer=$(web "$1" -H "Next-Action: $action" -H "Accept: text/x-component" -H "Content-Type: text/plain;charset=UTF-8" --data "[$3]")
-  case $answer in *serverError* | *validationErrors*) echo "$2: $answer" >&2; exit 1 ;; esac
+  echo "the page $1 has no $2 and no $4" >&2
+  exit 1
 }
 login() { web api/auth/sign-in/email -H "Origin: https://app.example.com" -H "Content-Type: application/json" --data '{"email": "keeper@example.com", "password": "Kept-by-Deplo-2026"}' >/dev/null; }
 for _ in $(seq 60); do
@@ -30,9 +40,10 @@ for _ in $(seq 60); do
 done
 [ -n "${ready:-}" ] || { echo "the app does not answer" >&2; exit 1; }
 if [ "$1" = seed ]; then
-  form setup/signup createUserAction '{"name": "Keeper", "email": "keeper@example.com", "password": "Kept-by-Deplo-2026", "userLocale": "en-US"}'
+  keeper='{"name": "Keeper", "email": "keeper@example.com", "password": "Kept-by-Deplo-2026", "userLocale": "en-US"}'
+  form setup/signup createUserAction "$keeper" api/internal/signups "$keeper"
   login
-  form setup/organization/create createOrganizationAction '{"organizationName": "Kept organization"}'
+  form setup/organization/create createOrganizationAction '{"organizationName": "Kept organization"}' api/internal/organizations '{"name": "Kept organization"}'
 else
   login || { echo "cannot log in" >&2; exit 1; }
 fi
