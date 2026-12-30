@@ -1,6 +1,6 @@
 services:
   kestra:
-    image: kestra/kestra:v2.0.16@sha256:3d190982b172913f85e7dffb30b4e2e86a554eeaa0a3a0c20e469519203e96ac
+    image: kestra/kestra:v2.0.18@sha256:1588ef27ddfd5758c9c7fafd6fb2487fcd7507161f4f4bda09ed6591559f0ed1
     restart: unless-stopped
     # The image has no /app/storage, so the new volume is root-owned.
     user: "root"
