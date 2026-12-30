@@ -1,6 +1,6 @@
 services:
   onedev:
-    image: 1dev/server:17.2.12@sha256:ae99b1e70b571598e9a3778a0ff1abda7411518585b3062d8d689e35ba927262
+    image: 1dev/server:17.2.13@sha256:4194fee088baa866ef3e9f77fc35646399b37f6fde5c660e3293464010ed976f
     restart: unless-stopped
     expose:
       - 6610
