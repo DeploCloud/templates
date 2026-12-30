@@ -1,6 +1,6 @@
 services:
   ryot:
-    image: ignisda/ryot:v10.6.6@sha256:fc731064f8684f3f959b135759a07b160c36729368c6487ef81686be130d8024
+    image: ignisda/ryot:v10.7.6@sha256:32d2760c73c6ac285fbd4cde055342f3a5add6dfbd92978467532df7bab0e621
     restart: unless-stopped
     expose:
       - 8000
