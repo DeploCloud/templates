@@ -1,6 +1,6 @@
 services:
   searxng:
-    image: ghcr.io/searxng/searxng:2026.11.18-b867c56a5@sha256:6012a064924a032969a2e7989d66971803f126a237a2fb6c62f10ae3d82093e1
+    image: ghcr.io/searxng/searxng:2026.12.29-7ec38c4a1@sha256:fdf393cb1f2650d2bf84a1776bd3a627da6118c9a08131ce30e6b82a8d500d37
     restart: unless-stopped
     expose:
       - 8080
