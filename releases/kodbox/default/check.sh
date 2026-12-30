@@ -33,6 +33,10 @@ seed)
 verify)
   # The program lives in the volume: a newer image has to bring its own there.
   docker exec "$3-kodbox-1" cmp /usr/src/kodbox/config/version.php /var/www/html/config/version.php || { echo "the app still runs its old version" >&2; exit 1; }
+  # Whoever reaches an open setup names the administrator.
+  curl -fsS -m 60 -A kodbox "$url/?install/index/env" | jq -e '.code == false' >/dev/null || { echo "the setup is open to visitors" >&2; exit 1; }
+  ! curl -fsS -m 60 -A kodbox "$url/" | grep -q controller/install || { echo "the page is the setup's" >&2; exit 1; }
+  login admin "$password"
   login keeper Kept-by-Deplo-2026
   file=$(api explorer/list/path --data-urlencode "path=$home" | jq -re '.data.fileList[] | select(.name == "kept.txt") | .path') || { echo "the file is gone" >&2; exit 1; }
   curl -fsS -m 60 -A kodbox -b "$work/jar" -G "$url/?explorer/index/fileOut" --data-urlencode "path=$file" | cmp -s - "$work/kept.txt" || { echo "the file lost its content" >&2; exit 1; }
