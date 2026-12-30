@@ -69,7 +69,7 @@ seed)
   docker run -d --name "$3-kept-domain" --network "$network" --network-alias app.example.com -v "$work:/etc/kept:ro" \
     --entrypoint sh "$(docker inspect -f '{{.Config.Image}}' "$3-ente-web-1")" -c 'cp /etc/kept/default.conf /etc/nginx/conf.d/default.conf && exec nginx -g "daemon off;"' >/dev/null
   docker exec -i -u 0 "$3-ente-museum-1" sh -c 'cat >>/etc/ssl/certs/ca-certificates.crt' <"$work/cert.pem"
-  album=$(ask collections --data "{\"encryptedKey\": \"$(bytes 48)\", \"keyDecryptionNonce\": \"$(bytes 24)\", \"encryptedName\": \"$(printf 'Kept album' | base64)\", \"nameDecryptionNonce\": \"$(bytes 24)\", \"type\": \"album\", \"attributes\": {\"version\": 1}}" | jq -re .collection.id)
+  album=$(ask collections --data "{\"encryptedKey\": \"$(bytes 48)\", \"keyDecryptionNonce\": \"$(bytes 24)\", \"encryptedName\": \"$(printf 'Kept album, kept by Deplo' | base64)\", \"nameDecryptionNonce\": \"$(bytes 24)\", \"type\": \"album\", \"attributes\": {\"version\": 1}}" | jq -re .collection.id)
   file=$(upload file)
   thumbnail=$(upload thumbnail)
   ask files --data "{\"collectionID\": $album, \"encryptedKey\": \"$(bytes 48)\", \"keyDecryptionNonce\": \"$(bytes 24)\",
@@ -80,7 +80,7 @@ verify)
   curl -fsS -m 30 "$2/" | grep -qi "<title[^>]*>ente" || { echo "the page is not the app's" >&2; exit 1; }
   token=$(enter login | jq -re .encryptedToken) || { echo "the account is gone" >&2; exit 1; }
   token=$(box open "$token")
-  album=$(ask "collections/v2?sinceTime=0" | jq -re --arg name "$(printf 'Kept album' | base64)" '.collections[] | select(.encryptedName == $name) | .id') || { echo "the album is gone" >&2; exit 1; }
+  album=$(ask "collections/v2?sinceTime=0" | jq -re --arg name "$(printf 'Kept album, kept by Deplo' | base64)" '.collections[] | select(.encryptedName == $name) | .id') || { echo "the album is gone" >&2; exit 1; }
   photo=$(ask "collections/v2/diff?collectionID=$album&sinceTime=0" | jq -re --arg data "$(printf 'Kept title' | base64)" '.diff[] | select(.metadata.encryptedData == $data) | .id') || { echo "the photo is gone from the album" >&2; exit 1; }
   download download "$photo" | cmp -s - "$work/file" || { echo "the photo lost its content" >&2; exit 1; }
   download thumbnail "$photo" | cmp -s - "$work/thumbnail" || { echo "the small photo lost its content" >&2; exit 1; }
