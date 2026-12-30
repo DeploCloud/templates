@@ -1,6 +1,6 @@
 services:
   weknora:
-    image: wechatopenai/weknora-ui:v0.9.1@sha256:f8da2f2fa71c283ed79288886ffeabc9c2cd913cba4f412003c57c6d75978b69
+    image: wechatopenai/weknora-ui:v0.9.3@sha256:6baf0f2615ae83ba1ca3d9fa088fc36ac5ea83afcfc496bf5925dda9ae29a53f
     restart: unless-stopped
     expose:
       - 80
@@ -15,7 +15,7 @@ services:
         condition: service_healthy
 
   weknora-app:
-    image: wechatopenai/weknora-app:v0.9.1@sha256:66f26e5349b41acb7c683c32c3bd066121b6b931008b66c2f92304f51d84b426
+    image: wechatopenai/weknora-app:v0.9.3@sha256:c56ea3cec9f6914c75d2ba7ac711b90e07d190dac7f9d6dafc7629219bef8202
     restart: unless-stopped
     expose:
       - 8080
@@ -41,6 +41,7 @@ services:
       REDIS_PREFIX: "stream:"
       DOCREADER_ADDR: weknora-docreader:50051
       DOCREADER_TRANSPORT: grpc
+      GRPC_AUTH_TOKEN: ${DOCREADER_TOKEN}
       STORAGE_TYPE: local
       LOCAL_STORAGE_BASE_DIR: /data/files
       MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
@@ -89,13 +90,15 @@ services:
         condition: service_healthy
 
   weknora-docreader:
-    image: wechatopenai/weknora-docreader:v0.9.1@sha256:809d0201da937f8f5acc5fc8d7a3b5aec5b0eaab2ddae76b53f71dd140e08b88
+    image: wechatopenai/weknora-docreader:v0.9.3@sha256:86d2b3d66e617b7418f7eef11201c5afcba5d15403b7be4edd44044fa7e3a762
     restart: unless-stopped
     expose:
       - 50051
     environment:
       TZ: ${TZ}
-      DOCREADER_IMAGE_OUTPUT_DIR: /tmp/docreader
+      GRPC_AUTH_TOKEN: ${DOCREADER_TOKEN}
+      # Not in the volume below: the root user of older versions owns it.
+      DOCREADER_IMAGE_OUTPUT_DIR: /tmp/images
       DOCREADER_GRPC_PORT: "50051"
       DOCREADER_GRPC_MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
       MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB}
