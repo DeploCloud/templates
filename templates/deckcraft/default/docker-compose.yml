@@ -10,11 +10,11 @@ services:
       - -c
       - |
         set -e
-        v=0.20.0
+        v=0.21.0
         if [ "$$(cat /usr/share/nginx/.deckcraft-version 2>/dev/null)" != "$$v" ]; then
           cd /tmp
           curl -fsSL -o web.zip "https://github.com/storytold/deckcraft/releases/download/v$$v/deckcraft-web-$$v.zip"
-          echo "43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551  web.zip" | sha256sum -c -
+          echo "d23f0dc62b087b09fbed2c8cecd2428117efda5f81abfc7efac32fb8e168ef62  web.zip" | sha256sum -c -
           rm -rf "deckcraft-web-$$v" && unzip -q web.zip && rm web.zip
           rm -rf /usr/share/nginx/html && mv "deckcraft-web-$$v" /usr/share/nginx/html
           echo "$$v" > /usr/share/nginx/.deckcraft-version
