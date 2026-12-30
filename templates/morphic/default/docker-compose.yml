@@ -1,6 +1,6 @@
 services:
   morphic:
-    image: ghcr.io/miurla/morphic:e6c36d8bd0da12b9acb7faa95c99d673974ba383@sha256:7fd343f456efd47c8f26c6de3cee713cf720121dad058b5ee7f7da5b2dfa5890
+    image: ghcr.io/miurla/morphic:137ba56c7017ece5b84123097cc4858ba06dc17b@sha256:4e29b91c69f57aca92377b471bebebc377c6a72d89ddc698128a8a73942f046b
     restart: unless-stopped
     expose:
       - 3000
