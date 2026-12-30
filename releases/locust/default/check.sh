@@ -9,7 +9,7 @@ trap 'rm -f "$jar"' EXIT
 web() {
   path=$1
   shift
-  curl -fsS -m 30 -b "$jar" -c "$jar" "$url/$path" "$@"
+  curl -fsS -m 30 -b "$jar" -c "$jar" -H "Host: app.example.com" -H "Origin: https://app.example.com" "$url/$path" "$@"
 }
 web login >/dev/null
 web login_submit -o /dev/null -d username=admin --data-urlencode "password=$password"
