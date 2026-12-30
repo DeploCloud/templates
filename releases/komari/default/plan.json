@@ -1,8 +1,15 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.1",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Signing in with QQ no longer exists in this version. If you sign in that way, make sure before you update that you can sign in with your name and password, or you will be locked out. If you do not use QQ, there is nothing to do.",
+    "it": "In questa versione l'accesso con QQ non esiste più. Se entri in quel modo, prima di aggiornare assicurati di poter accedere con nome utente e password, altrimenti resti fuori. Se non usi QQ, non devi fare nulla.",
+    "es": "En esta versión ya no existe el acceso con QQ. Si entras así, antes de actualizar asegúrate de poder entrar con tu usuario y contraseña, o te quedarás fuera. Si no usas QQ, no tienes que hacer nada.",
+    "de": "Die Anmeldung mit QQ gibt es in dieser Version nicht mehr. Wenn du dich so anmeldest, stelle vor dem Update sicher, dass du dich mit Benutzername und Passwort anmelden kannst, sonst kommst du nicht mehr hinein. Wenn du QQ nicht nutzt, musst du nichts tun.",
+    "fr": "La connexion avec QQ n'existe plus dans cette version. Si vous vous connectez ainsi, vérifiez avant la mise à jour que vous pouvez entrer avec votre nom d'utilisateur et votre mot de passe, sinon vous n'aurez plus accès. Si vous n'utilisez pas QQ, vous n'avez rien à faire.",
+    "pt-BR": "O login com QQ não existe mais nesta versão. Se você entra assim, antes de atualizar confira se consegue entrar com seu usuário e senha, ou ficará sem acesso. Se você não usa QQ, não precisa fazer nada."
+  },
   "steps": { "before": [], "after": [] }
 }
