@@ -20,3 +20,11 @@ services:
   yopass-memcached:
     image: memcached:1.6.45-alpine@sha256:084fb554292d1447bc2c68b80c2331b98834514f56c866bc21a61be3c2ee376d
     restart: unless-stopped
+    # Stopped with this signal, memcached saves the secrets and finds them again when it starts.
+    command: ["-e", "/home/memcache/memory"]
+    stop_signal: SIGUSR1
+    volumes:
+      - yopass-memcached:/home/memcache
+
+volumes:
+  yopass-memcached: {}
