@@ -1,6 +1,6 @@
 services:
   databasus:
-    image: databasus/databasus:v3.81.0@sha256:61775dd34b4d6577ede1b2adeb70c89ed4c0802214c03569d7431c08f2b1c710
+    image: databasus/databasus:v3.87.0@sha256:ac740ee7e6b90fa9c7237037132ed70c90b354a0291990027b8280ae00fce0e9
     restart: unless-stopped
     expose:
       - 4005
