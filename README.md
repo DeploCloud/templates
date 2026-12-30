@@ -217,6 +217,25 @@ To publish a new version of a managed app:
    it builds every app that is not published yet, so no app is skipped. A version you
    replace on `main` before it is published is: wait for it when the next one needs it.
 
+To update many apps with a single signature, prepare the whole round before it reaches
+`main`:
+
+1. Commit every update locally: the template and its `plan.json`, one commit per app.
+2. Try them all with `tools/store-release/try.sh <template>...`, six apps at most per call. It
+   uses `main`'s tools, so push a change to the tools first. Leave out an app that fails:
+   one red test blocks the signature of the whole round.
+3. Push all the commits together. The one **Store release** run tests and signs every app that
+   changed. Push nothing else under `templates/` or `releases/` until it is signed: that
+   waits for a run, and a signature, of its own.
+4. After the signature, check what is served: download the new releases from
+   `https://templates.deplo.build/releases/<template>/<variant>/<n>/` and run
+   `node tools/store-release/cli.mjs verify <dir>` on them.
+
+To take a managed app out of the Store, delete `templates/<template>/`, its cover in
+`storefront/` and its `plan.json` and `check.sh`, but keep the numbered releases: who
+installed the app still needs them to go back. `check` keeps verifying them, and this
+asks for no signature.
+
 For a breaking version, let the steps do what they can. When a database cannot read
 its old files, for example, mount the old volume next to a new one, dump the content
 in `before` and load it in `after`:

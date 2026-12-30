@@ -107,6 +107,18 @@ test("a published release cannot be touched", (t) => {
   assert.match(check(repo)[0].problems[0], /unexpected draft/);
 });
 
+test("an app that left the Store keeps its releases", (t) => {
+  const repo = published(t);
+  rmSync(join(repo.root, "templates/app"), { recursive: true });
+  assert.notDeepEqual(check(repo)[0].problems, []);
+  for (const name of ["plan.json", "check.sh"]) rmSync(join(repo.root, "releases", ID, name));
+  const [gone] = check(repo);
+  assert.deepEqual([gone.id, gone.last.release, gone.next, gone.problems], [ID, 1, null, []]);
+  assert.deepEqual(repo.build(), []);
+  repo.write(`releases/${ID}/1/release.json`, "{}");
+  assert.match(check(repo)[0].problems.join(), /signature is not valid/);
+});
+
 test("only the committed keys sign", (t) => {
   const repo = repository(t);
   repo.template(ID, COMPOSE, CONFIG, plan());

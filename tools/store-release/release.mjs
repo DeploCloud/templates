@@ -204,9 +204,27 @@ function adoptionProblems(root, id) {
   }).map((name) => `the first release must be the version already installed: ${name} is not the one of ${before.slice(0, 8)}`);
 }
 
-// Every published release of every managed variant, verified, plus what is ready to publish.
+// Apps taken out of the Store. Their releases stay: who installed one still needs them to go back.
+function retired(root) {
+  return globSync("releases/*/*/*/release.json", { cwd: root })
+    .map((file) => file.split(/[\\/]/).slice(1, 3).join("/"))
+    .filter((id, i, ids) => ids.indexOf(id) === i && !existsSync(join(root, "releases", id, "plan.json")) && !existsSync(join(root, "templates", id)))
+    .sort();
+}
+
+// Every published release, verified, plus what is ready to publish.
 export function check({ root = ROOT, keys = KEYS } = {}) {
-  return managed(root).map((id) => {
+  const gone = retired(root).map((id) => {
+    const result = { id, last: null, next: null, plan: null, problems: [], notes: ["no longer in the Store"] };
+    try {
+      const directory = join(root, "releases", id);
+      result.last = numbers(directory).map((number) => readRelease(join(directory, String(number)), keys)).at(-1);
+    } catch (error) {
+      result.problems.push(error.message);
+    }
+    return result;
+  });
+  const kept = managed(root).map((id) => {
     const directory = join(root, "releases", id);
     const result = { id, last: null, next: null, plan: null, problems: [], notes: [] };
     try {
@@ -238,6 +256,7 @@ export function check({ root = ROOT, keys = KEYS } = {}) {
     }
     return result;
   });
+  return [...kept, ...gone];
 }
 
 // The address the catalog service gives a template or variant: it comes from the name, not from the folder.
