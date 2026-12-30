@@ -1,6 +1,6 @@
 services:
   multica:
-    image: ghcr.io/multica-ai/multica-web:v0.17.0@sha256:c98dc3d95ecceaf0fbbdc75686209ff781551c4e0a3081f944aba4d5d91e5da4
+    image: ghcr.io/multica-ai/multica-web:v0.19.1@sha256:b6436f22928e28f925e3f99b280974be316addec11a9e956dac62e8ee950ff4d
     restart: unless-stopped
     expose:
       - 3000
@@ -12,7 +12,7 @@ services:
         condition: service_healthy
 
   multica-backend:
-    image: ghcr.io/multica-ai/multica-backend:v0.17.0@sha256:a48bf09544fbe67a1fbd9e7a7e1b378c30e8b493dab3502a2ceef894343eecb0
+    image: ghcr.io/multica-ai/multica-backend:v0.19.1@sha256:1b21761f10a23da166fa7919f25fbab3dd8f39a31b10624d03f1281a7afc3862
     restart: unless-stopped
     expose:
       - 8080
