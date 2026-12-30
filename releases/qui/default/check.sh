@@ -20,7 +20,7 @@ verify)
   api auth/login --data '{"username": "keeper", "password": "Kept-by-Deplo-2026"}' >/dev/null || { echo "cannot log in" >&2; exit 1; }
   api instances | jq -e 'any(.[]; .name == "Kept downloader" and .username == "keeper" and .hasDecryptionError == false)' >/dev/null || { echo "the downloader is gone" >&2; exit 1; }
   id=$(api arr/instances | jq -re '.[] | select(.name == "Kept Radarr") | .id') || { echo "the Radarr is gone" >&2; exit 1; }
-  docker exec "$3-qui-1" sh -c 'printf "HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nContent-Length: 20\r\nConnection: close\r\n\r\n{\"appName\":\"Radarr\"}" | timeout 30 nc -l -p 9999' >"$work/request" &
+  docker exec "$3-qui-1" timeout 30 nc -l -p 9999 -e sh -c 'while read -r line && [ ${#line} -gt 1 ]; do echo "$line" >&2; done; printf "HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nContent-Length: 20\r\nConnection: close\r\n\r\n{\"appName\":\"Radarr\"}"' >"$work/request" 2>&1 &
   sleep 2
   api "arr/instances/$id/test" -X POST >"$work/answer"
   wait || true
