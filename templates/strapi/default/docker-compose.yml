@@ -1,6 +1,6 @@
 services:
   strapi:
-    image: elestio/strapi-production:v5.67.0@sha256:b2eeb3bba43db2712b7d1722aff046bec63349872737cc00d18af108c30c155d
+    image: elestio/strapi-production:v5.68.0@sha256:a12a24951f6f619699ad84bd118d09ec99e865927a1214264b4be1f6ac78d4f0
     # The image's own start script reinstalls every package from the internet on each start
     command: ["yarn", "start"]
     restart: unless-stopped
