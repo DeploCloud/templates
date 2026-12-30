@@ -35,9 +35,9 @@ function connect() {
         waiting.set(id, { ok, no, method });
         socket.send(JSON.stringify({ type: "req", id, method, params }));
       });
-    // Just after it starts, the app answers some reads with UNAVAILABLE.
+    // Just after it starts, the app refuses some calls with UNAVAILABLE.
     const call = async (method, params) => {
-      for (let left = mode === "verify" ? 20 : 0; ; left--) {
+      for (let left = 20; ; left--) {
         try {
           return await send(method, params);
         } catch (error) {
