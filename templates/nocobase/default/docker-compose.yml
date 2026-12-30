@@ -1,6 +1,6 @@
 services:
   nocobase:
-    image: nocobase/nocobase:2.2.62-full@sha256:0de62db86940ce4e91cf9112eb0ff5efabc2a4f776acef4c53908382b1b1fdd1
+    image: nocobase/nocobase:2.2.67-full@sha256:af0b8a87050ca7a694982e7ad393f5e25c3685f8ed10ede9623d2f55051a7d2b
     restart: unless-stopped
     expose:
       - 80
