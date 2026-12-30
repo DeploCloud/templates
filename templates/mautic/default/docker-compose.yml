@@ -1,5 +1,5 @@
 x-mautic: &mautic
-  image: mautic/mautic:7.2.2-apache@sha256:83461b9ec7c109413281490180e1f96c379aa935bd92f80c68294f98487a9015
+  image: mautic/mautic:7.2.4-apache@sha256:b163d05f9e87abff2696a948d23197699acaac0593a1a5cd9ca02ca872a2cb99
   restart: unless-stopped
   volumes:
     - mautic-config:/var/www/html/config
