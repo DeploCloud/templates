@@ -1,6 +1,6 @@
 services:
   matomo:
-    image: matomo:5.14.3@sha256:ba13c4fc70f67c5b68a441cba06ae12904e58318ba86fcbf6603bd4bf5ee35c6
+    image: matomo:6.0.1@sha256:f1ce5d6f3462d2f3e62839ebfa9653134c36772111bd3ff7cdd57ed7b17ab051
     restart: unless-stopped
     depends_on:
       db:

@@ -1,5 +1,6 @@
 #!/bin/sh
 # The first setup in the browser, a site and a visit it counts, seen by the administrator through the app's own API.
+# Deplo's proxy names the address twice, and the setup keeps that in its settings. The code lives in the volume.
 set -eu
 url=$2
 browser="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
@@ -8,7 +9,7 @@ trap 'rm -f "$jar"' EXIT
 web() {
   path=$1
   shift
-  curl -fsS -m 90 -A "$browser" -H "Host: app.example.com" -b "$jar" -c "$jar" "$url/$path" "$@"
+  curl -fsS -m 90 -A "$browser" -H "Host: app.example.com" -H "X-Forwarded-Host: app.example.com" -b "$jar" -c "$jar" "$url/$path" "$@"
 }
 # A step answers with the next one when it is done, and with its own page when it is not.
 step() {
@@ -41,6 +42,13 @@ seed)
   ;;
 verify)
   login
+  running=$(api API.getMatomoVersion | jq -re .value)
+  image=$(docker exec "$3-matomo-1" php -r 'require "/usr/src/matomo/core/Version.php"; echo Piwik\Version::VERSION;')
+  [ "$running" = "$image" ] || { echo "it still runs $running, not $image" >&2; exit 1; }
+  web index.php | grep -q 'name="form_login"' || { echo "there is no login page" >&2; exit 1; }
+  for file in plugins/SEO/SEO.php plugins/Live/Settings/AggregatedRealtimeReportsEnabled.php; do
+    docker exec "$3-matomo-1" sh -c "[ ! -e /var/www/html/$file ] || [ -e /usr/src/matomo/$file ]" || { echo "$file is left from the old version" >&2; exit 1; }
+  done
   api SitesManager.getAllSites | jq -e 'any(.[]; .name == "Kept site" and .main_url == "https://kept.example.com")' >/dev/null || { echo "the site is gone" >&2; exit 1; }
   api Live.getLastVisitsDetails -d idSite=1 -d period=range -d date=last7 | jq -e 'any(.[].actionDetails[]; .pageTitle == "Kept page")' >/dev/null || { echo "the visit is gone" >&2; exit 1; }
   ;;
