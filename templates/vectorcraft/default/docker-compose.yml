@@ -10,11 +10,11 @@ services:
       - -c
       - |
         set -e
-        v=0.26.0
+        v=0.27.0
         if [ "$$(cat /usr/share/nginx/.vectorcraft-version 2>/dev/null)" != "$$v" ]; then
           cd /tmp
           curl -fsSL -o web.zip "https://github.com/storytold/vectorcraft/releases/download/v$$v/vectorcraft-web-$$v.zip"
-          echo "e02b4f871be322cf8b634d0313b03250b70da66842007a679680e0968c0fbadd  web.zip" | sha256sum -c -
+          echo "81f4c83d5f81a8db4a306624039a87a02093dea60cdbd9a9368bf2dafefe2c37  web.zip" | sha256sum -c -
           rm -rf "vectorcraft-web-$$v" && unzip -q web.zip && rm web.zip
           rm -rf /usr/share/nginx/html && mv "vectorcraft-web-$$v" /usr/share/nginx/html
           echo "$$v" > /usr/share/nginx/.vectorcraft-version
