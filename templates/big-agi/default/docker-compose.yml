@@ -1,6 +1,6 @@
 services:
   big-agi:
-    image: ghcr.io/enricoros/big-agi:v2.1.4@sha256:028159926790e870404260597512446e4560edb62b17bcc9aed69cb6dc34236e
+    image: ghcr.io/enricoros/big-agi:v2.2.0@sha256:7fe900c42cbd9e6afa230ff6f99290d2d44bb5441644320199c3047b72c9c12b
     restart: unless-stopped
     expose:
       - 3000
