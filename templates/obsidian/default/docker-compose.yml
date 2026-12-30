@@ -1,6 +1,6 @@
 services:
   obsidian:
-    image: lscr.io/linuxserver/obsidian:v1.15.1-ls157@sha256:02c1c641a7dfb0e73e619d59d23516a394f255ace8731a6cccedafa73d8439fe
+    image: lscr.io/linuxserver/obsidian:v1.16.2-ls159@sha256:c920118d4c07f7b7e8448f476a0185ea69ce8bcb5197c55f4557fb98d9292508
     restart: unless-stopped
     expose:
       - 3000
