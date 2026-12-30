@@ -1,6 +1,6 @@
 services:
   tolgee:
-    image: tolgee/tolgee:v3.266.1@sha256:f5d55ccd31b89318ee0a28f128f941f433b4110fab3e591a7862767a9a408e30
+    image: tolgee/tolgee:v3.270.3@sha256:62b665c0ffdb27d2c0b8215bbd9d0219b658373119430675094acb53a433f287
     restart: unless-stopped
     expose:
       - 8080
