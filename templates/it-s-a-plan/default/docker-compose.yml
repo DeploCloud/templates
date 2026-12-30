@@ -12,7 +12,7 @@ services:
       - itsaplan-api
 
   itsaplan-web:
-    image: ghcr.io/croffasia/itsaplan-web:2.0.0@sha256:8946afa4102e0ff8f5d72d67a0b3a223c71e7d414376ab94fea20086ea4bc0a3
+    image: ghcr.io/croffasia/itsaplan-web:2.2.0@sha256:570c78afec54aa633c72e1417b6b68ea0fab9b08789983229b02b8757459b6e9
     restart: unless-stopped
     expose:
       - 3001
@@ -28,7 +28,7 @@ services:
       - itsaplan-api
 
   itsaplan-api:
-    image: ghcr.io/croffasia/itsaplan-api:2.0.0@sha256:824b702898ab8f757871051f401f1439a419712015088fe7ab6f91dcd65952db
+    image: ghcr.io/croffasia/itsaplan-api:2.2.0@sha256:2bd639a2f4eb827fce754393c24e192bd67181eacd83b8cb4da8abbd2e7fb691
     restart: unless-stopped
     command: ["bun", "run", "apps/api/src/index.ts"]
     expose:
@@ -60,7 +60,7 @@ services:
         condition: service_completed_successfully
 
   itsaplan-worker:
-    image: ghcr.io/croffasia/itsaplan-worker:2.0.0@sha256:1eeb11b41b2ad98245f38e4c7ef9c7ca05644a84c7a6cffecde751816c6d33a4
+    image: ghcr.io/croffasia/itsaplan-worker:2.2.0@sha256:ed06b770004a58191bf1151dfbad97c1b23b63be388647c17351531fc73c1633
     restart: unless-stopped
     environment:
       DATABASE_URL: postgres://itsaplan:${POSTGRES_PASSWORD}@itsaplan-db:5432/itsaplan
@@ -77,7 +77,7 @@ services:
 
   # Telegram bot; idles until a bot token is set in the admin panel
   itsaplan-bot:
-    image: ghcr.io/croffasia/itsaplan-bot:2.0.0@sha256:3660ae517cc816448a18f99a93b64aa0eaaad6794e37fc5bd4510826617ff97a
+    image: ghcr.io/croffasia/itsaplan-bot:2.2.0@sha256:de488c4705d970599899debd8017e08f551d1ed3b20d72de300d7403c568ef0c
     restart: unless-stopped
     environment:
       DATABASE_URL: postgres://itsaplan:${POSTGRES_PASSWORD}@itsaplan-db:5432/itsaplan
@@ -90,7 +90,7 @@ services:
 
   # one-shot: dumps the database to /backups, then applies migrations
   itsaplan-migrate:
-    image: ghcr.io/croffasia/itsaplan-api:2.0.0@sha256:824b702898ab8f757871051f401f1439a419712015088fe7ab6f91dcd65952db
+    image: ghcr.io/croffasia/itsaplan-api:2.2.0@sha256:2bd639a2f4eb827fce754393c24e192bd67181eacd83b8cb4da8abbd2e7fb691
     restart: "no"
     command: ["bun", "run", "packages/db/src/migrate.ts"]
     environment:
