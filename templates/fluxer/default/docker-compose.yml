@@ -1,6 +1,6 @@
 services:
   fluxer:
-    image: ghcr.io/fluxerapp/fluxer:2026.1218.221741@sha256:19c6e0e237f19d91987ae4cb3a73b8ea359cef70273df23a96591ab8e6c9ad7c
+    image: ghcr.io/fluxerapp/fluxer:2026.1229.162338@sha256:78eb87fbfc9fdbf61e8054ea038c64f6b764ca24d5c09acef7c9214fd6feb648
     restart: unless-stopped
     # Its own database needs time to shut down cleanly.
     stop_grace_period: 130s
