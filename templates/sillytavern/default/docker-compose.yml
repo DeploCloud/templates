@@ -1,6 +1,6 @@
 services:
   sillytavern:
-    image: ghcr.io/sillytavern/sillytavern:1.19.1@sha256:660d1a23c70517fa6d5b9b76f4456ee11f002cd911007d838569e4a771a096bc
+    image: ghcr.io/sillytavern/sillytavern:1.20.2@sha256:8fc9a039c77afeb9fa78beb0483428ba45ba7381f31561d17fcc2f80e77d18e7
     restart: unless-stopped
     expose:
       - 8000
@@ -12,6 +12,7 @@ services:
       SILLYTAVERN_BASICAUTHUSER_USERNAME: ${SILLYTAVERN_USERNAME}
       SILLYTAVERN_BASICAUTHUSER_PASSWORD: ${SILLYTAVERN_PASSWORD}
       SILLYTAVERN_RATELIMITING_PREFERREALIPHEADER: "true"
+      SILLYTAVERN_FORWARDEDHEADERS_TRUSTEDPROXIES: '["127.0.0.1", "::1", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]'
     volumes:
       - sillytavern-config:/home/node/app/config
       - sillytavern-data:/home/node/app/data
