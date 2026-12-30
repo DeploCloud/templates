@@ -34,7 +34,7 @@ login() {
   send login -o /dev/null -d username=keeper -d password=Kept-by-Deplo-2026
   fresh admin
   # The app shows a key only once: a new one each time.
-  key=$(send settings/api-keys/create --data-urlencode "name=Kept key $(date +%s)" | grep -A 1 '<code' | tr -d '\n' | sed -n 's/.*>\([A-Za-z0-9_-]\{30,\}\)<.*/\1/p')
+  key=$(send settings/api-keys/create --data-urlencode "name=Kept key $(date +%s)" | tr '\n' ' ' | sed -n 's/.*id="api-key-value"[^>]*>\([A-Za-z0-9_-]\{30,\}\)<.*/\1/p')
   [ -n "$key" ] || { echo "cannot log in" >&2; exit 1; }
 }
 api() {
