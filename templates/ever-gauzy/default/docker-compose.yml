@@ -29,7 +29,7 @@ x-gauzy-env: &gauzy-env
 
 services:
   ever-gauzy:
-    image: ghcr.io/ever-co/gauzy-webapp:latest@sha256:e0f70a0ad066199185d6d7c0a07a70e0f22da3afd904946d9bad4446de6506e6
+    image: ghcr.io/ever-co/gauzy-webapp:latest@sha256:5f76febe6e677347b0e52dd53e372b911523acd383e5e2e0a39b2f584aaadc0a
     restart: unless-stopped
     expose:
       - 4200
@@ -43,7 +43,7 @@ services:
       - ever-gauzy-api
 
   ever-gauzy-api:
-    image: ghcr.io/ever-co/gauzy-api:latest@sha256:26895318940426ba3ffc6b86d82098fe6345700717e221785182c6d8bd638d9f
+    image: ghcr.io/ever-co/gauzy-api:latest@sha256:9d261d68a8e774667b8fb4e9cb68f6831598d230c1ab18e0c143c5f2f4aa03dd
     restart: unless-stopped
     expose:
       - 3000
@@ -69,7 +69,7 @@ services:
         condition: service_healthy
 
   ever-gauzy-worker:
-    image: ghcr.io/ever-co/gauzy-worker:latest@sha256:ea4f1b77ca4e13b7a11d104a0a68606361325378e88204a003853c0120d136cb
+    image: ghcr.io/ever-co/gauzy-worker:latest@sha256:80f50f9c92445330ff13005557d8b1974dde93e97f96fdf61416d6f30edcf7d0
     restart: unless-stopped
     environment:
       <<: *gauzy-env
