@@ -1,6 +1,6 @@
 #!/bin/sh
-# The first account, a project with a file, an agent, and the key of an AI provider, through the app's own API. The
-# provider is this script, in the app's container: it hears the key when the app calls it.
+# The first account, a project with a file, an agent with an action of its own, and the key of an AI provider, through
+# the app's own API. The provider is this script, in the app's container: it hears the key when the app calls it.
 set -eu
 url=$2
 server=$3-onyx-api-1
@@ -44,8 +44,11 @@ seed)
     [ "$(api "user/projects/file/$file" | jq -r .status)" != COMPLETED ] || break
     sleep 2
   done
+  action=$(json admin/tool/custom --data '{"name": "Kept action", "description": "Kept text", "passthrough_auth": false, "custom_headers": [{"key": "X-Kept", "value": "kept-secret"}],
+    "definition": {"openapi": "3.1.0", "info": {"title": "Kept action", "description": "Kept text", "version": "1.0.0"}, "servers": [{"url": "https://kept.example.com"}],
+      "paths": {"/kept": {"get": {"operationId": "getKept", "summary": "Kept text", "responses": {"200": {"description": "Kept"}}}}}}}' | jq -re .id)
   json persona --data "{\"name\": \"Kept agent\", \"description\": \"Kept text\", \"system_prompt\": \"Kept instructions\", \"task_prompt\": \"\",
-    \"document_set_ids\": [], \"tool_ids\": [], \"is_public\": false, \"datetime_aware\": true, \"user_file_ids\": [\"$file\"]}" >/dev/null
+    \"document_set_ids\": [], \"tool_ids\": [$action], \"is_public\": false, \"datetime_aware\": true, \"user_file_ids\": [\"$file\"]}" >/dev/null
   ;;
 verify)
   login
@@ -54,6 +57,8 @@ verify)
   [ "$(api "chat/file/$file")" = "Kept file" ] || { echo "its file is gone" >&2; exit 1; }
   agent=$(api persona | jq -re '.[] | select(.name == "Kept agent") | .id') || { echo "the agent is gone" >&2; exit 1; }
   api "persona/$agent" | jq -e '.system_prompt == "Kept instructions"' >/dev/null || { echo "the agent lost its instructions" >&2; exit 1; }
+  action=$(api tool/openapi | jq -re '.[] | select(.name == "Kept action" and (.custom_headers | length) == 1) | .id') || { echo "the action is gone, or its header" >&2; exit 1; }
+  api "persona/$agent" | jq -e --argjson id "$action" 'any(.tools[]; .id == $id)' >/dev/null || { echo "the agent lost its action" >&2; exit 1; }
   id=$(api admin/llm/provider | jq -re '(.providers? // .)[] | select(.name == "Kept provider") | .id') || { echo "the provider is gone" >&2; exit 1; }
   heard=$(mktemp)
   trap 'rm -f "$jar" "$heard"' EXIT

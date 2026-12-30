@@ -13,7 +13,7 @@ services:
         condition: service_healthy
 
   onyx-api:
-    image: onyxdotapp/onyx-backend:v5.2.10@sha256:d83ff41b7ce6189b89cfafe91f6b8aa0f0eb5581bca7ca5d45bbd624788a9e3d
+    image: onyxdotapp/onyx-backend:v6.0.4@sha256:61859565462ccd72371d2941d6e72183249c9a326f69a44259f99a38cc067b5e
     restart: unless-stopped
     command: ["/bin/sh", "-c", "alembic upgrade head && exec uvicorn onyx.main:app --host 0.0.0.0 --port 8080"]
     expose:
@@ -40,7 +40,7 @@ services:
         condition: service_healthy
 
   onyx-web:
-    image: onyxdotapp/onyx-web-server:v5.2.10@sha256:78419b1799bb14693de9f89910a08b543f80d13720a2b741317159ec88a25bd7
+    image: onyxdotapp/onyx-web-server:v6.0.4@sha256:87882415352b078778a730b8e202af4f334e25662dcc4260389a4f799a0a635a
     restart: unless-stopped
     expose:
       - 3000
