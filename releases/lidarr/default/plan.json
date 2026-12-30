@@ -1,0 +1,8 @@
+{
+  "version": "3.1.6.5079",
+  "minDeplo": "1.0.0-rc.12",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": { "before": [], "after": [] }
+}
