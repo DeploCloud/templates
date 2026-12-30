@@ -42,7 +42,7 @@ x-langfuse-depends-on: &langfuse-depends-on
 
 services:
   langfuse-web:
-    image: langfuse/langfuse:4.82.0@sha256:e7fc2b170b29d522bb7e9b8881017cad8ac56212d785287e0f97811250d146a2
+    image: langfuse/langfuse:4.107.0@sha256:81af1b0608ef598ed221f9c01497ce15b1b8b61e11f8ad9a36af688552f5da80
     restart: unless-stopped
     expose:
       - 3000
@@ -63,7 +63,7 @@ services:
     depends_on: *langfuse-depends-on
 
   langfuse-worker:
-    image: langfuse/langfuse-worker:4.82.0@sha256:f06ca02f2dd600f55be3611184e0ade597b257b5413b8c60a1ad6b2bb06b8125
+    image: langfuse/langfuse-worker:4.107.0@sha256:467b96c616678026c4a73021a60f653fe04eba3d9e0f1ab4bac3cbd645f63818
     restart: unless-stopped
     environment:
       <<: *langfuse-env
