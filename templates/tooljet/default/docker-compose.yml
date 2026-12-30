@@ -1,6 +1,6 @@
 services:
   tooljet:
-    image: tooljet/tooljet-ce:v3.21.107-lts@sha256:9d4894ca01b03054550262323a2c3850c60612ff5918fce25410fff45744b284
+    image: tooljet/tooljet-ce:v4.0.20-lts@sha256:3617d375bad73bedd25f29c43daab392abdd05f8ba52802bff97298be9ad1218
     restart: unless-stopped
     command: ["npm", "run", "start:prod"]
     expose:
