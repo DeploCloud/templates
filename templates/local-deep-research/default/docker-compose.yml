@@ -1,6 +1,6 @@
 services:
   local-deep-research:
-    image: localdeepresearch/local-deep-research:2.0.8@sha256:66e45c8b2a30157f7df11a41506550acac3c27f3d385a0e4aca53dd315966eda
+    image: localdeepresearch/local-deep-research:2.1.1@sha256:baed001d001928304766c7c71f947b8e5024f2b0b6a452176a2b655c9609e429
     restart: unless-stopped
     stop_grace_period: 60s
     expose:
