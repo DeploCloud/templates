@@ -1,8 +1,15 @@
 {
-  "version": "2026.11.35",
+  "version": "2026.12.23",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "This big update changes how OpenClaw stores its data and you cannot go back to the old version afterwards, so make a backup first. OpenClaw is now stricter about which commands may run without your approval and about who may write to it in chat channels. After the update, check that your scheduled jobs still run and that your channels still answer.",
+    "it": "Questo grande aggiornamento cambia il modo in cui OpenClaw salva i dati e dopo non puoi tornare alla versione vecchia, quindi fai prima un backup. Ora OpenClaw è più severo su quali comandi possono partire senza la tua approvazione e su chi può scrivergli nei canali di chat. Dopo l'aggiornamento controlla che le attività programmate partano ancora e che i canali rispondano.",
+    "es": "Esta gran actualización cambia la forma en que OpenClaw guarda sus datos y después no puedes volver a la versión antigua, así que haz antes una copia de seguridad. Ahora OpenClaw es más estricto con los comandos que se ejecutan sin tu aprobación y con quién puede escribirle en los canales de chat. Después, comprueba que tus tareas programadas siguen funcionando y que tus canales responden.",
+    "de": "Dieses große Update ändert, wie OpenClaw seine Daten speichert, und du kannst danach nicht zur alten Version zurück, mach also vorher ein Backup. OpenClaw ist jetzt strenger bei Befehlen, die ohne deine Zustimmung laufen, und dabei, wer ihm in Chat-Kanälen schreiben darf. Prüfe nach dem Update, ob deine geplanten Aufgaben noch laufen und deine Kanäle noch antworten.",
+    "fr": "Cette grande mise à jour change la façon dont OpenClaw enregistre ses données et vous ne pourrez plus revenir à l'ancienne version, faites donc d'abord une sauvegarde. OpenClaw est maintenant plus strict sur les commandes lancées sans votre accord et sur les personnes qui peuvent lui écrire dans les canaux de discussion. Ensuite, vérifiez que vos tâches programmées fonctionnent encore et que vos canaux répondent.",
+    "pt-BR": "Esta grande atualização muda a forma como o OpenClaw guarda os dados e depois não dá para voltar à versão antiga, então faça um backup antes. Agora o OpenClaw é mais rigoroso com os comandos que rodam sem a sua aprovação e com quem pode escrever para ele nos canais de conversa. Depois, confira se as tarefas agendadas ainda rodam e se os canais respondem."
+  },
   "steps": { "before": [], "after": [] }
 }
