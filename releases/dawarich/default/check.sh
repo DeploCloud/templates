@@ -24,7 +24,7 @@ api() {
   shift
   web "api/v1/$path" -H "Authorization: Bearer ${key:-}" "$@"
 }
-token() { web "$1" | sed -n 's/.*name="authenticity_token" value="\([^"]*\)".*/\1/p' | head -n 1; }
+token() { web "$1" | sed -n 's/.*name="csrf-token" content="\([^"]*\)".*/\1/p'; }
 login() { curl -sS -m 60 -H "Host: app.example.com" "$url/api/v1/auth/login" -d email=demo@dawarich.app --data-urlencode "password=$1"; }
 key=$(login "$password" | jq -re .api_key) || { echo "cannot log in" >&2; exit 1; }
 login safepassword | jq -e .api_key >/dev/null && { echo "it still takes the password everybody knows" >&2; exit 1; }

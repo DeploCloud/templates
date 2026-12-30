@@ -1,15 +1,17 @@
 services:
   dawarich:
-    image: freikin/dawarich:1.25.0@sha256:fdab10079b4cb8f2eacbcf1f929e0b5070d7a2ee9f8e03c1e1465fcc4be2dd85
+    image: freikin/dawarich:1.26.6@sha256:6e2e6211595dc6c093c89395292fc850206ad88b569bbeb85806679ff3817c18
     restart: unless-stopped
     entrypoint: web-entrypoint.sh
-    # Swap the seeded demo password for the generated one before the site opens.
+    # Creates the first administrator before the site opens, or anybody could at /setup.
     command:
       - sh
       - -c
       - >-
-        bin/rails runner 'u = User.find_by(email: "demo@dawarich.app");
-        u.update!(password: ENV.fetch("ADMIN_PASSWORD"), password_confirmation: ENV.fetch("ADMIN_PASSWORD")) if u&.valid_password?("safepassword")'
+        bin/rails runner 'password = { password: ENV.fetch("ADMIN_PASSWORD"), password_confirmation: ENV.fetch("ADMIN_PASSWORD") };
+        User.create!(email: "demo@dawarich.app", admin: true, **password) unless User.setup_complete?;
+        u = User.find_by(email: "demo@dawarich.app");
+        u.update!(password) if u&.valid_password?("safepassword")'
         && exec bin/rails server -p 3000 -b 0.0.0.0
     stop_grace_period: 60s
     expose:
