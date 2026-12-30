@@ -2,7 +2,7 @@
   "version": "12.8.0",
   "minDeplo": "1.0.0-rc.12",
   "auto": false,
-  "security": false,
+  "security": true,
   "message": {
     "en": "If you wrote your own instructions for outside AI tools in the Directus AI settings (MCP system prompt), copy them first: this update deletes them. Flows that change users, files, comments or other Directus system data now follow the same rules as the app, for example deleting a file entry also deletes the file. Check those flows after the update.",
     "it": "Se hai scritto istruzioni tue per gli strumenti AI esterni nelle impostazioni AI di Directus (prompt di sistema MCP), copiale prima: questo aggiornamento le cancella. I flussi che modificano utenti, file, commenti o altri dati di sistema di Directus ora seguono le stesse regole dell'app, per esempio eliminare la voce di un file elimina anche il file. Controlla quei flussi dopo l'aggiornamento.",
