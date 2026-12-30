@@ -1,6 +1,6 @@
 #!/bin/sh
 # A site key with a challenge solved on it, the way a visitor's browser does it. The key's name holds its secret,
-# which the site needs to check its visitors.
+# which the site needs to check its visitors. And a list with an address in it.
 set -eu
 url=$2
 password=$(docker exec "$3-cap-captcha-1" printenv ADMIN_KEY)
@@ -58,6 +58,7 @@ seed)
   key=$(printf '%s' "$site" | jq -re .siteKey)
   secret=$(printf '%s' "$site" | jq -re .secretKey)
   api "keys/$key/config" -X PUT --json "{\"name\": \"Kept $secret\"}" >/dev/null
+  api lists --json '{"name": "Kept list", "kind": "ip", "items": [{"kind": "ip", "value": "203.0.113.9"}]}' >/dev/null
   visit "$key" "$secret"
   for _ in $(seq 30); do
     [ "$(api "keys/$key?chartDuration=alltime" | jq .stats.verified)" != 1 ] || exit 0
@@ -71,6 +72,13 @@ verify)
   key=${site% *}
   solved=$(api "keys/$key?chartDuration=alltime" | jq .stats.verified)
   [ "$solved" -ge 1 ] || { echo "its statistics are gone" >&2; exit 1; }
+  # Lists belong to a project since 4.2.0, which moves them a moment after its start.
+  for _ in $(seq 20); do
+    list=$(api "lists?project=$key" | jq -re '.[] | select(.name == "Kept list") | .id') && break
+    sleep 3
+  done
+  [ -n "$list" ] || { echo "the list is gone" >&2; exit 1; }
+  api "lists/$list" | grep -q "203.0.113.9" || { echo "the list lost its address" >&2; exit 1; }
   visit "$key" "${site#* }" || { echo "the site can no longer check its visitors" >&2; exit 1; }
   ;;
 esac
