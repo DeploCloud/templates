@@ -1,6 +1,6 @@
 services:
   habitica:
-    image: awinterstein/habitica-server:5.55.3@sha256:19fbaf1d2b2c0ee4fd7a19f1a35e07c93725eac8e9c9abc699f5226699048a05
+    image: awinterstein/habitica-server:5.55.4@sha256:299fd7386ca20265af7b4ee1f01205546627296dcdfcd66b490ad8baf1fe9d9a
     restart: unless-stopped
     expose:
       - 3000
