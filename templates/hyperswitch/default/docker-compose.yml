@@ -11,7 +11,7 @@ services:
       - hyperswitch-control-center
 
   hyperswitch-router:
-    image: juspaydotin/hyperswitch-router:v1.131.0-standalone@sha256:b1cbfe400f8d4a721ce4d89071423e151ed9d08d4231c6bab527f2035f3a22f7
+    image: juspaydotin/hyperswitch-router:v1.132.1-standalone@sha256:cb409f2715078fe7526fd2a3a1b01a3fc9e8ac97817d9d5be5ee7a7e9a30a797
     restart: unless-stopped
     command: /local/bin/router -f /local/config/docker_compose.toml
     expose:
@@ -62,7 +62,7 @@ services:
         condition: service_completed_successfully
 
   hyperswitch-control-center:
-    image: juspaydotin/hyperswitch-control-center:v1.40.0@sha256:631e4c9235656b5bf9896c185836cff0e5676fb11941a4be22276ad95cbff258
+    image: juspaydotin/hyperswitch-control-center:v1.41.0@sha256:53667b62cccab4a1b5035c013cbfb2d5ec8d1ccdac1df5c6bf66054dbe5639e3
     restart: unless-stopped
     expose:
       - 9000
@@ -98,7 +98,7 @@ services:
     image: debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
     restart: "no"
     environment:
-      HYPERSWITCH_VERSION: v1.131.0
+      HYPERSWITCH_VERSION: v1.132.1
       DIESEL_VERSION: v2.3.5
       DATABASE_URL: postgresql://db_user:${HYPERSWITCH_DB_PASSWORD}@hyperswitch-db:5432/hyperswitch_db
       SUPERPOSITION_URL: http://hyperswitch-superposition:8080

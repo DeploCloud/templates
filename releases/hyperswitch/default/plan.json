@@ -1,8 +1,15 @@
 {
-  "version": "1.131.0",
+  "version": "1.132.1",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If your own code sends payouts, create the customer first: Hyperswitch no longer creates it for you, and a payout without an existing customer is refused. If you only take payments, there is nothing to do.",
+    "it": "Se il tuo codice invia pagamenti in uscita (payout), crea prima il cliente: Hyperswitch non lo crea più da solo e un payout senza un cliente esistente viene rifiutato. Se ricevi solo pagamenti, non devi fare nulla.",
+    "es": "Si tu código envía pagos salientes (payouts), crea primero el cliente: Hyperswitch ya no lo crea por ti y rechaza un payout sin un cliente existente. Si solo recibes pagos, no tienes que hacer nada.",
+    "de": "Wenn dein eigener Code Auszahlungen sendet, lege zuerst den Kunden an: Hyperswitch erstellt ihn nicht mehr automatisch und lehnt eine Auszahlung ohne vorhandenen Kunden ab. Wenn du nur Zahlungen annimmst, musst du nichts tun.",
+    "fr": "Si votre code envoie des versements (payouts), créez d'abord le client : Hyperswitch ne le crée plus à votre place et refuse un versement sans client existant. Si vous ne faites que recevoir des paiements, vous n'avez rien à faire.",
+    "pt-BR": "Se o seu código envia pagamentos de saída (payouts), crie o cliente antes: o Hyperswitch não o cria mais por você e recusa um payout sem um cliente existente. Se você só recebe pagamentos, não precisa fazer nada."
+  },
   "steps": { "before": [], "after": [] }
 }
