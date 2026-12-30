@@ -1,8 +1,15 @@
 {
-  "version": "2.3.0 (Hermes Agent 0.23.6)",
+  "version": "2.3.0 (Hermes Agent 1.1.2)",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "The Hermes agent behind your workspace moves to version 1.1, a big update that also closes security holes. It can now work longer on a goal, which can use more of your paid AI credit, so keep an eye on your spending in the first days. If another service sends messages to Hermes through a webhook, check that it still works, because the old signature is refused.",
+    "it": "L'agente Hermes del tuo workspace passa alla versione 1.1, un grande aggiornamento che chiude anche falle di sicurezza. Ora può lavorare più a lungo su un obiettivo e consumare più credito AI a pagamento, quindi nei primi giorni tieni d'occhio la spesa. Se un altro servizio invia messaggi a Hermes con un webhook, controlla che funzioni ancora, perché la vecchia firma viene rifiutata.",
+    "es": "El agente Hermes de tu workspace pasa a la versión 1.1, una actualización grande que también cierra fallos de seguridad. Ahora puede trabajar más tiempo en un objetivo y gastar más crédito de IA de pago, así que vigila el gasto los primeros días. Si otro servicio envía mensajes a Hermes mediante un webhook, comprueba que sigue funcionando, porque la firma antigua se rechaza.",
+    "de": "Der Hermes-Agent hinter deinem Workspace wechselt auf Version 1.1, ein großes Update, das auch Sicherheitslücken schließt. Er kann jetzt länger an einem Ziel arbeiten und dabei mehr bezahltes KI-Guthaben verbrauchen, behalte die Kosten in den ersten Tagen also im Blick. Wenn ein anderer Dienst über einen Webhook Nachrichten an Hermes schickt, prüfe, ob das noch klappt, denn die alte Signatur wird abgelehnt.",
+    "fr": "L'agent Hermes de votre workspace passe à la version 1.1, une grosse mise à jour qui corrige aussi des failles de sécurité. Il peut maintenant travailler plus longtemps sur un objectif et consommer plus de crédit d'IA payant, alors surveillez vos dépenses les premiers jours. Si un autre service envoie des messages à Hermes par un webhook, vérifiez qu'il fonctionne encore, car l'ancienne signature est refusée.",
+    "pt-BR": "O agente Hermes do seu workspace passa para a versão 1.1, uma grande atualização que também corrige falhas de segurança. Agora ele pode trabalhar por mais tempo em um objetivo e gastar mais crédito pago de IA, então acompanhe os gastos nos primeiros dias. Se outro serviço envia mensagens ao Hermes por um webhook, confira se ainda funciona, porque a assinatura antiga é recusada."
+  },
   "steps": { "before": [], "after": [] }
 }
