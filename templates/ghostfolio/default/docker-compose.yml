@@ -1,6 +1,6 @@
 services:
   ghostfolio:
-    image: ghostfolio/ghostfolio:3.100.0@sha256:1bc2ff4740410dd2c3bdde95738268f4c619cf4eeec491e3967bec18c95130b1
+    image: ghostfolio/ghostfolio:3.111.0@sha256:c7de73f0d13b32be57021406cb8f4dec1fef661dd7878ec3da14ec16f1bd3209
     restart: unless-stopped
     init: true
     stop_grace_period: 1m
