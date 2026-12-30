@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "fluxdown",
+  "variant": "default",
+  "release": 1,
+  "version": "0.6.14",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.219Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d1490d4655e2dbfd18fb8a22b73ab70be773520437869349eb5785ecc126d33a",
+    "template.toml": "sha256:b38aec7a5f0a375e0efc9e34914b6f6a130c5b19363f448cd04f05cf07d7ec9f"
+  }
+}

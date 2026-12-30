@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mage-ai",
+  "variant": "default",
+  "release": 1,
+  "version": "0.9.81",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.230Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1a71858a2ffde0aaa9975dcd7f86f57cc23715e6306d07d2f27ed421d397804e",
+    "template.toml": "sha256:aecac74ea0eb46eff319f88cc692c1be0c79e13b6de4b6bcc090528da269c621"
+  }
+}

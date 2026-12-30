@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gocd",
+  "variant": "default",
+  "release": 1,
+  "version": "26.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.220Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f568fe502c027affb62c740ed0ed2c2d8fd7edad2858752490415e2208b58f74",
+    "template.toml": "sha256:4eb245459478cd75ad033fccec4742e2f2b2bfa24cc4f6b4a62ca64e47547845"
+  }
+}

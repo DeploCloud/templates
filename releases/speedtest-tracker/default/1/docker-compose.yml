@@ -1,0 +1,23 @@
+services:
+  speedtest-tracker:
+    image: lscr.io/linuxserver/speedtest-tracker:v1.15.3-ls187@sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      ASSET_URL: ${APP_URL}
+      DB_CONNECTION: sqlite
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      SPEEDTEST_SCHEDULE: ${SPEEDTEST_SCHEDULE}
+      DISPLAY_TIMEZONE: ${DISPLAY_TIMEZONE}
+      PRUNE_RESULTS_OLDER_THAN: ${PRUNE_RESULTS_OLDER_THAN}
+    volumes:
+      - speedtest-tracker-config:/config
+
+volumes:
+  speedtest-tracker-config: {}

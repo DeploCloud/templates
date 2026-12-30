@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "graylog",
+  "variant": "default",
+  "release": 1,
+  "version": "7.2.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.221Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7817f7b1dac1f063a78225660ff0b5a1c319a52c989c8b8b8ba6b7e151ff8059",
+    "template.toml": "sha256:dbcb1eafedc779ccb385dfaeebede7679f1704a2dda5c1302c51c7f45ea5d336"
+  }
+}

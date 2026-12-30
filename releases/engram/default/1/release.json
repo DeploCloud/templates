@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "engram",
+  "variant": "default",
+  "release": 1,
+  "version": "3.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.215Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f1bbb440630ab48c633111cdea4f5d6f90dd5c1697b532136925796a0ab12db8",
+    "template.toml": "sha256:227320b743c91dd2a93532e8768a09455339e3aea564fab84a16e0d06dc09c1b"
+  }
+}

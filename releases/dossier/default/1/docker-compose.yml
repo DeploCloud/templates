@@ -1,0 +1,41 @@
+services:
+  dossier:
+    image: ghcr.io/aientech/dossier:v1.16.0@sha256:fb58521c7ca775b84b0dbabbda7ecac96c5b46d79976147078413f81cf9d66df
+    restart: unless-stopped
+    # DOSSIER_PASSWORD must be an argon2id hash: make it from the generated password on each start.
+    command:
+      - sh
+      - -c
+      - DOSSIER_PASSWORD="$$(printf '%s' "$$DOSSIER_LOGIN_PASSWORD" | hash-password)" && export DOSSIER_PASSWORD && exec ./start.sh
+    expose:
+      - 3000
+    environment:
+      DATABASE_URL: postgresql://dossier:${POSTGRES_PASSWORD}@dossier-db:5432/dossier
+      DOSSIER_LOGIN_PASSWORD: ${DOSSIER_LOGIN_PASSWORD}
+      DOSSIER_SECRET: ${DOSSIER_SECRET}
+      DOSSIER_PUBLIC_URL: ${DOSSIER_PUBLIC_URL}
+      TZ: ${TZ}
+    volumes:
+      - dossier-data:/data
+    depends_on:
+      dossier-db:
+        condition: service_healthy
+
+  dossier-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dossier
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: dossier
+    volumes:
+      - dossier-db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dossier -d dossier"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  dossier-data: {}
+  dossier-db-data: {}

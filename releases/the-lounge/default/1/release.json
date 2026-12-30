@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "the-lounge",
+  "variant": "default",
+  "release": 1,
+  "version": "4.5.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.248Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:33c50b91d4eeff68ac47ea85a6db9f61301bb44df06b7d072fcfb59c0954ba4f",
+    "template.toml": "sha256:6b95fa10b0030110d52c1008ea78f68fdea031a365647ddf2d155b61e75ba327"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "dolibarr",
+  "variant": "default",
+  "release": 1,
+  "version": "24.0.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.214Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:22b91c42b81eaec45157c53b278e3268d8721cad7060791ca18d77a41e86f8e9",
+    "template.toml": "sha256:585e38b697c103faf792c4e81991d468837f1bd0f2b8eb5306b423f19b840e4c"
+  }
+}

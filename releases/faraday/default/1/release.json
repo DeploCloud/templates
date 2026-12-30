@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "faraday",
+  "variant": "default",
+  "release": 1,
+  "version": "5.25.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.217Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6aa6fc4f25dee7e2f65ca1f21dd893a3b0767829e3dc6aa9eddbe705cac6d6fb",
+    "template.toml": "sha256:780b80ca16b4dffb9d8ebe079d3d6a49a597623a964e1acd55c6006c98c3e11f"
+  }
+}

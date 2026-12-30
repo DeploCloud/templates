@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "redmine",
+  "variant": "default",
+  "release": 1,
+  "version": "7.0.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.242Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:266fd702f19f4b59e65ad017e87172156a2021f79330e0582baccb780089f9d3",
+    "template.toml": "sha256:c1e38cd9b7cf4653914c6e8c7b06e50a903d3d4746c2a7dfa4c97c615ceac578"
+  }
+}

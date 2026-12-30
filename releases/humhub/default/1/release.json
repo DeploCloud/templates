@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "humhub",
+  "variant": "default",
+  "release": 1,
+  "version": "1.19.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.226Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:830adef2043dea8c0a5f97dfec3748b8b152b2cf7b87e9ef1ebc105e4189291d",
+    "template.toml": "sha256:0bb7bb6dfdb6ce8f610a909480f12d76467978994d0010631b31b40927e4dbda"
+  }
+}

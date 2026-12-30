@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "phpmyadmin",
+  "variant": "default",
+  "release": 1,
+  "version": "5.2.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.240Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c0632e812ca706b59c435c71f69cf5ae87dfb057bc784e2335cda726e84e132b",
+    "template.toml": "sha256:88ba9074a0ba15e55c8841131693489ca87298468f7462505e413a4dbcd210f6"
+  }
+}

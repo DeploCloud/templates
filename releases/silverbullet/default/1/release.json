@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "silverbullet",
+  "variant": "default",
+  "release": 1,
+  "version": "3.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.243Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6988fd341ce2ef779cfcef4d34f59e9a32f08c42269a0c6c96cf9555d2d3bf31",
+    "template.toml": "sha256:2b4aeb18e4559ccc8caec077d5407fba1198a19d1bb895797d51dc298679ab3c"
+  }
+}

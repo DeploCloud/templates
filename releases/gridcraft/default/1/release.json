@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gridcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.222Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0b9da4b3e8200173a5005561d0b02b2e437d244290aaca55bde341059010157a",
+    "template.toml": "sha256:e351624d220d93e03be5bb95d55dfa0c90aa05bd3f84cd65114f06fbc18a3d84"
+  }
+}

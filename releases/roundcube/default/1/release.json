@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "roundcube",
+  "variant": "default",
+  "release": 1,
+  "version": "1.7.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.242Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ff13a6663a659772aae77b251bc56d164d85df761dc1549df9bfcf0e660b970e",
+    "template.toml": "sha256:a5ae6133bb2a0e9106303f5b852974fdecf3f59581c39052262824cb286012cc"
+  }
+}

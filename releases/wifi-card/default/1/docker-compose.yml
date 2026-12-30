@@ -1,0 +1,12 @@
+services:
+  wifi-card:
+    image: bndw/wifi-card:1.0.0@sha256:b924288260dfc3352ca1c09b34d05e2e0c16aa2466415ad405a47e0d10f760c0
+    restart: unless-stopped
+    expose:
+      - 80
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

@@ -1,0 +1,25 @@
+services:
+  iptvnator:
+    image: 4gray/iptvnator:0.26.0@sha256:daf75b0fe56d7fd4b20e411fc6f70e3a844dcb427b5a81905119b02f235a98db
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BACKEND_URL: /api
+      CLIENT_URL: ${CLIENT_URL}
+      PORT: "3000"
+      IPTVNATOR_STORAGE: server
+      IPTVNATOR_DATA_DIR: /data
+      IPTVNATOR_PROXY_ALLOW_PRIVATE_NETWORKS: "0"
+      IPTVNATOR_ACCESS_TOKEN: ${IPTVNATOR_ACCESS_TOKEN}
+    volumes:
+      - iptvnator-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/api/health >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  iptvnator-data: {}

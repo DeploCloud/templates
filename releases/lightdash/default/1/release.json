@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lightdash",
+  "variant": "default",
+  "release": 1,
+  "version": "3.553.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.229Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0ae924d7a52823b1ecf86fdc30a053dc9db9d7874a8fcf27c8d94ce433ec0426",
+    "template.toml": "sha256:3c2fd64a88f32bab9eaa6b63d52fadb488f2d502ec6e0c7b0ac459463af9edf3"
+  }
+}

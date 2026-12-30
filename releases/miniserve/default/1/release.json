@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "miniserve",
+  "variant": "default",
+  "release": 1,
+  "version": "0.35.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.233Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f299ea8acc043e1dfc3fad6a658c5ec13825c611d41c0d20a1ca666cc54256d4",
+    "template.toml": "sha256:95898ca4382f3108fe8a95c596ac067794ff0d1f638e7d88a2ffdbdbf01f2494"
+  }
+}

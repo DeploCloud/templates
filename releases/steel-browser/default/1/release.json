@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "steel-browser",
+  "variant": "default",
+  "release": 1,
+  "version": "0.5.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.246Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:54fe065d23ed8c7c3a75eb8412ef667c9d128bc3db07952f45f5c9018dd4749f",
+    "template.toml": "sha256:f453e9725f1b98e41de31c052c3ced3849aa976c82ff8924c84e852079aa183d"
+  }
+}

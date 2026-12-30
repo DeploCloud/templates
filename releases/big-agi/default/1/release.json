@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "big-agi",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.208Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a8be232996959e07e406cfc370e37567fc0a73a6133ba1fc8e181385139734c3",
+    "template.toml": "sha256:c5b08bcaa7025ec1c504b15758f0644c59b58850b85a23156a0125a5beef1aba"
+  }
+}

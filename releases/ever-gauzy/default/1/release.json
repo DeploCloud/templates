@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ever-gauzy",
+  "variant": "default",
+  "release": 1,
+  "version": "111.332.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.216Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d946b1e0571bd9b8c226c43eb01f24db1e44e1b713b46ef3dd189fab60e602a4",
+    "template.toml": "sha256:66660fd47dbe04dca1a15abbb97a60b61b232ed28d4d0c22b4a42b84e4c22479"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "flame",
+  "variant": "default",
+  "release": 1,
+  "version": "2.4.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.218Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:76b838bd6c36e689d38991711ba1aee54fa3b0446c27570302a25916d5b95b50",
+    "template.toml": "sha256:9189b1340a9601bc7d5065c37eba9bef5ddd17ea380f5e506d380b7ea3070b46"
+  }
+}

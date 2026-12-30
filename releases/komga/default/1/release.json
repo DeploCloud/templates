@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "komga",
+  "variant": "default",
+  "release": 1,
+  "version": "1.30.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.228Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:737f58d4fc6e27de549776118051ffb5c8f0d070e3bc2bbb85925e5c71ecb2b1",
+    "template.toml": "sha256:dee20535fc6bab1812757083bfe671cbd91553fe26b1e22fe72b31a24f1ce897"
+  }
+}

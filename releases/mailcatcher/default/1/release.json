@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mailcatcher",
+  "variant": "default",
+  "release": 1,
+  "version": "0.11.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.231Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8bc723df10bd2272bbd74629126bc4ec90f6eef8d2a6279875151bb772b9a1a5",
+    "template.toml": "sha256:9608f4d4114d1ccb3dad0e0485ff848c1009c0c83b8ec7b296bccbae24dcd356"
+  }
+}

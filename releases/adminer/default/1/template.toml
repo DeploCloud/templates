@@ -1,0 +1,20 @@
+[variables]
+db_password = "${password:32}"
+
+[config]
+[[config.mounts]]
+filePath = "login-servers.php"
+content = """
+<?php
+require_once('plugins/login-servers.php');
+
+return new AdminerLoginServers(['PostgreSQL' => ['server' => 'adminer-db', 'driver' => 'pgsql']]);
+"""
+
+[[config.domains]]
+serviceName = "adminer"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"

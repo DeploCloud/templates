@@ -1,0 +1,38 @@
+services:
+  kan:
+    image: ghcr.io/kanbn/kan:0.9.0@sha256:1ad809dd1ade15272a7462d381da77271aa8c8da3ed0923691a2063f9ad2b39b
+    restart: unless-stopped
+    expose:
+      - 3000
+    # Passes optional keys you add, such as SMTP_*, S3_*, OIDC_* or OAuth providers.
+    env_file:
+      - .env
+    environment:
+      NEXT_PUBLIC_BASE_URL: ${NEXT_PUBLIC_BASE_URL}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+      POSTGRES_URL: postgresql://kan:${POSTGRES_PASSWORD}@kan-db:5432/kan_db
+      RUN_MIGRATIONS: "true"
+      NEXT_PUBLIC_ALLOW_CREDENTIALS: ${NEXT_PUBLIC_ALLOW_CREDENTIALS}
+      NEXT_PUBLIC_DISABLE_SIGN_UP: ${NEXT_PUBLIC_DISABLE_SIGN_UP}
+      NEXT_PUBLIC_DISABLE_EMAIL: ${NEXT_PUBLIC_DISABLE_EMAIL}
+    depends_on:
+      kan-db:
+        condition: service_healthy
+
+  kan-db:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kan_db
+      POSTGRES_USER: kan
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kan -d kan_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - kan-db-data:/var/lib/postgresql/data
+
+volumes:
+  kan-db-data: {}

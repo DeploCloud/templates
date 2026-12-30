@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "workadventure",
+  "variant": "default",
+  "release": 1,
+  "version": "1.35.8",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.254Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ab90be5ad179c9db16ccb76ffdc49919cde54dcedf292865cae5f0db9e588eba",
+    "template.toml": "sha256:d4066402d055eac2afd5e9b6f9810588f541929c0dd3e031e5fb8efcaedffa93"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ezbookkeeping",
+  "variant": "default",
+  "release": 1,
+  "version": "2.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.216Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a346fc0740b406380f0dadbbad14a0cf033ea9cd4980ec5b512b5c017b6f6b96",
+    "template.toml": "sha256:7c41a68f50404b1b3cf9639a7bf9b3b9a59a8ce9f3f86244a0bb04e27ccfef25"
+  }
+}

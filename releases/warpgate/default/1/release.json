@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "warpgate",
+  "variant": "default",
+  "release": 1,
+  "version": "0.32.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.251Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:059aeeb3fc2fb8c76c4ecbc90ab46b498c27e6fc363717e4fb79fd9169b84bbd",
+    "template.toml": "sha256:eea39c3ef2887c60720dea88a78d658fbaf7e6f318ab0d2ed7fae58cb7236588"
+  }
+}

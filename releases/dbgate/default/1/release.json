@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "dbgate",
+  "variant": "default",
+  "release": 1,
+  "version": "7.3.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.213Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f75bc950062a4d0a2a2d212bd157cf9f482f97f45cb00ff74adda73e652b9f24",
+    "template.toml": "sha256:706d82dd2ba56d1e29a34b72568e2277c127988108af1b0f131280791cdcf65f"
+  }
+}

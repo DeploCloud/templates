@@ -1,0 +1,44 @@
+services:
+  homelable:
+    image: ghcr.io/pouzor/homelable-frontend:3.8.0@sha256:629a18054f13b54e9c6dfbab059aca27bbf4bcc083a8366d43706d59aa5c6520
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BACKEND_UPSTREAM: homelable-backend:8000
+    depends_on:
+      homelable-backend:
+        condition: service_healthy
+
+  homelable-backend:
+    image: ghcr.io/pouzor/homelable-backend:3.8.0@sha256:f4f8b8061af27084c793803614e0009f3440fbbf7cc12033438868a86452d60a
+    restart: unless-stopped
+    expose:
+      - 8000
+    # The login needs a bcrypt hash, so it is derived from the generated password at start.
+    command:
+      - /bin/sh
+      - -c
+      - |
+        AUTH_PASSWORD_HASH="$$(python -c 'import bcrypt, os; print(bcrypt.hashpw(os.environ["ADMIN_PASSWORD"].encode(), bcrypt.gensalt()).decode())')"
+        export AUTH_PASSWORD_HASH
+        exec uvicorn app.main:app --host 0.0.0.0 --port 8000
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+      SQLITE_PATH: /app/data/homelab.db
+      CORS_ORIGINS: '["https://${APP_DOMAIN}"]'
+      AUTH_MODE: local
+      AUTH_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      STATUS_CHECKER_INTERVAL: ${STATUS_CHECKER_INTERVAL}
+    volumes:
+      - homelable-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+
+volumes:
+  homelable-data: {}

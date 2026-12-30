@@ -1,0 +1,23 @@
+services:
+  tautulli:
+    image: tautulli/tautulli:v2.19.2@sha256:ace097d989148687f565cf752fb587fba98e2fdda45448667e8ab3f95322b811
+    restart: unless-stopped
+    expose:
+      - 8181
+    # first start only: the generated password replaces the one Tautulli would print in its logs
+    command:
+      - bash
+      - -c
+      - |
+        if [ ! -f /config/config.ini ]; then
+          python -c 'import os, sys; sys.path.insert(0, "/app/lib"); from hashing_passwords import make_hash; open("/config/config.ini", "w").write("[General]\nhttp_username = admin\nhttp_password = " + make_hash(os.environ["ADMIN_PASSWORD"]) + "\n")' || exit 1
+        fi
+        exec python Tautulli.py --datadir /config
+    environment:
+      TZ: ${TZ}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    volumes:
+      - tautulli-config:/config
+
+volumes:
+  tautulli-config: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "komari",
+  "variant": "default",
+  "release": 1,
+  "version": "1.6.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.228Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:416bc3f6227215da024ae912e0cab133cf51126577f9a93ed3e0f18a3fa010ad",
+    "template.toml": "sha256:1e2087c531669f076173ac3df545a71dd91a1ee871a712a4520988a0ebea5eb0"
+  }
+}

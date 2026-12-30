@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "sparkyfitness",
+  "variant": "default",
+  "release": 1,
+  "version": "1.13.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.244Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:016d3c9e566f480ae57cb6e4e6ca8042d2807972c56f7b35a5178da5c38e6c8a",
+    "template.toml": "sha256:a893687dd644710b648b3990b72691fbf069deeed044c41ceba76ef62af91023"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "webhook-site",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.252Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b49adc8b3b5f443e7ca52b9b9a9f780c93ec95e63eb7c4259e0ed26ef15adda5",
+    "template.toml": "sha256:eaa241e2f6cc341c21ff8ac6c8c605e5c9e96f20357caba9b6df3f08aecea5a7"
+  }
+}

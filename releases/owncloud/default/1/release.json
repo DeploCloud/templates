@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "owncloud",
+  "variant": "default",
+  "release": 1,
+  "version": "11.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.238Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b48f77f138bac9af813b675edf1a665bb1260767c69ad51b84636759f7848990",
+    "template.toml": "sha256:1c90b8a597e46401c92346b39bc93abb510b4250de219b335612cd7b3681cc9d"
+  }
+}

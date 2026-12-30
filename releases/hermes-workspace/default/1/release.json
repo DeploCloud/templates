@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hermes-workspace",
+  "variant": "default",
+  "release": 1,
+  "version": "2.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.223Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1780473ebbfee52b5bbd80e09a18a4e4a2e14efff621f5b0fdcf54d859f430cd",
+    "template.toml": "sha256:b0d38887486f0c8dcb8ff6f5ec31d3bf4a23e4ec181f85408e260e90b0274e01"
+  }
+}

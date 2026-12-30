@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "iptvnator",
+  "variant": "default",
+  "release": 1,
+  "version": "0.26.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.226Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9555fde7300ba93a20cff8fe9f73075f1ee6ecd066b07b92a7eb2141b703f300",
+    "template.toml": "sha256:73412cdba45fc35e445787e0d4f803db69ccd017d36afe190fe9fd9431affe5b"
+  }
+}

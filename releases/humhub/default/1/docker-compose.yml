@@ -1,0 +1,48 @@
+services:
+  humhub:
+    image: humhub/humhub:1.19.6@sha256:c73f024bfa5841d018a29fb50caf3ee60c1da74fbaf32e21159ea8165e3af8a4
+    restart: unless-stopped
+    expose:
+      - 80
+    depends_on:
+      humhub-db:
+        condition: service_healthy
+    volumes:
+      - humhub-data:/data
+    environment:
+      # Plain HTTP: the reverse proxy terminates TLS and sends X-Forwarded-* headers
+      SERVER_NAME: ":80"
+      HUMHUB_WEB_CONFIG__COMPONENTS__REQUEST__TRUSTED_HOSTS: '["10.0.0.0/8","172.16.0.0/12","192.168.0.0/16"]'
+      HUMHUB_CONFIG__COMPONENTS__DB__DSN: "mysql:host=humhub-db;dbname=humhub"
+      HUMHUB_CONFIG__COMPONENTS__DB__USERNAME: humhub
+      HUMHUB_CONFIG__COMPONENTS__DB__PASSWORD: "${DB_PASSWORD}"
+    healthcheck:
+      test: ["CMD", "/app/bin/humhub-simple-healthcheck.sh"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  humhub-db:
+    image: mariadb:11.8@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - humhub-db:/var/lib/mysql
+    environment:
+      MARIADB_DATABASE: humhub
+      MARIADB_USER: humhub
+      MARIADB_PASSWORD: "${DB_PASSWORD}"
+      MARIADB_ROOT_PASSWORD: "${DB_ROOT_PASSWORD}"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  humhub-data: {}
+  humhub-db: {}

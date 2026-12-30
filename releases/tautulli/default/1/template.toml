@@ -1,0 +1,14 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "tautulli"
+port = 8181
+host = "${domain}"
+
+[config.env]
+TZ = "UTC"
+ADMIN_PASSWORD = "${admin_password}"

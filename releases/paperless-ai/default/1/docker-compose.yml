@@ -1,0 +1,19 @@
+services:
+  paperless-ai:
+    image: clusterzx/paperless-ai:4.11.0@sha256:f864b2e214fe2afa216fe249f6b90f8beb39536c5775be508048b9774dbfabce
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    expose:
+      - 3000
+    environment:
+      PAPERLESS_AI_PORT: ${PAPERLESS_AI_PORT}
+      PAPERLESS_AI_URL: ${PAPERLESS_AI_URL}
+      TRUST_PROXY: ${TRUST_PROXY}
+    volumes:
+      - paperless-ai-data:/app/data
+
+volumes:
+  paperless-ai-data: {}

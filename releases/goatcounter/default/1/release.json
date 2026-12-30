@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "goatcounter",
+  "variant": "default",
+  "release": 1,
+  "version": "2.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.220Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4be15b4c9d7ce1f751ca1515ec54edb6fb2c53a8ab2e33e15fb561a9b7f156cb",
+    "template.toml": "sha256:6c8a0a3dd0bd7e7d6afbf1725fb3ca87f6e65d574c7defbd50fd521d6523d83a"
+  }
+}

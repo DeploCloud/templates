@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "fizzy",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.12.14",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.217Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e0c3908e9ffaf14fc691eeed2a4be1439bc103bc8ddb04ecae5fdf5dd766ceb5",
+    "template.toml": "sha256:6efd072bc33c1c9e6763e4fb90d820c233dec19ba13c743a2ad76f42a501fefe"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "octobot",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.236Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1eda2dc8d6ee93c21f44356961f1a84051ab3c5de728beef963af7b8b447b01b",
+    "template.toml": "sha256:2a05f326bb7a2f06251714d01ef06c83a0bec8ec87528a31c9306d87bee2257c"
+  }
+}

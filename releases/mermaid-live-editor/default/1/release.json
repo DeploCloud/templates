@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mermaid-live-editor",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0.67",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.232Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b1103fe4785c7b842be09eab633780761713d6b748767eeb3b6ded9ec793af4f",
+    "template.toml": "sha256:86e9f4c6e6a1b8ee0eb6b23fc4cf6bc65111848bed5f7688ae4a97a048faa27a"
+  }
+}

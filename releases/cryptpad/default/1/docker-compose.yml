@@ -1,0 +1,46 @@
+services:
+  cryptpad:
+    image: cryptpad/cryptpad:version-2026.10.2@sha256:b6755f9337ffbf84636ab76031362896547ade43cab5c56023132b592d9486e7
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      CPAD_MAIN_DOMAIN: ${CPAD_MAIN_DOMAIN}
+      CPAD_SANDBOX_DOMAIN: ${CPAD_SANDBOX_DOMAIN}
+      CPAD_INSTALL_OFFICE: ${CPAD_INSTALL_OFFICE}
+      CPAD_INSTALL_TOKEN: ${CPAD_INSTALL_TOKEN}
+    # seed the first-admin token so the setup link in the App's Variables works without reading logs
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -e
+        mkdir -p /cryptpad/data/decrees
+        f=/cryptpad/data/decrees/decree.ndjson
+        grep -qs "$$CPAD_INSTALL_TOKEN" "$$f" || echo "[\"ADD_INSTALL_TOKEN\",[\"$$CPAD_INSTALL_TOKEN\"],\"\",$$(date +%s)000]" >> "$$f"
+        exec /bin/bash /cryptpad/docker-entrypoint.sh npm start
+    volumes:
+      - cryptpad-blob:/cryptpad/blob
+      - cryptpad-block:/cryptpad/block
+      - cryptpad-customize:/cryptpad/customize
+      - cryptpad-data:/cryptpad/data
+      - cryptpad-datastore:/cryptpad/datastore
+      # the image's config volume is root-owned, so the entrypoint cannot write these itself
+      - ./config.js:/cryptpad/config/config.js:ro
+      - ./infra.js:/cryptpad/config/infra.js:ro
+    ulimits:
+      nofile:
+        soft: 1000000
+        hard: 1000000
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:3000/ || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 300s
+
+volumes:
+  cryptpad-blob: {}
+  cryptpad-block: {}
+  cryptpad-customize: {}
+  cryptpad-data: {}
+  cryptpad-datastore: {}

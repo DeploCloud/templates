@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pghero",
+  "variant": "default",
+  "release": 1,
+  "version": "4.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.239Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e907234e71e2ff9a93a3c1c69154309689d8f9316136f319535211b9e9dc723c",
+    "template.toml": "sha256:b269f937bcef4cf50273fdef2df63d2553640bcd39ac426f00e2078bf6da64cc"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "opencloud",
+  "variant": "default",
+  "release": 1,
+  "version": "9.1.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.236Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8df243c908f2f5e0ad5af7f80073352e6fcaf95be64131c00e752dbc4b0b8dee",
+    "template.toml": "sha256:98121677b4a58735f003346e0ecf9e7312aac4af25f168098af9bbe22cf616b7"
+  }
+}

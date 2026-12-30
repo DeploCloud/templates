@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "bookorbit",
+  "variant": "default",
+  "release": 1,
+  "version": "3.13.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.209Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:dc344c8a1b75b2def529a66b5138cf2f101a15c61bd9df10f8dbeca71b76cdec",
+    "template.toml": "sha256:2b450ede970aa531ce0487f441143527dd61a3abc6554f3f094a3f949a8584a1"
+  }
+}

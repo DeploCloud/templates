@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hedgedoc",
+  "variant": "default",
+  "release": 1,
+  "version": "1.12.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.222Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:af92bf5621115a837798d24a92a3341f37a27b9ce40fea882c0469b94c089c5a",
+    "template.toml": "sha256:02b244516b8af24182d1a39c6edf40ec0619b501f0fad66c3cf45fd10092cb91"
+  }
+}

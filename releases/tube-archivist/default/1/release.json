@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tube-archivist",
+  "variant": "default",
+  "release": 1,
+  "version": "0.6.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.249Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e2694c919bf92c57cd36a92df81c800999812bd73120da07c9391bbaceeee410",
+    "template.toml": "sha256:62cf58d12d17b10aed567b69fe2ec7e92a7f54ab0bd6d7f055c7a39ed892ac12"
+  }
+}

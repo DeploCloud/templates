@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openpanel",
+  "variant": "default",
+  "release": 1,
+  "version": "2.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.237Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9a36109cbd0c49fcb0c36fa698df6883f1e86e9eef5e40d50813d09559351ae2",
+    "template.toml": "sha256:91549ab75345642fce787c1a9333d53863f4f7832992fae5fb22c68c4cd2b2cc"
+  }
+}

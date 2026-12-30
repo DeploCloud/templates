@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "calibre-web-automated",
+  "variant": "default",
+  "release": 1,
+  "version": "4.0.8",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.210Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:053cedd2c04e44d462f0c161baa3b94a43671b4a35e844ae8aed388aaf6c134a",
+    "template.toml": "sha256:352bace96b72093b3645ab81c39cf291314c2dd07f3e3c753081ade6bfd701f2"
+  }
+}

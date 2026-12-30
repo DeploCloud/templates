@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "waha",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.250Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5c4324328af7d29af6a1f704ceb4db2188249d36f5e1a9fa61f36dbc78ddb00b",
+    "template.toml": "sha256:912f17c1079fe101ff9e58c2014947afb5c64911d86657f4b1177f7367d16a6a"
+  }
+}

@@ -1,0 +1,73 @@
+services:
+  redmine:
+    image: redmine:7.0.4@sha256:31768bce1ae9a71eea31c47d5a8bfd0832d6d69ec8560c7b50e38eb8d05a4fde
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      REDMINE_DB_POSTGRES: redmine-db
+      REDMINE_DB_DATABASE: ${REDMINE_DB_DATABASE}
+      REDMINE_DB_USERNAME: ${REDMINE_DB_USERNAME}
+      REDMINE_DB_PASSWORD: ${REDMINE_DB_PASSWORD}
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      REDMINE_PLUGINS_MIGRATE: "true"
+    volumes:
+      - redmine-files:/usr/src/redmine/files
+      - redmine-plugins:/usr/src/redmine/plugins
+      - redmine-themes:/usr/src/redmine/themes
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1:3000/login || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 180s
+    depends_on:
+      redmine-init:
+        condition: service_completed_successfully
+
+  # Loads the default trackers and statuses, and replaces the stock admin/admin password.
+  redmine-init:
+    image: redmine:7.0.4@sha256:31768bce1ae9a71eea31c47d5a8bfd0832d6d69ec8560c7b50e38eb8d05a4fde
+    restart: "no"
+    environment:
+      REDMINE_DB_POSTGRES: redmine-db
+      REDMINE_DB_DATABASE: ${REDMINE_DB_DATABASE}
+      REDMINE_DB_USERNAME: ${REDMINE_DB_USERNAME}
+      REDMINE_DB_PASSWORD: ${REDMINE_DB_PASSWORD}
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    command:
+      - rails
+      - runner
+      - |
+        Redmine::DefaultData::Loader.load("en") if Redmine::DefaultData::Loader.no_data?
+        u = User.find_by_login("admin")
+        if u && u.check_password?("admin")
+          u.password = u.password_confirmation = ENV["ADMIN_PASSWORD"]
+          u.must_change_passwd = false
+          u.save!
+        end
+    depends_on:
+      redmine-db:
+        condition: service_healthy
+
+  redmine-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${REDMINE_DB_DATABASE}
+      POSTGRES_USER: ${REDMINE_DB_USERNAME}
+      POSTGRES_PASSWORD: ${REDMINE_DB_PASSWORD}
+    volumes:
+      - redmine-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  redmine-files: {}
+  redmine-plugins: {}
+  redmine-themes: {}
+  redmine-db: {}

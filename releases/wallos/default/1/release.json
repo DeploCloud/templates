@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wallos",
+  "variant": "default",
+  "release": 1,
+  "version": "5.11.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.251Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d0aaf6be697450cda906ffb46804a745e084db12b0767f2d395ce42606d4902f",
+    "template.toml": "sha256:79350c7917b7cce46aa90f392c219dce79c3454eed133b914ad96e67302b8c37"
+  }
+}

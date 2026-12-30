@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cryptpad",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.10.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.211Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:113a759310d49abbb59cbbaf5e6d2dc54daea3f0a5961dfea083e8180379847f",
+    "template.toml": "sha256:5bdd52f5890aaa6ce6bdcea5e7f2ac3a7b7f39375cf899cc060d223ea80372f2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wifi-card",
+  "variant": "default",
+  "release": 1,
+  "version": "1.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.253Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3e2a19bf347e40cebdec64aa0b3fb71c7e07adad1b17aee0db023fc571927fa8",
+    "template.toml": "sha256:4166ea37d9bd1f2f8f044b4d6985034f006439838f05ba618b37df6877aefede"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "solidtime",
+  "variant": "default",
+  "release": 1,
+  "version": "0.25.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.243Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a6be5f13a62ee68884789d5ce6ddb027ed0f08075855fa6fedbca4b5472dc37e",
+    "template.toml": "sha256:11c667da203c5fceae21fd43e968eecd57ee8eb3f5297d8acc55ab4a1666b4eb"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tautulli",
+  "variant": "default",
+  "release": 1,
+  "version": "2.19.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T09:08:00.247Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:30ea517f70317361cf11f20a2c02aca7f512374b9c2d48439ac756531837a45f",
+    "template.toml": "sha256:3fd1b9a1c9aff00543f201ae0f8e6a10a769d58ad0fa7b15b0fd5d5924f33249"
+  }
+}

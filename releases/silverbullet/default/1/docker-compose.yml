@@ -1,0 +1,11 @@
+services:
+  silverbullet:
+    image: ghcr.io/silverbulletmd/silverbullet:3.0.1@sha256:c6604f0daef79a842bbee366abb843f88723c4b0504549078da56778a9d854b4
+    restart: unless-stopped
+    expose:
+      - 3000
+    volumes:
+      - silverbullet-data:/data
+
+volumes:
+  silverbullet-data: {}

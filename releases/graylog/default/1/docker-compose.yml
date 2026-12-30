@@ -1,0 +1,69 @@
+services:
+  graylog:
+    image: graylog/graylog:7.2.3@sha256:6aa8a8f968b1599118c8d0a11cff39ed0863b93b228ff27811466a46d56ad77a
+    restart: unless-stopped
+    entrypoint: ["tini", "--", "bash", "/graylog-start.sh"]
+    expose:
+      - 9000
+      - 12201
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      GRAYLOG_PASSWORD_SECRET: ${GRAYLOG_PASSWORD_SECRET}
+      GRAYLOG_NODE_ID_FILE: /usr/share/graylog/data/data/node-id
+      GRAYLOG_HTTP_BIND_ADDRESS: 0.0.0.0:9000
+      GRAYLOG_HTTP_EXTERNAL_URI: ${GRAYLOG_HTTP_EXTERNAL_URI}
+      GRAYLOG_ELASTICSEARCH_HOSTS: http://graylog-opensearch:9200
+      GRAYLOG_MONGODB_URI: mongodb://graylog:${MONGO_PASSWORD}@graylog-mongodb:27017/graylog?authSource=admin
+      GRAYLOG_SERVER_JAVA_OPTS: ${GRAYLOG_SERVER_JAVA_OPTS}
+    volumes:
+      - graylog-data:/usr/share/graylog/data
+      - ./graylog-start.sh:/graylog-start.sh:ro
+    depends_on:
+      graylog-mongodb:
+        condition: service_healthy
+      graylog-opensearch:
+        condition: service_healthy
+
+  graylog-mongodb:
+    image: mongo:8.0.40@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: graylog
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    volumes:
+      - graylog-mongodb-data:/data/db
+      - graylog-mongodb-config:/data/configdb
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  graylog-opensearch:
+    image: opensearchproject/opensearch:2.19.9@sha256:a18d1ba5245830372a50c159074e35caefbd9bf8300a3183815a5b6bae181b43
+    restart: unless-stopped
+    environment:
+      discovery.type: single-node
+      action.auto_create_index: "false"
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI: "true"
+      OPENSEARCH_JAVA_OPTS: ${OPENSEARCH_JAVA_OPTS}
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    volumes:
+      - graylog-opensearch-data:/usr/share/opensearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl --silent --fail http://localhost:9200/_cluster/health"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 60s
+
+volumes:
+  graylog-data: {}
+  graylog-mongodb-data: {}
+  graylog-mongodb-config: {}
+  graylog-opensearch-data: {}
