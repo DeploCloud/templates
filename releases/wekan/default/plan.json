@@ -1,8 +1,15 @@
 {
-  "version": "13.72",
+  "version": "14.17",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "WeKan 14 closes security holes and adds new board views. Your boards, cards and files stay. People who could open a board only through a team or organization they have left lose that access, so check the members of your boards after the update.",
+    "it": "WeKan 14 chiude falle di sicurezza e aggiunge nuove viste delle bacheche. Bacheche, schede e file restano. Chi poteva aprire una bacheca solo grazie a un team o a un'organizzazione che ha lasciato perde l'accesso: dopo l'aggiornamento controlla i membri delle tue bacheche.",
+    "es": "WeKan 14 cierra fallos de seguridad y añade nuevas vistas de los tableros. Tus tableros, tarjetas y archivos se conservan. Quien solo podía abrir un tablero por un equipo u organización que ya dejó pierde ese acceso, así que revisa los miembros de tus tableros después de actualizar.",
+    "de": "WeKan 14 schließt Sicherheitslücken und bringt neue Ansichten für Boards. Deine Boards, Karten und Dateien bleiben erhalten. Wer ein Board nur über ein Team oder eine Organisation öffnen konnte, die er verlassen hat, verliert den Zugang. Prüfe daher nach dem Update die Mitglieder deiner Boards.",
+    "fr": "WeKan 14 corrige des failles de sécurité et ajoute de nouvelles vues des tableaux. Vos tableaux, cartes et fichiers sont conservés. Les personnes qui ouvraient un tableau seulement grâce à une équipe ou une organisation qu'elles ont quittée perdent cet accès : vérifiez les membres de vos tableaux après la mise à jour.",
+    "pt-BR": "O WeKan 14 corrige falhas de segurança e traz novas visualizações dos quadros. Seus quadros, cartões e arquivos continuam lá. Quem só abria um quadro por causa de uma equipe ou organização da qual saiu perde esse acesso, então confira os membros dos seus quadros depois de atualizar."
+  },
   "steps": { "before": [], "after": [] }
 }

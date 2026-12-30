@@ -1,6 +1,6 @@
 services:
   wekan:
-    image: ghcr.io/wekan/wekan:v13.72@sha256:53e69e84f76cbe305e396c1f7ce2d5816825f749a4c9d388924d931591bdbe01
+    image: ghcr.io/wekan/wekan:v14.17@sha256:d0e50fcc2639197d7024e06a68f2e6e152b3c3501cc6f6b1032dcd45347aafb5
     restart: unless-stopped
     expose:
       - 8080
