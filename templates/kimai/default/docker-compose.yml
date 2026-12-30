@@ -1,6 +1,6 @@
 services:
   kimai:
-    image: kimai/kimai2:2.76.0@sha256:90ff713f9b9fbad64be81674175ec0d714d0fe81bc312cef83d06e7171ba8203
+    image: kimai/kimai2:2.78.0@sha256:c4d8358f14a17d3388bbbcc6e5e19ab3a884076557dce1004eae04b48473cc81
     restart: unless-stopped
     expose:
       - 8001

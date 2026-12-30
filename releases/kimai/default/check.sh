@@ -8,7 +8,7 @@ trap 'rm -rf "$work"' EXIT
 web() {
   path=$1
   shift
-  curl -fsS -m 90 -b "$work/jar" -c "$work/jar" -H "Host: app.example.com" "$url/$path" "$@"
+  curl -fsS -m 90 -b "$work/jar" -c "$work/jar" -H "Host: app.example.com" -H "X-Requested-With: Kimai" "$url/$path" "$@"
 }
 json() {
   path=$1
