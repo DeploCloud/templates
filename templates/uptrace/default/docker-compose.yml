@@ -12,7 +12,19 @@ services:
       UPTRACE_PROJECT_TOKEN: ${UPTRACE_PROJECT_TOKEN}
       UPTRACE_DB_PASSWORD: ${UPTRACE_DB_PASSWORD}
       UPTRACE_CLICKHOUSE_PASSWORD: ${UPTRACE_CLICKHOUSE_PASSWORD}
+    # The image's own start seeds every time, which puts back the first password and names: here it seeds once.
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        /uptrace --config=/etc/uptrace/config.yml migrate up
+        if [ ! -e /var/lib/uptrace/seeded ]; then
+          /uptrace --config=/etc/uptrace/config.yml db seed
+          touch /var/lib/uptrace/seeded
+        fi
+        exec /uptrace --config=/etc/uptrace/config.yml serve
     volumes:
+      - uptrace-state:/var/lib/uptrace
       - ./uptrace.yml:/etc/uptrace/config.yml
     depends_on:
       uptrace-clickhouse:
@@ -65,6 +77,7 @@ services:
       retries: 20
 
 volumes:
+  uptrace-state: {}
   uptrace-clickhouse-data: {}
   uptrace-db-data: {}
   uptrace-redis-data: {}

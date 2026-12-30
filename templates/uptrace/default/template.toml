@@ -16,7 +16,7 @@ listen:
   grpc:
     addr: :4317
 
-# The image runs `db seed` on every start, so these values are re-applied.
+# Applied on the first start only: a second time would undo what was changed in the app since.
 seed_data:
   update: true
   delete: true
