@@ -1,6 +1,6 @@
 services:
   clickhouse:
-    image: clickhouse/clickhouse-server:26.10.43.7@sha256:8b3eee322d2987cd537febf6e4c0284aed3da000578192232b4e20bd90455f1b
+    image: clickhouse/clickhouse-server:26.12.12.6-ubuntu@sha256:d46931721654fc9f2c58a2574215f54c3151849ce93aef0c1be09b21d0e4ab5c
     restart: unless-stopped
     expose:
       - 8123
