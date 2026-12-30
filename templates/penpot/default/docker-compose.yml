@@ -1,6 +1,6 @@
 services:
   penpot-frontend:
-    image: penpotapp/frontend:2.20.0@sha256:5b4669098f62e3d4dffc1fb692322bb3a2e9ba2c9c8f314ae093e45841e2306e
+    image: penpotapp/frontend:2.20.2@sha256:abd8ecadae9cb2b57c774fb05ab0afed2dc06ee3a0556783bfdab78f4d82b295
     restart: unless-stopped
     expose:
       - 8080
@@ -18,7 +18,7 @@ services:
         condition: service_started
 
   penpot-backend:
-    image: penpotapp/backend:2.20.0@sha256:0a851b670861bc58386c352bfa3b951af3b55842510951cb44a2c8019f7e5291
+    image: penpotapp/backend:2.20.2@sha256:f5cf865fdcadc41bc7483cff17ac4a82af25928d0745a5f7f339256e5400d12d
     restart: unless-stopped
     volumes:
       - penpot-assets:/opt/data/assets
@@ -45,7 +45,7 @@ services:
         condition: service_healthy
 
   penpot-exporter:
-    image: penpotapp/exporter:2.20.0@sha256:0f9594701fbdf085a1c143baf3660ff0c17db864201b4c2a7657651a29a5fe75
+    image: penpotapp/exporter:2.20.2@sha256:796a7808a2345dd03bb5fc8a624a8f59987910c6a70be6c9bf9129b54183eb78
     restart: unless-stopped
     environment:
       PENPOT_FLAGS: ${PENPOT_FLAGS}
@@ -58,7 +58,7 @@ services:
         condition: service_healthy
 
   penpot-mcp:
-    image: penpotapp/mcp:2.20.0@sha256:b47fb79fb8db9c2a15a4be6325a758f9d0c0ea6683967c73229266ba37b75f55
+    image: penpotapp/mcp:2.20.2@sha256:68b8401aee51d8dc91a6060cc6553fef6fe7bee9425e6b852f60440f51c5bd61
     restart: unless-stopped
 
   penpot-db:
