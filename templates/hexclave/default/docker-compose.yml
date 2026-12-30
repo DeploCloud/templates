@@ -2,6 +2,13 @@ services:
   hexclave:
     image: stackauth/server:7309015@sha256:a3faf3844783611e88b68a2a3a0669983f487549ea875b22aebd3a94a6ed9399
     restart: unless-stopped
+    # From its second start on, the app's setup may not change its own sample project while that is marked as a
+    # development environment, and the app never starts again. On the first start there is no table yet.
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        psql "$$HEXCLAVE_DATABASE_CONNECTION_STRING" -qc "UPDATE \"Project\" SET \"isDevelopmentEnvironment\" = false WHERE id = '5f2a45c8-9096-4f0b-b987-7640a47f7a79'" 2>/dev/null || true
+        exec ./entrypoint.sh
     expose:
       - 8101
       - 8102
