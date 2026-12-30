@@ -1,6 +1,6 @@
 services:
   openhands:
-    image: ghcr.io/openhands/agent-canvas:1.55.0@sha256:6ceebb61930333418a640858adcf795a99127a1e6688f2ed29c9017f69b04f1d
+    image: ghcr.io/openhands/agent-canvas:1.60.0@sha256:79aa3f1fc18b0dce1d21f075e57c7530ab8fd790ec9b1d68c5388a9cbdb54d1b
     restart: unless-stopped
     expose:
       - 8000
