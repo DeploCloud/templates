@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pinchflat",
+  "variant": "default",
+  "release": 1,
+  "version": "2025.9.26",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.400Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:abfac5891f9fb6bfc22d4c1e910efd12977de614e66e5e2524af969f19686956",
+    "template.toml": "sha256:4b2000fafc985326efa3bbfa771149934190530600ee255ebab72865f3253744"
+  }
+}

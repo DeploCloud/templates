@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mediacms",
+  "variant": "default",
+  "release": 1,
+  "version": "9.10.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.387Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a701b8c57e1218c29d8c1dda425a0b2a5438128e85df77ac871c8dbfa06ee1c1",
+    "template.toml": "sha256:de71efb95fdb3c68bd501d3277fd5e747ac99396886ed36fa9b9d2a13058887e"
+  }
+}

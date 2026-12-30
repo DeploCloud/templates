@@ -1,0 +1,15 @@
+services:
+  commafeed:
+    image: athou/commafeed:8.0.0@sha256:90080b0b032ff2b7c2dc7f0008cb2eeb56ed5eb9b56a28e2704365390c830018
+    restart: unless-stopped
+    expose:
+      - 8082
+    environment:
+      QUARKUS_HTTP_AUTH_SESSION_ENCRYPTION_KEY: ${QUARKUS_HTTP_AUTH_SESSION_ENCRYPTION_KEY}
+      QUARKUS_HTTP_PROXY_PROXY_ADDRESS_FORWARDING: "true"
+      QUARKUS_HTTP_PROXY_ALLOW_X_FORWARDED: "true"
+    volumes:
+      - commafeed-data:/commafeed/data
+
+volumes:
+  commafeed-data: {}

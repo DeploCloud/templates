@@ -1,0 +1,49 @@
+services:
+  openemr:
+    image: openemr/openemr:8.6.0-2026-12-19@sha256:bf0ca6bb22d3ad370f15910b60e7ce684e5a2a130e41f32e4692dc713c3cbd88
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - openemr-sites:/var/www/localhost/htdocs/openemr/sites
+      - openemr-logs:/var/log
+    environment:
+      MYSQL_HOST: openemr-db
+      MYSQL_ROOT_PASS: ${MYSQL_ROOT_PASS}
+      MYSQL_USER: openemr
+      MYSQL_PASS: ${MYSQL_PASS}
+      MYSQL_DATABASE: openemr
+      OE_USER: admin
+      OE_PASS: ${OE_PASS}
+      OPENEMR_SETTING_site_addr_oath: ${OPENEMR_SITE_ADDR}
+    depends_on:
+      openemr-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "--show-error", "http://localhost/meta/health/readyz"]
+      interval: 1m
+      timeout: 5s
+      retries: 3
+      start_period: 10m
+      start_interval: 10s
+
+  openemr-db:
+    image: mariadb:12.3.4@sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021
+    restart: unless-stopped
+    command: ["mariadbd", "--character-set-server=utf8mb4"]
+    volumes:
+      - openemr-db:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MYSQL_ROOT_PASS}
+      MARIADB_AUTO_UPGRADE: "1"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--su-mysql", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 1m
+
+volumes:
+  openemr-sites: {}
+  openemr-logs: {}
+  openemr-db: {}

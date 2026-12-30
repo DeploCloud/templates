@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "libredesk",
+  "variant": "default",
+  "release": 1,
+  "version": "2.10.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.383Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:294dd636b2d2942b488200cdd76b9629b86dc1a8dd493a13239699c74ba7e34f",
+    "template.toml": "sha256:8ae54e4bed447d5d9b852478d4781c5451ecf9125b72799448ebba4675bc3102"
+  }
+}

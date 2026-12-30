@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "designcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.22.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.366Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:62561e6fc75cefb43a97cdcb044707835b983d884293e7ed989510aff8f98429",
+    "template.toml": "sha256:f13df0af0752ec582607f9c9efbb21510709fe494392c24e83d1b1597db2b794"
+  }
+}

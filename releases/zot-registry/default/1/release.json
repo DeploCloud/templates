@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "zot-registry",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.24",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.417Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:39ef6d743b0310c4732e46cbaaa7c6f4774aa9b21910f7ff7b46a24f4882403c",
+    "template.toml": "sha256:2a1daab174c8c35236cd3bd8d0e946f601263331a109c399f18fb7df466a1dfd"
+  }
+}

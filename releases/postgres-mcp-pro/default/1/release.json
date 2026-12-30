@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "postgres-mcp-pro",
+  "variant": "default",
+  "release": 1,
+  "version": "0.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.400Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b90a9f88a972af023936ab60ab139b2e24de2317bb45fa3e3f9db45deeacb1a6",
+    "template.toml": "sha256:7113f9619c9313b63b5cbbf8bd15918e188aca706d82371b5ee9d1f7ae0a4319"
+  }
+}

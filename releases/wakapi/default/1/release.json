@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wakapi",
+  "variant": "default",
+  "release": 1,
+  "version": "2.19.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.412Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d1b8b5400bef4747f64df1269a3194f7015535cb6d9614e5d4e2963d547c4738",
+    "template.toml": "sha256:5f80b4c0b3c91d71856d2b73685a507d338942ce890ea3cb2a833df8ae4e4a61"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tududi",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.411Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2420cba79b5c7e4efc30ebf5fe687e81d0227dfd5a3d234e5053f27f2e1104c1",
+    "template.toml": "sha256:8f93a2fee7e6ccd5665f8f1fcd96e57872ae4b458b045ada381c618bb5633296"
+  }
+}

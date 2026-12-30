@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "colanode",
+  "variant": "default",
+  "release": 1,
+  "version": "0.4.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.361Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d1de3bfb44ae6867f7196eab7a349dcdc8d26f6b1cf3a31f9486774ed03f0368",
+    "template.toml": "sha256:ac29d61a3dbf634fda554dc7e1da1dab523b4b9a489b093720217906848dec65"
+  }
+}

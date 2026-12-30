@@ -1,0 +1,70 @@
+services:
+  shlink:
+    image: shlinkio/shlink:5.2.0@sha256:1e5a53b911e94bb2d9d54e0646b49ef2b26ed32d6a720aabf1fbd710f299d584
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DEFAULT_DOMAIN: ${DEFAULT_DOMAIN}
+      IS_HTTPS_ENABLED: "true"
+      DEFAULT_BASE_URL_REDIRECT: ${ADMIN_URL}
+      DB_DRIVER: postgres
+      DB_HOST: shlink-db
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      INITIAL_API_KEY: ${INITIAL_API_KEY}
+      GEOLITE_LICENSE_KEY: ${GEOLITE_LICENSE_KEY}
+    volumes:
+      - shlink-data:/etc/shlink/data
+    depends_on:
+      shlink-db:
+        condition: service_healthy
+
+  shlink-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - shlink-db:/var/lib/postgresql
+
+  # Shlink itself is only an API, so its official web client is the admin page, already connected with the key.
+  shlink-web-client:
+    image: shlinkio/shlink-web-client:4.9.1@sha256:732c291bcc099d6ff51038bcfba374be87494fa2916683a44d3135ea57cbe935
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SHLINK_SERVER_NAME: Shlink
+      SHLINK_SERVER_URL: https://${DEFAULT_DOMAIN}
+      SHLINK_SERVER_API_KEY: ${INITIAL_API_KEY}
+
+  # The web client hands out the API key to whoever opens it, so this gate asks for the password first.
+  shlink-admin:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy shlink-web-client:8080\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      - shlink-web-client
+
+volumes:
+  shlink-data: {}
+  shlink-db: {}

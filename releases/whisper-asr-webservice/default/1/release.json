@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "whisper-asr-webservice",
+  "variant": "default",
+  "release": 1,
+  "version": "2.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.414Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:496230b59676658b95c4282fbff7c1612a509120904a3944a0c948736ac549c9",
+    "template.toml": "sha256:3c787c261628cc1b5b53885d64af275d11975cfbe4e7dcf40c7b1b0a9504381c"
+  }
+}

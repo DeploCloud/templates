@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ombi",
+  "variant": "default",
+  "release": 1,
+  "version": "4.53.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.393Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:902155e49ab49ac7c0a07a83bbc43ed6c70fae3b29ac2966b484a1e10e636eba",
+    "template.toml": "sha256:2d7f342b551d5b220758ac973a209d5e605e8585750ad517db845cb0012fcae4"
+  }
+}

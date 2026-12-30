@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pgadmin",
+  "variant": "default",
+  "release": 1,
+  "version": "9.20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.399Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:69f4a269705a12dd1e33222ef68c28a21e7304ad85229d7ddffe7afa0451ba85",
+    "template.toml": "sha256:8cb0dd9f818cc162475c03fb88ad122a3e2c8916551797d277b9981eaee54d4d"
+  }
+}

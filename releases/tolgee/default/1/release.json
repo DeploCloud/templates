@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tolgee",
+  "variant": "default",
+  "release": 1,
+  "version": "3.266.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.410Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:085c4e51100d5ba9750176b90990a3fc28fc217cb8207fcfca638920b9e4ac8f",
+    "template.toml": "sha256:71d8aafa6e5995454696cabbe770710c0f093b1c0587d2276cfbd4c951f91542"
+  }
+}

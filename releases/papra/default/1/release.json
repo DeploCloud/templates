@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "papra",
+  "variant": "default",
+  "release": 1,
+  "version": "26.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.397Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cf694f05e3e6df5a59d007eb1fe2c6f89b8c560bcc3b3125fb95b9629d413975",
+    "template.toml": "sha256:d15aeae23b3344f58e995968d91fcf41b7cc53bd00c1e8209452af1aca29dae0"
+  }
+}

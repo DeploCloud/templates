@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nomacs",
+  "variant": "default",
+  "release": 1,
+  "version": "3.22.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.392Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e5f25591aa568f0ea2beb0579983236c9dd3b68c2cb7842f41490b076715577e",
+    "template.toml": "sha256:23a0ef89fc5cc2e2f6b1b031fd77e2a61c74b61ae12f59846197164643ceee9e"
+  }
+}

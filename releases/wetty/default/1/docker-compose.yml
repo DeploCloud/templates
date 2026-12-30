@@ -1,0 +1,43 @@
+services:
+  wetty:
+    image: wettyoss/wetty:5.1.0@sha256:0644478f1b673266794879ed77a463a4e716a095708e2c5d421b925404fae8cd
+    restart: unless-stopped
+    expose:
+      - 3000
+    # Trust the bundled shell box's key first, so the terminal opens straight on the password prompt.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        for i in $$(seq 1 30); do
+          ssh-keyscan -p "$$SSHPORT" -H "$$SSHHOST" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break
+          sleep 2
+        done
+        exec node ./build/main.js
+    environment:
+      BASE: /
+      SSHHOST: ${SSHHOST}
+      SSHPORT: ${SSHPORT}
+      SSHUSER: ${SSHUSER}
+      ALLOWEDORIGINS: ${ALLOWEDORIGINS}
+    depends_on:
+      - wetty-ssh
+
+  wetty-ssh:
+    image: linuxserver/openssh-server:10.3_p1-r2-ls247@sha256:8cdd15198d23b44b2d5f2c229927f02f02a4cdce2e11cb430d0ef406160fb210
+    restart: unless-stopped
+    expose:
+      - 2222
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: ${TZ}
+      USER_NAME: ${SSH_USER_NAME}
+      USER_PASSWORD: ${SSH_USER_PASSWORD}
+      PASSWORD_ACCESS: "true"
+      SUDO_ACCESS: "true"
+    volumes:
+      - wetty-ssh-config:/config
+
+volumes:
+  wetty-ssh-config: {}

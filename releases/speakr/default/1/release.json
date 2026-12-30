@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "speakr",
+  "variant": "default",
+  "release": 1,
+  "version": "0.12.7",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.408Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:11ab82c020fa53cf5e1668d91cdcc6ee97bb1553d3110fc8f49f6fb51f194ebf",
+    "template.toml": "sha256:197b62988f4db5db14605673f3f450c5642f5b2d483abc916c96ccc6b246c9db"
+  }
+}

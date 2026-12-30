@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kill-bill",
+  "variant": "default",
+  "release": 1,
+  "version": "0.24.22",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.379Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c4f6832dfe84807bdcaba341bbe4493e28011cc6397f5440cef2b7aae4abb294",
+    "template.toml": "sha256:a745026344aa17b172eaf675707de4abb6c2fdaf4aac2428f1724e0300bc9759"
+  }
+}

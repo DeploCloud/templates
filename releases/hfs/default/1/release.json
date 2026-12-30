@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hfs",
+  "variant": "default",
+  "release": 1,
+  "version": "3.4.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.374Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2766f7ab3737c0eab2468488e1b378e41e73d51c983934a8f3a85f5721db932f",
+    "template.toml": "sha256:f6cd375aea6ed8304661d762da9413b15540a2020667e83337956797ade4b185"
+  }
+}

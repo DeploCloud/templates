@@ -1,0 +1,34 @@
+services:
+  trailbase:
+    image: trailbase/trailbase:0.38.0@sha256:c4e5d525d4cc03e01ac0abc69544a6b1f9ab3ac728ea78b5208bcc312a8c8abc
+    restart: unless-stopped
+    expose:
+      - 4000
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    # The first start prints a random admin password to the logs, so it is set from the Variables instead.
+    command:
+      - /bin/sh
+      - -c
+      - |
+        set -e
+        mkdir -p /app/traildepot/public
+        echo '<!doctype html><meta http-equiv="refresh" content="0;url=/_/admin/">' > /app/traildepot/public/index.html
+        /app/trail --depot /app/traildepot run --address 0.0.0.0:4000 --public-dir /app/traildepot/public &
+        pid=$$!
+        trap 'kill -TERM $$pid' TERM INT
+        until curl -fs http://127.0.0.1:4000/api/healthcheck > /dev/null; do kill -0 $$pid; sleep 1; done
+        /app/trail --depot /app/traildepot user change-password admin@localhost "$$ADMIN_PASSWORD" || true
+        wait $$pid
+    volumes:
+      - trailbase-depot:/app/traildepot
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:4000/api/healthcheck"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  trailbase-depot: {}

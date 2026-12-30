@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kener",
+  "variant": "default",
+  "release": 1,
+  "version": "4.2.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.378Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a0ce2f0e3da183ea6496fd9bc89f91c60a748b76830b893bed9a8d579573cac4",
+    "template.toml": "sha256:f22f781d472cd93acf9f1f814856c82e698ab21a19ba03de8977ef6499767e5e"
+  }
+}

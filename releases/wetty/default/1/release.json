@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wetty",
+  "variant": "default",
+  "release": 1,
+  "version": "5.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.413Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0dfa1d277b3a70c5b6059a41c2acb5934ebe728455943a7a55fb5926a7ab1eb5",
+    "template.toml": "sha256:548d5fadd3fe99148d640648c14fa62843c2ad6aab189a4699fa398670a29f56"
+  }
+}

@@ -1,0 +1,50 @@
+services:
+  grimmory:
+    image: grimmory/grimmory:v3.6.0@sha256:d410bb532922f0487af68e3d8f120906411d746d4b6b8e0b7e7811783f286f77
+    restart: unless-stopped
+    expose:
+      - 6060
+    environment:
+      USER_ID: "1000"
+      GROUP_ID: "1000"
+      TZ: ${TZ}
+      DATABASE_URL: jdbc:mariadb://grimmory-db:3306/grimmory
+      DATABASE_USERNAME: grimmory
+      DATABASE_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - grimmory-data:/app/data
+      - grimmory-books:/books
+      - grimmory-bookdrop:/bookdrop
+    depends_on:
+      grimmory-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:6060/api/v1/healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+
+  grimmory-db:
+    image: mariadb:11.4.14@sha256:a106fece95d9c406df814614fb6c7922df0687a04b38810c794223e12758eca0
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      MARIADB_DATABASE: grimmory
+      MARIADB_USER: grimmory
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - grimmory-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  grimmory-data: {}
+  grimmory-books: {}
+  grimmory-bookdrop: {}
+  grimmory-db: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "linkstack",
+  "variant": "default",
+  "release": 1,
+  "version": "4.8.8",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.385Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c38688ac0eb26e78e27128ca77030fc50d1ccd3f81ef82b46deb664bf2339dfb",
+    "template.toml": "sha256:77368583cf08b8712a0b4319a0323650fed8c74fa7424bd63575bb475260aef8"
+  }
+}

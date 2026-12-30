@@ -1,0 +1,31 @@
+services:
+  geoserver:
+    image: docker.osgeo.org/geoserver:3.0.3@sha256:eeae96c4d1d38602bdfe1b97b4a1511564d9666b35a8e254a01da468ea0cd988
+    restart: unless-stopped
+    expose:
+      - 8080
+    # The image rewrites the admin account on every start, so the generated password is applied on the first one only.
+    entrypoint:
+      - bash
+      - -c
+      - m=/opt/geoserver_data/.admin-password-set; if [ -e $$m ]; then unset GEOSERVER_ADMIN_PASSWORD; else mkdir -p /opt/geoserver_data && touch $$m; fi; exec bash /opt/startup.sh
+    environment:
+      GEOSERVER_ADMIN_USER: ${GEOSERVER_ADMIN_USER}
+      GEOSERVER_ADMIN_PASSWORD: ${GEOSERVER_ADMIN_PASSWORD}
+      PROXY_BASE_URL: ${PROXY_BASE_URL}
+      GEOSERVER_CSRF_WHITELIST: ${GEOSERVER_CSRF_WHITELIST}
+      ROOT_WEBAPP_REDIRECT: "true"
+      RUN_UNPRIVILEGED: "true"
+      SKIP_DEMO_DATA: ${SKIP_DEMO_DATA}
+      EXTRA_JAVA_OPTS: ${EXTRA_JAVA_OPTS}
+    volumes:
+      - geoserver-data:/opt/geoserver_data
+    healthcheck:
+      test: ["CMD-SHELL", "curl --fail --silent --output /dev/null http://localhost:8080/geoserver/web/wicket/resource/org.geoserver.web.GeoServerBasePage/img/logo.png || exit 1"]
+      interval: 30s
+      timeout: 20s
+      retries: 5
+      start_period: 120s
+
+volumes:
+  geoserver-data: {}

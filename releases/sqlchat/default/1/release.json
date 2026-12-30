@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "sqlchat",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.04.21",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.409Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1440a620cde416815c7c72632966ba17e227567c03b163d6273b8fa5806ff24f",
+    "template.toml": "sha256:9a792a77c0d48e07b6f318895f7c43383769f76ec4877dbec2052ac6091f2a42"
+  }
+}

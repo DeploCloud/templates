@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "grimmory",
+  "variant": "default",
+  "release": 1,
+  "version": "3.6.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.374Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:977a19cede7763dfe447e843e9c17ee6b3605ea6ecb89bcaf4621bf9f3f829f7",
+    "template.toml": "sha256:b20f5b2fd9191f57a58f8858c96e062423efde4a2a0e2e8d1c333b372c478fa5"
+  }
+}

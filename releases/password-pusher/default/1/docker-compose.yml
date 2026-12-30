@@ -1,0 +1,24 @@
+services:
+  password-pusher:
+    image: pglombardo/pwpush:2.20.3@sha256:cb4b56d22f8c09c3bcf4ad2550646b4a01191f7c71e37851d2dd88c4a7f3fe8a
+    restart: unless-stopped
+    expose:
+      - 5100
+    environment:
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      PWPUSH_MASTER_KEY: ${PWPUSH_MASTER_KEY}
+      PWP__HOST_DOMAIN: ${PWP__HOST_DOMAIN}
+      PWP__HOST_PROTOCOL: https
+      PWP__OVERRIDE_BASE_URL: ${PWP__OVERRIDE_BASE_URL}
+      PWP__DISABLE_SIGNUPS: ${PWP__DISABLE_SIGNUPS}
+    volumes:
+      - password-pusher-storage:/opt/PasswordPusher/storage
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:5100/up"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  password-pusher-storage: {}

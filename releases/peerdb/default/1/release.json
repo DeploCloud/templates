@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "peerdb",
+  "variant": "default",
+  "release": 1,
+  "version": "0.37.19",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.398Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c08153813ca518c175da268568d5afc975ce05f8990d24e57a618b948ff922f0",
+    "template.toml": "sha256:85fc0a363bee90cd81157ee8b0788bccd51ad110385ed4ef12c04bd7b30980e3"
+  }
+}

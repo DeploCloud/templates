@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "zipline",
+  "variant": "default",
+  "release": 1,
+  "version": "4.8.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.416Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:721938e2fc4302bbfe306dba0cda4355a5d02808e30afdab7373084a98dc1220",
+    "template.toml": "sha256:23be5ddf76c28ec7894e0a6c1fc73ec4e6cd0392080f3918379ed43bf76bcddd"
+  }
+}

@@ -1,0 +1,24 @@
+services:
+  wakapi:
+    image: ghcr.io/muety/wakapi:2.19.1@sha256:4f2a2d0a3cc299e73a9ec2298f43e2beb7a3ff99892c04983d505a98cb6ae7df
+    restart: unless-stopped
+    init: true
+    expose:
+      - 3000
+    environment:
+      WAKAPI_PUBLIC_URL: ${WAKAPI_PUBLIC_URL}
+      WAKAPI_PASSWORD_SALT: ${WAKAPI_PASSWORD_SALT}
+      WAKAPI_COOKIE_KEY: ${WAKAPI_COOKIE_KEY}
+      WAKAPI_INSECURE_COOKIES: ${WAKAPI_INSECURE_COOKIES}
+      WAKAPI_ALLOW_SIGNUP: ${WAKAPI_ALLOW_SIGNUP}
+    volumes:
+      - wakapi-data:/data
+    healthcheck:
+      test: ["CMD", "/app/healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  wakapi-data: {}

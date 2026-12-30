@@ -1,0 +1,20 @@
+services:
+  kicad:
+    image: lscr.io/linuxserver/kicad:10.0.8-r0-ls163@sha256:a2c12aa6ffe835b809ebcb6c0d38337a7fb1b356be9eda05d81a943a2c0d751c
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - kicad-config:/config
+
+volumes:
+  kicad-config: {}

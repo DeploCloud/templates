@@ -1,0 +1,15 @@
+services:
+  opengist:
+    image: ghcr.io/thomiceli/opengist:1.16.0@sha256:a6f90c5ce5f62b484e40646c84518fcb45b16da86e653913f7faef0f7f9509f0
+    restart: unless-stopped
+    expose:
+      - 6157
+    environment:
+      OG_EXTERNAL_URL: ${OG_EXTERNAL_URL}
+      OG_SSH_GIT_ENABLED: ${OG_SSH_GIT_ENABLED}
+      OG_LOG_LEVEL: ${OG_LOG_LEVEL}
+    volumes:
+      - opengist-data:/opengist
+
+volumes:
+  opengist-data: {}

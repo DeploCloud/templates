@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "opengist",
+  "variant": "default",
+  "release": 1,
+  "version": "1.16.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.395Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3c1508473b28ebe0895c838bb2356b863ab2fd664ff429205ca63268603c4d38",
+    "template.toml": "sha256:7e52ba0809e25243d3181490d457ab65df2618bf96f7399aad71ee1359356111"
+  }
+}

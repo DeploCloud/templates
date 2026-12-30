@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "open-source-pos",
+  "variant": "default",
+  "release": 1,
+  "version": "3.4.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.393Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c3006b5a3ad088b60e6b46e8e3387aea230e26f5cb4b76e89b85d2389e62333f",
+    "template.toml": "sha256:fe88366c1146bdfbe266a32604f63232780e5d4a6079b118cd1de7e9b079778f"
+  }
+}

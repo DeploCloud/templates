@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mediawiki",
+  "variant": "default",
+  "release": 1,
+  "version": "1.47.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.388Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e6b9454161e17efac0fe5470033aacf5d53d21f7eccb1181467fc2646dabdd02",
+    "template.toml": "sha256:a6f6b23bfe5c90dce9f392a0351e3c43e025eed64e247373c18dcdf5056666c9"
+  }
+}

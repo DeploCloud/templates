@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "chartbrew",
+  "variant": "default",
+  "release": 1,
+  "version": "6.0.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.360Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:37c8ce2173fdb324181a67517acd10d9e5388358a984d6303fc1860e361c133d",
+    "template.toml": "sha256:c0a00421f105d3c5c9ace24ea4f66fdab8eb1b6f9f02ba2c07c975f77062007e"
+  }
+}

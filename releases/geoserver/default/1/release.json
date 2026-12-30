@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "geoserver",
+  "variant": "default",
+  "release": 1,
+  "version": "3.0.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.372Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0643284300de1aa63752a83c3ec7b91fd26e4fe4112b1cc913c9ffc53af3eabe",
+    "template.toml": "sha256:a4f1290386ebf38db0ca340155cc2d99415613a4146db7c91f7b89f25dd4e180"
+  }
+}

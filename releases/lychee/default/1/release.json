@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lychee",
+  "variant": "default",
+  "release": 1,
+  "version": "7.13.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.385Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8bd3c41971dc3b6c5e3dd57ea55058b780d6edd173f30d05a6c6d874dbac1bb9",
+    "template.toml": "sha256:2f8144afc7e5ae025b3063812218b8c16281104686283b26bf626240a1fe425d"
+  }
+}

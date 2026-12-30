@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "easy-appointments",
+  "variant": "default",
+  "release": 1,
+  "version": "1.6.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.368Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:424c65802b53120ba545ab51560c1f0232954c5898576f6879762dfc28bcfc73",
+    "template.toml": "sha256:1011a15717969e1fe2736bbec71709f9934a27041f17f851f74befc3bcd7265e"
+  }
+}

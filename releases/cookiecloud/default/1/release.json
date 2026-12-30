@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cookiecloud",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.13",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.362Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2e772a56d3349567918ef163af574f842fe8c1289290482ac53a4ad64db8074d",
+    "template.toml": "sha256:ceee94e53e203c1b18a60f846dea7c27cd0b4b8de53632227923cf545eef255e"
+  }
+}

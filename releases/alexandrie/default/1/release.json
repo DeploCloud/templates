@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "alexandrie",
+  "variant": "default",
+  "release": 1,
+  "version": "8.14.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.352Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2916298992ef3ae57ed442bdb483d68f24862a443fd1579bd15f9664fa59d48f",
+    "template.toml": "sha256:b82a734601b49636d57d6f9eb374f4dc4a4542d0e4cbe340d98cca8c919513a5"
+  }
+}

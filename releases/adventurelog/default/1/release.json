@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "adventurelog",
+  "variant": "default",
+  "release": 1,
+  "version": "0.14.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.352Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:543cbc3bbd6af8fec9cf54ff79b18e849b9c52d9103bd101884723c129b38910",
+    "template.toml": "sha256:f4567321818279c25581bdd6a314b5eceabc5e356c2ba35595b4146913dce154"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "spoolman",
+  "variant": "default",
+  "release": 1,
+  "version": "0.27.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.408Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:61df1b302e9201f53a52eb36c5956281001a10fff4e1f58e4c8291eb194a575a",
+    "template.toml": "sha256:46173ef1dac3a4178629229bca5bf075ec8b46ddb13f0de3ab50e0e4e7c02266"
+  }
+}

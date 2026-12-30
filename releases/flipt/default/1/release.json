@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "flipt",
+  "variant": "default",
+  "release": 1,
+  "version": "2.14.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.370Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8a7b2e60a774d1c888fe8d5095210ad172b852f340f71bd70d0a9f4709dad470",
+    "template.toml": "sha256:7c5808d4248c75e2c5cfd79d0c3dc9f0b953734355f9caa50a976f848aff0477"
+  }
+}

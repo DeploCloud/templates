@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "joomla",
+  "variant": "default",
+  "release": 1,
+  "version": "6.2.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.378Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d39d39f8bd62af70c2a2540ad01be86dab2a49bb33614ec82643088023180405",
+    "template.toml": "sha256:862d35fc4f2c2c8affdec13c67c35a5715303063ef06ee0511c8189a386c2a2d"
+  }
+}

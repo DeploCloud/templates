@@ -1,0 +1,46 @@
+services:
+  mediawiki:
+    image: mediawiki:1.47.1@sha256:1174e2507d95d4435746a9e75b6df3e830032142478a0d7705dfd67d3905d837
+    restart: unless-stopped
+    command: ["bash", "/mw-start.sh"]
+    expose:
+      - 80
+    environment:
+      MW_SERVER: ${MW_SERVER}
+      MW_SITE_NAME: ${MW_SITE_NAME}
+      MW_LANG: ${MW_LANG}
+      MW_ADMIN_USER: ${MW_ADMIN_USER}
+      MW_ADMIN_PASSWORD: ${MW_ADMIN_PASSWORD}
+      MW_DB_HOST: mediawiki-db
+      MW_DB_NAME: ${MW_DB_NAME}
+      MW_DB_USER: ${MW_DB_USER}
+      MW_DB_PASSWORD: ${MW_DB_PASSWORD}
+    volumes:
+      - mediawiki-data:/var/www/data
+      - mediawiki-images:/var/www/html/images
+      - ./mw-start.sh:/mw-start.sh:ro
+    depends_on:
+      mediawiki-db:
+        condition: service_healthy
+
+  mediawiki-db:
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${MW_DB_NAME}
+      MARIADB_USER: ${MW_DB_USER}
+      MARIADB_PASSWORD: ${MW_DB_PASSWORD}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - mediawiki-db:/var/lib/mysql
+
+volumes:
+  mediawiki-data: {}
+  mediawiki-images: {}
+  mediawiki-db: {}

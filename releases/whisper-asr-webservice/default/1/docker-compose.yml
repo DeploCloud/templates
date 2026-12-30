@@ -1,0 +1,22 @@
+services:
+  whisper-asr-webservice:
+    image: onerahmet/openai-whisper-asr-webservice:v2.0.1@sha256:fd36d1c44e4509720b0c4c578e62b62d72b76be194a79a680958b2a548d4070b
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment:
+      ASR_ENGINE: ${ASR_ENGINE}
+      ASR_MODEL: ${ASR_MODEL}
+      MODEL_IDLE_TIMEOUT: ${MODEL_IDLE_TIMEOUT}
+      API_KEY: ${API_KEY}
+    volumes:
+      - whisper-asr-cache:/root/.cache
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/health', timeout=4)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 300s
+
+volumes:
+  whisper-asr-cache: {}

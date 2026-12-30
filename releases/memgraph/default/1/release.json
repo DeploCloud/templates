@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "memgraph",
+  "variant": "default",
+  "release": 1,
+  "version": "3.15.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.388Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:50249ba75df6843f62c336e7a9a67320f20c464681f62749c38e3f08dc5d1b0e",
+    "template.toml": "sha256:e1711f8ff790c100817ff85620f0cd855d216a5f7c8f651907c9586deba064bc"
+  }
+}

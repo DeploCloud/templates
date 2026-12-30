@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "drupal",
+  "variant": "default",
+  "release": 1,
+  "version": "11.5.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.367Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:35e03b5c0e2ac1996488188394878d59c19ded3073967ddee193e289441a3d5a",
+    "template.toml": "sha256:6ae2e93da1973d943ad4e8cd4d8418fb393286d1c7acfe90b406786fec01b635"
+  }
+}

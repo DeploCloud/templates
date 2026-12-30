@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "trailbase",
+  "variant": "default",
+  "release": 1,
+  "version": "0.38.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.410Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:45732cb9371282a73c76a67667a2e0e17337660d3d22afed712d6912b1554bed",
+    "template.toml": "sha256:e62ab403cd51ab84f106df8c1143e6fb4aa66e95af2384a7bbac4893b2577f78"
+  }
+}

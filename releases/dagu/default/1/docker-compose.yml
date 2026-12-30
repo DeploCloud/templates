@@ -1,0 +1,27 @@
+services:
+  dagu:
+    image: ghcr.io/dagucloud/dagu:2.30.1@sha256:3efe2346f248c9450bac61e91bc73080a9ef4a7e594b1cd0670cecdd256a3caa
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DAGU_HOST: 0.0.0.0
+      DAGU_PORT: "8080"
+      DAGU_PUBLIC_URL: "${DAGU_PUBLIC_URL}"
+      DAGU_AUTH_MODE: builtin
+      DAGU_AUTH_TOKEN_SECRET: "${DAGU_AUTH_TOKEN_SECRET}"
+      DAGU_AUTH_BUILTIN_INITIAL_ADMIN_USERNAME: "${ADMIN_USERNAME}"
+      DAGU_AUTH_BUILTIN_INITIAL_ADMIN_PASSWORD: "${ADMIN_PASSWORD}"
+      DAGU_SERVER_METRICS: private
+      DAGU_TZ: "${DAGU_TZ}"
+    volumes:
+      - dagu-data:/var/lib/dagu
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/api/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+volumes:
+  dagu-data: {}

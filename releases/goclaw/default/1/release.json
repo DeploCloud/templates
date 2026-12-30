@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "goclaw",
+  "variant": "default",
+  "release": 1,
+  "version": "3.14.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.373Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cde18928a97a8ab7e49e8a944848d1328977ed5edd2c30356a63b20bfc94167a",
+    "template.toml": "sha256:c54b2ddd6b85e6f0580b38bca24beb93b2fb12719e835c9f8530a33be74e23a7"
+  }
+}

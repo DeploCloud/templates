@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kitchenowl",
+  "variant": "default",
+  "release": 1,
+  "version": "0.9.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.381Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:54d29436ab375bf1352c9fec8cdc03785a1575bbaacbc0ba61ca67db87116db3",
+    "template.toml": "sha256:88f28eb3825139984ee2cf1947fb16fcd75540f8abb5436fd528964a8d0f5b92"
+  }
+}

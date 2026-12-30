@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ackee",
+  "variant": "default",
+  "release": 1,
+  "version": "3.7.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.351Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b0bbeb9c8118478ac6e3ac7f55f5c7d2e78ab31a404f7128da66f6d5fafbda9d",
+    "template.toml": "sha256:65bb94556d6df5c927101a6a8e42513b0fb55ef62b4f8ce10bf7fd237dec6721"
+  }
+}

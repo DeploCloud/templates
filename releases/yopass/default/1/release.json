@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "yopass",
+  "variant": "default",
+  "release": 1,
+  "version": "17.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.416Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:db89601c9f9865186f5342e18a3e19950a9d35a1ee2062a569f5afe7a9e2b287",
+    "template.toml": "sha256:4cd99b94f5fcf4e23384fad81484ce4735cd5787eb9803935da17aca4f9d017d"
+  }
+}

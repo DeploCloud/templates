@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "yacy",
+  "variant": "default",
+  "release": 1,
+  "version": "1.942",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.415Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4dfa9ad2e960d26c64daf0aa5fe56fb85c3384ded0d8603e4f96e596e2856963",
+    "template.toml": "sha256:eb4c8c32017c31cf471f21d2bf8c41cb3431a96855d59273cea29f97595cf2dc"
+  }
+}

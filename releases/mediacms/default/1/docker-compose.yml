@@ -1,0 +1,55 @@
+services:
+  mediacms:
+    image: mediacms/mediacms:latest@sha256:4f5d8fdf7028316f89c8a3ec227e3bc80c32902cf379093eed721e8d6749b3e0
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      FRONTEND_HOST: ${FRONTEND_HOST}
+      PORTAL_NAME: ${PORTAL_NAME}
+      SECRET_KEY: ${SECRET_KEY}
+      ADMIN_USER: ${ADMIN_USER}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      POSTGRES_HOST: mediacms-db
+      POSTGRES_PORT: "5432"
+      POSTGRES_NAME: mediacms
+      POSTGRES_USER: mediacms
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      REDIS_LOCATION: redis://mediacms-redis:6379/1
+    volumes:
+      - mediacms-media:/home/mediacms.io/mediacms/media_files
+      - ./local_settings.py:/home/mediacms.io/mediacms/deploy/docker/local_settings.py:ro
+    depends_on:
+      mediacms-db:
+        condition: service_healthy
+      mediacms-redis:
+        condition: service_healthy
+
+  mediacms-db:
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: mediacms
+      POSTGRES_USER: mediacms
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mediacms -d mediacms"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - mediacms-db:/var/lib/postgresql/data
+
+  mediacms-redis:
+    image: redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mediacms-media: {}
+  mediacms-db: {}

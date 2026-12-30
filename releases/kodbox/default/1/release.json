@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kodbox",
+  "variant": "default",
+  "release": 1,
+  "version": "1.71.04",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.381Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c2b32907e0984cd8088867a78354f0392dc7a0e082b364228065c4b8541073d9",
+    "template.toml": "sha256:fae23d94f724b6ed54d0e9731586e599a7bc38c5e7234bef4fc3a9e32a20bb64"
+  }
+}

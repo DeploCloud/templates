@@ -1,0 +1,29 @@
+services:
+  lidarr-init:
+    image: lscr.io/linuxserver/lidarr:3.1.6.5079-ls53@sha256:840da67c4cb3994238e3d05002851a0ff8f311eb0a37e622720b1e909ee987c9
+    restart: "no"
+    user: "0:0"
+    # the image only chowns /config, so the library volume starts root-owned
+    entrypoint: ["sh", "-c", "mkdir -p /data/music && chown ${PUID}:${PGID} /data /data/music"]
+    volumes:
+      - lidarr-data:/data
+
+  lidarr:
+    image: lscr.io/linuxserver/lidarr:3.1.6.5079-ls53@sha256:840da67c4cb3994238e3d05002851a0ff8f311eb0a37e622720b1e909ee987c9
+    restart: unless-stopped
+    expose:
+      - 8686
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+    volumes:
+      - lidarr-config:/config
+      - lidarr-data:/data
+    depends_on:
+      lidarr-init:
+        condition: service_completed_successfully
+
+volumes:
+  lidarr-config: {}
+  lidarr-data: {}

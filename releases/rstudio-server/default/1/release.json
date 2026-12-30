@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "rstudio-server",
+  "variant": "default",
+  "release": 1,
+  "version": "4.6.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.403Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9cf21eeee6bd61c0506cf0e73e43cb380719b41fb9b1d3bb64265e639556197c",
+    "template.toml": "sha256:2878639c4345e8c7dd094cc8c8b0cd84510f991d64ef891393907d7962a3ae0b"
+  }
+}

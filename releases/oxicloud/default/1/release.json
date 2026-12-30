@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "oxicloud",
+  "variant": "default",
+  "release": 1,
+  "version": "0.10.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.396Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c15145828690d0c72d2115757bd51a261b225e73a4cb9d8c45948b3ef914a886",
+    "template.toml": "sha256:5993c27ad914452a83565d21d2c1aa27f3a0e8d3a430fde4db30d09eafc1a261"
+  }
+}

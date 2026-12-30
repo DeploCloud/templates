@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "bark",
+  "variant": "default",
+  "release": 1,
+  "version": "2.4.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.358Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:52e44d96d49f3712ef35d27435db4d665a739147ba7c0310447432d0d23ff86c",
+    "template.toml": "sha256:ebb59a9acc9a244110e947a0ff5431940afb372b42792591d6eb8eb75797b313"
+  }
+}

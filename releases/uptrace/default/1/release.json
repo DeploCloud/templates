@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "uptrace",
+  "variant": "default",
+  "release": 1,
+  "version": "2.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.412Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:626f32e395249af4799c6ba2c4da6879a7650ea9e14a96d0bbe86e022c52bc6b",
+    "template.toml": "sha256:7a878bfac29b060cb4e81b6a1b7e03b3b54340df69a79cc16bac34563b7917d9"
+  }
+}

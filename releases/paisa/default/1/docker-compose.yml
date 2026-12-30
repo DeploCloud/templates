@@ -1,0 +1,34 @@
+services:
+  paisa:
+    image: ananthakumaran/paisa:v0.8.1@sha256:fc856e9717faa99204021a0118d062333c18b1abbd26325980f5f41f5d4dd3e4
+    restart: unless-stopped
+    volumes:
+      - paisa-data:/root/Documents/paisa
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:7500/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # Paisa starts with no sign-in, so this gate asks for the password first.
+  paisa-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy paisa:7500\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      paisa:
+        condition: service_healthy
+
+volumes:
+  paisa-data: {}

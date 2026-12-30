@@ -1,0 +1,15 @@
+services:
+  rstudio-server:
+    image: rocker/rstudio:4.6.2@sha256:f672c435cd9e5f6b5745f2ebcfc75cdc91c60cd01e673bb31d4abe9fccfc9c2e
+    restart: unless-stopped
+    expose:
+      - 8787
+    environment:
+      PASSWORD: ${PASSWORD}
+    volumes:
+      - rstudio-server-home:/home/rstudio
+      - rstudio-server-library:/usr/local/lib/R/site-library
+
+volumes:
+  rstudio-server-home: {}
+  rstudio-server-library: {}

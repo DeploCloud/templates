@@ -1,0 +1,20 @@
+services:
+  2fauth:
+    image: 2fauth/2fauth:9.1.0@sha256:7560d3d5e7a35c2d1b7751b52ee7d10df8e53961cd5f6a1f72e2fdf41eeb57a2
+    restart: unless-stopped
+    expose:
+      - 8000
+    environment:
+      APP_NAME: 2FAuth
+      APP_ENV: production
+      APP_KEY: ${APP_KEY}
+      APP_URL: ${APP_URL}
+      AUTHENTICATION_GUARD: web-guard
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES}
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /srv/database/database.sqlite
+    volumes:
+      - 2fauth-data:/2fauth
+
+volumes:
+  2fauth-data: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "garage",
+  "variant": "default",
+  "release": 1,
+  "version": "2.6.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.371Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c14e86cccc256ab7c73a5f35415839265f5d4bd841064dc6e7c961f17006db35",
+    "template.toml": "sha256:b4a4752813f3e89cb8f6e40e1061304d0e57b59c75feae294c9b2f2216af883c"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "yamtrack",
+  "variant": "default",
+  "release": 1,
+  "version": "0.26.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T10:22:26.415Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6082c7f25e2600165cdfeedbcd0eddd494c86bb7d1b54dadb2bcb1b8d2bdd6b6",
+    "template.toml": "sha256:4eed5a1167713265bb71b955a8a427274afbb9185c5bf525e51adc7d501de70c"
+  }
+}
