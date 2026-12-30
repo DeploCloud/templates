@@ -1,6 +1,6 @@
 services:
   lightdash:
-    image: lightdash/lightdash:3.553.9@sha256:7acd74488f362cc53c2c71bcab94510524c454b4bc38e4f96f7aaf19af8f8114
+    image: lightdash/lightdash:3.560.0@sha256:b0f9a453769db714531dcd9330d12b8e38d01fa22154a5ea341e74a965456f88
     restart: unless-stopped
     expose:
       - 8080
