@@ -1,6 +1,6 @@
 services:
   fizzy:
-    image: ghcr.io/basecamp/fizzy:sha-e176852@sha256:22a001d20f78ff1e4d2fe63e86ef3fd9b6dbc50f12b3b12703beaaf45c6aaa77
+    image: ghcr.io/basecamp/fizzy:sha-c139c3e@sha256:7959518ef965224154af1d9063274500643329ce6409767c40c6b78bb4326fee
     restart: unless-stopped
     expose:
       - 80
