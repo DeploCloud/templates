@@ -1,6 +1,6 @@
 services:
   sim:
-    image: ghcr.io/simstudioai/simstudio:v0.9.63@sha256:76059f19dc6ca67a22c71b87af928e2bf97ee9e768255eb307d8a5a66192d7c6
+    image: ghcr.io/simstudioai/simstudio:v0.9.92@sha256:6d86bdb0497d3632a95aa6973a082d7d9983c961319f4aaa7e27bddeadbbd5e2
     restart: unless-stopped
     expose:
       - 3000
@@ -40,7 +40,7 @@ services:
 
   # The uploads mount point does not exist in the image, so the fresh volume is root-owned.
   sim-init:
-    image: ghcr.io/simstudioai/simstudio:v0.9.63@sha256:76059f19dc6ca67a22c71b87af928e2bf97ee9e768255eb307d8a5a66192d7c6
+    image: ghcr.io/simstudioai/simstudio:v0.9.92@sha256:6d86bdb0497d3632a95aa6973a082d7d9983c961319f4aaa7e27bddeadbbd5e2
     restart: "no"
     user: "0:0"
     entrypoint: ["chown", "1001:1001", "/app/apps/sim/uploads"]
@@ -48,7 +48,7 @@ services:
       - sim-uploads:/app/apps/sim/uploads
 
   sim-realtime:
-    image: ghcr.io/simstudioai/realtime:v0.9.63@sha256:3f578ddb8fc3b754f60b5662a4e6b40b7c7e7ea873f7a902a2db92689d3cfb2a
+    image: ghcr.io/simstudioai/realtime:v0.9.92@sha256:00b3406e34333717e506b9fbfb1471735699aee0086268b68205ce24b682c8b8
     restart: unless-stopped
     expose:
       - 3002
@@ -59,6 +59,7 @@ services:
       BETTER_AUTH_URL: ${NEXT_PUBLIC_APP_URL}
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
       INTERNAL_API_SECRET: ${INTERNAL_API_SECRET}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
       REDIS_URL: redis://sim-redis:6379
     # it exits at boot if the database tables are not there yet
     depends_on:
@@ -76,7 +77,7 @@ services:
       start_period: 20s
 
   sim-migrations:
-    image: ghcr.io/simstudioai/migrations:v0.9.63@sha256:bc5a72a06b485fcdf7488dba260a2ef57b82034ffef73683250ffa160a72ab9f
+    image: ghcr.io/simstudioai/migrations:v0.9.92@sha256:bcc8363da0c13f5b55f79218fd5824a61ddf03d6daeb6dd49ab5aafafe604cff
     restart: "no"
     command: ["bun", "run", "db:migrate"]
     environment:
@@ -87,7 +88,7 @@ services:
         condition: service_healthy
 
   sim-cron:
-    image: ghcr.io/simstudioai/cron:v0.9.63@sha256:ba61c2b4b8e04f1a5377364741c078b5eebc11fa77c811d4080af50138fe9c7c
+    image: ghcr.io/simstudioai/cron:v0.9.92@sha256:874bfa534c15d72e6016e303b8eb405253a0d23f3c5990b8ff838b03d2c6f5a6
     restart: unless-stopped
     environment:
       SIM_URL: http://sim:3000
