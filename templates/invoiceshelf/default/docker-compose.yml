@@ -1,6 +1,6 @@
 services:
   invoiceshelf:
-    image: invoiceshelf/invoiceshelf:2.4.7@sha256:599dc6aa9d7303c9ae0d099397817c7f6002cd6f7af099bc90511d5eae4e9cd2
+    image: invoiceshelf/invoiceshelf:2.4.9@sha256:d5675a24dba1ebf43ae4cdccb964d5d7599af5601feb96b7acea874dbfdd753f
     restart: unless-stopped
     expose:
       - 8080
@@ -28,7 +28,7 @@ services:
 
   # Modules/ is not in the 2.x image, so its volume starts root-owned; the app runs as www-data (82)
   invoiceshelf-init:
-    image: invoiceshelf/invoiceshelf:2.4.7@sha256:599dc6aa9d7303c9ae0d099397817c7f6002cd6f7af099bc90511d5eae4e9cd2
+    image: invoiceshelf/invoiceshelf:2.4.9@sha256:d5675a24dba1ebf43ae4cdccb964d5d7599af5601feb96b7acea874dbfdd753f
     restart: "no"
     user: "0:0"
     entrypoint: ["chown", "82:82", "/var/www/html/Modules"]
