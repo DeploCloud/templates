@@ -1,8 +1,15 @@
 {
-  "version": "2026.09.1",
+  "version": "2026.12.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "This update closes several security holes. Programs that read dates from NocoDB, through its API, webhooks or CSV files, now get times with milliseconds: check that they still work. If a connection to a server on your own network stops working, for example a local AI model, add that network's address range to the App's Variables as NC_SSRF_ALLOWED_CIDRS.",
+    "it": "Questo aggiornamento chiude diverse falle di sicurezza. I programmi che leggono date da NocoDB, tramite API, webhook o file CSV, ora ricevono gli orari con i millisecondi: controlla che funzionino ancora. Se un collegamento a un server della tua rete smette di funzionare, per esempio un modello di IA locale, aggiungi gli indirizzi di quella rete alle Variabili dell'App come NC_SSRF_ALLOWED_CIDRS.",
+    "es": "Esta actualización cierra varios fallos de seguridad. Los programas que leen fechas de NocoDB, por su API, webhooks o archivos CSV, ahora reciben las horas con milisegundos: comprueba que siguen funcionando. Si deja de funcionar la conexión con un servidor de tu propia red, por ejemplo un modelo de IA local, añade las direcciones de esa red a las Variables de la App como NC_SSRF_ALLOWED_CIDRS.",
+    "de": "Dieses Update schließt mehrere Sicherheitslücken. Programme, die Datumswerte aus NocoDB lesen, über die API, Webhooks oder CSV-Dateien, erhalten Uhrzeiten jetzt mit Millisekunden: Prüfe, ob sie noch funktionieren. Falls die Verbindung zu einem Server in deinem eigenen Netzwerk nicht mehr klappt, zum Beispiel zu einem lokalen KI-Modell, trage den Adressbereich dieses Netzwerks in den Variablen der App als NC_SSRF_ALLOWED_CIDRS ein.",
+    "fr": "Cette mise à jour corrige plusieurs failles de sécurité. Les programmes qui lisent des dates dans NocoDB, par son API, ses webhooks ou des fichiers CSV, reçoivent maintenant les heures avec les millisecondes : vérifiez qu'ils fonctionnent toujours. Si la connexion à un serveur de votre propre réseau ne marche plus, par exemple un modèle d'IA local, ajoutez les adresses de ce réseau aux Variables de l'App sous le nom NC_SSRF_ALLOWED_CIDRS.",
+    "pt-BR": "Esta atualização corrige várias falhas de segurança. Os programas que leem datas do NocoDB, pela API, por webhooks ou por arquivos CSV, agora recebem os horários com milissegundos: confira se continuam funcionando. Se a conexão com um servidor da sua própria rede parar de funcionar, por exemplo um modelo de IA local, adicione os endereços dessa rede às Variáveis do App como NC_SSRF_ALLOWED_CIDRS."
+  },
   "steps": { "before": [], "after": [] }
 }

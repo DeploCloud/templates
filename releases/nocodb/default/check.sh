@@ -1,5 +1,5 @@
 #!/bin/sh
-# An account and a base whose table has a record with a file, through the app's own API.
+# An account, a base whose table has a record with a file, and an API token, through the app's own API.
 set -eu
 url=$2
 api() {
@@ -27,6 +27,9 @@ seed)
   printf 'Kept file' >"$file"
   files=$(api "api/v2/storage/upload?path=kept" -F "file=@$file;type=text/plain;filename=kept.txt")
   json "api/v2/tables/$table/records" --data "{\"Title\": \"Kept text\", \"File\": $files}" >/dev/null
+  # Only its owner knows an API token, so the table keeps it for verify.
+  key=$(json api/v1/tokens --data '{"description": "Kept token"}' | jq -re .token)
+  json "api/v2/tables/$table/records" --data "{\"Title\": \"token $key\"}" >/dev/null
   ;;
 verify)
   token=$(json api/v2/auth/user/signin --data "$account" | jq -re .token) || { echo "cannot log in" >&2; exit 1; }
@@ -35,5 +38,7 @@ verify)
   record=$(api "api/v2/tables/$table/records" | jq -ce '.list[] | select(.Title == "Kept text")') || { echo "the record is gone" >&2; exit 1; }
   path=$(echo "$record" | jq -re '.File[0] | .signedPath // .path') || { echo "its file is not listed: $record" >&2; exit 1; }
   [ "$(api "$path")" = "Kept file" ] || { echo "its file is gone" >&2; exit 1; }
+  key=$(api "api/v2/tables/$table/records" | jq -re '.list[].Title | select(startswith("token ")) | ltrimstr("token ")') || { echo "the token's record is gone" >&2; exit 1; }
+  curl -fsS -m 60 -H "xc-token: $key" "$url/api/v2/tables/$table/records" | jq -e '.list | length == 2' >/dev/null || { echo "the API token no longer works" >&2; exit 1; }
   ;;
 esac
