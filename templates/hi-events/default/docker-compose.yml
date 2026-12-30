@@ -1,6 +1,6 @@
 services:
   hi-events:
-    image: daveearley/hi.events-all-in-one:v2.2.0@sha256:435728539250541d69f4161804056aeb52e5b9d99ecd44960f7a1a2fb44e3b74
+    image: daveearley/hi.events-all-in-one:v2.2.1@sha256:8431e492975ad3d5e535624ca10fa923e41c3b0ad5bdd625a9408ae2e139b9c4
     restart: unless-stopped
     expose:
       - 80
