@@ -1,6 +1,6 @@
 services:
   rocket-chat:
-    image: rocketchat/rocket.chat:9.1.0@sha256:213e80ff6a85099564716b849568d0cb6471f0bb96a75d24e739147f535c7512
+    image: rocketchat/rocket.chat:9.1.2@sha256:1c6164e0587097b6942d4f4aae32150775cfa18d1b2508e24b195fca08a9cc4b
     restart: unless-stopped
     expose:
       - 3000
