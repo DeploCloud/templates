@@ -1,6 +1,6 @@
 services:
   typebot-builder:
-    image: baptistearno/typebot-builder:3.19.1@sha256:9b277e31c84773f49a07ef2d48c90dc83b01cabeaeef6eb1c43005264d194fdd
+    image: baptistearno/typebot-builder:3.21.2@sha256:5dab0ccc6dd69f9c3cd5c62adfa7eb5e89acff725837d61599e3990d1ba2b356
     restart: unless-stopped
     expose:
       - 3000
@@ -26,7 +26,7 @@ services:
         condition: service_healthy
 
   typebot-viewer:
-    image: baptistearno/typebot-viewer:3.19.1@sha256:1fba8b9a165c196af09c652e44feef01f6948204261d956cf7b545b2acd24425
+    image: baptistearno/typebot-viewer:3.21.2@sha256:6d0a49c5a46cd7072fe2368cd956fff3446e1f6a50c43dece658f75a950a5a92
     restart: unless-stopped
     expose:
       - 3000
