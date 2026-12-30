@@ -1,6 +1,6 @@
 services:
   gollum:
-    image: gollumwiki/gollum:6.1.0@sha256:05f23e49ba475169ef5d42356428d9762e88c94396fd747b0825bddb628141de
+    image: gollumwiki/gollum:6.1.1@sha256:bd1dc6ad4d4eb194ca4625d2cb77cabac5af29f7377638d42ad1132ae3215020
     restart: unless-stopped
     command:
       - --config=/etc/gollum/config.rb
@@ -19,7 +19,7 @@ services:
 
   # /wiki is root-owned in the image, but Gollum runs as www-data (1000).
   gollum-init:
-    image: gollumwiki/gollum:6.1.0@sha256:05f23e49ba475169ef5d42356428d9762e88c94396fd747b0825bddb628141de
+    image: gollumwiki/gollum:6.1.1@sha256:bd1dc6ad4d4eb194ca4625d2cb77cabac5af29f7377638d42ad1132ae3215020
     restart: "no"
     user: "0:0"
     entrypoint: ["chown", "1000:1000", "/wiki"]
