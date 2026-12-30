@@ -1,6 +1,6 @@
 services:
   tandoor-recipes:
-    image: ghcr.io/tandoorrecipes/recipes:2.7.6@sha256:6c467bf484044a0305ff39bed5badb48b58bb963d4276fc248e101921151895b
+    image: ghcr.io/tandoorrecipes/recipes:2.7.12@sha256:03b17d8e70b94ea940df0e2d4ce39eacf25f89e8e1d15faeab44d69db6aea2d4
     restart: unless-stopped
     expose:
       - 80
