@@ -1,8 +1,15 @@
 {
-  "version": "32.5.5",
+  "version": "33.0.9",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "draw.io 33 changes some menus and windows. Your diagrams stay where you saved them. If you saved links to this app that end in /draw/, use the app's main address instead.",
+    "it": "draw.io 33 cambia alcuni menu e finestre. I tuoi diagrammi restano dove li hai salvati. Se hai salvato link a questa app che finiscono con /draw/, usa invece l'indirizzo principale dell'app.",
+    "es": "draw.io 33 cambia algunos menús y ventanas. Tus diagramas siguen donde los guardaste. Si guardaste enlaces a esta aplicación que terminan en /draw/, usa la dirección principal de la aplicación.",
+    "de": "draw.io 33 ändert einige Menüs und Fenster. Deine Diagramme bleiben dort, wo du sie gespeichert hast. Wenn du Links zu dieser App gespeichert hast, die auf /draw/ enden, nutze stattdessen die Hauptadresse der App.",
+    "fr": "draw.io 33 change certains menus et certaines fenêtres. Vos diagrammes restent là où vous les avez enregistrés. Si vous avez enregistré des liens vers cette application qui se terminent par /draw/, utilisez plutôt son adresse principale.",
+    "pt-BR": "O draw.io 33 muda alguns menus e janelas. Seus diagramas continuam onde você os salvou. Se você salvou links deste aplicativo que terminam em /draw/, use o endereço principal do aplicativo."
+  },
   "steps": { "before": [], "after": [] }
 }

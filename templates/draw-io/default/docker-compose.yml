@@ -1,6 +1,6 @@
 services:
   drawio:
-    image: jgraph/drawio:32.5.5@sha256:16296fe9fd09eff92a3808cc674ce1883712c1b0bae5d48ccc30f9abf13c578b
+    image: jgraph/drawio:33.0.9@sha256:cd0eb69925067802fb74735e7730a6d5044f5d6c0405901061981c8617d51626
     restart: unless-stopped
     expose:
       - 8080
