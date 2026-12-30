@@ -1,0 +1,27 @@
+services:
+  falkordb:
+    image: falkordb/falkordb:6.4.0@sha256:581f33b16b77e4eaf07ad5c862c470d02bd53113b06aad9b8030620e730d8977
+    restart: unless-stopped
+    expose:
+      - 3000
+      - 6379
+    environment:
+      REDIS_ARGS: "--requirepass ${FALKORDB_PASSWORD} --appendonly yes"
+      REDISCLI_AUTH: ${FALKORDB_PASSWORD}
+      AUTH_URL: ${AUTH_URL}
+      AUTH_SECRET: ${AUTH_SECRET}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      API_TOKEN_STORAGE_PATH: /app/.data/api_tokens.json
+    volumes:
+      - falkordb-data:/var/lib/falkordb/data
+      - falkordb-browser:/app/.data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  falkordb-data: {}
+  falkordb-browser: {}

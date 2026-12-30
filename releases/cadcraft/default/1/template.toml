@@ -1,0 +1,27 @@
+[config]
+
+[[config.domains]]
+serviceName = "cadcraft"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "cadcraft.conf"
+content = """
+server {
+    listen 80;
+    root /srv/cadcraft;
+    index index.html;
+    gzip on;
+    gzip_types text/css application/javascript;
+    gzip_static on;
+
+    location / {
+        add_header Cache-Control "no-cache";
+    }
+
+    location ~* [.](wasm|js)$ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+}
+"""

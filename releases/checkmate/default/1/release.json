@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "checkmate",
+  "variant": "default",
+  "release": 1,
+  "version": "4.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.491Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:427e0aaefdc692d3280925b5de7cff7a558dccf4249f559867d9ecc80f70930b",
+    "template.toml": "sha256:28837ec90959440331e100feb88abcc3b777e77c28eb9aa669b5c4b7e657376c"
+  }
+}

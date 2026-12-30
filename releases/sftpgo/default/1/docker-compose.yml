@@ -1,0 +1,26 @@
+services:
+  sftpgo:
+    image: drakkan/sftpgo:v2.8.0@sha256:0696fa76dce518256ab2defbe64be3a2cc8ec3c64e419069ba35a877cc3f236a
+    restart: unless-stopped
+    expose:
+      - 8080
+      - 10080
+    environment:
+      SFTPGO_COMMON__MAX_PER_HOST_CONNECTIONS: "0"
+      SFTPGO_HTTPD__SIGNING_PASSPHRASE: ${SFTPGO_HTTPD__SIGNING_PASSPHRASE}
+      SFTPGO_HTTPD__BINDINGS__0__BASE_URL: ${SFTPGO_HTTPD__BINDINGS__0__BASE_URL}
+      SFTPGO_WEBDAVD__BINDINGS__0__PORT: "10080"
+      SFTPGO_WEBDAVD__BINDINGS__0__PREFIX: /dav
+    volumes:
+      - sftpgo-data:/srv/sftpgo
+      - sftpgo-home:/var/lib/sftpgo
+    healthcheck:
+      test: ["CMD", "sftpgo", "ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  sftpgo-data: {}
+  sftpgo-home: {}

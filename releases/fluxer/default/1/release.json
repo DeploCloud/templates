@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "fluxer",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.1218.221741",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.501Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:54dad0e1c1a8400337ec7f942e292b019e66492d891a7fb5961fd6d9341641f5",
+    "template.toml": "sha256:c4cc6042dbc14017e8c702a42d804cd3fd74eebe803a57c073c3122bef465014"
+  }
+}

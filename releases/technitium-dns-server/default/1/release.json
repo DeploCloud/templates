@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "technitium-dns-server",
+  "variant": "default",
+  "release": 1,
+  "version": "15.6.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.530Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b739fbedfb3c30724790ea974dfd0ce657ed53c1b401d6d0537182991edc6a6a",
+    "template.toml": "sha256:026f9c9295ae47ceff8f72417350891da999612f50aa8964e58ea6d9db53b737"
+  }
+}

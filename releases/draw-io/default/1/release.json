@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "draw-io",
+  "variant": "default",
+  "release": 1,
+  "version": "32.5.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.495Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5e632756f306b9f22eac4bc5e2c546f44505686d8bc6eab92bff6b856e5ab54e",
+    "template.toml": "sha256:192323677037600ad681a5942dee75c652341e9c9141afee51efb5744c912a6b"
+  }
+}

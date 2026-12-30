@@ -1,0 +1,34 @@
+services:
+  openbao:
+    image: openbao/openbao:2.7.4@sha256:6e7c059d654591ae0bc342e9d86d7f8e8c63ecc3353d1b7ea9087da302969908
+    restart: unless-stopped
+    command: server
+    expose:
+      - 8200
+    environment:
+      BAO_API_ADDR: ${BAO_API_ADDR}
+      BAO_ADDR: http://127.0.0.1:8200
+      BAO_STATIC_KEY: ${BAO_STATIC_KEY}
+      BAO_ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      # static key auto-unseals on every start; first start creates the admin user and a secret/ store
+      BAO_LOCAL_CONFIG: >-
+        {"ui": true, "cluster_addr": "http://127.0.0.1:8201",
+        "listener": [{"tcp": {"address": "0.0.0.0:8200", "tls_disable": true}}],
+        "storage": {"raft": {"path": "/openbao/file", "node_id": "openbao-1"}},
+        "seal": {"static": {"current_key_id": "template-1", "current_key": "env://BAO_STATIC_KEY"}},
+        "initialize": [{"setup": {"request": [
+        {"enable-userpass": {"operation": "update", "path": "sys/auth/userpass", "data": {"type": "userpass", "config": {"listing_visibility": "unauth"}}}},
+        {"admin-policy": {"operation": "update", "path": "sys/policies/acl/admin",
+        "data": {"policy": "path \"*\" { capabilities = [\"create\", \"read\", \"update\", \"patch\", \"delete\", \"list\", \"sudo\"] }"}}},
+        {"admin-user": {"operation": "update", "path": "auth/userpass/users/admin",
+        "data": {"password": {"eval_type": "string", "eval_source": "env", "env_var": "BAO_ADMIN_PASSWORD", "require_present": true},
+        "token_policies": ["admin"]}}},
+        {"enable-kv": {"operation": "update", "path": "sys/mounts/secret", "data": {"type": "kv", "options": {"version": "2"}}}}
+        ]}}]}
+    volumes:
+      - openbao-data:/openbao/file
+      - openbao-logs:/openbao/logs
+
+volumes:
+  openbao-data: {}
+  openbao-logs: {}

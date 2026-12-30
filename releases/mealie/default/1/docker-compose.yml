@@ -1,0 +1,30 @@
+services:
+  mealie:
+    image: ghcr.io/mealie-recipes/mealie:v3.33.0@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392
+    restart: unless-stopped
+    # Mealie gives its first user a password everybody knows: create that user here with the generated one
+    entrypoint:
+      - bash
+      - -c
+      - |
+        python - <<'PY' && exec /app/run.sh
+        import os
+        from mealie.core.config import get_app_settings
+        settings = get_app_settings()
+        settings._DEFAULT_EMAIL = "admin@example.com"
+        settings._DEFAULT_PASSWORD = os.environ["MEALIE_PASSWORD"]
+        from mealie.db.init_db import main
+        main()
+        PY
+    expose:
+      - 9000
+    environment:
+      MEALIE_PASSWORD: ${MEALIE_PASSWORD}
+      BASE_URL: ${BASE_URL}
+      ALLOW_SIGNUP: ${ALLOW_SIGNUP}
+      TZ: ${TZ}
+    volumes:
+      - mealie-data:/app/data
+
+volumes:
+  mealie-data: {}

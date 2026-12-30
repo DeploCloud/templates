@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "feishin",
+  "variant": "default",
+  "release": 1,
+  "version": "1.17.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.498Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:238033dbca1d40eba1e02fe9c5caa119a417874259baa38678d5c0eb7b166a9f",
+    "template.toml": "sha256:2397cf41f8b6507312572bf01b3d97d85814a882cec4967dfb9fbc304c838b98"
+  }
+}

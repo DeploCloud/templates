@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lago",
+  "variant": "default",
+  "release": 1,
+  "version": "1.57.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.513Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:de52cdcdfdf8ff679ce06a9d2caa9f7f5c07bc12c24f33e797f96fc8c3de47c6",
+    "template.toml": "sha256:b975b3ee970c303d523609f1f6a3eaf0f66259014bb28829e2c846f9e475e60a"
+  }
+}

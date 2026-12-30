@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "clickstack",
+  "variant": "default",
+  "release": 1,
+  "version": "2.49.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.492Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:16c45f3b868cb24493c4d877d5d4509715f911059b8d435f1d94ad75d4bd1284",
+    "template.toml": "sha256:7f494c17440e240d588d3e6de3f131f56ff1097c0844db024e1a46c74ecda29c"
+  }
+}

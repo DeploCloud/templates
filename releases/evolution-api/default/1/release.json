@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "evolution-api",
+  "variant": "default",
+  "release": 1,
+  "version": "2.3.8",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.497Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:953325de6f59955b78972ec809e7ea08eb0ce61fd52fa74727f280b81c935c71",
+    "template.toml": "sha256:b6ee31fd6cf5b6a6f249aaf6c50899c83383f4d20b739d2527c7607ac2a0dbbb"
+  }
+}

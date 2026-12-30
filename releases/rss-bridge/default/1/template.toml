@@ -1,0 +1,13 @@
+[variables]
+access_token = "${hash:32}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "rss-bridge"
+port = 80
+host = "${domain}"
+
+[config.env]
+RSSBRIDGE_authentication_token = "${access_token}"

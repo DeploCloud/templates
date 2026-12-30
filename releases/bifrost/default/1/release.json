@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "bifrost",
+  "variant": "default",
+  "release": 1,
+  "version": "2.9.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.489Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:235f7d589b1e8dd3922c786a69668059fccb09e1c42120cb0359c359b3e4a584",
+    "template.toml": "sha256:187cba686e683c21c1baab421afe8340d6638967a6094cd0ae5907cb894c0417"
+  }
+}

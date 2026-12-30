@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nango",
+  "variant": "default",
+  "release": 1,
+  "version": "0.72.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.519Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fb1b6927c080a11ff9a3a23bed2d7d29f6c8b0e0f17dc59a05e467700f6e8a48",
+    "template.toml": "sha256:b9f265908217a0f8d5e43e1a99f03b8f00a82ffdacbafe00fb2ebabb524bee80"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "prestashop",
+  "variant": "default",
+  "release": 1,
+  "version": "9.2.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.525Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6d6bac2b0c92dfc3010d8dd1bf38b85259bfeb5fc91a37fa3dd9870684acab92",
+    "template.toml": "sha256:7ec44cead752c5b406a4946c7ae849c1930b7144978ebee52492bf02f18667ec"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "openbao",
+  "variant": "default",
+  "release": 1,
+  "version": "2.7.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.520Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1635d54f5f9d844c9b9589a82c2ca33a6cbeaa7f0c93a984d5135a1130ed5c56",
+    "template.toml": "sha256:0dd6805c5633d0846eac4e37c094dacd20af95e7dc3db7324cfc425121c1e7f6"
+  }
+}

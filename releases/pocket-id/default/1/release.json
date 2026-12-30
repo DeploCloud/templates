@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pocket-id",
+  "variant": "default",
+  "release": 1,
+  "version": "3.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.525Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7df6190dc57f0913e1d5c2f8a1a75c33d558e9846becda60200c8a0d65b8f182",
+    "template.toml": "sha256:c88037de9ff97671ca2aa73d73be6250299347502c7fcb6d331e65e019902603"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gatus",
+  "variant": "default",
+  "release": 1,
+  "version": "5.38.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.503Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:bf7586e06f8e3e3e8cc13354b75ccddacc49982671a562b6d6e2bf4362fb60bf",
+    "template.toml": "sha256:54d2e087258268d55e0e177aef5a4f03f764d809aaedf26d7fe66e0c5d7b6790"
+  }
+}

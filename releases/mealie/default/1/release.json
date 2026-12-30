@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mealie",
+  "variant": "default",
+  "release": 1,
+  "version": "3.33.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.517Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:896f57f4be1dc596e91311078407238b32b3c1e70251e17ac16c7ef7202d8f9e",
+    "template.toml": "sha256:95eafd2a8451180ef3bdd53b99c7595783e948841bcc74f1952efa5bf7cc4675"
+  }
+}

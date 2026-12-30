@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "gollum",
+  "variant": "default",
+  "release": 1,
+  "version": "6.1.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.504Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:66228c204193bb0b7cffeb05bb4845c4a7ac93606adf9e438fc08ef85cc8b918",
+    "template.toml": "sha256:b435f544741b2f603dd5f57eeb59614b23f58e2665981f125e7c17c40ddac0eb"
+  }
+}

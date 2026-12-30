@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "seerr",
+  "variant": "default",
+  "release": 1,
+  "version": "3.5.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.527Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7fae01889181681f06387f9320fa366f14417d118d46648a9c92b65e3a81da27",
+    "template.toml": "sha256:53152163b38136d6298a2a4d376eadd6f1295202d94972f4933e0f2c2327dee8"
+  }
+}

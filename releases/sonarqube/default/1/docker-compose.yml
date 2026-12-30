@@ -1,0 +1,86 @@
+services:
+  sonarqube:
+    image: sonarqube:26.12.0.136340-community@sha256:823d10b1fb7b1524c9abd339f13caefbe52a5d1e26f5b3d436099b0aa7e941dc
+    restart: unless-stopped
+    expose:
+      - 9000
+    environment:
+      SONAR_JDBC_URL: jdbc:postgresql://sonarqube-db:5432/${POSTGRES_DB}
+      SONAR_JDBC_USERNAME: ${POSTGRES_USER}
+      SONAR_JDBC_PASSWORD: ${POSTGRES_PASSWORD}
+      # The embedded search cannot rely on host kernel settings (vm.max_map_count).
+      SONAR_SEARCH_JAVAADDITIONALOPTS: "-Dnode.store.allow_mmap=false"
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    ulimits:
+      nofile:
+        soft: 131072
+        hard: 131072
+    volumes:
+      - sonarqube-data:/opt/sonarqube/data
+      - sonarqube-extensions:/opt/sonarqube/extensions
+      - sonarqube-logs:/opt/sonarqube/logs
+      - sonarqube-temp:/opt/sonarqube/temp
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - curl -fsS http://localhost:9000/api/system/status | grep -qE '"status":"(UP|DB_MIGRATION_NEEDED|DB_MIGRATION_RUNNING)"'
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 180s
+    depends_on:
+      sonarqube-db:
+        condition: service_healthy
+
+  # Replaces the stock admin/admin with ADMIN_PASSWORD, and runs the database upgrade after a new version.
+  sonarqube-init:
+    image: sonarqube:26.12.0.136340-community@sha256:823d10b1fb7b1524c9abd339f13caefbe52a5d1e26f5b3d436099b0aa7e941dc
+    restart: "no"
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        api=http://sonarqube:9000/api
+        for i in $$(seq 360); do
+          status=$$(curl -fsS "$$api/system/status" 2>/dev/null)
+          case "$$status" in
+            *'"UP"'*) break ;;
+            *DB_MIGRATION_NEEDED*) curl -fsS -X POST "$$api/system/migrate_db" ;;
+          esac
+          sleep 5
+        done
+        if curl -fsS -u "admin:$$ADMIN_PASSWORD" "$$api/authentication/validate" | grep -q '"valid":true'; then
+          echo "admin password already set"
+        elif curl -fsS -u admin:admin -X POST "$$api/users/change_password" --data-urlencode login=admin --data-urlencode previousPassword=admin --data-urlencode "password=$$ADMIN_PASSWORD"; then
+          echo "admin password set"
+        else
+          echo "admin password left as it is (changed in the app, or SonarQube never came up)"
+        fi
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    depends_on:
+      sonarqube:
+        condition: service_started
+
+  sonarqube-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - sonarqube-db:/var/lib/postgresql
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sonarqube-data: {}
+  sonarqube-extensions: {}
+  sonarqube-logs: {}
+  sonarqube-temp: {}
+  sonarqube-db: {}

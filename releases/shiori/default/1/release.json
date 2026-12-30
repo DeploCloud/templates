@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "shiori",
+  "variant": "default",
+  "release": 1,
+  "version": "1.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.528Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e953b0b7c919c527742dbe85828271b7cb546bfebe00afc8f3b05fad092d8407",
+    "template.toml": "sha256:f95a84e0edf7af13d70e7cb4945b4b73baf26ffb0d82319187098b37b897ebe8"
+  }
+}

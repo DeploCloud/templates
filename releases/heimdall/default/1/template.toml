@@ -1,0 +1,17 @@
+[variables]
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "heimdall-auth"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+PUID = "1000"
+PGID = "1000"
+TZ = "Etc/UTC"
+ALLOW_INTERNAL_REQUESTS = "false"
+ADMIN_PASSWORD = "${admin_password}"

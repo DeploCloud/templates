@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "planka",
+  "variant": "default",
+  "release": 1,
+  "version": "2.3.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.524Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:de8e385eeeb130ee4acb5dccb784b0e89867100b7f20098c7b686ac82e55946c",
+    "template.toml": "sha256:babdf2857f574008265d1d5c1f0a305fd26399659d96a62188c7c9771334b716"
+  }
+}

@@ -1,0 +1,32 @@
+services:
+  kavita:
+    image: ghcr.io/kareadita/kavita:0.9.2@sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      TZ: ${TZ}
+    volumes:
+      - kavita-config:/kavita/config
+      - books:/books
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:5000/api/health || exit 1"]
+      interval: 30s
+      timeout: 15s
+      retries: 3
+      start_period: 30s
+
+  files:
+    image: copyparty/min:1.20.29@sha256:caf1430a75ef5742756d076b92d5be8a77a439b54146aacbe0e7526b43fe1072
+    restart: unless-stopped
+    command: ["-a", "admin:${FILES_PASSWORD}", "-v", "/w::rwmd,admin", "--rp-loc=/files", "--xff-src=lan", "--rproxy=-1", "--hist=/cfg/hists"]
+    expose:
+      - 3923
+    volumes:
+      - books:/w
+      - files-state:/cfg
+
+volumes:
+  kavita-config:
+  books:
+  files-state:

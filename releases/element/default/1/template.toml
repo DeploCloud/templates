@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "element"
+port = 8_080
+host = "${domain}"
+
+[config.env]
+ELEMENT_WEB_PORT = "8080"

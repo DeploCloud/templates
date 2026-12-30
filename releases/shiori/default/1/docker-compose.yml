@@ -1,0 +1,32 @@
+services:
+  shiori:
+    image: ghcr.io/go-shiori/shiori:v1.8.0@sha256:d3bdfc1b68b8f267a04cf74d73b8a0e1d99ac71c3a9047375e97202f079eb1f6
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SHIORI_HTTP_SECRET_KEY: ${SHIORI_HTTP_SECRET_KEY}
+    volumes:
+      - shiori-data:/shiori
+
+  # Shiori always starts with the public shiori/gopher sign-in: swap gopher for the generated password.
+  shiori-setup:
+    image: curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
+    restart: "no"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        api=http://shiori:8080/api/v1
+        until curl -fs -o /dev/null http://shiori:8080/system/liveness; do sleep 2; done
+        res=$$(curl -s -H 'X-Shiori-Response-Format: new' -H 'Content-Type: application/json' -d '{"username":"shiori","password":"gopher"}' "$$api/auth/login")
+        token=$$(printf '%s' "$$res" | sed -n 's/.*"token":"\([^"]*\)".*/\1/p')
+        [ -n "$$token" ] || { echo "default password already replaced"; exit 0; }
+        curl -fsS -o /dev/null -X PATCH -H "Authorization: Bearer $$token" -H 'Content-Type: application/json' -d "{\"old_password\":\"gopher\",\"new_password\":\"$$ADMIN_PASSWORD\"}" "$$api/auth/account"
+        echo "default password replaced"
+    depends_on:
+      - shiori
+
+volumes:
+  shiori-data: {}

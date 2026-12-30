@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "healthchecks",
+  "variant": "default",
+  "release": 1,
+  "version": "5.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.506Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:339fd821960a03a13a98923ca41f2976a71096febd3afefc0905703866a0c28b",
+    "template.toml": "sha256:8008e80acc6558b1893b6550a683eb816628e4e54bb592c59c9c798f0890d5e7"
+  }
+}

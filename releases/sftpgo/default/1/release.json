@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "sftpgo",
+  "variant": "default",
+  "release": 1,
+  "version": "2.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.527Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:271a34281e5a4da16e8680e48a25e869ec4608ea5d0ba8efaab8de6d8098dc8a",
+    "template.toml": "sha256:34365e9dedc8d6e6c373cd8aec165b006674a3fc99a4cc35426c5131f003645c"
+  }
+}

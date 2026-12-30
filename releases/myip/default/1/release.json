@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "myip",
+  "variant": "default",
+  "release": 1,
+  "version": "8.4.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.519Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:480bb26185a38b2cadfd88b8fa779b331aa52b7314c326ad22c330a38282fbdc",
+    "template.toml": "sha256:be635025868edd6af7e44e73c18b885047e200da6b60bec2c88e8e794f9429d8"
+  }
+}

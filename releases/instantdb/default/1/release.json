@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "instantdb",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.11.05",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.507Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c7cd9e9862c823be337570302b88ace3e25397ce0edbf04be8578476c2119ad8",
+    "template.toml": "sha256:384eb6b8c8856cee3d252505f48740141db288b8ae4ee57964661b40bde70f38"
+  }
+}

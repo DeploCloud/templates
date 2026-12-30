@@ -1,0 +1,6 @@
+services:
+  swagger-editor:
+    image: swaggerapi/swagger-editor:v5.11.3@sha256:0d161e29fe89302cdb02cec39e509913538fd1f71d446031bf8361b749dfaad0
+    restart: unless-stopped
+    expose:
+      - 80

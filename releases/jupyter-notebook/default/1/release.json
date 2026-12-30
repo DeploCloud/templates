@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "jupyter-notebook",
+  "variant": "default",
+  "release": 1,
+  "version": "7.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.509Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c315c62c1b63fb65f2d147b8d77bcb81ef5e185bf396228462620d4b5ccc94fb",
+    "template.toml": "sha256:13284ff4586489c48c2ec3b7d3353107cb0b8ab20d05dd375c8b1699d828b89c"
+  }
+}

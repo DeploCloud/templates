@@ -1,0 +1,21 @@
+[variables]
+files_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "kavita"
+port = 5_000
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "files"
+port = 3_923
+host = "${domain}"
+path = "/files"
+
+[config.env]
+TZ = "UTC"
+FILES_PASSWORD = "${files_password}"

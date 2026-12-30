@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "frappe-hr",
+  "variant": "default",
+  "release": 1,
+  "version": "15.64.13",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.502Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:258000f69888be986dc76bb40ebf9d7f0393fddf4f5e99f5be2a71acbb0fdebe",
+    "template.toml": "sha256:c7af99f714be5902a0d347c1b6e50bd76ee92eed96be464b80517a731547a5ab"
+  }
+}

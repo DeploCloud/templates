@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "flagsmith",
+  "variant": "default",
+  "release": 1,
+  "version": "2.299.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.501Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:21808be42b705d909a8424262caaffa30e9be7d983d5c66601ba67894d7ae0ba",
+    "template.toml": "sha256:43de815d47ba22d695d941aa4c85292924d9258995145ce7082fb450751d2925"
+  }
+}

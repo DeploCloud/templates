@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "sonarqube",
+  "variant": "default",
+  "release": 1,
+  "version": "26.12.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.528Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ac7ed45020704ae8d7885136f0be46692346475e7d6840b84db13fb3abc1b500",
+    "template.toml": "sha256:de1ef210423c93dedbe4b2442b7e44d3089913eeb62c88f633906bcc3de43bf8"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wealthfolio",
+  "variant": "default",
+  "release": 1,
+  "version": "3.13.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.533Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:50d73d1cae2019904aceac61bac19cc4edf6b2a144eccdfd12bab08f8b12b6ae",
+    "template.toml": "sha256:414fbb3509dbc6b16484206abb05413f92079a173c538417eef380beadcf6a53"
+  }
+}

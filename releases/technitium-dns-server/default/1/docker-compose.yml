@@ -1,0 +1,51 @@
+services:
+  dns-server:
+    image: technitium/dns-server:15.6.2@sha256:eb48ac5c135f4ab936b536f74f853d53e15ab39ef37fdbc9598a089b90d9f245
+    restart: unless-stopped
+    expose:
+      - 5380
+      - 80
+    environment:
+      DNS_SERVER_DOMAIN: ${DNS_SERVER_DOMAIN}
+      DNS_SERVER_ADMIN_PASSWORD: ${DNS_SERVER_ADMIN_PASSWORD}
+      DNS_SERVER_OPTIONAL_PROTOCOL_DNS_OVER_HTTP: "true"
+      DNS_SERVER_RECURSION: ${DNS_SERVER_RECURSION}
+      DNS_SERVER_ENABLE_BLOCKING: "true"
+      DNS_SERVER_BLOCK_LIST_URLS: ${DNS_SERVER_BLOCK_LIST_URLS}
+      DNS_SERVER_LOG_FOLDER_PATH: /var/log/technitium/dns
+    volumes:
+      - technitium-config:/etc/dns
+      - technitium-logs:/var/log/technitium/dns
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://127.0.0.1:5380/api/dnsClient/healthCheck | grep -q '\"status\": *\"ok\"'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  # First start only: accept secure DNS (DoH) forwarded by the address router, which no setting can do.
+  dns-setup:
+    image: technitium/dns-server:15.6.2@sha256:eb48ac5c135f4ab936b536f74f853d53e15ab39ef37fdbc9598a089b90d9f245
+    restart: "no"
+    entrypoint: ["/bin/sh", "-c"]
+    environment:
+      ADMIN_PASSWORD: ${DNS_SERVER_ADMIN_PASSWORD}
+    volumes:
+      - technitium-config:/etc/dns
+    command:
+      - |
+        [ -f /etc/dns/doh-proxy-ready ] && exit 0
+        token=$$(curl -fsS --data-urlencode user=admin --data-urlencode "pass=$$ADMIN_PASSWORD" http://dns-server:5380/api/user/login | sed -n 's/.*"token": *"\([^"]*\)".*/\1/p')
+        [ -n "$$token" ] || { echo "admin sign-in failed, secure DNS left as it is"; exit 0; }
+        if curl -fsS --data-urlencode "token=$$token" --data-urlencode "dnsReverseProxyNetworkACL=10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7" http://dns-server:5380/api/settings/set | grep -q '"status": *"ok"'; then
+          touch /etc/dns/doh-proxy-ready
+        else
+          echo "secure DNS setup failed, it runs again on the next deploy"
+        fi
+    depends_on:
+      dns-server:
+        condition: service_healthy
+
+volumes:
+  technitium-config: {}
+  technitium-logs: {}

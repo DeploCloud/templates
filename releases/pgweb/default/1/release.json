@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pgweb",
+  "variant": "default",
+  "release": 1,
+  "version": "0.17.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.523Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1220138bc2332562b10f58891339e36940afda27e6464a37af5a4f9bd2352082",
+    "template.toml": "sha256:aebcd5cef941caafdf9e1be9bd8611cf25b3c73e0b906a6c5190d1ded41035de"
+  }
+}

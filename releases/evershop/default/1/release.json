@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "evershop",
+  "variant": "default",
+  "release": 1,
+  "version": "2.4.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.496Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3405b8c0ea059e690f6d4ea0545dddd2897d88ca9f047cefa69d79abb7802ec5",
+    "template.toml": "sha256:deb3f92e31fd6d5351402b074fe9c56497d5dea733bf7947e8a9b4ddf27b89b0"
+  }
+}

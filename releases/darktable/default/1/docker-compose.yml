@@ -1,0 +1,20 @@
+services:
+  darktable:
+    image: lscr.io/linuxserver/darktable:25.6.2-2-ls235@sha256:65c1033d827724e1529064d572bd7c2a46bb833e6501f2ef9169e817cbbba88d
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - darktable-config:/config
+
+volumes:
+  darktable-config: {}

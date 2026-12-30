@@ -1,0 +1,18 @@
+services:
+  whisperlivekit:
+    image: ghcr.io/quentinfuxa/whisperlivekit:v0.2.28-cpu-diarization-sortformer@sha256:6b9ee6022eb05f61a13afb0841b88116baff2b55d83fe4d91a10a4ef3cfffa74
+    restart: unless-stopped
+    command: ["--model", "${WLK_MODEL}", "--language", "${WLK_LANGUAGE}"]
+    expose:
+      - 8000
+    volumes:
+      - whisperlivekit-cache:/root/.cache
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 300s
+
+volumes:
+  whisperlivekit-cache: {}

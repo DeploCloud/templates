@@ -1,0 +1,23 @@
+services:
+  myip:
+    image: jason5ng32/myip:v8.4.0@sha256:8741b4d342e75f1107beb3c6aa075191e278796a2da29b3adceffb8351cf58a2
+    restart: unless-stopped
+    expose:
+      - 18966
+    environment:
+      ALLOWED_DOMAINS: ${ALLOWED_DOMAINS}
+      MAXMIND_ACCOUNT_ID: ${MAXMIND_ACCOUNT_ID}
+      MAXMIND_LICENSE_KEY: ${MAXMIND_LICENSE_KEY}
+    volumes:
+      - myip-maxmind:/app/common/maxmind-db
+      - myip-as-org:/app/common/as-org-db
+      - myip-as-rel:/app/common/as-rel-db
+      - myip-peeringdb:/app/common/peeringdb-db
+      - myip-oui:/app/common/oui-db
+
+volumes:
+  myip-maxmind: {}
+  myip-as-org: {}
+  myip-as-rel: {}
+  myip-peeringdb: {}
+  myip-oui: {}

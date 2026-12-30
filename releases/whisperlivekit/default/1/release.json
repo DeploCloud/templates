@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "whisperlivekit",
+  "variant": "default",
+  "release": 1,
+  "version": "0.2.28",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.533Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ffec5d588359e0876a97d5c9d7cead0f629e106aae9a70906e0bafe866406df7",
+    "template.toml": "sha256:8deb16af2685f369e32c03cda5fe0d109489fd72db274b7f5b39d930337022d9"
+  }
+}

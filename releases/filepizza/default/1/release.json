@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "filepizza",
+  "variant": "default",
+  "release": 1,
+  "version": "2026.12.28",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.499Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7cb56f397e298d972353d2cc6ab1c45b4e561ccd6dcf7cb8864e3051f9663e6a",
+    "template.toml": "sha256:86b74b0b5c12541d62c760a8403648bed40d2904fdd6148b028dbc2c92114ad7"
+  }
+}

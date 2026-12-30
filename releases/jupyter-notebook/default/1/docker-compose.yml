@@ -1,0 +1,14 @@
+services:
+  jupyter-notebook:
+    image: quay.io/jupyter/minimal-notebook:notebook-7.7.0@sha256:3146adc11236d1f43d50bbe6d0a870b6ae9a237b7961121ff12bded1b476bdbd
+    restart: unless-stopped
+    expose:
+      - 8888
+    environment:
+      DOCKER_STACKS_JUPYTER_CMD: notebook
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN}
+    volumes:
+      - jupyter-notebook-home:/home/jovyan
+
+volumes:
+  jupyter-notebook-home: {}

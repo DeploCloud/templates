@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wallabag",
+  "variant": "default",
+  "release": 1,
+  "version": "2.6.19",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.532Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:137227506a001ae567b2a3f4561d9d1f62759e30f452c0416bdf11529612cb84",
+    "template.toml": "sha256:b9d7d44bc24a2521bff63fc79288f68fd5fb46e130da27c867982e33723ed89c"
+  }
+}

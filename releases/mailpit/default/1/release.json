@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mailpit",
+  "variant": "default",
+  "release": 1,
+  "version": "1.35.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.516Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ab9d007247df7b28eb44a5191bf6524030b3f70f26b2597575af8e992f06e4f5",
+    "template.toml": "sha256:d3ea6f53d23a47ab1cb8672d6df4265c6085ddb47e08eb300c48829a13ff987d"
+  }
+}

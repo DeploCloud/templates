@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "rss-bridge",
+  "variant": "default",
+  "release": 1,
+  "version": "2026-09-30",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.526Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:442581d929aa659e4f2ba47b3c21fa06add7585720c4ce52b727a64316d002fb",
+    "template.toml": "sha256:94768803c69b991c96e410e8c02b43919a74ce587ea26073442c846e6f858731"
+  }
+}

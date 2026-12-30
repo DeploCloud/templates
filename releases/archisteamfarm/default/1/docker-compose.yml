@@ -1,0 +1,23 @@
+services:
+  archisteamfarm:
+    image: justarchi/archisteamfarm:7.0.0.12@sha256:926f516f7353f6f032ad5dc2d20008356a6b9e4ee35e8202969e721382416c0a
+    restart: unless-stopped
+    # IPC listens on localhost by default; KnownNetworks makes the anti-bruteforce ban the client, not the proxy
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        [ -f /app/config/IPC.config ] || printf '{"Kestrel":{"Endpoints":{"HTTP":{"Url":"http://*:1242"}},"KnownNetworks":["10.0.0.0/8","172.16.0.0/12","192.168.0.0/16"]}}' > /app/config/IPC.config
+        [ -f /app/config/ASF.json ] || printf '{"Headless":true,"IPCPassword":"%s"}' "$$ASF_IPC_PASSWORD" > /app/config/ASF.json
+        exec ArchiSteamFarm --no-restart
+    expose:
+      - 1242
+    environment:
+      ASF_IPC_PASSWORD: ${ASF_IPC_PASSWORD}
+    volumes:
+      - archisteamfarm-config:/app/config
+      - archisteamfarm-logs:/app/logs
+
+volumes:
+  archisteamfarm-config: {}
+  archisteamfarm-logs: {}

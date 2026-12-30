@@ -1,0 +1,32 @@
+services:
+  wallabag:
+    image: wallabag/wallabag:2.6.19@sha256:957dd984804462367132482c37d7bd1512cabe8a9503ec22e06efddc2872942b
+    restart: unless-stopped
+    expose:
+      - 80
+    # the installer always creates wallabag/wallabag: swap in the generated password once
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        cd /var/www/wallabag
+        if [ ! -f data/.admin-password-set ]; then
+          /entrypoint.sh migrate || exit 1
+          su -c "php bin/console fos:user:change-password --env=prod -- wallabag '$$WALLABAG_PASSWORD'" -s /bin/sh nobody || exit 1
+          touch data/.admin-password-set
+        fi
+        exec /entrypoint.sh wallabag
+    environment:
+      WALLABAG_PASSWORD: ${WALLABAG_PASSWORD}
+      SYMFONY__ENV__DATABASE_DRIVER: pdo_sqlite
+      SYMFONY__ENV__DOMAIN_NAME: ${SYMFONY__ENV__DOMAIN_NAME}
+      SYMFONY__ENV__SECRET: ${SYMFONY__ENV__SECRET}
+      SYMFONY__ENV__SERVER_NAME: ${SYMFONY__ENV__SERVER_NAME}
+      SYMFONY__ENV__FOSUSER_REGISTRATION: ${SYMFONY__ENV__FOSUSER_REGISTRATION}
+    volumes:
+      - wallabag-data:/var/www/wallabag/data
+      - wallabag-images:/var/www/wallabag/web/assets/images
+
+volumes:
+  wallabag-data: {}
+  wallabag-images: {}

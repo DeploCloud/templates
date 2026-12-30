@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "invoice-ninja",
+  "variant": "default",
+  "release": 1,
+  "version": "5.14.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.509Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:14ac13acebf5b2e9f285fbcf029ce3c119adfb34ad8d5f3547fbc55edc73203e",
+    "template.toml": "sha256:705c0ee1fb6d256ce83873d23626c5deb71ff86174c1baa6465b0f596840d4b9"
+  }
+}

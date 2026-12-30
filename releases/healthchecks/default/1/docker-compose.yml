@@ -1,0 +1,61 @@
+services:
+  healthchecks:
+    image: healthchecks/healthchecks:v5.1@sha256:b9bbb91f605a57715808cb0c356e7e426727cd0223cc4138d1d2ef07b073f09b
+    restart: unless-stopped
+    expose:
+      - 8000
+    # Creates the ADMIN_EMAIL superuser unless that email already has an account
+    command:
+      - bash
+      - -c
+      - ./manage.py migrate && { ./manage.py createsuperuser --email="$$ADMIN_EMAIL" --password="$$ADMIN_PASSWORD" 2>/dev/null || true; } && exec ./run.sh
+    environment:
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      DEBUG: "False"
+      SECRET_KEY: ${SECRET_KEY}
+      SITE_ROOT: ${SITE_ROOT}
+      SITE_NAME: ${SITE_NAME}
+      PING_EMAIL_DOMAIN: ${PING_EMAIL_DOMAIN}
+      RP_ID: ${RP_ID}
+      REGISTRATION_OPEN: ${REGISTRATION_OPEN}
+      GUNICORN_WORKERS: ${GUNICORN_WORKERS}
+      DB: postgres
+      DB_HOST: healthchecks-db
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DEFAULT_FROM_EMAIL: ${DEFAULT_FROM_EMAIL}
+      EMAIL_HOST: ${EMAIL_HOST}
+      EMAIL_PORT: ${EMAIL_PORT}
+      EMAIL_HOST_USER: ${EMAIL_HOST_USER}
+      EMAIL_HOST_PASSWORD: ${EMAIL_HOST_PASSWORD}
+      EMAIL_USE_TLS: ${EMAIL_USE_TLS}
+    healthcheck:
+      test: ["CMD", "/opt/healthchecks/fetchstatus.py"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 180s
+    depends_on:
+      healthchecks-db:
+        condition: service_healthy
+
+  healthchecks-db:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - healthchecks-db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  healthchecks-db: {}

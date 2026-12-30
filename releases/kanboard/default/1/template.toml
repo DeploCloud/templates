@@ -1,0 +1,10 @@
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "kanboard"
+port = 80
+host = "${domain}"
+
+[config.env]
+ADMIN_PASSWORD = "${password:16}"

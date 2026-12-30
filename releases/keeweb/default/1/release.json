@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "keeweb",
+  "variant": "default",
+  "release": 1,
+  "version": "1.19.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.512Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:deff47635a584b8fb60240b4051ef9f917b9dfbe5c4928eabedd957be75abd3f",
+    "template.toml": "sha256:fda0aafb34920d3dd099edbe28d59f5645905c4bed235edac94c75c2802adc4d"
+  }
+}

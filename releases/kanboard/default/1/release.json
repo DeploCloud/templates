@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kanboard",
+  "variant": "default",
+  "release": 1,
+  "version": "1.2.59",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.510Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fd28335cbf5bc35ca9f271626fb414fc3791f07afd1db93d25504a88031d2d35",
+    "template.toml": "sha256:60849b7b860dd35afa41354e5463c6bd561e89d0e3485c17656d83e24465b1dc"
+  }
+}

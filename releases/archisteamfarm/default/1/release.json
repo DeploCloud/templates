@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "archisteamfarm",
+  "variant": "default",
+  "release": 1,
+  "version": "7.0.0.12",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.488Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:47fa70b37072df0c5a8366c03170e9dcb7733dbaabf5be9990588c0830c3400f",
+    "template.toml": "sha256:4ab22c8f2e3827f17aa236d8c2643d3cb9d089b12e292c339c3cd0794f96cabf"
+  }
+}

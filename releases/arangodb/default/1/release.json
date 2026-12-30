@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "arangodb",
+  "variant": "default",
+  "release": 1,
+  "version": "3.12.15",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.487Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:85bb5ce28c8cb843ba94e96e5dfb234e2b0c603e3741c0ffc6b4cad437b60b53",
+    "template.toml": "sha256:a3a773620bd752e93fb4d83b98bd1e25ff388fbbc46ab35cf8e04494181b6e7e"
+  }
+}

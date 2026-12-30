@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "vectorcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.26.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.532Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:361c018231b6b4e447edc6ffbfcb703dcda95e331ba255176e45d316f0fb5ae6",
+    "template.toml": "sha256:fdbde9b6e98cc2ee8b53926a04a40bdfaa3e40bf31a3705988e0a497d4d4dd24"
+  }
+}

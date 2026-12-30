@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kavita",
+  "variant": "default",
+  "release": 1,
+  "version": "0.9.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.511Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2f2cedacb37e61608be1ee138f8e26e905413a902cc018269fbd84084ed0f23b",
+    "template.toml": "sha256:fd5cc9e6c28a934c311c5b69f8a5e1d94e8411084d9cc5c4bc5bb6f08a7570b3"
+  }
+}

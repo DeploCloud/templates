@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "omni-tools",
+  "variant": "default",
+  "release": 1,
+  "version": "0.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.520Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2054a32047917222e056aec0c40a6b360051facd43971b805f168154422037e0",
+    "template.toml": "sha256:8e2ec541b4cf6ad170f7f814a37eea3f10df86e08ee00a49659048d7e295c78b"
+  }
+}

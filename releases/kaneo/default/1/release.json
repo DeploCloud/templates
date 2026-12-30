@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kaneo",
+  "variant": "default",
+  "release": 1,
+  "version": "2.53.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T00:20:50.510Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cdd160f776ace00f5a56d3612817316dc22fcba214361c6b50b1b0b7e493c6ba",
+    "template.toml": "sha256:f4765d2423d346fbf82d9682f674b9187cee85705d70e7eb4ca84cc6040e235e"
+  }
+}
