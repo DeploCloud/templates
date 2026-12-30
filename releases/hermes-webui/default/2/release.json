@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hermes-webui",
+  "variant": "default",
+  "release": 2,
+  "version": "0.52.797",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.988Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2c68a00e274fd057493769eaaf3734a263579fbf61f3bca4c2c8dc1a8f0b1df9",
+    "template.toml": "sha256:c35cdc236822c21d868638af1c2236f932a09f0e35383c4bf566cb3d75cb859a"
+  }
+}

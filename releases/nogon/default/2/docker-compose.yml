@@ -1,0 +1,15 @@
+services:
+  nogon:
+    image: ghcr.io/asciimoo/nogon:v0.23.0@sha256:06ab8372f5f10862c44443b5ddb4e2124de02f3ece18361e659299418af0763a
+    restart: unless-stopped
+    expose:
+      - 4433
+    environment:
+      NOGON__SERVER__ADDRESS: ${NOGON__SERVER__ADDRESS}
+      NOGON__SERVER__BASE_URL: ${NOGON__SERVER__BASE_URL}
+      NOGON__APP__ACCESS_TOKEN: ${NOGON__APP__ACCESS_TOKEN}
+    volumes:
+      - nogon-data:/hister/data
+
+volumes:
+  nogon-data: {}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "bytebase",
+  "variant": "default",
+  "release": 2,
+  "version": "3.26.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.933Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Chats with the old assistant in the SQL Editor are not kept, so copy what you need before you update. If you use SQL Server, first undo any recent change you may still want to take back. Some queries that ran before may now be refused, above all on hidden columns: run those through an issue instead.",
+    "it": "Le chat con il vecchio assistente dell'SQL Editor non vengono conservate: copia quello che ti serve prima di aggiornare. Se usi SQL Server, annulla prima le modifiche recenti su cui potresti voler tornare indietro. Alcune query che prima funzionavano ora possono essere rifiutate, soprattutto sulle colonne nascoste: in quel caso passa da una issue.",
+    "es": "Los chats con el antiguo asistente del SQL Editor no se conservan: copia lo que necesites antes de actualizar. Si usas SQL Server, deshaz primero los cambios recientes que quizá quieras revertir. Algunas consultas que antes funcionaban ahora pueden rechazarse, sobre todo en columnas ocultas: en ese caso, usa una issue.",
+    "de": "Chats mit dem alten Assistenten im SQL Editor bleiben nicht erhalten. Kopiere vor dem Update, was du noch brauchst. Wenn du SQL Server nutzt, mach vorher letzte Änderungen rückgängig, die du vielleicht noch zurücknehmen willst. Manche Abfragen, die bisher liefen, können jetzt abgelehnt werden, vor allem bei verborgenen Spalten: Nutze dafür ein Issue.",
+    "fr": "Les discussions avec l'ancien assistant du SQL Editor ne sont pas conservées : copiez ce dont vous avez besoin avant la mise à jour. Si vous utilisez SQL Server, annulez d'abord les modifications récentes sur lesquelles vous pourriez vouloir revenir. Certaines requêtes qui passaient avant peuvent être refusées, surtout sur les colonnes masquées : passez alors par une issue.",
+    "pt-BR": "As conversas com o antigo assistente do SQL Editor não são mantidas: copie o que precisar antes de atualizar. Se você usa SQL Server, desfaça antes as mudanças recentes que talvez ainda queira reverter. Algumas consultas que funcionavam podem ser recusadas agora, principalmente em colunas ocultas: nesse caso, use uma issue."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:299f34a8c89b33e12a7e68391934646fb9df48ef33ca44fd4946035cf6ba0583",
+    "template.toml": "sha256:6c873d30eaccbdd3e9425d20cd5e750397ba0ac2d02f89c0b2af007f99679bb9"
+  }
+}

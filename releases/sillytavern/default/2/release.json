@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "sillytavern",
+  "variant": "default",
+  "release": 2,
+  "version": "1.20.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.083Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "SillyTavern now blocks connections to other computers in your private network. If your AI model runs on one of them, add its address under privateAddressWhitelist in the file config.yaml after the update. Online AI services and your chats are not affected.",
+    "it": "SillyTavern ora blocca i collegamenti ad altri computer della tua rete privata. Se il tuo modello AI gira su uno di questi, dopo l'aggiornamento aggiungi il suo indirizzo alla voce privateAddressWhitelist del file config.yaml. I servizi AI online e le tue chat non cambiano.",
+    "es": "SillyTavern ahora bloquea las conexiones con otros ordenadores de tu red privada. Si tu modelo de IA está en uno de ellos, después de actualizar añade su dirección en privateAddressWhitelist, en el archivo config.yaml. Los servicios de IA en línea y tus chats no cambian.",
+    "de": "SillyTavern blockiert jetzt Verbindungen zu anderen Computern in deinem privaten Netzwerk. Wenn dein KI-Modell auf einem davon läuft, trage nach dem Update seine Adresse unter privateAddressWhitelist in der Datei config.yaml ein. Online-Dienste für KI und deine Chats sind nicht betroffen.",
+    "fr": "SillyTavern bloque maintenant les connexions vers les autres ordinateurs de votre réseau privé. Si votre modèle d'IA tourne sur l'un d'eux, ajoutez son adresse sous privateAddressWhitelist dans le fichier config.yaml après la mise à jour. Les services d'IA en ligne et vos discussions ne changent pas.",
+    "pt-BR": "O SillyTavern agora bloqueia conexões com outros computadores da sua rede privada. Se o seu modelo de IA roda em um deles, depois de atualizar adicione o endereço dele em privateAddressWhitelist, no arquivo config.yaml. Os serviços de IA online e as suas conversas não mudam."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d7b6dd982fdc4028e9622a30aa130fcb386b8007ef39fe763a654eb7fe8c8257",
+    "template.toml": "sha256:cdcfad33b6d9033e4bb3b4beb7074f46876ae3599da5154305c884acaa6ab933"
+  }
+}

@@ -1,0 +1,39 @@
+services:
+  azuracast:
+    image: ghcr.io/azuracast/azuracast:0.24.4@sha256:e70fce661c7b2f583e127e550d22eba5083fcdd1c6d6cbdf38a2e383ec4da972
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      APPLICATION_ENV: production
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      ENABLE_WEB_UPDATER: "false"
+      TZ: ${TZ}
+    volumes:
+      - station-data:/var/azuracast/stations
+      - backups:/var/azuracast/backups
+      - db-data:/var/lib/mysql
+      - www-uploads:/var/azuracast/storage/uploads
+      - shoutcast2-install:/var/azuracast/storage/shoutcast2
+      - stereo-tool-install:/var/azuracast/storage/stereo_tool
+      - rsas-install:/var/azuracast/storage/rsas
+      - geolite-install:/var/azuracast/storage/geoip
+      - sftpgo-data:/var/azuracast/storage/sftpgo
+      - acme:/var/azuracast/storage/acme
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+
+volumes:
+  station-data: {}
+  backups: {}
+  db-data: {}
+  www-uploads: {}
+  shoutcast2-install: {}
+  stereo-tool-install: {}
+  rsas-install: {}
+  geolite-install: {}
+  sftpgo-data: {}
+  acme: {}

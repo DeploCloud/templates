@@ -1,0 +1,21 @@
+services:
+  aliasvault:
+    image: ghcr.io/aliasvault/aliasvault:0.33.1@sha256:4ee0cfffebad34d8fe126a92d57e7fbcdbc919ed0e3208afabfc98a27563d42c
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      FORCE_HTTPS_REDIRECT: "false"
+      PUBLIC_REGISTRATION_ENABLED: ${PUBLIC_REGISTRATION_ENABLED}
+      PRIVATE_EMAIL_DOMAINS: ${PRIVATE_EMAIL_DOMAINS}
+    volumes:
+      - aliasvault-database:/database
+      - aliasvault-logs:/logs
+      - aliasvault-secrets:/secrets
+      - aliasvault-certificates:/certificates
+
+volumes:
+  aliasvault-database: {}
+  aliasvault-logs: {}
+  aliasvault-secrets: {}
+  aliasvault-certificates: {}

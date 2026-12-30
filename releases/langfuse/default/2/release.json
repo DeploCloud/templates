@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "langfuse",
+  "variant": "default",
+  "release": 2,
+  "version": "4.107.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.012Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:713f3ac31f060d5184d6b4dc224e0491bdfb8506818550ff950952092ac96371",
+    "template.toml": "sha256:60f05b3da74d8182472f56b3653ab07fd45b6f5004a4229323ad71b5d0de8c7b"
+  }
+}

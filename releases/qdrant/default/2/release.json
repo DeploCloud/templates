@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "qdrant",
+  "variant": "default",
+  "release": 2,
+  "version": "1.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.069Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "If you search text written in Greek, create the text index of that collection again after the update, because Greek words are now split differently. If you store Greek texts for keyword search (BM25), add them again too. For other languages there is nothing to do.",
+    "it": "Se cerchi testi scritti in greco, dopo l'aggiornamento crea di nuovo l'indice di testo di quella raccolta, perché le parole greche ora vengono trattate in modo diverso. Se salvi testi greci per la ricerca per parole chiave (BM25), aggiungi di nuovo anche quelli. Per le altre lingue non devi fare nulla.",
+    "es": "Si buscas textos escritos en griego, vuelve a crear el índice de texto de esa colección después de la actualización, porque las palabras griegas ahora se tratan de otra forma. Si guardas textos en griego para la búsqueda por palabras clave (BM25), añádelos de nuevo también. Para los demás idiomas no tienes que hacer nada.",
+    "de": "Wenn du Texte auf Griechisch durchsuchst, lege den Textindex dieser Sammlung nach dem Update neu an, weil griechische Wörter jetzt anders verarbeitet werden. Wenn du griechische Texte für die Stichwortsuche (BM25) speicherst, füge sie ebenfalls neu hinzu. Bei anderen Sprachen musst du nichts tun.",
+    "fr": "Si vous cherchez dans des textes en grec, recréez l'index de texte de cette collection après la mise à jour, car les mots grecs sont maintenant traités autrement. Si vous stockez des textes grecs pour la recherche par mots-clés (BM25), ajoutez-les de nouveau aussi. Pour les autres langues, vous n'avez rien à faire.",
+    "pt-BR": "Se você pesquisa textos escritos em grego, crie de novo o índice de texto dessa coleção depois da atualização, porque as palavras gregas agora são tratadas de outra forma. Se você guarda textos em grego para a busca por palavras-chave (BM25), adicione-os de novo também. Para os outros idiomas, não precisa fazer nada."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:07d8f59c6427ac0528bbb8012a7f63fd2978e15f484bce3c297bb792e7667748",
+    "template.toml": "sha256:7c8f5bbbc392f42674277a7920ab00dfb3f9e4647c7c60e18247993b78291072"
+  }
+}

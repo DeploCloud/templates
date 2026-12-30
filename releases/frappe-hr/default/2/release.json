@@ -1,0 +1,26 @@
+{
+  "type": "deplo-store-release",
+  "template": "frappe-hr",
+  "variant": "default",
+  "release": 2,
+  "version": "15.64.14",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.973Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": [
+      {
+        "service": "frappe-hr-backend",
+        "command": "bench --site all migrate",
+        "timeoutSeconds": 1800
+      }
+    ]
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7b306dc4be6aea8e3fd7ea73542e26602e65f6fd944d4970ab3d0212e1e50c3e",
+    "template.toml": "sha256:c7af99f714be5902a0d347c1b6e50bd76ee92eed96be464b80517a731547a5ab"
+  }
+}

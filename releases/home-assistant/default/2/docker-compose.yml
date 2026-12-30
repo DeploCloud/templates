@@ -1,0 +1,33 @@
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:2026.12.4@sha256:c3df3045f5b54ba0d889fe0f584284fb0c0feb249e2cfd93c1908e831d6cbfea
+    restart: unless-stopped
+    expose:
+      - 8123
+    environment:
+      TZ: ${TZ}
+    # The user and the app change these files: only the missing ones are put in place.
+    entrypoint:
+      - sh
+      - -c
+      - |
+        for name in configuration automations scripts scenes; do
+          [ -e "/config/$$name.yaml" ] || cp "/defaults/$$name.yaml" /config/
+        done
+        exec /init
+    volumes:
+      - homeassistant-config:/config
+      - ./configuration.yaml:/defaults/configuration.yaml:ro
+      - ./automations.yaml:/defaults/automations.yaml:ro
+      - ./scripts.yaml:/defaults/scripts.yaml:ro
+      - ./scenes.yaml:/defaults/scenes.yaml:ro
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8123/"]
+      interval: 60s
+      timeout: 5s
+      retries: 5
+      start_period: 300s
+
+volumes:
+  homeassistant-config: {}

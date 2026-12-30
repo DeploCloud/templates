@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "linkace",
+  "variant": "default",
+  "release": 2,
+  "version": "2.7.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.014Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "If other programs use a system API key of LinkAce, check them after the update: they only get lists and tags when their key is allowed to read them. If people sign in through another service, the first sign-in of an existing account removes its LinkAce password and its API keys. If neither applies to you, there is nothing to do.",
+    "it": "Se altri programmi usano una chiave API di sistema di LinkAce, controllali dopo l'aggiornamento: ricevono liste e tag solo se la loro chiave ha il permesso di leggerli. Se si accede tramite un altro servizio, il primo accesso di un account già esistente ne elimina la password di LinkAce e le chiavi API. Se nessuno dei due casi ti riguarda, non devi fare nulla.",
+    "es": "Si otros programas usan una clave de API de sistema de LinkAce, revísalos después de actualizar: solo reciben listas y etiquetas si su clave tiene permiso para leerlas. Si se entra a través de otro servicio, el primer acceso de una cuenta ya existente borra su contraseña de LinkAce y sus claves de API. Si nada de esto te afecta, no tienes que hacer nada.",
+    "de": "Wenn andere Programme einen System-API-Schlüssel von LinkAce nutzen, prüfe sie nach dem Update: Sie bekommen Listen und Tags nur, wenn ihr Schlüssel sie lesen darf. Wenn ihr euch über einen anderen Dienst anmeldet, löscht die erste Anmeldung eines bestehenden Kontos dessen LinkAce-Passwort und API-Schlüssel. Trifft beides nicht zu, musst du nichts tun.",
+    "fr": "Si d'autres programmes utilisent une clé d'API système de LinkAce, vérifiez-les après la mise à jour : ils ne reçoivent les listes et les étiquettes que si leur clé a le droit de les lire. Si l'on se connecte via un autre service, la première connexion d'un compte existant supprime son mot de passe LinkAce et ses clés d'API. Si rien de cela ne vous concerne, vous n'avez rien à faire.",
+    "pt-BR": "Se outros programas usam uma chave de API de sistema do LinkAce, confira-os depois de atualizar: eles só recebem listas e tags se a chave tiver permissão para lê-las. Se o acesso é feito por outro serviço, o primeiro acesso de uma conta que já existe apaga a senha do LinkAce e as chaves de API dela. Se nada disso vale para você, não é preciso fazer nada."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:619d792bea990885c308422c824d5a1ab57ff76d08737b9fd2730831928b7caa",
+    "template.toml": "sha256:6b16ed334c5cc24b1b453d9dce587d3ef9b064492f9a232ef1c4b0d6e065f7a4"
+  }
+}

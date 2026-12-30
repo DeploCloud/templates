@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "onedev",
+  "variant": "default",
+  "release": 2,
+  "version": "17.2.13",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.043Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:28474e7adedff38d640762af60f56df3b274f9628cd8a20c7b2cf94eab8862e9",
+    "template.toml": "sha256:27eadc608a28de0b6e49d8d9d1beb8bacece4b0351d6c565b9aa780717eb5488"
+  }
+}

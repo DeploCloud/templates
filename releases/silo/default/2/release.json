@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "silo",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.26",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.083Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:daf932faf9178b3532e529b43d2d54000c36ff3e74891cfd745e144fe5d1d65d",
+    "template.toml": "sha256:9b26d6e0106b6949c5adcd2b790ed55d25d09c9138a0c7fd9fe8fb5b9ef6635e"
+  }
+}

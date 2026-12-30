@@ -1,0 +1,20 @@
+services:
+  pghero:
+    image: ankane/pghero:v4.1.1@sha256:18543dc092ea48d64c969e95bdb592ba6896545327ca442a989a09f407730e30
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      PGHERO_DATABASE_URL: ${PGHERO_DATABASE_URL}
+      PGHERO_USERNAME: ${PGHERO_USERNAME}
+      PGHERO_PASSWORD: ${PGHERO_PASSWORD}
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+    volumes:
+      # A config file keeps the app up when the database address is wrong.
+      - ./pghero.yml:/app/config/pghero.yml:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s

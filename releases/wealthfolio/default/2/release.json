@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "wealthfolio",
+  "variant": "default",
+  "release": 2,
+  "version": "3.14.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.110Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "The first start recalculates your history, so totals can take a while to settle. Percentages can change because returns now count when you added or withdrew money; to see them as before, open Settings, General, Return method and choose time-weighted. If you sync other devices, update Wealthfolio on all of them, or they stop receiving changes.",
+    "it": "Al primo avvio la tua cronologia viene ricalcolata, quindi i totali possono metterci un po' ad assestarsi. Le percentuali possono cambiare perché i rendimenti ora tengono conto di quando hai versato o prelevato denaro; per vederli come prima, apri Impostazioni, Generali, metodo di rendimento e scegli quello ponderato nel tempo. Se sincronizzi altri dispositivi, aggiorna Wealthfolio su tutti, altrimenti smettono di ricevere le modifiche.",
+    "es": "El primer inicio recalcula tu historial, así que los totales pueden tardar un poco en estabilizarse. Los porcentajes pueden cambiar porque la rentabilidad ahora tiene en cuenta cuándo aportaste o retiraste dinero; para verla como antes, abre Ajustes, General, método de rentabilidad y elige la ponderada por tiempo. Si sincronizas otros dispositivos, actualiza Wealthfolio en todos, o dejarán de recibir cambios.",
+    "de": "Beim ersten Start wird dein Verlauf neu berechnet, daher kann es etwas dauern, bis die Summen stimmen. Prozentwerte können sich ändern, weil Renditen jetzt berücksichtigen, wann du Geld eingezahlt oder abgehoben hast. Um sie wie bisher zu sehen, öffne Einstellungen, Allgemein, Renditemethode und wähle die zeitgewichtete. Wenn du andere Geräte synchronisierst, aktualisiere Wealthfolio auf allen, sonst erhalten sie keine Änderungen mehr.",
+    "fr": "Le premier démarrage recalcule votre historique : les totaux peuvent mettre un moment à se stabiliser. Les pourcentages peuvent changer, car les rendements tiennent maintenant compte du moment où vous avez ajouté ou retiré de l'argent ; pour les voir comme avant, ouvrez Paramètres, Général, méthode de rendement et choisissez celle pondérée dans le temps. Si vous synchronisez d'autres appareils, mettez Wealthfolio à jour sur chacun, sinon ils ne reçoivent plus les changements.",
+    "pt-BR": "A primeira inicialização recalcula o seu histórico, então os totais podem demorar um pouco para se acertar. As porcentagens podem mudar porque os rendimentos agora consideram quando você colocou ou retirou dinheiro; para vê-los como antes, abra Configurações, Geral, método de retorno e escolha o ponderado pelo tempo. Se você sincroniza outros aparelhos, atualize o Wealthfolio em todos, ou eles deixam de receber as mudanças."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:898ef7cc5abe1732b3d522771733a08e332bf8b5c171d4e4166c2444dd4a9ea8",
+    "template.toml": "sha256:414fbb3509dbc6b16484206abb05413f92079a173c538417eef380beadcf6a53"
+  }
+}

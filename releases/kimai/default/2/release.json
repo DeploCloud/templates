@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kimai",
+  "variant": "default",
+  "release": 2,
+  "version": "2.78.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.007Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:62d0ac5a6065927108c79ae9040f6f925f08a08a5d2668df5ef2aaec40f3ee74",
+    "template.toml": "sha256:6e6ad9811b30e35b7d551a14fed2376eb4b921d7660e596ddd3f5fa1e0c579ef"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "erxes",
+  "variant": "default",
+  "release": 2,
+  "version": "3.4.35",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.960Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:af73922726738aad6b4543a997b71de11b79a857880b03e93b317278cfb4e247",
+    "template.toml": "sha256:78e116352e5773596c549ffa82aaa9da292bd3305b5686dffe1eca7b556a0820"
+  }
+}

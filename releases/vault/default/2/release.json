@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "vault",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.104Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Vault locks itself every time it restarts, and this update restarts it. Have your unseal keys at hand before you update. Afterwards open Vault and enter them: until then, no app can read its secrets.",
+    "it": "Vault si blocca a ogni riavvio, e questo aggiornamento lo riavvia. Tieni a portata di mano le tue chiavi di sblocco (unseal keys) prima di aggiornare. Poi apri Vault e inseriscile: fino a quel momento nessuna app può leggere i suoi segreti.",
+    "es": "Vault se bloquea cada vez que se reinicia, y esta actualización lo reinicia. Ten a mano tus claves de desbloqueo (unseal keys) antes de actualizar. Después abre Vault e introdúcelas: hasta entonces, ninguna app podrá leer sus secretos.",
+    "de": "Vault sperrt sich bei jedem Neustart, und dieses Update startet es neu. Halte deine Entsperrschlüssel (Unseal Keys) bereit, bevor du aktualisierst. Öffne danach Vault und gib sie ein: Bis dahin kann keine App ihre Geheimnisse lesen.",
+    "fr": "Vault se verrouille à chaque redémarrage, et cette mise à jour le redémarre. Gardez vos clés de déverrouillage (unseal keys) à portée de main avant de mettre à jour. Ouvrez ensuite Vault et saisissez-les : d'ici là, aucune application ne peut lire ses secrets.",
+    "pt-BR": "O Vault se bloqueia toda vez que reinicia, e esta atualização o reinicia. Tenha suas chaves de desbloqueio (unseal keys) em mãos antes de atualizar. Depois abra o Vault e digite-as: até lá, nenhum aplicativo consegue ler os segredos."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1509f5b5154ac691fe7586b345b6e1df2d7a37c2295ae94c3137be7191f6bf01",
+    "template.toml": "sha256:a40f057545568b6215786f6198731f74ecc27aef08565f08bee080c013f7aba6"
+  }
+}

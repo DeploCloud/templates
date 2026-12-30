@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ghostfolio",
+  "variant": "default",
+  "release": 2,
+  "version": "3.111.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.976Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c0a18cde074502850789c825b5fd9f67b24d2aa2c0575f453f4e2026d5619ec4",
+    "template.toml": "sha256:5738406fb4e0c1150be2bac6f92b554a6e4a6674bf21182dc7eb97e5275d537d"
+  }
+}

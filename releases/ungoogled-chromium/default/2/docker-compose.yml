@@ -1,0 +1,21 @@
+services:
+  ungoogled-chromium:
+    image: lscr.io/linuxserver/ungoogled-chromium:159.0.8154.112-1-ls206@sha256:8813b50922c42cb392c3d501492be16cba60987f7c2aeaeb37e171ebc57e19d3
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: "true"
+      DISABLE_TERMINALS: "true"
+      RESTART_APP: "true"
+    volumes:
+      - ungoogled-chromium-config:/config
+
+volumes:
+  ungoogled-chromium-config: {}

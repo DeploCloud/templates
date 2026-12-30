@@ -1,0 +1,28 @@
+services:
+  speakr:
+    image: learnedmachine/speakr:0.12.20-lite@sha256:c66c6d1bf100d2f77531110fd04c822cee7b50c283b411583a9d308d75aa480e
+    restart: unless-stopped
+    expose:
+      - 8899
+    environment:
+      TRANSCRIPTION_BASE_URL: ${TRANSCRIPTION_BASE_URL}
+      TRANSCRIPTION_API_KEY: ${OPENAI_API_KEY}
+      TRANSCRIPTION_MODEL: ${TRANSCRIPTION_MODEL}
+      TEXT_MODEL_BASE_URL: ${TEXT_MODEL_BASE_URL}
+      TEXT_MODEL_API_KEY: ${OPENAI_API_KEY}
+      TEXT_MODEL_NAME: ${TEXT_MODEL_NAME}
+      ADMIN_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      ALLOW_REGISTRATION: ${ALLOW_REGISTRATION}
+      SECRET_KEY: ${SECRET_KEY}
+      SESSION_COOKIE_SECURE: "true"
+      APP_BASE_URL: ${APP_BASE_URL}
+      LOG_LEVEL: ${LOG_LEVEL}
+    volumes:
+      - speakr-uploads:/data/uploads
+      - speakr-instance:/data/instance
+
+volumes:
+  speakr-uploads: {}
+  speakr-instance: {}

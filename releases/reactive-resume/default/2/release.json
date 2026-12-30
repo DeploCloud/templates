@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "reactive-resume",
+  "variant": "default",
+  "release": 2,
+  "version": "6.1.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.072Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b967d12965b7d255b063673427fd0d1c8d87ffa8e424ac9ec787c01d32ed34e8",
+    "template.toml": "sha256:f66cc13c0b63c08a6274fb2d77e517fa587134bd181cc3e99d3ef43e1ce1fcd0"
+  }
+}

@@ -1,0 +1,63 @@
+[variables]
+admin_password = "${password:24}"
+
+[config]
+
+[[config.domains]]
+serviceName = "verdaccio"
+port = 4_873
+host = "${domain}"
+
+[config.env]
+VERDACCIO_PUBLIC_URL = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"
+
+[[config.mounts]]
+filePath = "config.yaml"
+content = """# Reference: https://verdaccio.org/docs/configuration
+storage: /verdaccio/storage/data
+plugins: /verdaccio/plugins
+
+web:
+  title: Verdaccio
+  login: true
+
+# one admin account, written from ADMIN_PASSWORD at start; sign-ups stay closed
+auth:
+  htpasswd:
+    file: ./htpasswd
+    max_users: -1
+
+uplinks:
+  npmjs:
+    url: https://registry.npmjs.org/
+
+packages:
+  '@*/*':
+    access: $authenticated
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+  '**':
+    access: $authenticated
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+
+server:
+  keepAliveTimeout: 60
+  dotfiles: ignore
+  trustProxy: 'loopback, linklocal, uniquelocal'
+
+middlewares:
+  audit:
+    enabled: true
+
+log:
+  type: stdout
+  format: pretty
+  level: http
+
+i18n:
+  web: en-US
+"""

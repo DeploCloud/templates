@@ -1,0 +1,18 @@
+services:
+  qui:
+    image: ghcr.io/autobrr/qui:v1.40.0@sha256:5f84882afaa8ae814b9284355a9dc9858c56b10b5eed0bf174ac8d9143a673d8
+    restart: unless-stopped
+    expose:
+      - 7476
+    environment:
+      QUI__HOST: 0.0.0.0
+      QUI__PORT: 7476
+      QUI__SESSION_SECRET: ${QUI__SESSION_SECRET}
+      QUI__SESSION_COOKIE_SECURE: "true"
+      QUI__LOG_LEVEL: ${QUI__LOG_LEVEL}
+      TZ: ${TZ}
+    volumes:
+      - qui-config:/config
+
+volumes:
+  qui-config: {}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "hasura",
+  "variant": "default",
+  "release": 2,
+  "version": "2.51.11",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.985Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Hasura now checks the values sent to your Actions more strictly: a number sent as text, such as \"5\" instead of 5, is refused. If an app or script of yours calls Actions this way, correct it before you update.",
+    "it": "Hasura ora controlla con più rigore i valori inviati alle tue Action: un numero inviato come testo, per esempio \"5\" invece di 5, viene rifiutato. Se una tua app o un tuo script chiama le Action in questo modo, correggilo prima di aggiornare.",
+    "es": "Hasura ahora comprueba con más rigor los valores que se envían a tus Actions: un número enviado como texto, por ejemplo \"5\" en lugar de 5, se rechaza. Si alguna app o script tuyo llama a las Actions de esta forma, corrígelo antes de actualizar.",
+    "de": "Hasura prüft die Werte, die an deine Actions gesendet werden, jetzt strenger: Eine Zahl, die als Text ankommt, zum Beispiel \"5\" statt 5, wird abgelehnt. Wenn eine App oder ein Skript von dir Actions so aufruft, korrigiere das vor dem Update.",
+    "fr": "Hasura contrôle maintenant plus strictement les valeurs envoyées à vos Actions : un nombre envoyé sous forme de texte, comme \"5\" au lieu de 5, est refusé. Si une de vos apps ou un de vos scripts appelle les Actions de cette façon, corrigez-le avant la mise à jour.",
+    "pt-BR": "O Hasura agora confere com mais rigor os valores enviados às suas Actions: um número enviado como texto, por exemplo \"5\" em vez de 5, é recusado. Se algum app ou script seu chama as Actions assim, corrija antes de atualizar."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c4445ca35dce8426bc487aca7b12af6064e760bf1c119665b5cb0dffdff454bc",
+    "template.toml": "sha256:f61e859fe4119676b93dfc1a5cf6c3a6a92fb73c87f00b27c7f47728182d807d"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nocobase",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.67",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.036Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c24600132502b9bb8d649a28bb0a58dc828478cad98f0740e1e86ce4a5243480",
+    "template.toml": "sha256:a818772b9ae58c1e44f9d1187eed65d829a50dbcdba1d158d17b38bd13cf8434"
+  }
+}

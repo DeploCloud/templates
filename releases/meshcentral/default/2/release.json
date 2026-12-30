@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "meshcentral",
+  "variant": "default",
+  "release": 2,
+  "version": "1.3.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.028Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8f6d0bd193cb58aa3b150b5d846f24a5f3e871edeb9ab35e8b346e9a87b08134",
+    "template.toml": "sha256:18cfe2b598cf13139700cdd2b8cede44b45d90eaaa731679d9f4de6b014df0d5"
+  }
+}

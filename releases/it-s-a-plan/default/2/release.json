@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "it-s-a-plan",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.000Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fd103de87f4b56c0d3cc38ca153c59711154afe146de7acc8787ef29b91751b0",
+    "template.toml": "sha256:299859077a35fce1d8eb6220d8683b5e1384be4fa3d3ee8e8fa39ca44a931895"
+  }
+}

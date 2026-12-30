@@ -1,0 +1,33 @@
+{
+  "type": "deplo-store-release",
+  "template": "appwrite",
+  "variant": "default",
+  "release": 2,
+  "version": "2.8.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.921Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Apps that sign users in with an email code, a magic link or a phone code must switch to the latest Appwrite SDK, because that part of the API changed. Projects made before this update still accept requests from any website: open each project's platforms and replace the * with your own domains. New functions no longer keep logs unless you turn them on.",
+    "it": "Le app che fanno accedere gli utenti con un codice via email, un link magico o un codice via telefono devono passare all'ultimo SDK di Appwrite, perché quella parte dell'API è cambiata. I progetti creati prima di questo aggiornamento accettano ancora richieste da qualsiasi sito: apri le piattaforme di ogni progetto e sostituisci * con i tuoi domini. Le nuove funzioni non salvano più i log se non li attivi.",
+    "es": "Las apps que inician sesión con un código por correo, un enlace mágico o un código por teléfono deben pasar al último SDK de Appwrite, porque esa parte de la API ha cambiado. Los proyectos creados antes de esta actualización siguen aceptando peticiones de cualquier web: abre las plataformas de cada proyecto y cambia el * por tus dominios. Las funciones nuevas ya no guardan registros si no los activas.",
+    "de": "Apps, die Nutzer per E-Mail-Code, Magic Link oder Telefon-Code anmelden, brauchen das neueste Appwrite SDK, weil sich dieser Teil der API geändert hat. Projekte, die vor diesem Update angelegt wurden, nehmen weiterhin Anfragen von jeder Website an: Öffne in jedem Projekt die Plattformen und ersetze * durch deine eigenen Domains. Neue Funktionen speichern keine Logs mehr, solange du sie nicht einschaltest.",
+    "fr": "Les apps qui connectent leurs utilisateurs avec un code par e-mail, un lien magique ou un code par téléphone doivent passer au dernier SDK Appwrite, car cette partie de l'API a changé. Les projets créés avant cette mise à jour acceptent encore les requêtes de n'importe quel site : ouvrez les plateformes de chaque projet et remplacez * par vos domaines. Les nouvelles fonctions ne gardent plus de logs tant que vous ne les activez pas.",
+    "pt-BR": "Apps que fazem login com código por e-mail, link mágico ou código por telefone precisam passar para o SDK mais recente do Appwrite, porque essa parte da API mudou. Projetos criados antes desta atualização ainda aceitam requisições de qualquer site: abra as plataformas de cada projeto e troque o * pelos seus domínios. Funções novas não guardam mais logs, a menos que você ative."
+  },
+  "steps": {
+    "before": [],
+    "after": [
+      {
+        "service": "appwrite",
+        "command": "migrate",
+        "timeoutSeconds": 1800
+      }
+    ]
+  },
+  "files": {
+    "docker-compose.yml": "sha256:33714a970fc24b1a0a23217bd323e8dbbe973c29420a511c96cdf316abbc0e3c",
+    "template.toml": "sha256:b499d8b4da38cc1bffee33bcf4820e09489130524343a5ce3649e0f471bcb616"
+  }
+}

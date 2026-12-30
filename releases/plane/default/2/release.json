@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "plane",
+  "variant": "default",
+  "release": 2,
+  "version": "1.5.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.062Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Plane 1.5 closes several security holes and is stricter about who can do what. After the update, the administrator has to sign in again on the /god-mode page. If you have not set up email in Plane, copy the invite link and send it yourself to the people you invite. If other tools or scripts use the Plane API, check that they still work.",
+    "it": "Plane 1.5 chiude diverse falle di sicurezza ed è più rigido su chi può fare cosa. Dopo l'aggiornamento, l'amministratore deve accedere di nuovo alla pagina /god-mode. Se in Plane non hai configurato l'email, copia il link di invito e mandalo tu alle persone che inviti. Se altri strumenti o script usano l'API di Plane, controlla che funzionino ancora.",
+    "es": "Plane 1.5 cierra varios fallos de seguridad y es más estricto con lo que puede hacer cada persona. Después de actualizar, el administrador tiene que volver a iniciar sesión en la página /god-mode. Si no has configurado el correo en Plane, copia el enlace de invitación y envíalo tú a las personas que invites. Si otras herramientas o scripts usan la API de Plane, comprueba que sigan funcionando.",
+    "de": "Plane 1.5 schließt mehrere Sicherheitslücken und regelt strenger, wer was tun darf. Nach dem Update muss sich der Administrator auf der Seite /god-mode neu anmelden. Wenn du in Plane keine E-Mail eingerichtet hast, kopiere den Einladungslink und schicke ihn den eingeladenen Personen selbst. Wenn andere Tools oder Skripte die API von Plane nutzen, prüfe, ob sie noch funktionieren.",
+    "fr": "Plane 1.5 corrige plusieurs failles de sécurité et contrôle plus strictement ce que chacun peut faire. Après la mise à jour, l'administrateur doit se reconnecter sur la page /god-mode. Si vous n'avez pas configuré l'e-mail dans Plane, copiez le lien d'invitation et envoyez-le vous-même aux personnes invitées. Si d'autres outils ou scripts utilisent l'API de Plane, vérifiez qu'ils fonctionnent toujours.",
+    "pt-BR": "O Plane 1.5 corrige várias falhas de segurança e é mais rígido sobre quem pode fazer o quê. Depois de atualizar, o administrador precisa entrar de novo na página /god-mode. Se você não configurou o e-mail no Plane, copie o link do convite e envie você mesmo às pessoas convidadas. Se outras ferramentas ou scripts usam a API do Plane, confira se continuam funcionando."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:bd5a9a972238386a551b5c108b2548ca8f3b1e6bf21060be4789d4bddbe94039",
+    "template.toml": "sha256:25cf2bd9bf1d1c1a93e3d729b5af896020c39bc2dbf1313a5876aea5586f8171"
+  }
+}

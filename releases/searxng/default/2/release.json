@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "searxng",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.29",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.078Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:174de946e9e469e21af76ef490f840dbd11d2c9930f9c419a23855bc0fa78434",
+    "template.toml": "sha256:51f8290f926b11623ec75b350dbb049c477980a6b58978779480fcaa2f3bf74b"
+  }
+}

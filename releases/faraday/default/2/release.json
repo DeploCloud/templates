@@ -1,0 +1,26 @@
+{
+  "type": "deplo-store-release",
+  "template": "faraday",
+  "variant": "default",
+  "release": 2,
+  "version": "5.26.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.964Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [
+      {
+        "service": "faraday",
+        "command": "f=/home/faraday/.faraday/config/server.ini; grep -q '^forwarded_for_index' $f || sed -i '/^\\[faraday_server\\]/a forwarded_for_index = 1' $f; grep -q '^forwarded_for_index' $f",
+        "timeoutSeconds": 60
+      }
+    ],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8ba639f0efbb87bc7c4968963d0d04b40b4d8bbe3e982f4d2f3ddd90b4553202",
+    "template.toml": "sha256:d9928bf1b24b24afd08e8d89cd5e684c58d55e432d3dfc3dfb84363fe33a8b53"
+  }
+}

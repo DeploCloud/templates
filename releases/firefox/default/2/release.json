@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "firefox",
+  "variant": "default",
+  "release": 2,
+  "version": "162.0.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.968Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8af255cb3c743d27acc5c056e1e380dca1e269d1bcc5578390df94c7d6807701",
+    "template.toml": "sha256:af2c5e73f5112342164646fbc9ccdcf7a8e25d070a42e82b54c64109b02607c1"
+  }
+}

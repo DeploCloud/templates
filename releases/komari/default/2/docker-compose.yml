@@ -1,0 +1,11 @@
+services:
+  komari:
+    image: ghcr.io/komari-monitor/komari:1.7.1@sha256:b830716d8f23735ec32ff7ada324f41d696ff20fb3a487fc9aa606e6c2389746
+    restart: unless-stopped
+    expose:
+      - 25774
+    volumes:
+      - komari-data:/app/data
+
+volumes:
+  komari-data: {}

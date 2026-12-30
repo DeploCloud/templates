@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "dagu",
+  "variant": "default",
+  "release": 2,
+  "version": "2.32.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.946Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2702d0f393734b4d2a8dc5db0946ecd1876b62cb9c08dd04abfebc99fb9efdaf",
+    "template.toml": "sha256:c03391b90f20adeac1762ff1e4ae0f9d9d98eb4f38fef869df7f65b365ddf0e0"
+  }
+}

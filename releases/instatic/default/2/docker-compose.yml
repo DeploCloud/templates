@@ -1,0 +1,28 @@
+services:
+  instatic:
+    image: ghcr.io/corebunch/instatic:1.1.0@sha256:81465407347077e491500646bf0d7a2ef910dd638ed0b6167f44cf85fc3d3f29
+    restart: unless-stopped
+    expose:
+      - 3001
+    environment:
+      PORT: "3001"
+      DATABASE_URL: sqlite:/app/data/cms.db
+      UPLOADS_DIR: /app/uploads
+      STATIC_DIR: /app/dist
+      RUNTIME_CACHE_DIR: /app/data/runtime-cache
+      INSTATIC_SECRET_KEY: ${INSTATIC_SECRET_KEY}
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN}
+      TRUSTED_PROXY_CIDRS: ${TRUSTED_PROXY_CIDRS}
+    volumes:
+      - instatic-data:/app/data
+      - instatic-uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "bun", "run", "server/healthcheck.ts"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  instatic-data:
+  instatic-uploads:

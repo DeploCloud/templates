@@ -1,0 +1,20 @@
+services:
+  stirling-pdf:
+    image: stirlingtools/stirling-pdf:3.6.3@sha256:140fb187a1a4d6b3fc2d10713c24c52eced6f0898743ce277a77d14ca57d8667
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SECURITY_ENABLELOGIN: ${SECURITY_ENABLELOGIN}
+      SECURITY_INITIALLOGIN_USERNAME: ${SECURITY_INITIALLOGIN_USERNAME}
+      SECURITY_INITIALLOGIN_PASSWORD: ${SECURITY_INITIALLOGIN_PASSWORD}
+      SYSTEM_FRONTENDURL: ${SYSTEM_FRONTENDURL}
+    volumes:
+      - stirling-pdf-config:/configs
+      - stirling-pdf-storage:/storage
+      - stirling-pdf-files:/customFiles
+
+volumes:
+  stirling-pdf-config: {}
+  stirling-pdf-storage: {}
+  stirling-pdf-files: {}

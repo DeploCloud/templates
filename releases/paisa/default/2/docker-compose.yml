@@ -1,0 +1,40 @@
+services:
+  paisa:
+    image: ananthakumaran/paisa:v0.8.2@sha256:7353b1a80a114c133d97ba23e63c951621ca8dace6b88d97bbfa4a7e52079dc3
+    restart: unless-stopped
+    # From 0.8.2 the image runs as another user and looks in /data: this keeps the ledger, and the paths written in it, where they are.
+    user: "0:0"
+    working_dir: /root
+    environment:
+      HOME: /root
+      XDG_DOCUMENTS_DIR: /root/Documents
+    volumes:
+      - paisa-data:/root/Documents/paisa
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:7500/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # Paisa starts with no sign-in, so this gate asks for the password first.
+  paisa-auth:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        set -e
+        hash=$$(caddy hash-password --plaintext="$$ADMIN_PASSWORD")
+        printf ':8080 {\n\tbasic_auth {\n\t\tadmin %s\n\t}\n\treverse_proxy paisa:7500\n}\n' "$$hash" > /tmp/Caddyfile
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+    depends_on:
+      paisa:
+        condition: service_healthy
+
+volumes:
+  paisa-data: {}

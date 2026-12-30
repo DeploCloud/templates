@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "nextcloud",
+  "variant": "default",
+  "release": 2,
+  "version": "35.0.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.036Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0d975e76490be546436996875f9692147846daf90021f5342f093e9a6a99f4cd",
+    "template.toml": "sha256:5398c887322b99f1c4ec224ba9f880d4d8f3b27ed20c57fa003dc318692e680e"
+  }
+}

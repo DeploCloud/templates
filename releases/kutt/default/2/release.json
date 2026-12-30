@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kutt",
+  "variant": "default",
+  "release": 2,
+  "version": "3.2.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.010Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ca09fa68b521645ffb428789d06a52e8c5fcb99d6ae0de9d1741af5da39235b0",
+    "template.toml": "sha256:6bd3a71bb68207cb39efe45be1382eb2a6811e90a7285b149055205e1172c84a"
+  }
+}

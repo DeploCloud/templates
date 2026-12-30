@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "beszel",
+  "variant": "default",
+  "release": 2,
+  "version": "0.22.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.927Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:19ae332f98320ff031f57adbf27383e2bdf234fc94995fc2afc5e466192b2b34",
+    "template.toml": "sha256:72f205ccdc10803e25e8769eb9c107c079bba68c69b5f72f3cbfb795a249a2ea"
+  }
+}

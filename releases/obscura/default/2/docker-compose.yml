@@ -1,0 +1,15 @@
+services:
+  obscura:
+    image: h4ckf0r0day/obscura:0.3.0@sha256:8c6e2fb1af6cf9f87285b84ee2f4d1205e922dc27b5eb81d454136046a326cdd
+    restart: unless-stopped
+    # Port 80: the CDP server rejects requests whose Host port differs from its bind port.
+    command: ["serve", "--host", "0.0.0.0", "--port", "80", "--storage-dir", "/home/nonroot"]
+    expose:
+      - 80
+    environment:
+      OBSCURA_CDP_TOKEN: ${OBSCURA_CDP_TOKEN}
+    volumes:
+      - obscura-data:/home/nonroot
+
+volumes:
+  obscura-data: {}

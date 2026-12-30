@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "lychee",
+  "variant": "default",
+  "release": 2,
+  "version": "8.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.019Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Lychee 8 has a new interface, so some buttons and menus are in a different place. Your photos, albums and account stay as they are. If you added your own CSS or JavaScript, check after the update that your gallery still looks right.",
+    "it": "Lychee 8 ha una nuova interfaccia, quindi alcuni pulsanti e menu sono in un altro posto. Foto, album e account restano come sono. Se hai aggiunto CSS o JavaScript tuoi, dopo l'aggiornamento controlla che la galleria si veda ancora bene.",
+    "es": "Lychee 8 tiene una interfaz nueva, así que algunos botones y menús están en otro sitio. Tus fotos, álbumes y cuenta se quedan como están. Si añadiste tu propio CSS o JavaScript, comprueba después de actualizar que la galería se sigue viendo bien.",
+    "de": "Lychee 8 hat eine neue Oberfläche, deshalb sind manche Schaltflächen und Menüs an einer anderen Stelle. Deine Fotos, Alben und dein Konto bleiben, wie sie sind. Wenn du eigenes CSS oder JavaScript eingefügt hast, prüfe nach dem Update, ob deine Galerie noch richtig aussieht.",
+    "fr": "Lychee 8 a une nouvelle interface : certains boutons et menus ont changé de place. Vos photos, vos albums et votre compte restent tels quels. Si vous avez ajouté votre propre CSS ou JavaScript, vérifiez après la mise à jour que la galerie s'affiche toujours bien.",
+    "pt-BR": "O Lychee 8 tem uma interface nova, então alguns botões e menus mudaram de lugar. Suas fotos, seus álbuns e sua conta continuam como estão. Se você adicionou CSS ou JavaScript próprio, confira depois da atualização se a galeria ainda aparece direito."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2bafaabe837485b815442e973badc7fe3f644a6ad6216fb171838e0dd559111c",
+    "template.toml": "sha256:2f8144afc7e5ae025b3063812218b8c16281104686283b26bf626240a1fe425d"
+  }
+}

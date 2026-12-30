@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "falkordb",
+  "variant": "default",
+  "release": 2,
+  "version": "6.4.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.963Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4e345458c433ad331d453ae796b3c17de55619a43ee53a133b658fdd24374597",
+    "template.toml": "sha256:4f5065ccd7355ca3aaa9b95622d70c0cb947fd7c28772ee32402ad7f53b1a84d"
+  }
+}

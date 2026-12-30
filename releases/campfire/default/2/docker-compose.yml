@@ -1,0 +1,30 @@
+services:
+  campfire:
+    image: ghcr.io/basecamp/once-campfire:1.11.0@sha256:f90a6c69e3b7c0bdf178d7f648c684afedb03b5de435ffee6e3621c73d63afb9
+    restart: unless-stopped
+    # Generate the Web Push key pair once and keep it in the volume.
+    command:
+      - bash
+      - -c
+      - |
+        f=storage/vapid.env
+        [ -s $$f ] || script/admin/generate-secrets | grep ^VAPID_ > $$f
+        set -a; . ./$$f; set +a
+        exec bin/boot
+    expose:
+      - 80
+    environment:
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      DISABLE_SSL: ${DISABLE_SSL}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY}
+    volumes:
+      - campfire-storage:/rails/storage
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/up"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  campfire-storage: {}

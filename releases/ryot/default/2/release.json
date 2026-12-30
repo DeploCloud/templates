@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "ryot",
+  "variant": "default",
+  "release": 2,
+  "version": "10.7.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.076Z",
+  "auto": true,
+  "security": true,
+  "message": {
+    "en": "This update closes security holes in shared links and public profiles. If you ever shared an access link or made your profile public, open your settings afterwards, remove links you do not recognize and replace the keys of the services you connected. Everything else keeps working as before.",
+    "it": "Questo aggiornamento chiude alcune falle di sicurezza nei link condivisi e nei profili pubblici. Se hai mai condiviso un link di accesso o reso pubblico il tuo profilo, dopo apri le impostazioni, elimina i link che non riconosci e sostituisci le chiavi dei servizi collegati. Tutto il resto funziona come prima.",
+    "es": "Esta actualización cierra fallos de seguridad en los enlaces compartidos y los perfiles públicos. Si alguna vez compartiste un enlace de acceso o hiciste público tu perfil, abre después los ajustes, borra los enlaces que no reconozcas y cambia las claves de los servicios conectados. Todo lo demás sigue funcionando igual.",
+    "de": "Dieses Update schließt Sicherheitslücken bei geteilten Links und öffentlichen Profilen. Wenn du je einen Zugangslink geteilt oder dein Profil öffentlich gemacht hast, öffne danach die Einstellungen, lösche unbekannte Links und ersetze die Schlüssel der verbundenen Dienste. Alles andere funktioniert wie bisher.",
+    "fr": "Cette mise à jour corrige des failles de sécurité dans les liens partagés et les profils publics. Si vous avez déjà partagé un lien d'accès ou rendu votre profil public, ouvrez ensuite les réglages, supprimez les liens inconnus et remplacez les clés des services connectés. Tout le reste fonctionne comme avant.",
+    "pt-BR": "Esta atualização fecha falhas de segurança nos links compartilhados e nos perfis públicos. Se você já compartilhou um link de acesso ou deixou seu perfil público, abra as configurações depois, apague os links que não reconhecer e troque as chaves dos serviços conectados. Todo o resto continua funcionando como antes."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6b7671d5ff04180b04ba6f4fa02dabf74f0d0a2565d448cdad7711a9520020ee",
+    "template.toml": "sha256:521459cffe890a68832c6097be72869a4cc44e82ec0a24e2c238a91f9f61cc2d"
+  }
+}

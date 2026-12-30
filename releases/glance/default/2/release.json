@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "glance",
+  "variant": "default",
+  "release": 2,
+  "version": "0.8.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.978Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This matters only if you added the Reddit widget to glance.yml. Before updating, remove the options request-url-template, search and app-auth from that widget: with request-url-template still there, Glance no longer starts. If you do not use the widget, you have nothing to do.",
+    "it": "Ti riguarda solo se hai aggiunto il widget di Reddit a glance.yml. Prima di aggiornare, togli da quel widget le opzioni request-url-template, search e app-auth: se resta request-url-template, Glance non si avvia più. Se non usi il widget, non devi fare nulla.",
+    "es": "Solo te afecta si añadiste el widget de Reddit a glance.yml. Antes de actualizar, quita de ese widget las opciones request-url-template, search y app-auth: si dejas request-url-template, Glance ya no arranca. Si no usas el widget, no tienes que hacer nada.",
+    "de": "Das betrifft dich nur, wenn du das Reddit-Widget in glance.yml eingetragen hast. Entferne vor dem Update die Optionen request-url-template, search und app-auth aus diesem Widget: Bleibt request-url-template stehen, startet Glance nicht mehr. Wenn du das Widget nicht nutzt, musst du nichts tun.",
+    "fr": "Cela ne vous concerne que si vous avez ajouté le widget Reddit à glance.yml. Avant la mise à jour, retirez de ce widget les options request-url-template, search et app-auth : si request-url-template reste, Glance ne démarre plus. Si vous n'utilisez pas ce widget, vous n'avez rien à faire.",
+    "pt-BR": "Isso só afeta você se adicionou o widget do Reddit ao glance.yml. Antes de atualizar, remova desse widget as opções request-url-template, search e app-auth: se request-url-template continuar lá, o Glance não inicia mais. Se você não usa o widget, não precisa fazer nada."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:455478c4e803b6822cefeb47fbe2f7dcab09bb09c2201de24c93077bec57727e",
+    "template.toml": "sha256:d502ab346056b7747bf4e0fda57132240a57a48d1908ead11855204e50982b6f"
+  }
+}

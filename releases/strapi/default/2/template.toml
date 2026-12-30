@@ -1,0 +1,24 @@
+[variables]
+db_password = "${password:32}"
+app_keys = "${password:64}"
+jwt_secret = "${password:64}"
+api_token_salt = "${password:64}"
+admin_jwt_secret = "${password:64}"
+transfer_token_salt = "${password:64}"
+encryption_key = "${password:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "strapi"
+port = 1337
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+APP_KEYS = "${app_keys}"
+JWT_SECRET = "${jwt_secret}"
+API_TOKEN_SALT = "${api_token_salt}"
+ADMIN_JWT_SECRET = "${admin_jwt_secret}"
+TRANSFER_TOKEN_SALT = "${transfer_token_salt}"
+ENCRYPTION_KEY = "${encryption_key}"

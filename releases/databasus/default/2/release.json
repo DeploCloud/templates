@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "databasus",
+  "variant": "default",
+  "release": 2,
+  "version": "3.87.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.947Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7933535aa59d64700cde9d2b1b876641b7b6cd05b3e9e47a36240a0be0abb905",
+    "template.toml": "sha256:38c7e6dbdb9dfd4457e42791b7af7b1aa37e8195dd477fd7fbb129a972f50fd7"
+  }
+}

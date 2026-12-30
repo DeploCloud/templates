@@ -1,0 +1,22 @@
+services:
+  locust:
+    image: locustio/locust:2.49.0@sha256:5ea4d8105c344ca6064ab34cd604d3d85ebfbba8b928e3a403a768576203fd08
+    restart: unless-stopped
+    command: -f /mnt/locust/locustfile.py,/mnt/locust/web_login.py --web-login
+    expose:
+      - 8089
+    environment:
+      LOGIN_USERNAME: ${LOGIN_USERNAME}
+      LOGIN_PASSWORD: ${LOGIN_PASSWORD}
+      FLASK_SECRET_KEY: ${FLASK_SECRET_KEY}
+      # The proxy in front only lets the app's own domains through, whatever they are now.
+      LOCUST_WEB_ALLOWED_HOSTS: "*"
+    volumes:
+      - ./locustfile.py:/mnt/locust/locustfile.py:ro
+      - ./web_login.py:/mnt/locust/web_login.py:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8089/login')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s

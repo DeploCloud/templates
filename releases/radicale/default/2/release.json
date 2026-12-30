@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "radicale",
+  "variant": "default",
+  "release": 2,
+  "version": "3.9.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.071Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6e3923beb232b7e0b7e156b2aebe7784d97f8af74fda30ca2737e1a015fc5748",
+    "template.toml": "sha256:dd303d6a9b7da085dbb73ce81e1faf51f5d6462f514ea1fcfdcd11350966b5e3"
+  }
+}

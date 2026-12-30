@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "kokoro-fastapi",
+  "variant": "default",
+  "release": 2,
+  "version": "0.11.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.008Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a64a1162657db5d6c5672a05aa39431a0c9455efd3f632b77ae1b95c7b49305f",
+    "template.toml": "sha256:4ea25656fabc9b5866b4ce4a1d34ade468c6714acbed8faa575702c8925197ed"
+  }
+}

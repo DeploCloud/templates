@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "ntfy",
+  "variant": "default",
+  "release": 2,
+  "version": "2.41.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.039Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:eeecc5af7f11bf41d4444ed3551bd5bd6ea1807029dbf9e4df68b20c4d348f92",
+    "template.toml": "sha256:fa06dd6c86a7c16fdae48c46322d0aa581c25ff89d1c5158ce3f0eea827e44ee"
+  }
+}

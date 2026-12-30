@@ -1,0 +1,8 @@
+[config]
+env = {}
+mounts = []
+
+[[config.domains]]
+serviceName = "rsshub"
+port = 1200
+host = "${domain}"

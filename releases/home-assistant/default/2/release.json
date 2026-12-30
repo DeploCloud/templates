@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "home-assistant",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.993Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This update changes or removes some integrations, among them Fitbit, Crownstone, Telegram, Z-Wave JS and Uptime Kuma. Before updating, read the \"Backward-incompatible changes\" of versions 2026.11 and 2026.12 on the Home Assistant blog. After it, open Settings and check for repairs, then try your automations.",
+    "it": "Questo aggiornamento cambia o rimuove alcune integrazioni, tra cui Fitbit, Crownstone, Telegram, Z-Wave JS e Uptime Kuma. Prima di aggiornare leggi \"Backward-incompatible changes\" delle versioni 2026.11 e 2026.12 sul blog di Home Assistant. Dopo, apri Impostazioni, controlla se ci sono riparazioni e prova le tue automazioni.",
+    "es": "Esta actualización cambia o elimina algunas integraciones, entre ellas Fitbit, Crownstone, Telegram, Z-Wave JS y Uptime Kuma. Antes de actualizar, lee \"Backward-incompatible changes\" de las versiones 2026.11 y 2026.12 en el blog de Home Assistant. Después, abre Ajustes, mira si hay reparaciones y prueba tus automatizaciones.",
+    "de": "Dieses Update ändert oder entfernt einige Integrationen, darunter Fitbit, Crownstone, Telegram, Z-Wave JS und Uptime Kuma. Lies vor dem Update die \"Backward-incompatible changes\" der Versionen 2026.11 und 2026.12 im Blog von Home Assistant. Öffne danach die Einstellungen, prüfe, ob Reparaturen angezeigt werden, und teste deine Automationen.",
+    "fr": "Cette mise à jour modifie ou supprime certaines intégrations, dont Fitbit, Crownstone, Telegram, Z-Wave JS et Uptime Kuma. Avant la mise à jour, lisez \"Backward-incompatible changes\" des versions 2026.11 et 2026.12 sur le blog de Home Assistant. Ensuite, ouvrez Paramètres, regardez s'il y a des réparations et essayez vos automatisations.",
+    "pt-BR": "Esta atualização muda ou remove algumas integrações, entre elas Fitbit, Crownstone, Telegram, Z-Wave JS e Uptime Kuma. Antes de atualizar, leia \"Backward-incompatible changes\" das versões 2026.11 e 2026.12 no blog do Home Assistant. Depois, abra Configurações, veja se há reparos e teste suas automações."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:ed5d7bb73cc9c5c4e05c8c921fea072a1ac56746a2c5e46cb090ea0e2001a0ae",
+    "template.toml": "sha256:84f3b048e2184d24f0dbef7ea73d2d78bfb381500c3555d330643677353f1d2a"
+  }
+}

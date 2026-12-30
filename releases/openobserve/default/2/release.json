@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "openobserve",
+  "variant": "default",
+  "release": 2,
+  "version": "1.3.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.049Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This update changes how OpenObserve keeps its data, and the previous version cannot read it afterwards. From now on, metrics that arrive more than 5 hours late are not saved. Before you update, turn on \"append data\" in every scheduled pipeline that adds rows to an enrichment table, or each run will replace the table. Afterwards, look at your composite alerts: those that contain another composite alert are paused.",
+    "it": "Questo aggiornamento cambia il modo in cui OpenObserve conserva i dati, e la versione precedente poi non riesce più a leggerli. Da ora le metriche che arrivano con più di 5 ore di ritardo non vengono salvate. Prima di aggiornare, attiva \"append data\" in ogni pipeline programmata che aggiunge righe a una tabella di arricchimento, altrimenti ogni esecuzione sostituisce la tabella. Dopo, guarda i tuoi avvisi compositi: quelli che contengono un altro avviso composito vengono messi in pausa.",
+    "es": "Esta actualización cambia la forma en que OpenObserve guarda los datos, y después la versión anterior ya no puede leerlos. A partir de ahora no se guardan las métricas que llegan con más de 5 horas de retraso. Antes de actualizar, activa \"append data\" en cada pipeline programado que añada filas a una tabla de enriquecimiento, o cada ejecución reemplazará la tabla. Después, revisa tus alertas compuestas: las que contienen otra alerta compuesta quedan en pausa.",
+    "de": "Dieses Update ändert, wie OpenObserve seine Daten speichert, und die vorherige Version kann sie danach nicht mehr lesen. Metriken, die mehr als 5 Stunden zu spät ankommen, werden ab jetzt nicht mehr gespeichert. Schalte vor dem Update \"append data\" in jeder geplanten Pipeline ein, die Zeilen an eine Anreicherungstabelle anhängt, sonst ersetzt jeder Lauf die Tabelle. Sieh dir danach deine zusammengesetzten Alarme an: Alarme, die einen anderen zusammengesetzten Alarm enthalten, werden pausiert.",
+    "fr": "Cette mise à jour change la façon dont OpenObserve conserve ses données, et la version précédente ne peut plus les lire ensuite. Désormais, les métriques qui arrivent avec plus de 5 heures de retard ne sont plus enregistrées. Avant la mise à jour, activez \"append data\" dans chaque pipeline planifié qui ajoute des lignes à une table d'enrichissement, sinon chaque exécution remplacera la table. Ensuite, vérifiez vos alertes composites : celles qui contiennent une autre alerte composite sont mises en pause.",
+    "pt-BR": "Esta atualização muda a forma como o OpenObserve guarda os dados, e depois dela a versão anterior não consegue mais lê-los. A partir de agora, métricas que chegam com mais de 5 horas de atraso não são salvas. Antes de atualizar, ative \"append data\" em cada pipeline agendado que adiciona linhas a uma tabela de enriquecimento, ou cada execução vai substituir a tabela. Depois, confira seus alertas compostos: os que contêm outro alerta composto ficam pausados."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b26ea2553d0dde05c36c986c0067b732d8851aff59c06bd09b166136e16a289b",
+    "template.toml": "sha256:5bb7af093c5b62b24f4f0ef960812b50f3c0de3263a4477c0035e6041d70ba5a"
+  }
+}

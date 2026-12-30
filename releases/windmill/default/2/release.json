@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "windmill",
+  "variant": "default",
+  "release": 2,
+  "version": "1.923.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.115Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:860d70aee843b231ed04a28384e2b0d61a19385d0fdf494c14ba3dd65f2855f8",
+    "template.toml": "sha256:b76f730e3d3b4e0e0fda8f0674b0c929f77caf1576cac268fd9d978689220ff1"
+  }
+}

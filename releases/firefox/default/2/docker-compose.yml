@@ -1,0 +1,21 @@
+services:
+  firefox:
+    image: lscr.io/linuxserver/firefox:1162.0.3build1-1xtradeb1.2404.1-ls148@sha256:0626248255c667be6143ab19b2cc24a17b57cdc6603686025a2ea3e4b77690df
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: "true"
+      DISABLE_TERMINALS: "true"
+      RESTART_APP: "true"
+    volumes:
+      - firefox-config:/config
+
+volumes:
+  firefox-config: {}

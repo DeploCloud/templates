@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "dify",
+  "variant": "default",
+  "release": 2,
+  "version": "1.21.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.951Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "If you use Dify only in the browser, there is nothing to do. If a program of yours runs your apps through the Dify OpenAPI, check it after the update: the answers of published apps no longer include what each step received and produced, nor the number of tokens used.",
+    "it": "Se usi Dify solo nel browser, non devi fare nulla. Se un tuo programma usa le tue app tramite la OpenAPI di Dify, controllalo dopo l'aggiornamento: le risposte delle app pubblicate non dicono più cosa ha ricevuto e prodotto ogni passaggio, né quanti token sono stati usati.",
+    "es": "Si usas Dify solo en el navegador, no tienes que hacer nada. Si un programa tuyo usa tus aplicaciones a través de la OpenAPI de Dify, revísalo después de actualizar: las respuestas de las aplicaciones publicadas ya no incluyen lo que recibió y produjo cada paso, ni el número de tokens usados.",
+    "de": "Wenn du Dify nur im Browser nutzt, musst du nichts tun. Wenn ein eigenes Programm deine Apps über die OpenAPI von Dify nutzt, prüfe es nach dem Update: Die Antworten veröffentlichter Apps enthalten nicht mehr, was jeder Schritt erhalten und erzeugt hat, und auch nicht die Zahl der verbrauchten Tokens.",
+    "fr": "Si vous utilisez Dify uniquement dans le navigateur, vous n'avez rien à faire. Si l'un de vos programmes utilise vos applications par l'OpenAPI de Dify, vérifiez-le après la mise à jour : les réponses des applications publiées n'indiquent plus ce que chaque étape a reçu et produit, ni le nombre de tokens utilisés.",
+    "pt-BR": "Se você usa o Dify só no navegador, não precisa fazer nada. Se um programa seu usa seus aplicativos pela OpenAPI do Dify, confira-o depois da atualização: as respostas dos aplicativos publicados não trazem mais o que cada etapa recebeu e produziu, nem o número de tokens usados."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5571f5d3b36d6894d133a3b963a2aee6d8c61a9f5fc8507529d7ad2c2025b4a2",
+    "template.toml": "sha256:237a6e9f4a71c65947fa7bb7818f4ffa30bc06ba8180df998254bcb8a793ce73"
+  }
+}

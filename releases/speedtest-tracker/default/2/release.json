@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "speedtest-tracker",
+  "variant": "default",
+  "release": 2,
+  "version": "1.16.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.087Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2b69ffe667c6bb2d21e22b582c91dd8fb0623e6a5d93956bedbdda6d3ed43693",
+    "template.toml": "sha256:cff6203370a35e12ee57a620f008888929c224e0c2093836d2a165babcf35270"
+  }
+}

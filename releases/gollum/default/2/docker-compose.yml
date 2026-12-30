@@ -1,0 +1,30 @@
+services:
+  gollum:
+    image: gollumwiki/gollum:6.1.1@sha256:bd1dc6ad4d4eb194ca4625d2cb77cabac5af29f7377638d42ad1132ae3215020
+    restart: unless-stopped
+    command:
+      - --config=/etc/gollum/config.rb
+      - --allow-uploads=dir
+    expose:
+      - 4567
+    environment:
+      GOLLUM_USERNAME: ${GOLLUM_USERNAME}
+      GOLLUM_PASSWORD: ${GOLLUM_PASSWORD}
+    volumes:
+      - gollum-wiki:/wiki
+      - ./config.rb:/etc/gollum/config.rb:ro
+    depends_on:
+      gollum-init:
+        condition: service_completed_successfully
+
+  # /wiki is root-owned in the image, but Gollum runs as www-data (1000).
+  gollum-init:
+    image: gollumwiki/gollum:6.1.1@sha256:bd1dc6ad4d4eb194ca4625d2cb77cabac5af29f7377638d42ad1132ae3215020
+    restart: "no"
+    user: "0:0"
+    entrypoint: ["chown", "1000:1000", "/wiki"]
+    volumes:
+      - gollum-wiki:/wiki
+
+volumes:
+  gollum-wiki: {}

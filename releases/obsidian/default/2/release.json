@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "obsidian",
+  "variant": "default",
+  "release": 2,
+  "version": "1.16.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.041Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e67cc2d8e851a4fd55a75a6554cc8b57a4de567900b44182c32e4c255f814635",
+    "template.toml": "sha256:d6848544722719c8fc975d9decadeccd76c15047afdf97920c83cd67e46840e9"
+  }
+}

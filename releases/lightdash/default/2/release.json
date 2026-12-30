@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "lightdash",
+  "variant": "default",
+  "release": 2,
+  "version": "3.560.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.013Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "This update closes security holes and removes some old API addresses. If you only use Lightdash in the browser, you have nothing to do. If you use the Lightdash command line tool, update it too and sign in through the browser or with an access token, because it no longer accepts a password. If you have scripts that use the Lightdash API, check that they still work.",
+    "it": "Questo aggiornamento chiude alcune falle di sicurezza e rimuove vecchi indirizzi dell'API. Se usi Lightdash solo dal browser, non devi fare nulla. Se usi lo strumento a riga di comando di Lightdash, aggiorna anche quello e accedi dal browser o con un token di accesso, perché non accetta più la password. Se hai script che usano l'API di Lightdash, controlla che funzionino ancora.",
+    "es": "Esta actualización cierra fallos de seguridad y elimina algunas direcciones antiguas de la API. Si solo usas Lightdash en el navegador, no tienes que hacer nada. Si usas la herramienta de línea de comandos de Lightdash, actualízala también e inicia sesión desde el navegador o con un token de acceso, porque ya no acepta contraseña. Si tienes scripts que usan la API de Lightdash, comprueba que sigan funcionando.",
+    "de": "Dieses Update schließt Sicherheitslücken und entfernt einige alte API-Adressen. Wenn du Lightdash nur im Browser nutzt, musst du nichts tun. Wenn du das Kommandozeilenprogramm von Lightdash nutzt, aktualisiere es ebenfalls und melde dich über den Browser oder mit einem Zugriffstoken an, denn ein Passwort nimmt es nicht mehr an. Wenn du Skripte hast, die die API von Lightdash nutzen, prüfe, ob sie noch funktionieren.",
+    "fr": "Cette mise à jour corrige des failles de sécurité et supprime d'anciennes adresses de l'API. Si vous utilisez Lightdash uniquement dans le navigateur, vous n'avez rien à faire. Si vous utilisez l'outil en ligne de commande de Lightdash, mettez-le aussi à jour et connectez-vous par le navigateur ou avec un jeton d'accès, car il n'accepte plus de mot de passe. Si vous avez des scripts qui utilisent l'API de Lightdash, vérifiez qu'ils fonctionnent toujours.",
+    "pt-BR": "Esta atualização corrige falhas de segurança e remove alguns endereços antigos da API. Se você só usa o Lightdash no navegador, não precisa fazer nada. Se usa a ferramenta de linha de comando do Lightdash, atualize também a ferramenta e entre pelo navegador ou com um token de acesso, porque ela não aceita mais senha. Se tem scripts que usam a API do Lightdash, confira se continuam funcionando."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:dc633c6296c041f2c5ce0e790c534454cc9cae9b3f27aa8d72f7b52d1d48cd51",
+    "template.toml": "sha256:3c2fd64a88f32bab9eaa6b63d52fadb488f2d502ec6e0c7b0ac459463af9edf3"
+  }
+}

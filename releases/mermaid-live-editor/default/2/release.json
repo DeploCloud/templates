@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "mermaid-live-editor",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.29",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.027Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "The editor now draws with Mermaid 13, so your diagrams get new colors, fonts and line shapes. After the update, open the diagrams you care about and check them: a few that use HTML in their labels may look different. To get the old colors back, open the Config tab and set the theme to classic.",
+    "it": "L'editor ora disegna con Mermaid 13, quindi i tuoi diagrammi avranno colori, caratteri e linee nuovi. Dopo l'aggiornamento apri i diagrammi a cui tieni e controllali: alcuni, con HTML nelle etichette, potrebbero apparire diversi. Per riavere i vecchi colori, apri la scheda Config e imposta il tema classic.",
+    "es": "El editor ahora dibuja con Mermaid 13, así que tus diagramas tendrán colores, letras y líneas nuevos. Después de actualizar, abre los diagramas que te importan y revísalos: algunos, con HTML en las etiquetas, pueden verse distintos. Para recuperar los colores de antes, abre la pestaña Config y pon el tema classic.",
+    "de": "Der Editor zeichnet jetzt mit Mermaid 13, deshalb bekommen deine Diagramme neue Farben, Schriften und Linien. Öffne nach dem Update die Diagramme, die dir wichtig sind, und prüfe sie: Einige mit HTML in den Beschriftungen können anders aussehen. Wenn du die alten Farben möchtest, öffne den Tab Config und stelle das Theme classic ein.",
+    "fr": "L'éditeur dessine maintenant avec Mermaid 13 : vos diagrammes auront de nouvelles couleurs, polices et lignes. Après la mise à jour, ouvrez les diagrammes importants et vérifiez-les : certains, avec du HTML dans les textes, peuvent s'afficher autrement. Pour retrouver les anciennes couleurs, ouvrez l'onglet Config et choisissez le thème classic.",
+    "pt-BR": "O editor agora desenha com o Mermaid 13, então seus diagramas terão novas cores, letras e linhas. Depois de atualizar, abra os diagramas importantes e confira: alguns, com HTML nos textos, podem aparecer diferentes. Para ter as cores antigas de volta, abra a aba Config e defina o tema classic."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9e2369fc2914b79ca37c08785f5e8bc07ef732e2b5297aefb8b6c57230d5b060",
+    "template.toml": "sha256:86e9f4c6e6a1b8ee0eb6b23fc4cf6bc65111848bed5f7688ae4a97a048faa27a"
+  }
+}

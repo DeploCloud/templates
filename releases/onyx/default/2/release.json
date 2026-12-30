@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "onyx",
+  "variant": "default",
+  "release": 2,
+  "version": "5.2.10",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.044Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fe6a1f3ffce93c731798202a16504b01a917a2183b102546f8250de741d88f69",
+    "template.toml": "sha256:b7b1bf35fc5e47bcc78741f5dd518e7ffddded71228a9ddb69b61da88f68ca10"
+  }
+}

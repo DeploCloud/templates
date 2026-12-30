@@ -1,0 +1,9 @@
+services:
+  drawio:
+    image: jgraph/drawio:33.0.9@sha256:cd0eb69925067802fb74735e7730a6d5044f5d6c0405901061981c8617d51626
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      DRAWIO_BASE_URL: ${DRAWIO_BASE_URL}
+      DRAWIO_SERVER_URL: ${DRAWIO_SERVER_URL}

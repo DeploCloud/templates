@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "etherpad",
+  "variant": "default",
+  "release": 2,
+  "version": "3.5.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.961Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:465bdfb2101889580c2f55a18268be2136ea23345c30d7029fc0742a2b76d399",
+    "template.toml": "sha256:27f68f42bb2f7f9cb6a7f7c256b502dd3b8db956ebcbbee97a9109ef2356d690"
+  }
+}

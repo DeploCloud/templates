@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mirotalk-p2p",
+  "variant": "default",
+  "release": 2,
+  "version": "2.6.92",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.030Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:9a3fdf49f0b0ae43ef646721a9986aa79a2aecf663125d99faf078686e4dc3fd",
+    "template.toml": "sha256:82d0c8cae693bbdb435478775a3a8d846b13e4ecda03b7cb775f7c1e06b4b3de"
+  }
+}

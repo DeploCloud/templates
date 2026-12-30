@@ -1,0 +1,17 @@
+services:
+  filebrowser-quantum:
+    image: ghcr.io/gtsteffaniak/filebrowser:2.1.1-stable@sha256:a4b5a66f29307f288f38e418a0bf0ed0bd28b47f0993131339d84de07550022b
+    restart: unless-stopped
+    # /srv is not in the image, so its volume is created root-owned and uid 1000 could not write to it
+    user: "0:0"
+    expose:
+      - 80
+    environment:
+      FILEBROWSER_ADMIN_PASSWORD: ${FILEBROWSER_ADMIN_PASSWORD}
+    volumes:
+      - filebrowser-quantum-files:/srv
+      - filebrowser-quantum-data:/home/filebrowser/data
+
+volumes:
+  filebrowser-quantum-files: {}
+  filebrowser-quantum-data: {}

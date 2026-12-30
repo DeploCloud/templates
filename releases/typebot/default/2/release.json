@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "typebot",
+  "variant": "default",
+  "release": 2,
+  "version": "3.21.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.102Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Try your most important bots after the update, because a variable written inside the value of another variable is no longer filled in. If an OpenAI block uses another provider, set that provider's address on the account in your workspace settings, or the block is skipped. If bots send email through a mail server on a private address, add its name to the variable SSRF_ALLOWED_HOSTS of this app and deploy it again.",
+    "it": "Dopo l'aggiornamento prova i tuoi bot più importanti, perché una variabile scritta dentro il valore di un'altra variabile non viene più compilata. Se un blocco OpenAI usa un altro fornitore, imposta l'indirizzo di quel fornitore sull'account nelle impostazioni dello spazio di lavoro, altrimenti il blocco viene saltato. Se i bot inviano email da un server di posta su un indirizzo privato, aggiungi il suo nome alla variabile SSRF_ALLOWED_HOSTS di questa app e rifai il deploy.",
+    "es": "Prueba tus bots más importantes después de la actualización, porque una variable escrita dentro del valor de otra variable ya no se rellena. Si un bloque de OpenAI usa otro proveedor, pon la dirección de ese proveedor en la cuenta, en los ajustes de tu espacio de trabajo, o el bloque se omitirá. Si los bots envían correos con un servidor en una dirección privada, añade su nombre a la variable SSRF_ALLOWED_HOSTS de esta app y vuelve a desplegarla.",
+    "de": "Teste nach dem Update deine wichtigsten Bots, denn eine Variable, die im Wert einer anderen Variable steht, wird nicht mehr ausgefüllt. Wenn ein OpenAI Block einen anderen Anbieter nutzt, trage dessen Adresse beim Konto in den Einstellungen deines Arbeitsbereichs ein, sonst wird der Block übersprungen. Wenn Bots E-Mails über einen Mailserver mit privater Adresse senden, füge dessen Namen der Variable SSRF_ALLOWED_HOSTS dieser App hinzu und stelle sie neu bereit.",
+    "fr": "Testez vos bots les plus importants après la mise à jour, car une variable écrite dans la valeur d'une autre variable n'est plus remplie. Si un bloc OpenAI utilise un autre fournisseur, indiquez l'adresse de ce fournisseur sur le compte, dans les réglages de votre espace de travail, sinon le bloc est ignoré. Si des bots envoient des e-mails par un serveur à une adresse privée, ajoutez son nom à la variable SSRF_ALLOWED_HOSTS de cette app, puis redéployez.",
+    "pt-BR": "Teste seus bots mais importantes depois da atualização, porque uma variável escrita dentro do valor de outra variável não é mais preenchida. Se um bloco OpenAI usa outro provedor, defina o endereço desse provedor na conta, nas configurações do seu espaço de trabalho, senão o bloco é ignorado. Se os bots enviam e-mails por um servidor em um endereço privado, adicione o nome dele à variável SSRF_ALLOWED_HOSTS deste app e faça o deploy de novo."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f3cd5cf42bea66023216859503643705f90c48f2a91d57f9f1974d93c8b5cabf",
+    "template.toml": "sha256:ec339d732c52ef53ddcc2ceafd782ba5276ef750a944f7dfe2edf1473cc505f6"
+  }
+}

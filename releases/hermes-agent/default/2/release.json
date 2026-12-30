@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "hermes-agent",
+  "variant": "default",
+  "release": 2,
+  "version": "1.1.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.987Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Hermes 1.1 is a big update. It now suggests what to write next and can work longer on a goal, which can use more of your paid AI credit: you can turn both down in the settings. If another service sends messages to Hermes through a webhook, check that it still works, because the old signature is refused.",
+    "it": "Hermes 1.1 è un grande aggiornamento. Ora suggerisce cosa scrivere e può lavorare più a lungo su un obiettivo, e questo può consumare più credito AI a pagamento: puoi limitare entrambe le cose nelle impostazioni. Se un altro servizio invia messaggi a Hermes con un webhook, controlla che funzioni ancora, perché la vecchia firma viene rifiutata.",
+    "es": "Hermes 1.1 es una actualización grande. Ahora sugiere qué escribir y puede trabajar más tiempo en un objetivo, lo que puede gastar más crédito de IA de pago: puedes limitar ambas cosas en los ajustes. Si otro servicio envía mensajes a Hermes mediante un webhook, comprueba que sigue funcionando, porque la firma antigua se rechaza.",
+    "de": "Hermes 1.1 ist ein großes Update. Es schlägt jetzt vor, was du als Nächstes schreiben kannst, und arbeitet länger an einem Ziel. Das kann mehr bezahltes KI-Guthaben verbrauchen, beides lässt sich in den Einstellungen begrenzen. Wenn ein anderer Dienst über einen Webhook Nachrichten an Hermes schickt, prüfe, ob das noch klappt, denn die alte Signatur wird abgelehnt.",
+    "fr": "Hermes 1.1 est une grosse mise à jour. Il suggère maintenant quoi écrire et peut travailler plus longtemps sur un objectif, ce qui peut consommer plus de crédit d'IA payant : vous pouvez limiter les deux dans les réglages. Si un autre service envoie des messages à Hermes par un webhook, vérifiez qu'il fonctionne encore, car l'ancienne signature est refusée.",
+    "pt-BR": "O Hermes 1.1 é uma grande atualização. Agora ele sugere o que escrever e pode trabalhar por mais tempo em um objetivo, o que pode gastar mais crédito pago de IA: você pode limitar as duas coisas nas configurações. Se outro serviço envia mensagens ao Hermes por um webhook, confira se ainda funciona, porque a assinatura antiga é recusada."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a77ed9850efeb9e144f0f02d60b570e03ee8acf6d41484a9a1fdaef03bde60e9",
+    "template.toml": "sha256:2003f6b6e88d57d8170187b089e43ee4747270d838a8484b90eed3d7ce72bd1b"
+  }
+}

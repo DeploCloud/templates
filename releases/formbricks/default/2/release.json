@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "formbricks",
+  "variant": "default",
+  "release": 2,
+  "version": "6.2.12",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.971Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:8eddbce6019e1787987a97c4a9e3324b14ac8e1e475289e7bcf82d5cca80fdc0",
+    "template.toml": "sha256:f8aa1403e9888f98ac64b2c35e650e029d06638789c295accbb2f80f33d52ccc"
+  }
+}

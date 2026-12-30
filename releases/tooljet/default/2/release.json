@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "tooljet",
+  "variant": "default",
+  "release": 2,
+  "version": "3.21.107",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.097Z",
+  "auto": true,
+  "security": true,
+  "message": {
+    "en": "This update closes several security holes. If one of your apps reads the built-in ToolJet database from its own JavaScript, that no longer works for people who can only view the app: use a query instead. Apps that use normal queries are not affected.",
+    "it": "Questo aggiornamento chiude diverse falle di sicurezza. Se una tua app legge il database integrato di ToolJet dal proprio JavaScript, non funziona più per chi può solo vedere l'app: usa invece una query. Le app che usano normali query non cambiano.",
+    "es": "Esta actualización cierra varios fallos de seguridad. Si una de tus apps lee la base de datos integrada de ToolJet desde su propio JavaScript, deja de funcionar para quienes solo pueden ver la app: usa una consulta en su lugar. Las apps que usan consultas normales no cambian.",
+    "de": "Dieses Update schließt mehrere Sicherheitslücken. Wenn eine deiner Apps die eingebaute ToolJet-Datenbank aus eigenem JavaScript liest, geht das nicht mehr für Personen, die die App nur ansehen dürfen: Nutze stattdessen eine Abfrage. Apps mit normalen Abfragen sind nicht betroffen.",
+    "fr": "Cette mise à jour corrige plusieurs failles de sécurité. Si l'une de vos apps lit la base de données intégrée de ToolJet depuis son propre JavaScript, cela ne marche plus pour les personnes qui peuvent seulement voir l'app : utilisez une requête à la place. Les apps qui utilisent des requêtes normales ne changent pas.",
+    "pt-BR": "Esta atualização corrige várias falhas de segurança. Se um dos seus apps lê o banco de dados integrado do ToolJet pelo próprio JavaScript, isso deixa de funcionar para quem só pode ver o app: use uma consulta no lugar. Apps que usam consultas normais não mudam."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a233ba1c84e387601f8b2560930d3eaa33161deee873967f0a80c9a91064bbdd",
+    "template.toml": "sha256:ba5d68a37c872393618a7c1fc5649e85f9cdc6ba5f36c4531b4bbfa70b3232c1"
+  }
+}

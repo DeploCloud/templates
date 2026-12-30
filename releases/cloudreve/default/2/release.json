@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cloudreve",
+  "variant": "default",
+  "release": 2,
+  "version": "4.20.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.942Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:21038d2c8d2a5346afae9ec902195c0f28ae6b8d4d0905ed69c8b5b307c220b7",
+    "template.toml": "sha256:b06d337b116576a6aa980460370b12eb1e67e3e29d3432980758b0afa0b8b6e9"
+  }
+}

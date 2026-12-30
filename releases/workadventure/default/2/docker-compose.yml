@@ -1,0 +1,105 @@
+services:
+  workadventure:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - workadventure-play
+      - workadventure-map-storage
+      - workadventure-icon
+
+  workadventure-play:
+    image: thecodingmachine/workadventure-play:v1.36.1@sha256:d78d773adc6b1b33b6a4adce8ba40ffc536ae79fc57584336c208af2a7167b1f
+    restart: unless-stopped
+    expose:
+      - 3000
+      - 3001
+    environment:
+      SECRET_KEY: "${SECRET_KEY}"
+      PUSHER_URL: "https://${DOMAIN}/"
+      FRONT_URL: "/"
+      ICON_URL: "/icon"
+      API_URL: "workadventure-back:50051"
+      INTERNAL_MAP_STORAGE_URL: "http://workadventure-map-storage:3000"
+      PUBLIC_MAP_STORAGE_URL: "https://${DOMAIN}/map-storage"
+      MAP_STORAGE_API_TOKEN: "${MAP_STORAGE_API_TOKEN}"
+      REDIS_HOST: "workadventure-redis"
+      START_ROOM_URL: "${START_ROOM_URL}"
+      STUN_SERVER: "${STUN_SERVER}"
+      ENABLE_MAP_EDITOR: "false"
+      GRPC_VERBOSITY: "ERROR"
+    depends_on:
+      workadventure-redis:
+        condition: service_healthy
+      workadventure-back:
+        condition: service_healthy
+
+  workadventure-back:
+    image: thecodingmachine/workadventure-back:v1.36.1@sha256:42a65e4e6187ce0d19f6e737934e8969bc1af55b7453eb430a6919d260c1f02a
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      SECRET_KEY: "${SECRET_KEY}"
+      PLAY_URL: "https://${DOMAIN}"
+      REDIS_HOST: "workadventure-redis"
+      MAP_STORAGE_URL: "workadventure-map-storage:50053"
+      INTERNAL_MAP_STORAGE_URL: "http://workadventure-map-storage:3000"
+      PUBLIC_MAP_STORAGE_URL: "https://${DOMAIN}/map-storage"
+      STORE_VARIABLES_FOR_LOCAL_MAPS: "true"
+      GRPC_BIND_HOST: "0.0.0.0"
+      ENABLE_MAP_EDITOR: "false"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/ping"]
+      interval: 10s
+      timeout: 7s
+      retries: 15
+      start_period: 10s
+    depends_on:
+      workadventure-redis:
+        condition: service_healthy
+
+  workadventure-map-storage:
+    image: thecodingmachine/workadventure-map-storage:v1.36.1@sha256:2310c143bbe2ca427f5d404cea2387ffe504efea9325f6ee076666ab2a319809
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      API_URL: "workadventure-back:50051"
+      SECRET_KEY: "${SECRET_KEY}"
+      MAP_STORAGE_API_TOKEN: "${MAP_STORAGE_API_TOKEN}"
+      PUSHER_URL: "https://${DOMAIN}/"
+      PATH_PREFIX: "/map-storage"
+      GRPC_BIND_HOST: "0.0.0.0"
+      ENTITY_COLLECTION_URLS: "https://${DOMAIN}/collections/FurnitureCollection.json,https://${DOMAIN}/collections/OfficeCollection.json"
+      ENABLE_BASIC_AUTHENTICATION: "true"
+      AUTHENTICATION_USER: "${MAP_STORAGE_USER}"
+      AUTHENTICATION_PASSWORD: "${MAP_STORAGE_PASSWORD}"
+      ENABLE_BEARER_AUTHENTICATION: "true"
+      AUTHENTICATION_TOKEN: "${MAP_STORAGE_UPLOAD_TOKEN}"
+    volumes:
+      - workadventure-maps:/maps
+
+  workadventure-icon:
+    image: matthiasluedtke/iconserver:v3.23.0@sha256:1fa00fd5c1964b430529091150f90ec7370e2aae45e87d7fd4f62041bbf3ceeb
+    restart: unless-stopped
+    expose:
+      - 8080
+
+  workadventure-redis:
+    image: redis:8.10.5-alpine@sha256:2a58d42216369bf49c5054fd0c6dd01586c1805f84af3ec93a3bcb88f8d119cd
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - workadventure-redis:/data
+
+volumes:
+  workadventure-maps:
+  workadventure-redis:

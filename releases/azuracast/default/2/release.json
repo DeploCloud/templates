@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "azuracast",
+  "variant": "default",
+  "release": 2,
+  "version": "0.24.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.925Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:dec30baddc340f0f731ab976acccb30cb206e806d3da590324cc4f4b326eca5a",
+    "template.toml": "sha256:7625b3f1cdb3e93e83c0dc584975d2215fe415d39f77f5202f139b99bcda7849"
+  }
+}

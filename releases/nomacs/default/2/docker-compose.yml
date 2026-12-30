@@ -1,0 +1,20 @@
+services:
+  nomacs:
+    image: lscr.io/linuxserver/nomacs:3.22.6-ls13@sha256:e9b76f86604c7a17ec44ce8b1bf772e6987fae77213ce158a8ff7012789c9c91
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+    volumes:
+      - nomacs-config:/config
+
+volumes:
+  nomacs-config: {}

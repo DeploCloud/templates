@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "opensign",
+  "variant": "default",
+  "release": 2,
+  "version": "3.3.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.051Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a393c44a46f06663a9a8d151139e641e41832349f0e15472884b6d1d837a0786",
+    "template.toml": "sha256:52cb69ad7447cbac29c5f4b87dd61fe73249ecdc843d36f8676b98af63de62fb"
+  }
+}

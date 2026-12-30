@@ -1,0 +1,14 @@
+services:
+  memos:
+    image: neosmemo/memos:26.11.3@sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274
+    restart: unless-stopped
+    expose:
+      - 5230
+    environment:
+      MEMOS_PORT: ${MEMOS_PORT}
+      MEMOS_INSTANCE_URL: ${MEMOS_INSTANCE_URL}
+    volumes:
+      - memos-data:/var/opt/memos
+
+volumes:
+  memos-data: {}

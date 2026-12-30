@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "open-webui",
+  "variant": "default",
+  "release": 2,
+  "version": "0.12.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.044Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:92a602ebe1e20165f807bc8db28c4c6af69818319f96e78bb9676f0d9c62f780",
+    "template.toml": "sha256:b91ce737ab8d5aba4d9584126cde3985f34fb100d6de94942674406ceb96881d"
+  }
+}

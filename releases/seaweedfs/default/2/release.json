@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "seaweedfs",
+  "variant": "default",
+  "release": 2,
+  "version": "4.59",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.079Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:aa6f783fa12a1b700701da36a5938ba6bd4710340b2d09ee9c26718fbedc1a28",
+    "template.toml": "sha256:dfd5941dd458c6d92a06aa364fa0a91e65aba1b5e1914e661ddc66290ac8364a"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hermes-workspace",
+  "variant": "default",
+  "release": 2,
+  "version": "2.3.0 (Hermes Agent 0.23.6)",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.989Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:42d84bd3fc64a13ae802e7c72ae6b931f9fedb67bd7edebc7a12dacd6cf9d0c8",
+    "template.toml": "sha256:b0d38887486f0c8dcb8ff6f5ec31d3bf4a23e4ec181f85408e260e90b0274e01"
+  }
+}

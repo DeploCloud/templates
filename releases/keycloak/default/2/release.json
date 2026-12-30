@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "keycloak",
+  "variant": "default",
+  "release": 2,
+  "version": "26.8.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.005Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:3e3354e3bc1272281896e505465f4d71ee8ea550cbc15897778088112f83090d",
+    "template.toml": "sha256:df9ad3c787e915a4ba4f383e2e87045e3c5d4201f72dd652a8591a657edf1c34"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "hi-events",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.991Z",
+  "auto": true,
+  "security": false,
+  "message": {
+    "en": "This update closes security holes in Hi.Events. To be extra safe, its makers suggest changing JWT_SECRET in the app's variables afterwards: everybody then has to sign in again. If you connected Stripe or an email account, renew those keys and passwords too.",
+    "it": "Questo aggiornamento chiude delle falle di sicurezza di Hi.Events. Per maggiore sicurezza, gli autori consigliano di cambiare poi JWT_SECRET nelle variabili dell'app: tutti dovranno accedere di nuovo. Se hai collegato Stripe o un account email, rinnova anche quelle chiavi e password.",
+    "es": "Esta actualización cierra fallos de seguridad de Hi.Events. Para mayor seguridad, sus autores recomiendan cambiar después JWT_SECRET en las variables de la app: todos tendrán que volver a iniciar sesión. Si conectaste Stripe o una cuenta de correo, renueva también esas claves y contraseñas.",
+    "de": "Dieses Update schließt Sicherheitslücken in Hi.Events. Zur Sicherheit empfehlen die Entwickler, danach JWT_SECRET in den Variablen der App zu ändern: Alle müssen sich dann neu anmelden. Wenn du Stripe oder ein E-Mail-Konto verbunden hast, erneuere auch diese Schlüssel und Passwörter.",
+    "fr": "Cette mise à jour corrige des failles de sécurité de Hi.Events. Par prudence, ses auteurs conseillent de changer ensuite JWT_SECRET dans les variables de l'application : tout le monde devra se reconnecter. Si vous avez relié Stripe ou un compte e-mail, renouvelez aussi ces clés et mots de passe.",
+    "pt-BR": "Esta atualização corrige falhas de segurança do Hi.Events. Por precaução, os autores recomendam trocar depois o JWT_SECRET nas variáveis do aplicativo: todos terão que entrar de novo. Se você conectou o Stripe ou uma conta de e-mail, renove também essas chaves e senhas."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:35c2116dcb8cb54ad21395d603ab0e0649e36e47fc95660e517ae92da9e10e0e",
+    "template.toml": "sha256:e2537c3d11cb982a7b208c09f67ad7f3f067ac3f0c1b70e9efb711a7edaca6a4"
+  }
+}

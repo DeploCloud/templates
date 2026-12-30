@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "cloudbeaver",
+  "variant": "default",
+  "release": 2,
+  "version": "26.3.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.941Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:33fdf6c7f8343c9c33f79f465484ee4b5d1db2ec9e8f69f42e067274fdb2b4a1",
+    "template.toml": "sha256:b953a1bf02d8510fe889db190ed5ee5f38bea8262599e50a755f5671510cb25c"
+  }
+}

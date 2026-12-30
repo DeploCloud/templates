@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pairdrop",
+  "variant": "default",
+  "release": 2,
+  "version": "1.11.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.056Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:884f7d119b5aedb29d23de6d1bbdd46c63e3f5c0da5e9dd9160b539af99eebac",
+    "template.toml": "sha256:8edbd94aa01accaf245166e06a31e195ea37ce9324a454a285da505bac52fd8f"
+  }
+}

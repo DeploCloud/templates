@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "calibre-web-automated",
+  "variant": "default",
+  "release": 2,
+  "version": "5.0.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.934Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Version 5 has a completely new look, while your books, shelves and accounts stay. Make a backup before you update. If your own scripts open pages of Calibre-Web Automated, they stop working and need the new addresses.",
+    "it": "La versione 5 ha un aspetto completamente nuovo, mentre i tuoi libri, gli scaffali e gli account restano. Fai un backup prima di aggiornare. Se i tuoi script aprono pagine di Calibre-Web Automated, smettono di funzionare e vanno adattati ai nuovi indirizzi.",
+    "es": "La versión 5 tiene un aspecto completamente nuevo, y tus libros, estanterías y cuentas se conservan. Haz una copia de seguridad antes de actualizar. Si tus propios scripts abren páginas de Calibre-Web Automated, dejan de funcionar y necesitan las direcciones nuevas.",
+    "de": "Version 5 sieht komplett neu aus, deine Bücher, Regale und Konten bleiben erhalten. Mach vor dem Update ein Backup. Wenn deine eigenen Skripte Seiten von Calibre-Web Automated aufrufen, funktionieren sie nicht mehr und brauchen die neuen Adressen.",
+    "fr": "La version 5 a une toute nouvelle apparence, et vos livres, étagères et comptes restent en place. Faites une sauvegarde avant la mise à jour. Si vos propres scripts ouvrent des pages de Calibre-Web Automated, ils cessent de marcher et doivent utiliser les nouvelles adresses.",
+    "pt-BR": "A versão 5 tem um visual totalmente novo, e seus livros, estantes e contas continuam. Faça um backup antes de atualizar. Se os seus próprios scripts abrem páginas do Calibre-Web Automated, eles param de funcionar e precisam dos novos endereços."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:a7efe479541a93ca3efd854160adea2c7d5e9b09977cbf16ed5ad40b3f1b4e47",
+    "template.toml": "sha256:352bace96b72093b3645ab81c39cf291314c2dd07f3e3c753081ade6bfd701f2"
+  }
+}

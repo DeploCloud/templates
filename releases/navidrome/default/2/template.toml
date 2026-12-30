@@ -1,0 +1,21 @@
+[variables]
+files_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "navidrome"
+port = 4_533
+host = "${domain}"
+primary = true
+
+[[config.domains]]
+serviceName = "files"
+port = 3_923
+host = "${domain}"
+path = "/files"
+
+[config.env]
+ND_SCANSCHEDULE = "1h"
+FILES_PASSWORD = "${files_password}"

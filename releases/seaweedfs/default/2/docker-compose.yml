@@ -1,0 +1,18 @@
+services:
+  seaweedfs:
+    image: chrislusf/seaweedfs:4.59@sha256:99e4fa17c0e5e449e75faa67957a6216b4c342f9c5ab868474c25d5f028c3aef
+    restart: unless-stopped
+    command: mini -dir=/data
+    expose:
+      - 8333
+      - 23646
+    environment:
+      WEED_ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      WEED_S3_PUBLIC_ENDPOINT: ${S3_ENDPOINT}
+      AWS_ACCESS_KEY_ID: ${S3_ACCESS_KEY}
+      AWS_SECRET_ACCESS_KEY: ${S3_SECRET_KEY}
+    volumes:
+      - seaweedfs-data:/data
+
+volumes:
+  seaweedfs-data: {}

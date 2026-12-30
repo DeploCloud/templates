@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "qbittorrent",
+  "variant": "default",
+  "release": 2,
+  "version": "5.3.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.068Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:6db884531d68f2fe73d4d4d2102eee7f168a7242dc4160d93669bb885983f100",
+    "template.toml": "sha256:6bf14f4a0f513430016aa851da79f00060a18e645e95a8fc6e072d3f0ce35716"
+  }
+}

@@ -1,0 +1,21 @@
+services:
+  orcaslicer:
+    image: lscr.io/linuxserver/orcaslicer:v2.5.5-ls62@sha256:85b8e12bc4ee89e4a6bf39dfb6f336586e9a9f06eb1bfddc22d907cc9ed47066
+    restart: unless-stopped
+    expose:
+      - 3000
+    shm_size: "1gb"
+    environment:
+      PUID: ${PUID}
+      PGID: ${PGID}
+      TZ: ${TZ}
+      CUSTOM_USER: ${CUSTOM_USER}
+      PASSWORD: ${PASSWORD}
+      DISABLE_SUDO: ${DISABLE_SUDO}
+      DISABLE_TERMINALS: ${DISABLE_TERMINALS}
+      RESTART_APP: ${RESTART_APP}
+    volumes:
+      - orcaslicer-config:/config
+
+volumes:
+  orcaslicer-config: {}

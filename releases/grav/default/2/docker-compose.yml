@@ -1,0 +1,15 @@
+services:
+  grav:
+    image: getgrav/grav:php8.3@sha256:054caf5ba6026a0495db388821f9169823fe8ce03843306eba44f7364f334dbf
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      GRAV_VERSION: ${GRAV_VERSION}
+      GRAV_CONFIG: "true"
+      GRAV_CONFIG__system__http_x_forwarded__protocol: "true"
+    volumes:
+      - grav-site:/var/www/html
+
+volumes:
+  grav-site: {}

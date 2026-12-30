@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "freshrss",
+  "variant": "default",
+  "release": 2,
+  "version": "1.31.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.975Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:17e73fc82a1bc75ae2aef4d581c37026fde924c8b11b3e507f5f7cb1a0fb31c8",
+    "template.toml": "sha256:891a3295c8165281c85723d8f73ec201d73f60fbb578eddad9c65e9c38d3600a"
+  }
+}

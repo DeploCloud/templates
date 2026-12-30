@@ -1,0 +1,12 @@
+services:
+  super-productivity:
+    image: johannesjo/super-productivity:v20.4.0@sha256:8de78030eac0f9be84f0304c0476991cc18ec55a5ac19d02995b74efdb074a17
+    restart: unless-stopped
+    expose:
+      - 80
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

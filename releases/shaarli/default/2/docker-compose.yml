@@ -1,0 +1,15 @@
+services:
+  shaarli:
+    image: ghcr.io/shaarli/shaarli:v0.18.0@sha256:190773c9ef8825a823a7e1b82268c74b30174d435b86f6886ba9b23af1648d22
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - shaarli-data:/var/www/shaarli/data
+      - shaarli-cache:/var/www/shaarli/cache
+      # the image's own config plus the visitor's real address, so a login ban hits only that visitor
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+
+volumes:
+  shaarli-data: {}
+  shaarli-cache: {}

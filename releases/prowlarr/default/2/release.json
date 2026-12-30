@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "prowlarr",
+  "variant": "default",
+  "release": 2,
+  "version": "3.2.1.5871",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.067Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:b045996c1d3bdf219559eb0cb7ef46cef2cfbea1a6e166ce99b8554fe900ae8f",
+    "template.toml": "sha256:344e866782169a4f04f10b52cd58d8ace1104ce2b81e15b1078c632706e54eed"
+  }
+}

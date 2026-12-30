@@ -1,0 +1,13 @@
+services:
+  trilium:
+    image: triliumnext/trilium:v0.109.0@sha256:c7552787839c7a4971d11680f414934115b352275dc4731822502fb88e0bdcbd
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      TRILIUM_NETWORK_TRUSTEDREVERSEPROXY: "${TRILIUM_NETWORK_TRUSTEDREVERSEPROXY}"
+    volumes:
+      - trilium-data:/home/node/trilium-data
+
+volumes:
+  trilium-data: {}

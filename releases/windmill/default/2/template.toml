@@ -1,0 +1,17 @@
+[variables]
+db_password = "${password:32}"
+admin_password = "${password:16}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "windmill-server"
+port = 8_000
+host = "${domain}"
+
+[config.env]
+POSTGRES_PASSWORD = "${db_password}"
+DATABASE_URL = "postgres://postgres:${db_password}@windmill-db:5432/windmill?sslmode=disable"
+BASE_URL = "https://${domain}"
+ADMIN_PASSWORD = "${admin_password}"

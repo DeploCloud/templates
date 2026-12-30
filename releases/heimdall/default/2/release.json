@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "heimdall",
+  "variant": "default",
+  "release": 2,
+  "version": "2.8.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.987Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:98a68e15361da49fcf433825924db8cfb72d466cee3694e6cf79ce130761aa7f",
+    "template.toml": "sha256:2702eb33460be6c11eba7009b7666bb4c96512a46bf4c16a4c794a2d1d20a38b"
+  }
+}

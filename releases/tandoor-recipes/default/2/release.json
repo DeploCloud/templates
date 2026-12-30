@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "tandoor-recipes",
+  "variant": "default",
+  "release": 2,
+  "version": "2.7.12",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.093Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:0a383cf7b58cde57c6d8f96bfb3c5686195973b61bd4a0501c0544137f64eed5",
+    "template.toml": "sha256:784b04495330c8b76eb50df046676d005912e983ae17627d06da9889c2a3cac4"
+  }
+}

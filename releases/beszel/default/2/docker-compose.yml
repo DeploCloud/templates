@@ -1,0 +1,13 @@
+services:
+  beszel:
+    image: henrygd/beszel:0.22.0@sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4
+    restart: unless-stopped
+    expose:
+      - 8090
+    environment:
+      APP_URL: ${APP_URL}
+    volumes:
+      - beszel-data:/beszel_data
+
+volumes:
+  beszel-data: {}

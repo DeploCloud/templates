@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "stemdeck",
+  "variant": "default",
+  "release": 2,
+  "version": "0.23.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.088Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f50e485b5cb934addc55df3ea31f94563784882d6384cf1293787a0977ea86dd",
+    "template.toml": "sha256:a464587605910d5c523a8d634c8058461094cbd802c42093466d98f7820bafc0"
+  }
+}

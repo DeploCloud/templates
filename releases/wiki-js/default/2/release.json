@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "wiki-js",
+  "variant": "default",
+  "release": 2,
+  "version": "3.14.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.114Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4376b90e24978765df804e18cf15a66c5618172c3e9ddad15b75b44882a2ca57",
+    "template.toml": "sha256:64514c0fcebf607c51060d3a89b8004bde49fbc842b23bc50bc5acae0e87eb00"
+  }
+}

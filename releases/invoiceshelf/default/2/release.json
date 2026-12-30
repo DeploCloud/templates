@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "invoiceshelf",
+  "variant": "default",
+  "release": 2,
+  "version": "2.4.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.000Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7e94ea7f5d9eabebece498b8f0bb8bb5138b5239af14a9cf7568f762e6f8d3dd",
+    "template.toml": "sha256:4742fce542fb6315b943472f29d2d38f95dff6ecbce963402d2cf79ca200c5a0"
+  }
+}

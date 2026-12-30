@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "mqttx",
+  "variant": "default",
+  "release": 2,
+  "version": "1.14.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.033Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:54a33da83d09917921408726d1a1105742a7305bb17959ebaaf7dc8fef1f57e5",
+    "template.toml": "sha256:48c2ce34745d715ce7e042bb44c8e039164599bb7915326634227df0910f018d"
+  }
+}

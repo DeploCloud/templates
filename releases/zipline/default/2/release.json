@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "zipline",
+  "variant": "default",
+  "release": 2,
+  "version": "4.8.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.121Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Folders can no longer receive files from people without an account. The new file requests replace this. Before you update, note which folders use it, then create a file request for each one and share the new link. Your files and folders stay where they are.",
+    "it": "Le cartelle non possono più ricevere file da persone senza account. Al loro posto ci sono le nuove richieste di file. Prima di aggiornare, segnati quali cartelle usano questa funzione, poi crea una richiesta di file per ognuna e condividi il nuovo link. I tuoi file e le tue cartelle restano dove sono.",
+    "es": "Las carpetas ya no pueden recibir archivos de personas sin cuenta. Las nuevas solicitudes de archivos ocupan su lugar. Antes de actualizar, anota qué carpetas usan esta función, luego crea una solicitud de archivos para cada una y comparte el nuevo enlace. Tus archivos y carpetas se quedan donde están.",
+    "de": "Ordner können keine Dateien mehr von Personen ohne Konto annehmen. Das übernehmen jetzt die neuen Dateianfragen. Notiere dir vor dem Update, welche Ordner das nutzen, erstelle danach für jeden eine Dateianfrage und teile den neuen Link. Deine Dateien und Ordner bleiben, wo sie sind.",
+    "fr": "Les dossiers ne peuvent plus recevoir de fichiers de personnes sans compte. Les nouvelles demandes de fichiers les remplacent. Avant la mise à jour, notez quels dossiers utilisent cette fonction, puis créez une demande de fichiers pour chacun et partagez le nouveau lien. Vos fichiers et vos dossiers restent où ils sont.",
+    "pt-BR": "As pastas não podem mais receber arquivos de pessoas sem conta. Os novos pedidos de arquivos ocupam esse lugar. Antes de atualizar, anote quais pastas usam essa função, depois crie um pedido de arquivos para cada uma e compartilhe o novo link. Seus arquivos e pastas ficam onde estão."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1de9231e516b7e4931b0f488217b7bd7fcc466f9401ab04bae65e3e2a6d19f30",
+    "template.toml": "sha256:23be5ddf76c28ec7894e0a6c1fc73ec4e6cd0392080f3918379ed43bf76bcddd"
+  }
+}

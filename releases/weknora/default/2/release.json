@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "weknora",
+  "variant": "default",
+  "release": 2,
+  "version": "0.9.3",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.111Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Your documents, chats and models stay. The tool that let assistants query a database directly is gone, so check any assistant that used it. If WeKnora is embedded in your website, reload that page after the update. Let running imports finish before you start.",
+    "it": "Documenti, chat e modelli restano. Lo strumento con cui gli assistenti interrogavano direttamente un database non c'è più: controlla gli assistenti che lo usavano. Se WeKnora è inserito nel tuo sito, ricarica quella pagina dopo l'aggiornamento. Prima di iniziare lascia finire le importazioni in corso.",
+    "es": "Tus documentos, chats y modelos se conservan. La herramienta con la que los asistentes consultaban directamente una base de datos ya no existe: revisa los asistentes que la usaban. Si WeKnora está integrado en tu web, recarga esa página después de actualizar. Antes de empezar, deja que terminen las importaciones en curso.",
+    "de": "Deine Dokumente, Chats und Modelle bleiben. Das Werkzeug, mit dem Assistenten direkt eine Datenbank abfragen konnten, gibt es nicht mehr. Prüfe die Assistenten, die es genutzt haben. Wenn WeKnora in deine Website eingebettet ist, lade die Seite nach dem Update neu. Lass laufende Importe vorher zu Ende gehen.",
+    "fr": "Vos documents, discussions et modèles sont conservés. L'outil qui permettait aux assistants d'interroger directement une base de données n'existe plus : vérifiez ceux qui l'utilisaient. Si WeKnora est intégré à votre site, rechargez la page après la mise à jour. Laissez d'abord se terminer les importations en cours.",
+    "pt-BR": "Seus documentos, conversas e modelos continuam lá. A ferramenta que permitia aos assistentes consultar um banco de dados diretamente não existe mais: confira os assistentes que a usavam. Se o WeKnora está incorporado ao seu site, recarregue a página depois de atualizar. Antes de começar, deixe terminar as importações em andamento."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f2814f47d5b089fbe4658a33f06dd5399809347fbdb12705dbe15603b67c11c4",
+    "template.toml": "sha256:22bf2c552b59e8cb66621f7d581b46baf91113378a73d7a710b1733827775d71"
+  }
+}

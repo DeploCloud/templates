@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "verdaccio",
+  "variant": "default",
+  "release": 2,
+  "version": "7.2.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.107Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:009abee1c0e6f6b83641f2080938a064e0a4182277e2547632b0d072f262fc06",
+    "template.toml": "sha256:020eaa3db1c80d7215103a89be7be37f3fa422876eae9c5f5804c7c75ed4a1e4"
+  }
+}

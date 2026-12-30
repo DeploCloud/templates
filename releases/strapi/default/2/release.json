@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "strapi",
+  "variant": "default",
+  "release": 2,
+  "version": "5.68.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.090Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c2845d86e84a1154895f98ac08ba4e0c36a094c0811f6068fa54e90c2bf02132",
+    "template.toml": "sha256:efc7ecf48bfb8d4337b2d81c7291469230c030eea8abab46dfdf532aaeae30b6"
+  }
+}

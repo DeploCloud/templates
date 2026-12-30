@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "audio-cpp",
+  "variant": "default",
+  "release": 2,
+  "version": "0.9.9",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.922Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:19ba1d7109ae3eaea4b2fe11701b8d17b84bbdc6d36acab17ab22b6aad1e9864",
+    "template.toml": "sha256:ec020d875495732c82e93fe8dab35085d96c82c2ff086b07e973fbb4ca067a9f"
+  }
+}

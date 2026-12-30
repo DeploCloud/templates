@@ -1,0 +1,11 @@
+[config.env]
+DISCOURSE_HOSTNAME = "${domain}"
+ADMIN_EMAIL = "${email}"
+ADMIN_PASSWORD = "${password:24}"
+POSTGRES_PASSWORD = "${password:32}"
+REDIS_PASSWORD = "${password:32}"
+
+[[config.domains]]
+serviceName = "discourse-app"
+port = 80
+host = "${domain}"

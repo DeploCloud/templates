@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "fizzy",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.30",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.969Z",
+  "auto": true,
+  "security": false,
+  "message": {
+    "en": "When you filter cards by several tags, Fizzy now shows only the cards that have all of them. Before, one matching tag was enough.",
+    "it": "Quando filtri le schede per più tag, Fizzy ora mostra solo quelle che li hanno tutti. Prima ne bastava uno.",
+    "es": "Cuando filtras las tarjetas por varias etiquetas, Fizzy ahora muestra solo las que las tienen todas. Antes bastaba con una.",
+    "de": "Wenn du Karten nach mehreren Tags filterst, zeigt Fizzy jetzt nur noch Karten, die alle diese Tags haben. Bisher reichte einer davon.",
+    "fr": "Quand vous filtrez les cartes par plusieurs tags, Fizzy n'affiche plus que celles qui les ont tous. Avant, un seul suffisait.",
+    "pt-BR": "Ao filtrar os cartões por várias tags, o Fizzy agora mostra só os que têm todas elas. Antes, bastava uma."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:1d138c39b42d4cb4c8eb19423fccde0f794e5106dad22518fedcf50e2ff12c14",
+    "template.toml": "sha256:6efd072bc33c1c9e6763e4fb90d820c233dec19ba13c743a2ad76f42a501fefe"
+  }
+}

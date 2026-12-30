@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "9router",
+  "variant": "default",
+  "release": 2,
+  "version": "0.6.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.914Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:2841cfd6219c64a50bb8b9f7772e89c6d5d9f6a5174b2f5f45f0f06afa917053",
+    "template.toml": "sha256:2832b02a6a3ed8ba33db6b75d792ac513513c1454b62ce39e78b7ea2a779e57e"
+  }
+}

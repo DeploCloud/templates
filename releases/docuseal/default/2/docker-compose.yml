@@ -1,0 +1,14 @@
+services:
+  docuseal:
+    image: docuseal/docuseal:3.4.5@sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2
+    restart: unless-stopped
+    expose:
+      - 3000
+    environment:
+      FORCE_SSL: ${FORCE_SSL}
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+    volumes:
+      - docuseal-data:/data/docuseal
+
+volumes:
+  docuseal-data: {}

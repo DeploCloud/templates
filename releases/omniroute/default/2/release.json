@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "omniroute",
+  "variant": "default",
+  "release": 2,
+  "version": "3.8.56",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.042Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Spending limits and model rules on your API keys are now applied more strictly, so some requests that worked before can be refused. Before you update, check the limits in Costs > Budget, the models your key groups allow, and any IP lists you set. The update also deletes skill runs older than 30 days, combos that are turned off stop answering, and some Claude Web and Arena models are gone.",
+    "it": "I limiti di spesa e le regole sui modelli delle tue chiavi API ora sono applicati in modo più rigido, quindi alcune richieste che prima funzionavano possono essere rifiutate. Prima di aggiornare, controlla i limiti in Costs > Budget, i modelli permessi dai gruppi di chiavi e le eventuali liste di indirizzi IP. L'aggiornamento elimina anche le esecuzioni delle skill più vecchie di 30 giorni, le combo disattivate non rispondono più e alcuni modelli di Claude Web e Arena non ci sono più.",
+    "es": "Los límites de gasto y las reglas de modelos de tus claves API ahora se aplican con más rigor, así que algunas peticiones que antes funcionaban pueden rechazarse. Antes de actualizar, revisa los límites en Costs > Budget, los modelos que permiten tus grupos de claves y las listas de IP que hayas creado. La actualización también borra las ejecuciones de skills de hace más de 30 días, los combos desactivados dejan de responder y algunos modelos de Claude Web y Arena desaparecen.",
+    "de": "Ausgabenlimits und Modellregeln deiner API-Schlüssel gelten jetzt strenger, daher können manche Anfragen abgelehnt werden, die bisher funktioniert haben. Prüfe vor dem Update die Limits unter Costs > Budget, die erlaubten Modelle deiner Schlüsselgruppen und deine IP-Listen, falls du welche hast. Das Update löscht außerdem Skill-Läufe, die älter als 30 Tage sind, ausgeschaltete Combos antworten nicht mehr, und einige Modelle von Claude Web und Arena fallen weg.",
+    "fr": "Les limites de dépense et les règles de modèles de vos clés API sont maintenant appliquées plus strictement : certaines requêtes qui marchaient peuvent être refusées. Avant la mise à jour, vérifiez les limites dans Costs > Budget, les modèles autorisés par vos groupes de clés et vos éventuelles listes d'adresses IP. La mise à jour supprime aussi les exécutions de skills de plus de 30 jours, les combos désactivés ne répondent plus et certains modèles de Claude Web et d'Arena disparaissent.",
+    "pt-BR": "Os limites de gasto e as regras de modelos das suas chaves de API agora são aplicados com mais rigor, então alguns pedidos que antes funcionavam podem ser recusados. Antes de atualizar, confira os limites em Costs > Budget, os modelos que seus grupos de chaves permitem e as listas de IP que você tiver criado. A atualização também apaga as execuções de skills com mais de 30 dias, combos desativados param de responder e alguns modelos do Claude Web e do Arena deixam de existir."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7c128605f4edb8d08f2112337904cb4cab868faec3b4be2dd629a97cbaebffdd",
+    "template.toml": "sha256:62159e7abbbb9007a461a5c993f560b0acd5485366a0537fbd854347ba693812"
+  }
+}

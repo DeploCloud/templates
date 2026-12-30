@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "homarr",
+  "variant": "default",
+  "release": 2,
+  "version": "2.17.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.993Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:7579cc0a744904da1feb26670686c59ecb5f42961a5152bd4ed041c7797cfcef",
+    "template.toml": "sha256:008b8a1b95766ddf9cff56b161d52521e66b4648ad90b6389ad604cfbe7f4691"
+  }
+}

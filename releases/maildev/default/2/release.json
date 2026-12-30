@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "maildev",
+  "variant": "default",
+  "release": 2,
+  "version": "3.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.020Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f1fed4db7f28f55b47e4d2c168e23f672a25ee43c162b96dc8a6cbef9f372379",
+    "template.toml": "sha256:8a8bb91b7631a46320e68d1f8f81b672fd6d67a97b244ef12a77f21986624d21"
+  }
+}

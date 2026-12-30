@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "rss-bridge",
+  "variant": "default",
+  "release": 2,
+  "version": "2026-12-19",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.074Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "RSS-Bridge no longer follows pages that send it on to another address, and it refuses addresses inside your private network. If a feed stops after the update, open its page in the browser, copy the final address and create the feed again with that one.",
+    "it": "RSS-Bridge non segue più le pagine che rimandano a un altro indirizzo e rifiuta gli indirizzi della tua rete privata. Se un feed si ferma dopo l'aggiornamento, apri la sua pagina nel browser, copia l'indirizzo finale e ricrea il feed con quello.",
+    "es": "RSS-Bridge ya no sigue las páginas que llevan a otra dirección y rechaza las direcciones de tu red privada. Si un feed deja de funcionar tras la actualización, abre su página en el navegador, copia la dirección final y vuelve a crear el feed con ella.",
+    "de": "RSS-Bridge folgt keinen Seiten mehr, die auf eine andere Adresse weiterleiten, und lehnt Adressen in deinem privaten Netzwerk ab. Wenn ein Feed nach dem Update ausfällt, öffne seine Seite im Browser, kopiere die endgültige Adresse und erstelle den Feed damit neu.",
+    "fr": "RSS-Bridge ne suit plus les pages qui renvoient vers une autre adresse et refuse les adresses de votre réseau privé. Si un flux s'arrête après la mise à jour, ouvrez sa page dans le navigateur, copiez l'adresse finale et recréez le flux avec celle-ci.",
+    "pt-BR": "O RSS-Bridge não segue mais páginas que levam a outro endereço e recusa endereços da sua rede privada. Se um feed parar depois da atualização, abra a página dele no navegador, copie o endereço final e crie o feed de novo com ele."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:566e7576d1dd9b8c9f1909962e4ffbf7fe8f035c6af2218879b369e45931452e",
+    "template.toml": "sha256:94768803c69b991c96e410e8c02b43919a74ce587ea26073442c846e6f858731"
+  }
+}

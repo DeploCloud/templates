@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "aliasvault",
+  "variant": "default",
+  "release": 2,
+  "version": "0.33.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.918Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This version no longer works with older AliasVault phone apps. Update the AliasVault app on your phone and the extension in your browser first, then install this update.",
+    "it": "Questa versione non funziona più con le vecchie app di AliasVault per telefono. Aggiorna prima l'app AliasVault sul telefono e l'estensione nel browser, poi installa questo aggiornamento.",
+    "es": "Esta versión ya no funciona con las apps antiguas de AliasVault para el móvil. Actualiza primero la app de AliasVault en tu móvil y la extensión de tu navegador, y después instala esta actualización.",
+    "de": "Diese Version funktioniert nicht mehr mit älteren AliasVault-Apps für das Handy. Aktualisiere zuerst die AliasVault-App auf deinem Handy und die Erweiterung in deinem Browser und installiere danach dieses Update.",
+    "fr": "Cette version ne fonctionne plus avec les anciennes apps AliasVault pour téléphone. Mettez d'abord à jour l'app AliasVault sur votre téléphone et l'extension dans votre navigateur, puis installez cette mise à jour.",
+    "pt-BR": "Esta versão não funciona mais com os apps antigos do AliasVault para celular. Atualize primeiro o app do AliasVault no celular e a extensão no navegador e depois instale esta atualização."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:02c8910cc5d4093991c08cf65226c4a8bc2a563e63ef2a3ea63fd16c6540d7a5",
+    "template.toml": "sha256:aad551c7bde7e790ccce035e6f12f900b9e71a1a9a198a424f5178b1681ab2c8"
+  }
+}

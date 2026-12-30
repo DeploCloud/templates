@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "opengym",
+  "variant": "default",
+  "release": 2,
+  "version": "1.4.7 (Node.js 26.15.1)",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.047Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:351ed274332c9a222ef94f79eda68afa9332b66b7fb9d7a634daf515079edd4b",
+    "template.toml": "sha256:9e494558c265d9ee65d7ab32f1fa7d7d8b100bb6d472224419c6271a9238feeb"
+  }
+}

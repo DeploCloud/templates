@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "deckcraft",
+  "variant": "default",
+  "release": 2,
+  "version": "0.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.950Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:549f547aaa0c180e09c2555705fb1d0cc3a16b5cb97d46044b07ec25ce5ecc3e",
+    "template.toml": "sha256:819b677a358e1edfddff4c2b33159ac1280f09770d58eef5168e5478cdc86dd6"
+  }
+}

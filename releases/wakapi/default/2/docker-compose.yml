@@ -1,0 +1,25 @@
+services:
+  wakapi:
+    image: ghcr.io/muety/wakapi:2.20.2@sha256:7da3fc20b49d87fb1c56e1f71651f3d5c735204e43585e69476ac01b08e72869
+    restart: unless-stopped
+    init: true
+    expose:
+      - 3000
+    environment:
+      WAKAPI_PUBLIC_URL: ${WAKAPI_PUBLIC_URL}
+      WAKAPI_PASSWORD_SALT: ${WAKAPI_PASSWORD_SALT}
+      WAKAPI_COOKIE_KEY: ${WAKAPI_COOKIE_KEY}
+      WAKAPI_INSECURE_COOKIES: ${WAKAPI_INSECURE_COOKIES}
+      WAKAPI_ALLOW_SIGNUP: ${WAKAPI_ALLOW_SIGNUP}
+    volumes:
+      - wakapi-data:/data
+    healthcheck:
+      test: ["CMD", "/app/healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      # The first start of 2.20.1 or later rewrites old data before it answers.
+      start_period: 10m
+
+volumes:
+  wakapi-data: {}

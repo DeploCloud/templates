@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "termix",
+  "variant": "default",
+  "release": 2,
+  "version": "26.12.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.095Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:95333fd022585cb775014df7d1f1610a2c3014ce839c35921f67c5ad63d19f7d",
+    "template.toml": "sha256:4f7b474b66dadf48f42f953ea80324713b8eee1019b25c7e3c2073915a52f639"
+  }
+}

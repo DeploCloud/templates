@@ -1,0 +1,26 @@
+{
+  "type": "deplo-store-release",
+  "template": "grav",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.48",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.980Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": [
+      {
+        "service": "grav",
+        "command": "set -e; cd /var/www/html; version() { sed -n \"s/^define(.GRAV_VERSION., .\\([0-9.]*\\).*/\\1/p\" system/defines.php; }; if php -r 'exit(version_compare($argv[1], \"2.0.0\", \">=\") && version_compare($argv[1], \"2.2.48\", \"<\") ? 0 : 1);' \"$(version)\"; then curl -fsSL -o /tmp/grav-update.zip https://github.com/getgrav/grav/releases/download/2.2.48/grav-update-v2.2.48.zip; echo \"39fde036fad22e3ce61ed8483aca7d76e1a32cee6fcd90fec3436ca2546348b4  /tmp/grav-update.zip\" | sha256sum -c -; su -s /bin/sh www-data -c '/usr/local/bin/php bin/gpm direct-install -y /tmp/grav-update.zip'; rm /tmp/grav-update.zip; [ \"$(version)\" = 2.2.48 ]; fi",
+        "timeoutSeconds": 600
+      }
+    ]
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e4c2d1ac16c018944b9b9149bd75c91f9fb5cc3ccb22ba7c36209c8360a07943",
+    "template.toml": "sha256:d2970a04b693ca9449ed9c8420b08c7d33d75d4984c05cff91be36892ab41c2d"
+  }
+}

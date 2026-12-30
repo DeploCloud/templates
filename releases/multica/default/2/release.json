@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "multica",
+  "variant": "default",
+  "release": 2,
+  "version": "0.19.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.034Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:e4af1f23f665f8bcbc01217815562b3b3d8d4c86916dfb3d6ce7984cff8602d7",
+    "template.toml": "sha256:d872590a1e749935d125e3cc3c20a532344eff4c9ff870bc81939a3db4e39023"
+  }
+}

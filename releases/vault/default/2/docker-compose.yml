@@ -1,0 +1,21 @@
+services:
+  vault:
+    image: hashicorp/vault:2.2.3@sha256:df86384e9c87a4b5fdabfd7440a2f00ca5689cbc78742278d53900dec781bf0f
+    restart: unless-stopped
+    command: server
+    expose:
+      - 8200
+    environment:
+      VAULT_API_ADDR: ${VAULT_API_ADDR}
+      VAULT_ADDR: http://127.0.0.1:8200
+      VAULT_LOCAL_CONFIG: >-
+        {"ui": true, "disable_mlock": true, "cluster_addr": "http://127.0.0.1:8201",
+        "listener": [{"tcp": {"address": "0.0.0.0:8200", "tls_disable": true}}],
+        "storage": {"raft": {"path": "/vault/file", "node_id": "vault-1"}}}
+    volumes:
+      - vault-data:/vault/file
+      - vault-logs:/vault/logs
+
+volumes:
+  vault-data: {}
+  vault-logs: {}

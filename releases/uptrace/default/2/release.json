@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "uptrace",
+  "variant": "default",
+  "release": 2,
+  "version": "2.2.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.103Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "This version reads some metric queries differently, so the update rewrites the ones saved in your monitors and dashboards. After the update, open your monitors and dashboards and check that they still show what you expect. A monitor whose query cannot run is turned off. Your data stays as it is.",
+    "it": "Questa versione legge alcune query delle metriche in modo diverso, quindi l'aggiornamento riscrive quelle salvate nei tuoi monitor e nelle tue dashboard. Dopo l'aggiornamento, apri monitor e dashboard e controlla che mostrino ancora quello che ti aspetti. Un monitor con una query che non può funzionare viene spento. I tuoi dati restano come sono.",
+    "es": "Esta versión lee algunas consultas de métricas de otra manera, así que la actualización reescribe las que están guardadas en tus monitores y paneles. Después de actualizar, abre tus monitores y paneles y comprueba que siguen mostrando lo que esperas. Un monitor cuya consulta no puede funcionar se desactiva. Tus datos se quedan como están.",
+    "de": "Diese Version liest einige Metrikabfragen anders, deshalb schreibt das Update die in deinen Monitoren und Dashboards gespeicherten Abfragen um. Öffne nach dem Update deine Monitore und Dashboards und prüfe, ob sie noch zeigen, was du erwartest. Ein Monitor, dessen Abfrage nicht laufen kann, wird ausgeschaltet. Deine Daten bleiben, wie sie sind.",
+    "fr": "Cette version lit certaines requêtes de métriques autrement, la mise à jour réécrit donc celles qui sont enregistrées dans vos moniteurs et vos tableaux de bord. Après la mise à jour, ouvrez-les et vérifiez qu'ils affichent toujours ce que vous attendez. Un moniteur dont la requête ne peut pas fonctionner est désactivé. Vos données restent telles quelles.",
+    "pt-BR": "Esta versão lê algumas consultas de métricas de outro jeito, por isso a atualização reescreve as que estão salvas nos seus monitores e painéis. Depois de atualizar, abra seus monitores e painéis e veja se ainda mostram o que você espera. Um monitor cuja consulta não pode funcionar é desativado. Seus dados ficam como estão."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:33f6b9e96079008813f24d3650f3896cc0ffe076537e76b81b369f395fb837e6",
+    "template.toml": "sha256:7a878bfac29b060cb4e81b6a1b7e03b3b54340df69a79cc16bac34563b7917d9"
+  }
+}

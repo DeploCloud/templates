@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "outline",
+  "variant": "default",
+  "release": 2,
+  "version": "1.14.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.055Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Your documents and files stay as they are. This update removes two old commands that scripts could use to change what a user may do: users.promote and users.demote. If you never wrote a script for Outline, there is nothing to do. If you did, use users.update_role instead.",
+    "it": "Documenti e file restano come sono. Questo aggiornamento toglie due vecchi comandi che gli script potevano usare per cambiare i permessi di un utente: users.promote e users.demote. Se non hai mai scritto uno script per Outline, non devi fare nulla. Altrimenti usa users.update_role.",
+    "es": "Tus documentos y archivos se quedan como están. Esta actualización quita dos comandos antiguos que los scripts podían usar para cambiar los permisos de un usuario: users.promote y users.demote. Si nunca has escrito un script para Outline, no tienes que hacer nada. Si lo hiciste, usa users.update_role.",
+    "de": "Deine Dokumente und Dateien bleiben, wie sie sind. Dieses Update entfernt zwei alte Befehle, mit denen Skripte die Rechte eines Benutzers ändern konnten: users.promote und users.demote. Wenn du nie ein Skript für Outline geschrieben hast, musst du nichts tun. Sonst nimm stattdessen users.update_role.",
+    "fr": "Vos documents et vos fichiers restent tels quels. Cette mise à jour retire deux anciennes commandes que des scripts pouvaient utiliser pour changer les droits d'un utilisateur : users.promote et users.demote. Si vous n'avez jamais écrit de script pour Outline, vous n'avez rien à faire. Sinon, utilisez users.update_role.",
+    "pt-BR": "Seus documentos e arquivos continuam como estão. Esta atualização remove dois comandos antigos que scripts podiam usar para mudar as permissões de um usuário: users.promote e users.demote. Se você nunca escreveu um script para o Outline, não precisa fazer nada. Se escreveu, use users.update_role."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:669f1608d958bb5f606a6b5bf1ac8d4fe8a3321ee152918834936c96700d4b72",
+    "template.toml": "sha256:d62967f6d11d568418dee7b1f8a44ddcacc68853670c9b9bb6f65e2863c5469d"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "habitica",
+  "variant": "default",
+  "release": 2,
+  "version": "5.55.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.983Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:18b90ca7a162ce6ca7d0a2e52f725a2095654fc5382c5d3ba0a21f309983d6d2",
+    "template.toml": "sha256:555d4895974aeafe69ef1236ab25a80ad7f54101f32f1a86eed550f5e763c762"
+  }
+}

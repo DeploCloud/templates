@@ -1,0 +1,31 @@
+services:
+  yopass:
+    image: jhaals/yopass:17.1.0@sha256:12cd15c90a2294ab831712ee92e998f74cb9b8b52e0feb521762ee93972500f2
+    restart: unless-stopped
+    expose:
+      - 1337
+    environment:
+      DATABASE: memcached
+      MEMCACHED: yopass-memcached:11211
+      DISABLE_UPLOAD: "true"
+    healthcheck:
+      test: ["CMD", "/yopass-server", "--health-check"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    depends_on:
+      - yopass-memcached
+
+  yopass-memcached:
+    image: memcached:1.6.45-alpine@sha256:084fb554292d1447bc2c68b80c2331b98834514f56c866bc21a61be3c2ee376d
+    restart: unless-stopped
+    # Stopped with this signal, memcached saves the secrets and finds them again when it starts, but not within the
+    # second it stopped in: it then throws them away.
+    command: ["sh", "-c", "sleep 2; exec memcached -e /home/memcache/memory"]
+    stop_signal: SIGUSR1
+    volumes:
+      - yopass-memcached:/home/memcache
+
+volumes:
+  yopass-memcached: {}

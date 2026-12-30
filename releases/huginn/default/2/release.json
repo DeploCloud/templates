@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "huginn",
+  "variant": "default",
+  "release": 2,
+  "version": "2026.12.26",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.995Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c39a2bde3d1a8993b05aeda99ebf2f265d4b9afe6fba0128b94a8386275bede6",
+    "template.toml": "sha256:90d40d02e504b126d826b5c18fadad23c39a3484e4de09b06af5a7fd278e67d3"
+  }
+}

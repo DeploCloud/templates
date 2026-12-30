@@ -1,0 +1,20 @@
+services:
+  baserow:
+    image: baserow/baserow:3.0.3@sha256:764a7571b686934df63104657177a34845d0a248577a9a22887dc3ea65402b3c
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      BASEROW_PUBLIC_URL: ${BASEROW_PUBLIC_URL}
+    healthcheck:
+      test: ["CMD", "/bin/bash", "/baserow/backend/docker/docker-entrypoint.sh", "backend-healthcheck"]
+      interval: 30s
+      timeout: 15s
+      retries: 3
+      start_period: 600s
+      start_interval: 5s
+    volumes:
+      - baserow-data:/baserow/data
+
+volumes:
+  baserow-data: {}

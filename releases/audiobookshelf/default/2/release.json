@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "audiobookshelf",
+  "variant": "default",
+  "release": 2,
+  "version": "3.0.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.923Z",
+  "auto": false,
+  "security": false,
+  "message": {
+    "en": "Audiobookshelf gets a completely new look. Update the app on your phone too: older versions may no longer be able to sign in. If you connected another tool with the API token from your user page, create an API key in the settings and use that instead.",
+    "it": "Audiobookshelf ha un aspetto completamente nuovo. Aggiorna anche l'app sul telefono: le versioni vecchie potrebbero non riuscire più ad accedere. Se hai collegato un altro strumento con il token API della tua pagina utente, crea una chiave API nelle impostazioni e usa quella.",
+    "es": "Audiobookshelf tiene un aspecto completamente nuevo. Actualiza también la app de tu móvil: puede que las versiones antiguas ya no puedan iniciar sesión. Si conectaste otra herramienta con el token de API de tu página de usuario, crea una clave de API en los ajustes y usa esa.",
+    "de": "Audiobookshelf sieht komplett neu aus. Aktualisiere auch die App auf deinem Handy: Ältere Versionen können sich vielleicht nicht mehr anmelden. Wenn du ein anderes Programm mit dem API-Token von deiner Benutzerseite verbunden hast, erstelle in den Einstellungen einen API-Schlüssel und nutze diesen.",
+    "fr": "Audiobookshelf change complètement d'apparence. Mettez aussi à jour l'app sur votre téléphone : les anciennes versions ne pourront peut-être plus se connecter. Si vous avez relié un autre outil avec le jeton API de votre page utilisateur, créez une clé API dans les paramètres et utilisez-la à la place.",
+    "pt-BR": "O Audiobookshelf está com um visual totalmente novo. Atualize também o app no celular: versões antigas podem não conseguir mais entrar. Se você conectou outra ferramenta com o token de API da sua página de usuário, crie uma chave de API nas configurações e use essa chave."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4cb693c31e327b0a366bb62ec11402fb06133c619980a8299e2485628c52c214",
+    "template.toml": "sha256:6e13f594af6c869726eac91931ebe7b892a5792ab88c2927e00daad1050f8e0e"
+  }
+}

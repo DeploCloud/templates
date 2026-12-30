@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "freellmapi",
+  "variant": "default",
+  "release": 2,
+  "version": "0.16.92",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.974Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:27834a6840683c74d2d36fc1c52443494caf2c62373043bc3c5bf420ac365a24",
+    "template.toml": "sha256:a99f08da985552710c4696ce28b19f1b31be89d859eb4babb97bdf7ab4490b25"
+  }
+}

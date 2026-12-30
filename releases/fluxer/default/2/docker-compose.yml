@@ -1,0 +1,19 @@
+services:
+  fluxer:
+    image: ghcr.io/fluxerapp/fluxer:2026.1229.162338@sha256:78eb87fbfc9fdbf61e8054ea038c64f6b764ca24d5c09acef7c9214fd6feb648
+    restart: unless-stopped
+    # Its own database needs time to shut down cleanly.
+    stop_grace_period: 130s
+    expose:
+      - 8080
+    environment:
+      FLUXER_DOMAIN: ${FLUXER_DOMAIN}
+      FLUXER_EDGE_MODE: proxy
+      FLUXER_SETUP_TOKEN: ${FLUXER_SETUP_TOKEN}
+      # Calls need published TCP/UDP media ports, which an HTTP route cannot carry.
+      FLUXER_LIVEKIT_ENABLED: "false"
+    volumes:
+      - fluxer-data:/var/lib/fluxer
+
+volumes:
+  fluxer-data: {}

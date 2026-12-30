@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "grocy",
+  "variant": "default",
+  "release": 2,
+  "version": "4.8.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.982Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:c79aeed31b85bdad159f6041b5f1362bf76f49fd1861c4b1e52352cb2bc1a544",
+    "template.toml": "sha256:ed1549ab76fa9617fb0889ccf3569c8cef8acf555727a2d92a8baa8f6548d1ae"
+  }
+}

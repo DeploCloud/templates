@@ -1,0 +1,17 @@
+[variables]
+ui_password = "${password:24}"
+jwt_secret = "${secret:64}"
+
+[config]
+mounts = []
+
+[[config.domains]]
+serviceName = "openchamber"
+port = 3_000
+host = "${domain}"
+
+[config.env]
+OPENCHAMBER_UI_PASSWORD = "${ui_password}"
+OPENCODE_JWT_SECRET = "${jwt_secret}"
+OPENCHAMBER_LAN_URL = "https://${domain}"
+OPENCHAMBER_TRUSTED_PROXIES = "10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"

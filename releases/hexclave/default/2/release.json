@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "hexclave",
+  "variant": "default",
+  "release": 2,
+  "version": "1.0.141",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:28.990Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:f80681145418cac18e1f792d32ae929e9317b1079a1f69a35cf415c146c50445",
+    "template.toml": "sha256:05167675d197e76984bb56b2c12cd495be2259948656762d4504b66aea9f5e93"
+  }
+}

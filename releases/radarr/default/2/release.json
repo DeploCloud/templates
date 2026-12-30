@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "radarr",
+  "variant": "default",
+  "release": 2,
+  "version": "7.1.2.11103",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.071Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fbaf5f7c49ef02dd8766c234fef36485f567b9f56b0d5ba30352b71be35ad76e",
+    "template.toml": "sha256:67c3a65744ee79e65ce34701af9685d6ef9332fdbde517f106b4e826955ebfe4"
+  }
+}

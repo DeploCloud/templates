@@ -1,0 +1,93 @@
+services:
+  ente-museum:
+    image: ghcr.io/ente/server:0ff1d2c49460a197e041035aceab44a4a1b1a132@sha256:a6017ea58c2499bc0c5818d368093e1e8e68fcc8c261c6c49cdcc981a03996e4
+    restart: unless-stopped
+    expose:
+      - 8080
+    environment:
+      ENTE_S3_B2_EU_CEN_ENDPOINT: ${S3_ENDPOINT}
+      ENTE_APPS_PUBLIC_ALBUMS: ${ALBUMS_ORIGIN}
+    volumes:
+      - ./museum.yaml:/museum.yaml:ro
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8080/ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    depends_on:
+      ente-db:
+        condition: service_healthy
+      ente-minio:
+        condition: service_healthy
+
+  # New accounts get no storage cap instead of the 10 GB free plan
+  ente-storage:
+    image: postgres:15.20@sha256:3b20550d48c2ef3e63b1ad306b2189e13cea84344278a91d40ad1ece79ccea81
+    restart: "no"
+    command: ["psql", "-v", "ON_ERROR_STOP=1", "-f", "/storage.sql"]
+    environment:
+      PGHOST: ente-db
+      PGUSER: pguser
+      PGDATABASE: ente_db
+      PGPASSWORD: ${DB_PASSWORD}
+    volumes:
+      - ./storage.sql:/storage.sql:ro
+    depends_on:
+      ente-museum:
+        condition: service_healthy
+
+  ente-web:
+    image: ghcr.io/ente/web:57ff85529dafac5aafb5b7053a63bd4aff08eda5@sha256:a8b8e56656658031b9768bced5eac842dee40c5e12c9827b739640fb6387eda5
+    restart: unless-stopped
+    expose:
+      - 3000
+      - 3002
+    environment:
+      ENTE_API_ORIGIN: ${ENTE_API_ORIGIN}
+
+  ente-mail:
+    image: axllent/mailpit:v1.35.1@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721
+    restart: unless-stopped
+    expose:
+      - 8025
+    environment:
+      MP_WEBROOT: /mail
+      MP_UI_AUTH: "admin:${INBOX_PASSWORD}"
+
+  ente-db:
+    image: postgres:15.20@sha256:3b20550d48c2ef3e63b1ad306b2189e13cea84344278a91d40ad1ece79ccea81
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pguser
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ente_db
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -q -d ente_db -U pguser"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - ente-db:/var/lib/postgresql/data
+
+  ente-minio:
+    image: pgsty/silo:RELEASE.2026-11-12T00-00-00Z@sha256:c20d112390b9a9ce8c11b8af95ad35bcaa62f4759663c09c936cd8d2b511f329
+    restart: unless-stopped
+    # Pre-creating the directory is how a single-drive server gets its bucket on first start
+    command: ["sh", "-c", "mkdir -p /data/b2-eu-cen && exec silo server /data --address :3200"]
+    expose:
+      - 3200
+    environment:
+      MINIO_ROOT_USER: ${S3_ACCESS_KEY}
+      MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY}
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:3200/minio/health/live"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - ente-minio:/data
+
+volumes:
+  ente-db: {}
+  ente-minio: {}

@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "password-pusher",
+  "variant": "default",
+  "release": 2,
+  "version": "2.21.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T21:24:29.059Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:5091d8574c4574fc8dcc8892c531386f17244bdb9860cbf05e8cd77f24a0e3f6",
+    "template.toml": "sha256:c851a9afc0fff5ff0ff65cb218403cca70b3b41b6c5f66c19e98b4fa15f1600b"
+  }
+}
