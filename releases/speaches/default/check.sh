@@ -20,6 +20,11 @@ speak() {
 }
 case $1 in
 seed)
+  # The app fails when it downloads two models at once, and at first it gets its own two.
+  for _ in $(seq 40); do
+    [ "$(docker inspect -f '{{.State.Status}}' "$3-speaches-models-init-1")" != exited ] || break
+    sleep 3
+  done
   api "models/$voice" -X POST >/dev/null
   api "models/$ears" -X POST >/dev/null
   speak
