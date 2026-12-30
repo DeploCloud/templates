@@ -1,6 +1,6 @@
 services:
   flagsmith:
-    image: docker.flagsmith.com/flagsmith/flagsmith:2.299.2@sha256:9566dfc2fc035a7d99ab08a19313c0994938cc743d4911dba9fd7efb4b5fdc20
+    image: docker.flagsmith.com/flagsmith/flagsmith:2.303.0@sha256:6487bdf82a42ba0c613114792cbc96f508ab4c2fc19438b5e2b6ae6108df54d4
     restart: unless-stopped
     command: migrate-and-serve
     expose:
@@ -29,7 +29,7 @@ services:
         condition: service_healthy
 
   flagsmith-task-processor:
-    image: docker.flagsmith.com/flagsmith/flagsmith:2.299.2@sha256:9566dfc2fc035a7d99ab08a19313c0994938cc743d4911dba9fd7efb4b5fdc20
+    image: docker.flagsmith.com/flagsmith/flagsmith:2.303.0@sha256:6487bdf82a42ba0c613114792cbc96f508ab4c2fc19438b5e2b6ae6108df54d4
     restart: unless-stopped
     command: run-task-processor
     environment: *flagsmith-env
