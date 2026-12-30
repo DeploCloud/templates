@@ -1,7 +1,13 @@
 services:
   paisa:
-    image: ananthakumaran/paisa:v0.8.1@sha256:fc856e9717faa99204021a0118d062333c18b1abbd26325980f5f41f5d4dd3e4
+    image: ananthakumaran/paisa:v0.8.2@sha256:7353b1a80a114c133d97ba23e63c951621ca8dace6b88d97bbfa4a7e52079dc3
     restart: unless-stopped
+    # From 0.8.2 the image runs as another user and looks in /data: this keeps the ledger, and the paths written in it, where they are.
+    user: "0:0"
+    working_dir: /root
+    environment:
+      HOME: /root
+      XDG_DOCUMENTS_DIR: /root/Documents
     volumes:
       - paisa-data:/root/Documents/paisa
     healthcheck:
