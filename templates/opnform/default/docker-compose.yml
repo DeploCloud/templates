@@ -13,7 +13,7 @@ services:
         condition: service_started
 
   opnform-api:
-    image: jhumanj/opnform-api:2.8.10@sha256:a6b56a60b42d6ff5fd943deff0eab1959dc22a0699fd542dda3a8fda43570daa
+    image: jhumanj/opnform-api:2.10.0@sha256:b39fe044c9e81f81e9e6e10cfcbb77a3df835a6df3930ecf5e3336eca41f6d5e
     restart: unless-stopped
     volumes:
       - opnform-storage:/usr/share/nginx/html/storage
@@ -69,7 +69,7 @@ services:
         condition: service_healthy
 
   opnform-api-worker:
-    image: jhumanj/opnform-api:2.8.10@sha256:a6b56a60b42d6ff5fd943deff0eab1959dc22a0699fd542dda3a8fda43570daa
+    image: jhumanj/opnform-api:2.10.0@sha256:b39fe044c9e81f81e9e6e10cfcbb77a3df835a6df3930ecf5e3336eca41f6d5e
     restart: unless-stopped
     command: ["php", "artisan", "queue:work"]
     volumes:
@@ -87,7 +87,7 @@ services:
         condition: service_healthy
 
   opnform-api-scheduler:
-    image: jhumanj/opnform-api:2.8.10@sha256:a6b56a60b42d6ff5fd943deff0eab1959dc22a0699fd542dda3a8fda43570daa
+    image: jhumanj/opnform-api:2.10.0@sha256:b39fe044c9e81f81e9e6e10cfcbb77a3df835a6df3930ecf5e3336eca41f6d5e
     restart: unless-stopped
     command: ["php", "artisan", "schedule:work"]
     volumes:
@@ -105,7 +105,7 @@ services:
         condition: service_healthy
 
   opnform-client:
-    image: jhumanj/opnform-client:2.8.10@sha256:c15456ff97e798e9800d4b5d41b67ad778f5b6bcbf23c281b6b0665ecf1fc669
+    image: jhumanj/opnform-client:2.10.0@sha256:ac145c0fd12ba893e1ed9fad711f32c7f468d0220615b17f2d7b603bf79ccfc1
     restart: unless-stopped
     expose:
       - 3000
