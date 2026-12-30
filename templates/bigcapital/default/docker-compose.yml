@@ -1,12 +1,12 @@
 services:
   bigcapital:
-    image: bigcapitalhq/webapp:v0.25.57@sha256:2321210560ec522cac8291645933b0cb09930f1c76edd4d664ffb68c3406ce65
+    image: bigcapitalhq/webapp:v0.25.61@sha256:ebe9186c2c7c7d00c635c8e28b456eb5bd5757875eac908e38b827cd0aa3b86e
     restart: unless-stopped
     expose:
       - 80
 
   bigcapital-server:
-    image: bigcapitalhq/server:v0.25.57@sha256:14be007d67cc3f638f441cd9a7032db9de61e942bfb28fe9da0b0b079548c9ae
+    image: bigcapitalhq/server:v0.25.61@sha256:6b85376dba32c5398ef756c1783cb7a474f8dce56d56ca05ac81cd96a0b1fcb0
     restart: unless-stopped
     expose:
       - 3000
@@ -51,7 +51,7 @@ services:
         condition: service_started
 
   bigcapital-migration:
-    image: bigcapitalhq/server:v0.25.57@sha256:14be007d67cc3f638f441cd9a7032db9de61e942bfb28fe9da0b0b079548c9ae
+    image: bigcapitalhq/server:v0.25.61@sha256:6b85376dba32c5398ef756c1783cb7a474f8dce56d56ca05ac81cd96a0b1fcb0
     restart: "no"
     working_dir: /app/packages/server
     command: ["sh", "-c", "node dist/cli.js system:migrate:latest && node dist/cli.js tenants:migrate:latest"]
