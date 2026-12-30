@@ -1,6 +1,6 @@
 services:
   kener:
-    image: rajnandan1/kener:4.2.3@sha256:563dea48440c1ef5a72dfe790c53da191a9c36f99e6c366f9cdb226fb6d6ec1f
+    image: rajnandan1/kener:4.4.0@sha256:63dd7e8188de484ca3a47bb89d3485a83e02cc9575860f48f3876c2dfe12fa4b
     restart: unless-stopped
     expose:
       - 3000

@@ -1,8 +1,15 @@
 {
-  "version": "4.2.3",
+  "version": "4.4.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
-  "security": false,
-  "message": null,
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Everyone has to sign in again after this update, so make sure you know your password first. Invitation and password reset links sent before the update stop working. If you have SQL monitors, open them after the update and check that they still run.",
+    "it": "Dopo questo aggiornamento tutti devono accedere di nuovo: prima assicurati di conoscere la tua password. I link di invito e di recupero password inviati prima smettono di funzionare. Se hai monitor SQL, aprili dopo l'aggiornamento e controlla che funzionino ancora.",
+    "es": "Después de esta actualización todos tienen que volver a iniciar sesión, así que antes asegúrate de saber tu contraseña. Los enlaces de invitación y de cambio de contraseña enviados antes dejan de funcionar. Si tienes monitores SQL, ábrelos después y comprueba que siguen funcionando.",
+    "de": "Nach diesem Update müssen sich alle neu anmelden. Stelle also vorher sicher, dass du dein Passwort kennst. Links für Einladungen und neue Passwörter, die vorher verschickt wurden, funktionieren nicht mehr. Wenn du SQL-Monitore hast, öffne sie nach dem Update und prüfe, ob sie noch laufen.",
+    "fr": "Après cette mise à jour, tout le monde doit se reconnecter : assurez-vous d'abord de connaître votre mot de passe. Les liens d'invitation et de réinitialisation envoyés avant ne fonctionnent plus. Si vous avez des moniteurs SQL, ouvrez-les après la mise à jour et vérifiez qu'ils fonctionnent encore.",
+    "pt-BR": "Depois desta atualização todos precisam entrar de novo, então confirme antes que você sabe a sua senha. Os links de convite e de troca de senha enviados antes deixam de funcionar. Se você tem monitores SQL, abra-os depois e confira se continuam funcionando."
+  },
   "steps": { "before": [], "after": [] }
 }
