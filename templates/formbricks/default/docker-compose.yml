@@ -23,7 +23,7 @@ x-formbricks-env: &formbricks-env
 
 services:
   formbricks:
-    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
+    image: ghcr.io/formbricks/formbricks:6.3.2@sha256:ddc80b2d2183d9139cd310aff28bf0d3cefe089821c17e47a57136abffab0dbf
     restart: unless-stopped
     expose:
       - 3000
@@ -39,22 +39,28 @@ services:
         condition: service_healthy
       formbricks-cube:
         condition: service_healthy
+      formbricks-authzed-init:
+        condition: service_completed_successfully
 
   formbricks-migrate:
-    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
+    image: ghcr.io/formbricks/formbricks:6.3.2@sha256:ddc80b2d2183d9139cd310aff28bf0d3cefe089821c17e47a57136abffab0dbf
     restart: "no"
     entrypoint: ["sh", "-c"]
-    command: ["node /home/nextjs/validate-env.mjs && timeout 300 node packages/database/dist/scripts/apply-migrations.js"]
+    command: ["node /home/nextjs/validate-env.mjs && timeout 1800 node packages/database/dist/scripts/apply-migrations.js"]
     environment: *formbricks-env
     depends_on:
       formbricks-db:
         condition: service_healthy
 
   formbricks-authzed-init:
-    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
+    image: ghcr.io/formbricks/formbricks:6.3.2@sha256:ddc80b2d2183d9139cd310aff28bf0d3cefe089821c17e47a57136abffab0dbf
     restart: "no"
-    entrypoint: ["formbricks-authzed"]
-    command: ["upgrade", "prepare"]
+    entrypoint: ["sh", "-c"]
+    # The permission schema of an earlier version is replaced only when its digest is given.
+    command:
+      - |
+        digest=$$(formbricks-authzed schema check | sed -n 's/.*"remoteDigest":"\(sha256:[0-9a-f]*\)".*/\1/p')
+        exec formbricks-authzed upgrade prepare $${digest:+--expected-current-digest "$$digest"}
     environment: *formbricks-env
     depends_on:
       formbricks-migrate:
@@ -144,7 +150,7 @@ services:
       start_period: 10s
 
   formbricks-hub-migrate:
-    image: ghcr.io/formbricks/hub:0.14.3@sha256:63b85da9a0eb4346dd9350cd2bc82e9fe00b195756ad9a4bd50195ba874d10bc
+    image: ghcr.io/formbricks/hub:0.15.0@sha256:a243c35fab23817194b44a6ec7a23646e8da092d753fe16dcd1eb8008f6f9f65
     restart: "no"
     entrypoint: ["sh", "-c"]
     command: ['/usr/local/bin/goose -dir /app/migrations postgres "$$DATABASE_URL" up && /usr/local/bin/river migrate-up --database-url "$$DATABASE_URL"']
@@ -155,7 +161,7 @@ services:
         condition: service_completed_successfully
 
   formbricks-hub:
-    image: ghcr.io/formbricks/hub:0.14.3@sha256:63b85da9a0eb4346dd9350cd2bc82e9fe00b195756ad9a4bd50195ba874d10bc
+    image: ghcr.io/formbricks/hub:0.15.0@sha256:a243c35fab23817194b44a6ec7a23646e8da092d753fe16dcd1eb8008f6f9f65
     restart: unless-stopped
     expose:
       - 8080
@@ -167,7 +173,7 @@ services:
         condition: service_completed_successfully
 
   formbricks-hub-worker:
-    image: ghcr.io/formbricks/hub:0.14.3@sha256:63b85da9a0eb4346dd9350cd2bc82e9fe00b195756ad9a4bd50195ba874d10bc
+    image: ghcr.io/formbricks/hub:0.15.0@sha256:a243c35fab23817194b44a6ec7a23646e8da092d753fe16dcd1eb8008f6f9f65
     restart: unless-stopped
     entrypoint: ["/app/hub-worker"]
     environment:
@@ -177,7 +183,7 @@ services:
         condition: service_completed_successfully
 
   formbricks-cube:
-    image: ghcr.io/formbricks/cube:1.8.8-4@sha256:fe245da6970d96d382af84003fb2e05609fa30172ae204aeda427fdef1a65378
+    image: ghcr.io/formbricks/cube:1.8.35-2@sha256:a18c4d3ee55e4ee6e8a4cc30266f83ac075e19fac5b38be077448e9797a732ac
     restart: unless-stopped
     expose:
       - 4000
@@ -195,9 +201,20 @@ services:
       CUBEJS_EXTERNAL_DEFAULT: "false"
       CUBEJS_CACHE_AND_QUEUE_DRIVER: memory
       CUBEJS_DB_QUERY_TIMEOUT: 60s
+    # An update cannot change a file with a dollar sign before a brace, so these have an at sign there.
+    entrypoint: ["node", "-e"]
+    command:
+      - |
+        const fs = require("fs");
+        fs.mkdirSync("model", { recursive: true });
+        for (const file of ["cube.js", "model/FeedbackRecords.js"])
+          fs.writeFileSync(file, fs.readFileSync("/source/" + file, "utf8").replaceAll("@{", "$$" + "{"));
+        process.execve(process.execPath, [process.execPath, "/cube/node_modules/@cubejs-backend/server/bin/server"]);
+    tmpfs:
+      - /cube/conf:mode=1777
     volumes:
-      - ./cube/cube.js:/cube/conf/cube.js:ro
-      - ./cube/schema/FeedbackRecords.js:/cube/conf/model/FeedbackRecords.js:ro
+      - ./cube/6.3/cube.js:/source/cube.js:ro
+      - ./cube/6.3/FeedbackRecords.js:/source/model/FeedbackRecords.js:ro
     depends_on:
       formbricks-hub-migrate:
         condition: service_completed_successfully

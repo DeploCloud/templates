@@ -1,8 +1,15 @@
 {
-  "version": "6.2.12",
+  "version": "6.3.2",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Formbricks is offline for several minutes while it updates its database and permissions, and you cannot go back to the old version afterwards, so make a backup first. Accounts that sign in through another service can no longer use a password. If you use the Formbricks API, use an API key and check your scripts after the update.",
+    "it": "Formbricks resta offline per diversi minuti mentre aggiorna database e permessi, e dopo non puoi tornare alla versione vecchia, quindi fai prima un backup. Gli account che accedono con un altro servizio non possono più usare una password. Se usi l'API di Formbricks, usa una chiave API e controlla i tuoi script dopo l'aggiornamento.",
+    "es": "Formbricks estará sin conexión varios minutos mientras actualiza su base de datos y sus permisos, y después no puedes volver a la versión antigua, así que haz antes una copia de seguridad. Las cuentas que entran con otro servicio ya no pueden usar una contraseña. Si usas la API de Formbricks, utiliza una clave de API y revisa tus scripts después de actualizar.",
+    "de": "Formbricks ist mehrere Minuten offline, während es Datenbank und Rechte aktualisiert, und du kannst danach nicht zur alten Version zurück, mach also vorher ein Backup. Konten, die sich über einen anderen Dienst anmelden, können kein Passwort mehr benutzen. Wenn du die API von Formbricks nutzt, verwende einen API-Schlüssel und prüfe deine Skripte nach dem Update.",
+    "fr": "Formbricks reste hors ligne plusieurs minutes pendant la mise à jour de sa base de données et de ses droits, et vous ne pourrez plus revenir à l'ancienne version, faites donc d'abord une sauvegarde. Les comptes qui se connectent avec un autre service ne peuvent plus utiliser de mot de passe. Si vous utilisez l'API de Formbricks, servez-vous d'une clé d'API et vérifiez vos scripts après la mise à jour.",
+    "pt-BR": "O Formbricks fica fora do ar por vários minutos enquanto atualiza o banco de dados e as permissões, e depois não dá para voltar à versão antiga, então faça um backup antes. Contas que entram por outro serviço não podem mais usar senha. Se você usa a API do Formbricks, use uma chave de API e confira seus scripts depois da atualização."
+  },
   "steps": { "before": [], "after": [] }
 }
