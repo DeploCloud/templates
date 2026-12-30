@@ -12,7 +12,7 @@ services:
       - workadventure-icon
 
   workadventure-play:
-    image: thecodingmachine/workadventure-play:v1.35.8@sha256:6950e45274f4fe75daf45b40d941b67442151bfe3c7a212086109d43cc01fa81
+    image: thecodingmachine/workadventure-play:v1.36.1@sha256:d78d773adc6b1b33b6a4adce8ba40ffc536ae79fc57584336c208af2a7167b1f
     restart: unless-stopped
     expose:
       - 3000
@@ -38,7 +38,7 @@ services:
         condition: service_healthy
 
   workadventure-back:
-    image: thecodingmachine/workadventure-back:v1.35.8@sha256:9270e9e9e7534039b56a7bdd6f2e77a32b928bcf32a968f5b99ca6f1ec0441ff
+    image: thecodingmachine/workadventure-back:v1.36.1@sha256:42a65e4e6187ce0d19f6e737934e8969bc1af55b7453eb430a6919d260c1f02a
     restart: unless-stopped
     expose:
       - 8080
@@ -50,6 +50,7 @@ services:
       INTERNAL_MAP_STORAGE_URL: "http://workadventure-map-storage:3000"
       PUBLIC_MAP_STORAGE_URL: "https://${DOMAIN}/map-storage"
       STORE_VARIABLES_FOR_LOCAL_MAPS: "true"
+      GRPC_BIND_HOST: "0.0.0.0"
       ENABLE_MAP_EDITOR: "false"
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8080/ping"]
@@ -62,7 +63,7 @@ services:
         condition: service_healthy
 
   workadventure-map-storage:
-    image: thecodingmachine/workadventure-map-storage:v1.35.8@sha256:14563c57d0118842b6aaae57843e519c6117eca052834fe45dd172c67bdd6353
+    image: thecodingmachine/workadventure-map-storage:v1.36.1@sha256:2310c143bbe2ca427f5d404cea2387ffe504efea9325f6ee076666ab2a319809
     restart: unless-stopped
     expose:
       - 3000
@@ -72,6 +73,7 @@ services:
       MAP_STORAGE_API_TOKEN: "${MAP_STORAGE_API_TOKEN}"
       PUSHER_URL: "https://${DOMAIN}/"
       PATH_PREFIX: "/map-storage"
+      GRPC_BIND_HOST: "0.0.0.0"
       ENTITY_COLLECTION_URLS: "https://${DOMAIN}/collections/FurnitureCollection.json,https://${DOMAIN}/collections/OfficeCollection.json"
       ENABLE_BASIC_AUTHENTICATION: "true"
       AUTHENTICATION_USER: "${MAP_STORAGE_USER}"
