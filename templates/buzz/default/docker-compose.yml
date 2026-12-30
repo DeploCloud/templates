@@ -1,6 +1,6 @@
 services:
   buzz:
-    image: ghcr.io/block/buzz:0.3.0@sha256:84f34c5b801192665b1a05939518d746f25184babf4d6e927d0de7e12e9c5674
+    image: ghcr.io/block/buzz:0.4.0@sha256:ef07b755e0466a39831b45dcec2765efaa7f7345f880ca00f6cd8eef22460730
     restart: unless-stopped
     expose:
       - 3000
