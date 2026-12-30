@@ -1,8 +1,20 @@
 {
-  "version": "3.18.0",
+  "version": "3.19.1",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
-  "steps": { "before": [], "after": [] }
+  "message": {
+    "en": "If your sign-in email address has an accent, such as é, you must now type it with the accent. If you installed plugins from the Leantime store, open Plugins after the update and update them too. If you sign in with OpenID Connect, Leantime no longer asks for its own second code, so turn on two-step sign-in at your provider.",
+    "it": "Se l'indirizzo email con cui accedi ha un accento, per esempio é, ora devi scriverlo con l'accento. Se hai installato plugin dallo store di Leantime, dopo l'aggiornamento apri Plugin e aggiorna anche quelli. Se accedi con OpenID Connect, Leantime non chiede più il suo secondo codice: attiva la verifica in due passaggi presso il tuo provider.",
+    "es": "Si el correo con el que inicias sesión lleva un acento, como é, ahora debes escribirlo con el acento. Si instalaste plugins de la tienda de Leantime, abre Plugins después de la actualización y actualízalos también. Si inicias sesión con OpenID Connect, Leantime ya no pide su propio segundo código: activa la verificación en dos pasos en tu proveedor.",
+    "de": "Wenn deine E-Mail-Adresse für die Anmeldung einen Akzent enthält, zum Beispiel é, musst du sie jetzt mit Akzent eingeben. Wenn du Plugins aus dem Leantime Store installiert hast, öffne nach dem Update die Plugins und aktualisiere sie ebenfalls. Wenn du dich mit OpenID Connect anmeldest, fragt Leantime nicht mehr nach dem eigenen zweiten Code: Schalte die Anmeldung in zwei Schritten bei deinem Anbieter ein.",
+    "fr": "Si l'adresse e-mail avec laquelle vous vous connectez contient un accent, comme é, vous devez maintenant la saisir avec l'accent. Si vous avez installé des plugins depuis la boutique Leantime, ouvrez Plugins après la mise à jour et mettez-les à jour aussi. Si vous vous connectez avec OpenID Connect, Leantime ne demande plus son propre second code : activez la validation en deux étapes chez votre fournisseur.",
+    "pt-BR": "Se o e-mail com que você entra tem acento, como é, agora é preciso digitá-lo com o acento. Se você instalou plugins da loja do Leantime, abra Plugins depois da atualização e atualize-os também. Se você entra com OpenID Connect, o Leantime não pede mais o próprio segundo código: ative a verificação em duas etapas no seu provedor."
+  },
+  "steps": {
+    "before": [],
+    "after": [
+      { "service": "leantime", "command": "cd /var/www/html && php bin/leantime db:migrate", "timeoutSeconds": 900 }
+    ]
+  }
 }
