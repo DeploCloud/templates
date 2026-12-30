@@ -1,6 +1,6 @@
 services:
   shaarli:
-    image: ghcr.io/shaarli/shaarli:v0.16.11@sha256:cbc8595e29a065754e2010c36e7126b1a2f634ec83be3c786602c0783d758e1f
+    image: ghcr.io/shaarli/shaarli:v0.18.0@sha256:190773c9ef8825a823a7e1b82268c74b30174d435b86f6886ba9b23af1648d22
     restart: unless-stopped
     expose:
       - 80
