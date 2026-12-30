@@ -1,6 +1,6 @@
 services:
   campfire:
-    image: ghcr.io/basecamp/once-campfire:1.7.0@sha256:6530c2b1347f9288ab91e911cf8522b1ba6c4f0474a32786ec76692f68f93017
+    image: ghcr.io/basecamp/once-campfire:1.11.0@sha256:f90a6c69e3b7c0bdf178d7f648c684afedb03b5de435ffee6e3621c73d63afb9
     restart: unless-stopped
     # Generate the Web Push key pair once and keep it in the volume.
     command:
