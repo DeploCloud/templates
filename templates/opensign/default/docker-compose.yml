@@ -11,13 +11,13 @@ services:
       - opensign-client
 
   opensign-client:
-    image: opensign/opensign:main@sha256:383082af21be6462a76710a24296cf0955c42a5d9a3e06da4aab24ee210471fe
+    image: opensign/opensign:main@sha256:af9cb6173cdb40cba70f9608be33a032e37973f34996de0ca70777cef659c1dc
     restart: unless-stopped
     expose:
       - 3000
 
   opensign-server:
-    image: opensign/opensignserver:main@sha256:d6d79c624891ef1cb9ecafac95c107eaab2a49d83172bd938c99a6989f9b975b
+    image: opensign/opensignserver:main@sha256:9ea5502a34abf73a1f592f16a6528fe5780ccfe0facbe6569cd60991276a7940
     restart: unless-stopped
     command: ["sh", "/opensign-start.sh"]
     expose:

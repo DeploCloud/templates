@@ -20,6 +20,12 @@ for _ in $(seq 60); do
   parse health -o /dev/null 2>/dev/null && break
   sleep 2
 done
+# It answers before its migrations end, and prints this line when they do.
+for _ in $(seq 60); do
+  docker logs "$3-opensign-server-1" 2>&1 | grep -q '^Command output: ' && migrated=1 && break
+  sleep 2
+done
+[ -n "${migrated:-}" ] || { echo "its migrations do not end" >&2; exit 1; }
 # The app takes only its own signed links, on its own domain.
 fetch() { curl -fsS -m 60 -H "Host: app.example.com" "$url${1#https://app.example.com}"; }
 pdf() {
