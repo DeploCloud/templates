@@ -1,6 +1,6 @@
 services:
   docuseal:
-    image: docuseal/docuseal:3.3.7@sha256:d2e998dd1fbf9c462a1749df38e4b93f03f8bc552865aad6350d01511d450a65
+    image: docuseal/docuseal:3.4.5@sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2
     restart: unless-stopped
     expose:
       - 3000
