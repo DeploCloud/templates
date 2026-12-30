@@ -4,6 +4,8 @@ services:
     restart: unless-stopped
     environment:
       SET_SERVER_NAME: ${SERVER_NAME}
+    # The image declares a volume here, for certificates it does not use.
+    tmpfs: ["/var/log/letsencrypt"]
 
   # Each test moves large amounts of data, so this gate asks for the password first.
   openspeedtest-auth:
