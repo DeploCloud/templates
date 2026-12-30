@@ -1,8 +1,15 @@
 {
-  "version": "1.115.1",
+  "version": "1.116.0",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "Costs can be counted differently for models where you set your own price. When the provider reports what a request cost, LiteLLM now uses that amount instead of your price, and a price you left empty is no longer counted as free. Check your prices and budgets after the update. If a program of yours still uses the old OpenAI Assistants, it stops working, because OpenAI has shut them down.",
+    "it": "I costi possono essere calcolati in modo diverso per i modelli a cui hai dato un prezzo tuo. Quando il fornitore comunica quanto è costata una richiesta, LiteLLM ora usa quella cifra al posto del tuo prezzo, e un prezzo lasciato vuoto non conta più come gratuito. Controlla prezzi e budget dopo l'aggiornamento. Se un tuo programma usa ancora i vecchi Assistants di OpenAI, smette di funzionare, perché OpenAI li ha chiusi.",
+    "es": "Los costes pueden calcularse de otra forma en los modelos a los que pusiste tu propio precio. Cuando el proveedor indica cuánto costó una petición, LiteLLM ahora usa esa cantidad en lugar de tu precio, y un precio que dejaste vacío ya no cuenta como gratis. Revisa tus precios y presupuestos después de la actualización. Si algún programa tuyo aún usa los antiguos Assistants de OpenAI, dejará de funcionar, porque OpenAI los ha cerrado.",
+    "de": "Bei Modellen mit deinem eigenen Preis können die Kosten jetzt anders berechnet werden. Wenn der Anbieter meldet, was eine Anfrage gekostet hat, nimmt LiteLLM nun diesen Betrag statt deines Preises, und ein leer gelassener Preis zählt nicht mehr als kostenlos. Prüfe nach dem Update deine Preise und Budgets. Falls ein Programm von dir noch die alten OpenAI Assistants nutzt, funktioniert es nicht mehr, denn OpenAI hat sie abgeschaltet.",
+    "fr": "Les coûts peuvent être calculés autrement pour les modèles auxquels vous avez donné votre propre prix. Quand le fournisseur indique ce qu'une requête a coûté, LiteLLM utilise maintenant ce montant à la place de votre prix, et un prix laissé vide ne compte plus comme gratuit. Vérifiez vos prix et vos budgets après la mise à jour. Si l'un de vos programmes utilise encore les anciens Assistants d'OpenAI, il cessera de fonctionner, car OpenAI les a fermés.",
+    "pt-BR": "Os custos podem ser calculados de outra forma nos modelos em que você definiu seu próprio preço. Quando o provedor informa quanto custou uma solicitação, o LiteLLM agora usa esse valor no lugar do seu preço, e um preço deixado em branco não conta mais como grátis. Confira seus preços e orçamentos depois da atualização. Se algum programa seu ainda usa os antigos Assistants da OpenAI, ele para de funcionar, porque a OpenAI os encerrou."
+  },
   "steps": { "before": [], "after": [] }
 }
