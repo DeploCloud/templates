@@ -1,6 +1,6 @@
 services:
   audio-cpp:
-    image: ghcr.io/0xshug0/audio.cpp:0.9.8-full-cpu@sha256:f994f0d2a237813c153e3aa3b5d7becd05c0d18b9b868d0b15285356793ada55
+    image: ghcr.io/0xshug0/audio.cpp:0.9.9-full-cpu@sha256:4e64cf9008706f247c22b301520c1e0db3f2d4a8123502f612fb797a0733cce0
     restart: unless-stopped
     stop_grace_period: 30s
     command:
