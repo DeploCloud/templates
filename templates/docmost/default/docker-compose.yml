@@ -1,6 +1,6 @@
 services:
   docmost:
-    image: docmost/docmost:0.96@sha256:b56947fcfd08aab8fae12a377e1792784786adbf8b96e4281f14ef4fc072685a
+    image: docmost/docmost:0.98.2@sha256:a1cb9a3350daeed0929217df75801962f60ad6552f471f03184eb1e5e5a438e5
     restart: unless-stopped
     depends_on:
       db:
