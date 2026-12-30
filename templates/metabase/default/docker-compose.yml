@@ -1,6 +1,6 @@
 services:
   metabase:
-    image: metabase/metabase:v0.64.15@sha256:c4e58a011d3e34c187b8495da907c23d412a095f37f3c6c707f235a0c7eb1713
+    image: metabase/metabase:v0.66.4.1@sha256:e82be28e3c79f87db204c1208f69572bbbe7f280d66ec56927a8548446590338
     restart: unless-stopped
     expose:
       - 3000
