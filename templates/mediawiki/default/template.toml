@@ -35,6 +35,8 @@ $wgCdnServersNoPurge = [ '10.0.0.0/8', '172.16.0.0/12', '192.168.0.0/16' ];
 EOF
 fi
 ln -sf /var/www/data/LocalSettings.php LocalSettings.php
+# Anyone may write to this folder, so Linux refuses Apache a link made by another user.
+chown -h www-data:www-data LocalSettings.php
 # Applies schema changes after an image upgrade; a no-op otherwise.
 # The image ships a composer.lock one patch behind its vendor folder, which the dependency check refuses.
 php maintenance/run.php update --quick --skip-external-dependencies
