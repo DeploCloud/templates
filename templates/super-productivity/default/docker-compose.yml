@@ -1,6 +1,6 @@
 services:
   super-productivity:
-    image: johannesjo/super-productivity:v20.0.0@sha256:99004ec9e1996fd7d266a108cdeedfb73adb507587f53ea32361870dae94a261
+    image: johannesjo/super-productivity:v20.4.0@sha256:8de78030eac0f9be84f0304c0476991cc18ec55a5ac19d02995b74efdb074a17
     restart: unless-stopped
     expose:
       - 80
