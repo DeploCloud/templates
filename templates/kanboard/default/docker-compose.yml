@@ -1,6 +1,6 @@
 services:
   kanboard:
-    image: kanboard/kanboard:v1.2.59@sha256:1918aaf0ef25336b952ac3278298156aee4c82653a3f39570e134aff601c1d48
+    image: kanboard/kanboard:v1.2.60@sha256:b6f8947d588fdb71e2bd7bca22cd9f07ca8b04366265fa20b81ca41b2cd628ce
     restart: unless-stopped
     # Replace the built-in admin/admin password with the generated one, only while it is still admin
     entrypoint:
