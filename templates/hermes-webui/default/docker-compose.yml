@@ -1,6 +1,6 @@
 services:
   hermes-webui:
-    image: ghcr.io/nesquena/hermes-webui:0.52.679@sha256:df3fa2309f76d7ffd861cb7f812d15ce604fb1422fc3c9298bd7488e45eb2499
+    image: ghcr.io/nesquena/hermes-webui:0.52.797@sha256:9a43f2f2d8228cf23c9c4bb7461a51aecfea9ab68978b214445aef67c5db8925
     restart: unless-stopped
     expose:
       - 8787
