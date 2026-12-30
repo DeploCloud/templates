@@ -1,6 +1,6 @@
 services:
   dossier:
-    image: ghcr.io/aientech/dossier:v1.16.0@sha256:fb58521c7ca775b84b0dbabbda7ecac96c5b46d79976147078413f81cf9d66df
+    image: ghcr.io/aientech/dossier:v1.17.0@sha256:ca2f08d5dcb27a4fbd94d7185a2651c784ddb43ec5f012cc9e7c411c2b92f1bd
     restart: unless-stopped
     # DOSSIER_PASSWORD must be an argon2id hash: make it from the generated password on each start.
     command:
