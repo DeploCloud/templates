@@ -1,8 +1,15 @@
 {
-  "version": "0.31.0",
+  "version": "26.11.3",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "You may have to sign in again after this update. If you had changed the longest memo or the largest upload allowed, set those limits again in the settings under Usage limits. Phone apps and scripts that connect to Memos must be updated too, because older ones stop working.",
+    "it": "Dopo questo aggiornamento potresti dover accedere di nuovo. Se avevi cambiato la lunghezza massima dei memo o la dimensione massima dei file, imposta di nuovo quei limiti nelle impostazioni, alla voce dei limiti di utilizzo. Aggiorna anche le app per telefono e gli script collegati a Memos, perché quelli vecchi smettono di funzionare.",
+    "es": "Puede que tengas que iniciar sesión de nuevo después de esta actualización. Si habías cambiado la longitud máxima de las notas o el tamaño máximo de los archivos, vuelve a poner esos límites en los ajustes, en los límites de uso. Actualiza también las apps del móvil y los scripts que se conectan a Memos, porque los antiguos dejan de funcionar.",
+    "de": "Nach diesem Update musst du dich vielleicht neu anmelden. Wenn du die maximale Länge der Memos oder die maximale Größe der Dateien geändert hattest, stelle diese Grenzen in den Einstellungen bei den Nutzungslimits neu ein. Aktualisiere auch Handy-Apps und Skripte, die sich mit Memos verbinden, denn ältere funktionieren nicht mehr.",
+    "fr": "Après cette mise à jour, vous devrez peut-être vous reconnecter. Si vous aviez changé la longueur maximale des mémos ou la taille maximale des fichiers, réglez de nouveau ces limites dans les paramètres, parmi les limites d'utilisation. Mettez aussi à jour les apps de téléphone et les scripts reliés à Memos, car les anciens ne marchent plus.",
+    "pt-BR": "Talvez você precise entrar de novo depois desta atualização. Se você tinha mudado o tamanho máximo dos memos ou dos arquivos, defina esses limites outra vez nas configurações, em limites de uso. Atualize também os apps de celular e os scripts ligados ao Memos, porque os antigos param de funcionar."
+  },
   "steps": { "before": [], "after": [] }
 }
