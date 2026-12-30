@@ -11,8 +11,9 @@ api() {
   shift
   curl -fsS -m 30 -H "Authorization: Bearer ${token:-}" "$url/$path" "$@"
 }
+# Every Bitwarden app sends its version, and from 1.38.0 a login without one is refused.
 login() {
-  token=$(api identity/connect/token --data-urlencode "username=$email" --data-urlencode "password=$hash" \
+  token=$(api identity/connect/token -H "Bitwarden-Client-Version: 2026.10.1" --data-urlencode "username=$email" --data-urlencode "password=$hash" \
     -d grant_type=password -d "scope=api offline_access" -d client_id=web -d deviceType=9 -d deviceName=kept \
     -d deviceIdentifier=2f3c6c1e-7f0b-4f0e-9f57-6f1f5a4f0a01 | jq -re .access_token) || { echo "cannot log in" >&2; exit 1; }
 }
