@@ -13,7 +13,7 @@ services:
       - wealthfolio-auth:/auth
 
   wealthfolio:
-    image: wealthfolio/wealthfolio:3.13.1@sha256:a51bf08440ec3c517b728e4d5a7d9134cc564e1749eec45bd4f0b7f39573336e
+    image: wealthfolio/wealthfolio:3.14.1@sha256:083fc9542e855fa9f9ef67e3c67ab330bdea4ef8ff17e59f43ec722bff9c2530
     restart: unless-stopped
     command:
       - /bin/sh
