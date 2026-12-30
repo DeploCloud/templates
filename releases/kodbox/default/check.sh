@@ -31,6 +31,8 @@ seed)
   api explorer/userShare/edit -d "shareID=$share" -d isLink=1 -d hash=kept-link >/dev/null
   ;;
 verify)
+  # The program lives in the volume: a newer image has to bring its own there.
+  docker exec "$3-kodbox-1" cmp /usr/src/kodbox/config/version.php /var/www/html/config/version.php || { echo "the app still runs its old version" >&2; exit 1; }
   login keeper Kept-by-Deplo-2026
   file=$(api explorer/list/path --data-urlencode "path=$home" | jq -re '.data.fileList[] | select(.name == "kept.txt") | .path') || { echo "the file is gone" >&2; exit 1; }
   curl -fsS -m 60 -A kodbox -b "$work/jar" -G "$url/?explorer/index/fileOut" --data-urlencode "path=$file" | cmp -s - "$work/kept.txt" || { echo "the file lost its content" >&2; exit 1; }

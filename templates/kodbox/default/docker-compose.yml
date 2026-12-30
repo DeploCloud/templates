@@ -1,6 +1,6 @@
 services:
   kodbox:
-    image: kodcloud/kodbox:1.71.04@sha256:a2733efd288f2898977e4917b8acda75715571531090e7bef35eb1cc12219407
+    image: kodcloud/kodbox:1.72.02@sha256:bacc31f2ef4ae78e73d718f68571efea79530974716ea57292685b56332854b0
     restart: unless-stopped
     expose:
       - 80
