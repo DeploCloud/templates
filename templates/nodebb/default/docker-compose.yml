@@ -1,6 +1,6 @@
 services:
   nodebb:
-    image: ghcr.io/nodebb/nodebb:4.17.1@sha256:e028a81f139bf98c8e0d4ac550de3a229e1ba1652bf1c7996da392b82cf0a887
+    image: ghcr.io/nodebb/nodebb:4.17.4@sha256:4596011d8e2ad7126e1636f0372768c51c3a8c0a5564070d1e51e4982e4d502f
     restart: unless-stopped
     expose:
       - 4567
