@@ -1,5 +1,5 @@
 x-openproject: &openproject
-  image: openproject/openproject:18.0.2-slim@sha256:b7c033ec2140c86cb069713729d0f3e8dc4ad343cedde0441621f315a2b2b8d6
+  image: openproject/openproject:18.0.3-slim@sha256:b7c5caeff6ef5f66799a79deaab1f8cbee6d61fa0709ff0c9a59b0582012b385
   restart: unless-stopped
   environment:
     OPENPROJECT_HTTPS: "true"
@@ -50,7 +50,7 @@ services:
         condition: service_healthy
 
   openproject-hocuspocus:
-    image: openproject/hocuspocus:18.0.2@sha256:408d869d65de726100331fdac9307f31e4fed8016dd1d79539d04acce563b644
+    image: openproject/hocuspocus:18.0.3@sha256:6dda833b3f89a1144a16ca1ae3039a56fea125d44f898fa6e7ef460212af394f
     restart: unless-stopped
     expose:
       - 1234
