@@ -23,7 +23,7 @@ x-formbricks-env: &formbricks-env
 
 services:
   formbricks:
-    image: ghcr.io/formbricks/formbricks:6.2.11@sha256:24ea8e800e58845c1a891005234e8caa73be8c6d34796654a246f2de1363c0e4
+    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
     restart: unless-stopped
     expose:
       - 3000
@@ -41,7 +41,7 @@ services:
         condition: service_healthy
 
   formbricks-migrate:
-    image: ghcr.io/formbricks/formbricks:6.2.11@sha256:24ea8e800e58845c1a891005234e8caa73be8c6d34796654a246f2de1363c0e4
+    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
     restart: "no"
     entrypoint: ["sh", "-c"]
     command: ["node /home/nextjs/validate-env.mjs && timeout 300 node packages/database/dist/scripts/apply-migrations.js"]
@@ -51,7 +51,7 @@ services:
         condition: service_healthy
 
   formbricks-authzed-init:
-    image: ghcr.io/formbricks/formbricks:6.2.11@sha256:24ea8e800e58845c1a891005234e8caa73be8c6d34796654a246f2de1363c0e4
+    image: ghcr.io/formbricks/formbricks:6.2.12@sha256:ef5aabf6ebe3c048b1f2633d6f6cd6f07ce900e61836444d1fe38d30e2bee1f5
     restart: "no"
     entrypoint: ["formbricks-authzed"]
     command: ["upgrade", "prepare"]
