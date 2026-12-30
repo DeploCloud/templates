@@ -1,6 +1,6 @@
 services:
   ghost:
-    image: ghost:6.84.2-alpine@sha256:9ee4a35ad3f199c3eadbf177d2c4bf377833020541aa2831eba46ca5d5b63382
+    image: ghost:6.85.2-alpine@sha256:34646fdc9991ab58ad74b0713bb9c1222d0af35fb656fe138a664658799a8fb1
     restart: unless-stopped
     expose:
       - 2368
