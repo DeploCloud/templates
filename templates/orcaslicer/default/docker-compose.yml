@@ -1,6 +1,6 @@
 services:
   orcaslicer:
-    image: lscr.io/linuxserver/orcaslicer:v2.5.4-ls58@sha256:821f45f74cf206f654c7cc816cbc1b088b7bb45d95c6c1aec78aa024f5efb2fb
+    image: lscr.io/linuxserver/orcaslicer:v2.5.5-ls62@sha256:85b8e12bc4ee89e4a6bf39dfb6f336586e9a9f06eb1bfddc22d907cc9ed47066
     restart: unless-stopped
     expose:
       - 3000
