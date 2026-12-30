@@ -1,6 +1,6 @@
 services:
   speakr:
-    image: learnedmachine/speakr:0.12.7-lite@sha256:b011fef193f5a90cf2074c02a2c11da95d4c2595f87e03d1babd934733ced3d3
+    image: learnedmachine/speakr:0.12.20-lite@sha256:c66c6d1bf100d2f77531110fd04c822cee7b50c283b411583a9d308d75aa480e
     restart: unless-stopped
     expose:
       - 8899
