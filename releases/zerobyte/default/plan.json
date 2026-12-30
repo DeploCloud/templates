@@ -1,8 +1,15 @@
 {
-  "version": "0.46.0",
+  "version": "0.47.1",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "If Zerobyte backs up other machines, their backups stop until you update the Zerobyte agent on each of them. After this update, open Settings, Organization, Machines and update every machine that says \"Update required\". If you only back up this server, there is nothing to do.",
+    "it": "Se Zerobyte fa il backup di altre macchine, i loro backup si fermano finché non aggiorni l'agente Zerobyte su ognuna. Dopo questo aggiornamento apri Settings, Organization, Machines e aggiorna ogni macchina con scritto \"Update required\". Se fai il backup solo di questo server, non devi fare nulla.",
+    "es": "Si Zerobyte hace copias de otras máquinas, esas copias se detienen hasta que actualices el agente de Zerobyte en cada una. Después de esta actualización, abre Settings, Organization, Machines y actualiza cada máquina que diga \"Update required\". Si solo haces copias de este servidor, no tienes que hacer nada.",
+    "de": "Wenn Zerobyte andere Rechner sichert, stoppen deren Backups, bis du den Zerobyte-Agenten auf jedem davon aktualisierst. Öffne nach diesem Update Settings, Organization, Machines und aktualisiere jeden Rechner mit dem Hinweis \"Update required\". Wenn du nur diesen Server sicherst, musst du nichts tun.",
+    "fr": "Si Zerobyte sauvegarde d'autres machines, leurs sauvegardes s'arrêtent jusqu'à ce que vous mettiez à jour l'agent Zerobyte sur chacune. Après cette mise à jour, ouvrez Settings, Organization, Machines et mettez à jour chaque machine marquée \"Update required\". Si vous ne sauvegardez que ce serveur, vous n'avez rien à faire.",
+    "pt-BR": "Se o Zerobyte faz backup de outras máquinas, esses backups param até você atualizar o agente do Zerobyte em cada uma. Depois desta atualização, abra Settings, Organization, Machines e atualize cada máquina com o aviso \"Update required\". Se você só faz backup deste servidor, não precisa fazer nada."
+  },
   "steps": { "before": [], "after": [] }
 }
