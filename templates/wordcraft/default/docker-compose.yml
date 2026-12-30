@@ -10,11 +10,11 @@ services:
       - -c
       - |
         set -e
-        v=0.21.0
+        v=0.22.0
         if [ "$$(cat /usr/share/nginx/.wordcraft-version 2>/dev/null)" != "$$v" ]; then
           cd /tmp
           curl -fsSL -o web.zip "https://github.com/storytold/wordcraft/releases/download/v$$v/wordcraft-web-$$v.zip"
-          echo "56bb1f196094694004d5439115df44375d40f852d810f1506e2b443fa4451b3f  web.zip" | sha256sum -c -
+          echo "ea3eeb3b4239964de05b27264e46fe0b2722f68b3bcffb3a2e7425ce5f416b40  web.zip" | sha256sum -c -
           rm -rf "wordcraft-web-$$v" && unzip -q web.zip && rm web.zip
           rm -rf /usr/share/nginx/html && mv "wordcraft-web-$$v" /usr/share/nginx/html
           echo "$$v" > /usr/share/nginx/.wordcraft-version
