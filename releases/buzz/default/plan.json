@@ -1,18 +1,18 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "minDeplo": "1.0.0-rc.12",
   "auto": false,
   "security": false,
   "message": {
-    "en": "This big update changes the whole Buzz database and you cannot go back to the old version afterwards, so make a backup first. Buzz is offline for a few minutes meanwhile. If your community has bans or reports that belong to no channel, the update stops before it changes anything and you keep the version you have.",
-    "it": "Questo grande aggiornamento cambia tutto il database di Buzz e dopo non puoi tornare alla versione vecchia, quindi fai prima un backup. Nel frattempo Buzz resta offline per qualche minuto. Se la tua comunità ha ban o segnalazioni che non appartengono a nessun canale, l'aggiornamento si ferma prima di cambiare qualcosa e tieni la versione che hai.",
-    "es": "Esta gran actualización cambia toda la base de datos de Buzz y después no puedes volver a la versión antigua, así que haz antes una copia de seguridad. Mientras tanto, Buzz estará sin conexión unos minutos. Si tu comunidad tiene expulsiones o denuncias que no pertenecen a ningún canal, la actualización se detiene antes de cambiar nada y conservas la versión que tienes.",
-    "de": "Dieses große Update ändert die ganze Buzz-Datenbank und du kannst danach nicht zur alten Version zurück, mach also vorher ein Backup. Buzz ist währenddessen einige Minuten offline. Wenn deine Community Sperren oder Meldungen hat, die zu keinem Kanal gehören, bricht das Update ab, bevor es etwas ändert, und du behältst deine jetzige Version.",
-    "fr": "Cette grande mise à jour modifie toute la base de données de Buzz et vous ne pourrez plus revenir à l'ancienne version, faites donc d'abord une sauvegarde. Buzz reste hors ligne quelques minutes pendant ce temps. Si votre communauté a des bannissements ou des signalements qui ne sont liés à aucun canal, la mise à jour s'arrête avant de changer quoi que ce soit et vous gardez votre version actuelle.",
-    "pt-BR": "Esta grande atualização muda todo o banco de dados do Buzz e depois não dá para voltar à versão antiga, então faça um backup antes. O Buzz fica fora do ar por alguns minutos enquanto isso. Se a sua comunidade tem banimentos ou denúncias que não pertencem a nenhum canal, a atualização para antes de mudar qualquer coisa e você mantém a versão que tem."
+    "en": "Make a backup before you update, because you may not be able to go back to the old version afterwards. Buzz is offline for a few minutes meanwhile. From now on, when an agent creates a channel, the person who owns the agent also becomes an owner of that channel.",
+    "it": "Fai un backup prima di aggiornare, perché dopo potresti non riuscire a tornare alla versione vecchia. Nel frattempo Buzz resta offline per qualche minuto. Da ora in poi, quando un agente crea un canale, anche la persona a cui appartiene l'agente diventa proprietaria di quel canale.",
+    "es": "Haz una copia de seguridad antes de actualizar, porque después quizá no puedas volver a la versión antigua. Mientras tanto, Buzz estará sin conexión unos minutos. A partir de ahora, cuando un agente crea un canal, la persona dueña del agente también pasa a ser propietaria de ese canal.",
+    "de": "Mach vor dem Update ein Backup, denn danach kannst du vielleicht nicht mehr zur alten Version zurück. Buzz ist währenddessen einige Minuten offline. Wenn ein Agent einen Kanal erstellt, wird ab jetzt auch die Person, der der Agent gehört, Besitzer dieses Kanals.",
+    "fr": "Faites une sauvegarde avant la mise à jour, car vous ne pourrez peut-être plus revenir à l'ancienne version. Buzz reste hors ligne quelques minutes pendant ce temps. Désormais, quand un agent crée un canal, la personne à qui appartient l'agent devient aussi propriétaire de ce canal.",
+    "pt-BR": "Faça um backup antes de atualizar, porque depois talvez não dê para voltar à versão antiga. O Buzz fica fora do ar por alguns minutos enquanto isso. A partir de agora, quando um agente cria um canal, a pessoa dona do agente também passa a ser proprietária desse canal."
   },
   "steps": {
-    "before": [{"service": "buzz-db", "command": "test \"$(psql -U buzz -d buzz -Atc 'SELECT (SELECT count(*) FROM moderation_reports WHERE channel_id IS NULL) + (SELECT count(*) FROM moderation_actions WHERE channel_id IS NULL)')\" = 0 || { echo 'There are bans or reports that belong to no channel, and Buzz 0.4.0 cannot start with them. Nothing was changed.' >&2; exit 1; }", "timeoutSeconds": 300}],
+    "before": [{"service": "buzz-db", "command": "test \"$(psql -U buzz -d buzz -Atc 'SELECT (SELECT count(*) FROM moderation_reports WHERE channel_id IS NULL) + (SELECT count(*) FROM moderation_actions WHERE channel_id IS NULL)')\" = 0 || { echo 'There are bans or reports that belong to no channel, and the new version cannot start with them. Nothing was changed.' >&2; exit 1; }", "timeoutSeconds": 300}],
     "after": []
   }
 }
