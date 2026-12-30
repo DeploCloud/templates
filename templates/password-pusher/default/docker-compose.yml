@@ -1,6 +1,6 @@
 services:
   password-pusher:
-    image: pglombardo/pwpush:2.20.3@sha256:cb4b56d22f8c09c3bcf4ad2550646b4a01191f7c71e37851d2dd88c4a7f3fe8a
+    image: pglombardo/pwpush:2.21.0@sha256:e20b99e5682bb9937fb1a3211942c7ad73f467ae0ac16ac3e44f18e654ab3e62
     restart: unless-stopped
     expose:
       - 5100
