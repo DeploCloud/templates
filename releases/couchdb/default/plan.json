@@ -1,8 +1,15 @@
 {
-  "version": "3.5.3",
+  "version": "3.5.4",
   "minDeplo": "1.0.0-rc.12",
-  "auto": true,
+  "auto": false,
   "security": false,
-  "message": null,
+  "message": {
+    "en": "CouchDB 3.5.4 is stricter with two old features. Only the administrator can now start a one-time copy between databases, and both databases must be given with their full web address. Address rewriting is switched off. If your apps use either of them, check them after the update.",
+    "it": "CouchDB 3.5.4 è più severo con due vecchie funzioni. Ora solo l'amministratore può avviare una copia una tantum tra database, e di entrambi va indicato l'indirizzo web completo. La riscrittura degli indirizzi è disattivata. Se le tue app usano una di queste funzioni, controllale dopo l'aggiornamento.",
+    "es": "CouchDB 3.5.4 es más estricto con dos funciones antiguas. Ahora solo el administrador puede iniciar una copia puntual entre bases de datos, y hay que indicar la dirección web completa de ambas. La reescritura de direcciones está desactivada. Si tus aplicaciones usan alguna de ellas, revísalas después de actualizar.",
+    "de": "CouchDB 3.5.4 ist bei zwei alten Funktionen strenger. Nur noch der Administrator kann eine einmalige Kopie zwischen Datenbanken starten, und für beide muss die vollständige Webadresse angegeben werden. Das Umschreiben von Adressen ist abgeschaltet. Wenn deine Apps eine dieser Funktionen nutzen, prüfe sie nach dem Update.",
+    "fr": "CouchDB 3.5.4 est plus strict avec deux anciennes fonctions. Seul l'administrateur peut désormais lancer une copie ponctuelle entre bases de données, et il faut donner l'adresse web complète des deux. La réécriture d'adresses est désactivée. Si vos applications utilisent l'une d'elles, vérifiez-les après la mise à jour.",
+    "pt-BR": "O CouchDB 3.5.4 é mais rigoroso com duas funções antigas. Agora só o administrador pode iniciar uma cópia única entre bancos de dados, e é preciso informar o endereço web completo dos dois. A reescrita de endereços fica desligada. Se seus aplicativos usam alguma delas, confira-os depois da atualização."
+  },
   "steps": { "before": [], "after": [] }
 }
