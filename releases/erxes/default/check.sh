@@ -43,5 +43,13 @@ verify)
   picture=$(ask '{ customers(searchValue: "kept@example.com") { list { firstName avatar } } }' | jq -re '.customers.list[] | select(.firstName == "Kept customer") | .avatar') || { echo "the customer is gone" >&2; exit 1; }
   [ "$(web read-file -G --data-urlencode "key=${picture##*key=}" | base64 -w 0)" = "$png" ] || { echo "the picture is gone: $picture" >&2; exit 1; }
   ask '{ deals { list { name description } } }' | jq -e 'any(.deals.list[]; .name == "Kept deal" and .description == "Kept text")' >/dev/null || { echo "the deal is gone" >&2; exit 1; }
+  # Browsers load each plugin's interface by version: it must be the one of the running servers.
+  version=$(docker inspect -f '{{.Config.Image}}' "$3-gateway-1" | sed 's/@.*//; s/.*://')
+  for _ in $(seq 30); do
+    web get-frontend-plugins >"$work/plugins" && jq -e --arg version "/$version/" 'length > 0 and all(.[]; .entry | contains($version))' "$work/plugins" >/dev/null && exit 0
+    sleep 2
+  done
+  echo "the interface is not version $version: $(cat "$work/plugins")" >&2
+  exit 1
   ;;
 esac

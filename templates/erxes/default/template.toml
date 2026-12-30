@@ -10,7 +10,7 @@ port = 80
 host = "${domain}"
 
 [config.env]
-ERXES_VERSION = "3.4.25"
+ERXES_VERSION = "3.4.35"
 ERXES_URL = "https://${domain}"
 ENABLED_PLUGINS = "frontline,sales,operation"
 JWT_TOKEN_SECRET = "${jwt_secret}"

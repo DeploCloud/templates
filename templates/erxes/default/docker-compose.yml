@@ -1,7 +1,8 @@
 x-erxes-env: &erxes-env
   NODE_ENV: production
   VERSION: os
-  RELEASE_VERSION: ${ERXES_VERSION}
+  # The interface of the plugins loads by this version, so it moves with the images.
+  RELEASE_VERSION: "3.4.35"
   MONGO_URL: mongodb://erxes-mongo:27017/erxes?replicaSet=rs0
   REDIS_HOST: erxes-redis
   REDIS_PORT: "6379"
@@ -31,7 +32,7 @@ services:
         condition: service_healthy
 
   core-ui:
-    image: erxes/erxes-next-ui:3.4.25@sha256:4dea493c1520db4b5038753e5b04112a8bc8c5a0f0b764f35cc198afcf8b52e1
+    image: erxes/erxes-next-ui:3.4.35@sha256:912fe985ef5d78bf9d1b7c3cca99054b86871bf818f7aff4b6e198f603c9ae5c
     restart: unless-stopped
     expose:
       - 80
@@ -44,7 +45,7 @@ services:
       retries: 30
 
   gateway:
-    image: erxes/erxes-next-gateway:3.4.25@sha256:b0e4f847f965366adcade2132a6c1d44526706b2cf8e2d88533042d726fe7e33
+    image: erxes/erxes-next-gateway:3.4.35@sha256:ca6791daa1c6cba7edb7ac6d76e863be425fe93ecc2a647949bfcd43b62fb6ab
     restart: unless-stopped
     expose:
       - 4000
@@ -63,7 +64,7 @@ services:
 
   # service names are fixed: plugins register as http://plugin-<name>-api:<port>
   plugin-core-api:
-    image: erxes/erxes-next-core-api:3.4.25@sha256:7029a8292c5a30f018df092ff16f489aaffa177bac38d6a91ddb803b707a4747
+    image: erxes/erxes-next-core-api:3.4.35@sha256:b037230a96e9c780c540b4c387f6c783503e7317978d1b61de6767bef198c619
     restart: unless-stopped
     expose:
       - 3300
@@ -80,7 +81,7 @@ services:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3300/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 
   logs-service:
-    image: erxes/erxes-next-logs:3.4.25@sha256:0ea61b67b095c4fed150f60677a936e3b2dcd7ca612d77422cc8b3c402e56a61
+    image: erxes/erxes-next-logs:3.4.35@sha256:05e095f2427d221a6d1773e473c0fcaa0e7ab8be75c3bf6c7fd88c6535b5f661
     restart: unless-stopped
     expose:
       - 3301
@@ -91,7 +92,7 @@ services:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3301/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 
   automations-service:
-    image: erxes/erxes-next-automations:3.4.25@sha256:03258ecfb6ebcb79a4dccb388b91c4f6f3dd5d6d83261ce5cb584977caace1a3
+    image: erxes/erxes-next-automations:3.4.35@sha256:2ea4a8dd191f14b28adb18d7e6921c4b7a82bb398724e9c53816999a4d10e51c
     restart: unless-stopped
     expose:
       - 3302
@@ -102,7 +103,7 @@ services:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3302/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 
   plugin-frontline-api:
-    image: erxes/erxes-next-frontline_api:3.4.25@sha256:d0da465404665a4a28fcac4fe0861d221c9e5d4fcefc249ac8a5a177e60be77e
+    image: erxes/erxes-next-frontline_api:3.4.35@sha256:e35752aad6bac1fa97f10b65a1fb872660e200dba941aec67180968bba8930c4
     restart: unless-stopped
     expose:
       - 3304
@@ -113,7 +114,7 @@ services:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3304/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 
   plugin-sales-api:
-    image: erxes/erxes-next-sales_api:3.4.25@sha256:0f954a6cf4b6240ed5eb8bd2b70720e29f3203cd5a6f944fb1080881c690e18f
+    image: erxes/erxes-next-sales_api:3.4.35@sha256:faa4733456f8952de57caada950d2d30b1bbf02e1ec39fc0c3b3bd8b66cc6ccc
     restart: unless-stopped
     expose:
       - 3305
@@ -124,7 +125,7 @@ services:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3305/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 
   plugin-operation-api:
-    image: erxes/erxes-next-operation_api:3.4.25@sha256:d35469af6ef9f9d072818c22deb6c7ffeed08d6e46384a3a88bed7ca319caad7
+    image: erxes/erxes-next-operation_api:3.4.35@sha256:ea8870f2d39ca45e88d385b3bfb9b3413a380ed495c8bcc5bf98f21460abc1af
     restart: unless-stopped
     expose:
       - 3307
