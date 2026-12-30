@@ -1,6 +1,6 @@
 services:
   checkmate:
-    image: ghcr.io/bluewave-labs/checkmate:4.3.0@sha256:09349a32ea312bd542492f1b2b57706dd6186644bbbc7d62cd7366328b64086b
+    image: ghcr.io/bluewave-labs/checkmate:4.4.0@sha256:de55a2836efb55879c3011e1d6e8a28f14c43615b8d0cf72f8a3bb1fa685e198
     restart: unless-stopped
     expose:
       - 52345
