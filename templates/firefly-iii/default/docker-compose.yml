@@ -1,6 +1,6 @@
 services:
   firefly-app:
-    image: fireflyiii/core:version-6.7.9@sha256:4409f9f0f87378ba95d40811352f4f49338d276bb638c1e6d18a5579f332fbe8
+    image: fireflyiii/core:version-6.7.24@sha256:872d7a85ec354a008f386806865b89614ec3b9fb06563374be42f3c7ff12bd0c
     restart: unless-stopped
     expose:
       - 8080
