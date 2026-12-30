@@ -1,6 +1,6 @@
 services:
   wetty:
-    image: wettyoss/wetty:5.1.0@sha256:0644478f1b673266794879ed77a463a4e716a095708e2c5d421b925404fae8cd
+    image: wettyoss/wetty:5.1.1@sha256:5aba8de44f8a880c39352d1094af046fb035bf0a8fbcbe09b1cd080f6e69cc88
     restart: unless-stopped
     expose:
       - 3000
