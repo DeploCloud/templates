@@ -1,6 +1,6 @@
 services:
   pghero:
-    image: ankane/pghero:v4.1.0@sha256:4a935c92b4ba08ffd8707d6926e5c635a97e72b5d952003217bfeb53e5f6808a
+    image: ankane/pghero:v4.1.1@sha256:18543dc092ea48d64c969e95bdb592ba6896545327ca442a989a09f407730e30
     restart: unless-stopped
     expose:
       - 8080
