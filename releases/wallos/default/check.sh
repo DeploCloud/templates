@@ -1,5 +1,5 @@
 #!/bin/sh
-# An account, a subscription with its logo and note, and the token of a notification bot, through the app's own pages.
+# An account, a subscription with its logo and note, the token of a notification bot and the key of an AI provider, through the app's own pages.
 set -eu
 url=$2
 work=$(mktemp -d)
@@ -32,6 +32,9 @@ open(sys.argv[1], "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(
     -F notify_days_before=0 -F replacement_subscription_id=0 -F "logo=@$work/kept.png;type=image/png" | jq -e '.status == "Success" and (has("logo_warning") | not)' >/dev/null
   web endpoints/notifications/savetelegramnotifications.php -H "X-CSRF-Token: $csrf" -H "Content-Type: application/json" --data '{"enabled": 0, "bot_token": "kept-secret", "chat_id": "2026"}' |
     jq -e .success >/dev/null
+  # Version 5 takes one provider, version 6 a list.
+  web endpoints/ai/save_settings.php -H "X-CSRF-Token: $csrf" -H "Content-Type: application/json" --data '{"ai_enabled": false, "ai_type": "chatgpt", "api_key": "kept-ai-key", "model": "kept-model",
+    "active_provider": 0, "providers": [{"ai_type": "chatgpt", "api_key": "kept-ai-key", "model": "kept-model"}]}' | jq -e .success >/dev/null
   ;;
 verify)
   login
@@ -41,5 +44,6 @@ verify)
   python3 -c 'import sys
 sys.exit(open(sys.argv[1], "rb").read(8) != b"\x89PNG\r\n\x1a\n")' "$work/logo" || { echo "its logo is gone" >&2; exit 1; }
   web settings.php | grep -A 2 'id="telegrambottoken"' | grep -q 'value="kept-secret"' || { echo "the bot token is gone" >&2; exit 1; }
+  web settings.php | grep -q 'value="kept-ai-key"' || { echo "the AI key is gone" >&2; exit 1; }
   ;;
 esac

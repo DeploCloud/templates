@@ -1,6 +1,6 @@
 services:
   wallos:
-    image: bellamy/wallos:5.11.2@sha256:de82c41215a761d33a38a3672526b3ce47d0fe7acb84f5c2a4cb2342c710cf4c
+    image: bellamy/wallos:6.2.1@sha256:4a1307d062877f39b741844dcd9b2ea33aaf7a9abf33590ecc0c72a186377225
     restart: unless-stopped
     expose:
       - 80
