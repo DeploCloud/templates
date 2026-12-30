@@ -210,6 +210,7 @@ To publish a new version of a managed app:
    `node tools/store-release/cli.mjs upgrade-test` (Node 24 and Docker). The test
    installs the last release, fills it with data through `check.sh`, updates it and
    looks for the data again, then does the same with the copy taken before the update.
+   It also installs the new version from nothing, as a new user does.
 4. Push to `main`. The **Store release** workflow repeats the test and waits: a
    maintainer approves it, and the signed release is published. A push made while a
    run waits is built after that run ends. GitHub keeps only the newest run in the queue:

@@ -1,4 +1,4 @@
-// Proves that an update keeps the data, and that the copy taken before it still works.
+// Proves that an update keeps the data, that the copy taken before it still works, and that the new version installs from nothing.
 import { execFile, spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
@@ -290,7 +290,12 @@ export async function testBuilt(directories, root = ROOT) {
     const added = new Set([directory, ...(previous ? [previous] : [])].flatMap(images).filter((image) => !pulled(image)));
     try {
       const checks = join(home, "check.sh");
-      await upgradeTest(directory, previous, checks, await typed(root, `${template}/${variant}`, checks));
+      const env = await typed(root, `${template}/${variant}`, checks);
+      await upgradeTest(directory, previous, checks, env);
+      if (previous)
+        await upgradeTest(directory, null, checks, env).catch((error) => {
+          throw new Error(`installed from nothing: ${error.message}`);
+        });
       console.log(`  passed in ${Math.round((Date.now() - started) / 1000)} s`);
     } catch (error) {
       console.log("  failed");

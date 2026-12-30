@@ -61,6 +61,11 @@ describe("upgrade test", { concurrency: true }, () => {
   test("fails when the copy misses data the app keeps outside its volumes", (t) =>
     assert.rejects(update(t, "fixture-outside", [web("data:/data"), `${web("data:/data")}# new\n`], note()), /verify http:\S+ managedtest-\S+-back exited with 1/));
 
+  test("fails when the new version only starts on the data of the old one", (t) => {
+    const next = web("data:/www").replace("mkdir -p", "[ -f /www/index.html ] || exit 1; mkdir -p");
+    return assert.rejects(update(t, "fixture-fresh", [web("data:/www"), next], note()), /installed from nothing: web exited with 1/);
+  });
+
   test("fails when verify proves nothing", async (t) => {
     const repo = repository(t);
     repo.template("fixture-blind/default", web("data:/www"), CONFIG, plan(), "exit 0\n");
