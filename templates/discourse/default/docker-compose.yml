@@ -13,7 +13,7 @@ x-discourse-env: &discourse-env
 
 services:
   discourse-app:
-    image: discourse/discourse:2026.7.7@sha256:1e66e3e449c099b4fdd5c042fa258ae2eb7dcd0bddb90c6a55ffdf890210320b
+    image: discourse/discourse:2026.7.8@sha256:c6ceca5027aee1ca2ad8b0abb4183d105feb1e9f4fd430ff3c99cf1442384189
     restart: unless-stopped
     environment:
       <<: *discourse-env
@@ -32,7 +32,7 @@ services:
 
   # Migrates the database and creates the first administrator; safe to rerun.
   discourse-init:
-    image: discourse/discourse:2026.7.7@sha256:1e66e3e449c099b4fdd5c042fa258ae2eb7dcd0bddb90c6a55ffdf890210320b
+    image: discourse/discourse:2026.7.8@sha256:c6ceca5027aee1ca2ad8b0abb4183d105feb1e9f4fd430ff3c99cf1442384189
     restart: "no"
     environment:
       <<: *discourse-env
