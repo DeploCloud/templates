@@ -18,10 +18,13 @@ login() {
   ask user.getAll >/dev/null || { echo "cannot log in" >&2; exit 1; }
 }
 stand_in() {
-  docker exec -d "$3-homarr-1" timeout 60 node -e 'require("http").createServer((ask, answer) => {
+  # Newer versions send the key through a socket too.
+  docker exec -d -w /app "$3-homarr-1" timeout 60 node -e 'require("http").createServer((ask, answer) => {
     answer.statusCode = ask.headers.authorization === "Bearer kept-secret" ? 200 : 401;
     answer.end("{}");
-  }).listen(9999, "127.0.0.1")'
+  }).on("upgrade", (...ask) => new (require("ws").WebSocketServer)({ noServer: true }).handleUpgrade(...ask, (socket) => {
+    socket.on("message", (data) => socket.send(JSON.stringify({ type: JSON.parse(data).access_token === "kept-secret" ? "auth_ok" : "auth_invalid" })));
+  })).listen(9999, "127.0.0.1")'
   sleep 2
 }
 touch "$work/jar"
