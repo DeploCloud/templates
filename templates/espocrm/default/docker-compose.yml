@@ -1,6 +1,6 @@
 services:
   espocrm:
-    image: espocrm/espocrm:10.1.7@sha256:cd19c890e9792ccccbd9e8d48222c5d9613d5ded0531e7859e6460a325f18df0
+    image: espocrm/espocrm:10.1.11@sha256:5c4614b0e6dad3e38a9967beba64e374b387281539ede5d6b80009cb01a4f27c
     restart: unless-stopped
     expose:
       - 80
@@ -28,7 +28,7 @@ services:
         condition: service_healthy
 
   espocrm-daemon:
-    image: espocrm/espocrm:10.1.7@sha256:cd19c890e9792ccccbd9e8d48222c5d9613d5ded0531e7859e6460a325f18df0
+    image: espocrm/espocrm:10.1.11@sha256:5c4614b0e6dad3e38a9967beba64e374b387281539ede5d6b80009cb01a4f27c
     restart: unless-stopped
     entrypoint: docker-daemon.sh
     volumes:
@@ -46,7 +46,7 @@ services:
         condition: service_healthy
 
   espocrm-websocket:
-    image: espocrm/espocrm:10.1.7@sha256:cd19c890e9792ccccbd9e8d48222c5d9613d5ded0531e7859e6460a325f18df0
+    image: espocrm/espocrm:10.1.11@sha256:5c4614b0e6dad3e38a9967beba64e374b387281539ede5d6b80009cb01a4f27c
     restart: unless-stopped
     entrypoint: docker-websocket.sh
     expose:
