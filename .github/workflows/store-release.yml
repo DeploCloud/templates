@@ -151,10 +151,14 @@ jobs:
           gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          signed=$(cd "$RUNNER_TEMP/built" && printf '%s\n' */* | jq -R . | jq -s .)
           for _ in 1 2 3 4 5; do
             git fetch --depth 1 origin main
             git checkout --force --detach FETCH_HEAD
             cp -R "$RUNNER_TEMP/built/." releases/
+            # An app with a release leaves the list of those shown without one.
+            jq --argjson signed "$signed" '. - $signed' releases/unsigned.json > "$RUNNER_TEMP/unsigned.json"
+            cp "$RUNNER_TEMP/unsigned.json" releases/unsigned.json
             git add releases
             git commit -m "chore(releases): publish signed releases"
             git push origin HEAD:main && exit 0

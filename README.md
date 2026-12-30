@@ -184,8 +184,8 @@ signed release in `releases/<template>/<variant>/<n>/`, which never changes once
 published. A new variant is in the Store only once its first release is signed.
 
 The few apps that cannot be managed are listed in `releases/unsigned.json`, as
-`<template>/<variant>`: the Store shows them without a release. When one of them gets
-its first release, remove its line. `check` refuses a variant with neither a
+`<template>/<variant>`: the Store shows them without a release. Publishing its first
+release removes its line. `check` refuses a variant with neither a
 `plan.json` nor a line, a line that is no longer needed, and a `name` in `meta.json` that
 does not give the name of its folder, because the app's address in the Store comes from it.
 
