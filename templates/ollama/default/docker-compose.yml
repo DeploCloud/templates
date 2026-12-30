@@ -16,7 +16,7 @@ services:
         condition: service_healthy
 
   ollama:
-    image: ollama/ollama:0.40.9@sha256:5c6707fcf2e1a30cffe2ecb7e315584fc87747c389327e4bc711c4959aa1eecc
+    image: ollama/ollama:0.40.26@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5
     restart: unless-stopped
     # Downloads the starter model once, so the chat works on first visit.
     entrypoint: ["/bin/sh", "-c"]
