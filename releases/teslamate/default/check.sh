@@ -11,7 +11,15 @@ web() {
   shift
   curl -fsS -m 30 -u "$user" -b "$jar" -c "$jar" -H "Content-Type: application/json" "$url/$path" "$@"
 }
-charts() { jq -n --arg password "$password" '{user: "admin", password: $password}' | web grafana/login --data @- >/dev/null || { echo "cannot log in to the charts" >&2; exit 1; }; }
+charts() {
+  # The charts start after the app.
+  for _ in $(seq 60); do
+    jq -n --arg password "$password" '{user: "admin", password: $password}' | web grafana/login --data @- >/dev/null 2>&1 && return
+    sleep 2
+  done
+  echo "cannot log in to the charts" >&2
+  exit 1
+}
 # The app's pages are alive: they send their forms through a socket.
 form() {
   node - "$url" "$user" "$@" <<'JS'
