@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.0 (Hermes Agent 0.23.6)",
   "minDeplo": "1.0.0-rc.12",
   "auto": true,
   "security": false,
