@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "adminer",
+  "variant": "default",
+  "release": 2,
+  "version": "6.3.4",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.455Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:d377c19696f38f24ebc74e01718e008f676c55e822bf6f7efad8742d2a2ec3b0",
+    "template.toml": "sha256:c53bfec76c03026035ce11575af8f2aa47d8cb0afd2d788933489bad4f698cd7"
+  }
+}

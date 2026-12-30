@@ -1,11 +1,6 @@
 [
   "cloakbrowser/default",
-  "effectcraft/default",
-  "filmcraft/default",
-  "lightcraft/default",
   "llama-swap/default",
-  "openspeedtest/default",
-  "pdfcraft/default",
   "redlib/default",
   "thingsboard/default",
   "versity-gateway/default"

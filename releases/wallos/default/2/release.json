@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "wallos",
+  "variant": "default",
+  "release": 2,
+  "version": "6.2.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.481Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Wallos moves to version 6. Your subscriptions, logos and settings stay as they are, but you may have to sign in again. If a calendar app shows your payments, replace its link with the new one from the Wallos calendar page: the old link still works, but it also lets anyone who has it change your data.",
+    "it": "Wallos passa alla versione 6. Abbonamenti, loghi e impostazioni restano come sono, ma potresti dover accedere di nuovo. Se un'app di calendario mostra i tuoi pagamenti, sostituisci il suo link con quello nuovo della pagina del calendario di Wallos: il vecchio link funziona ancora, ma permette a chiunque lo abbia di modificare i tuoi dati.",
+    "es": "Wallos pasa a la versión 6. Tus suscripciones, logotipos y ajustes se quedan como están, pero quizá tengas que iniciar sesión de nuevo. Si una app de calendario muestra tus pagos, cambia su enlace por el nuevo de la página del calendario de Wallos: el antiguo sigue funcionando, pero permite a cualquiera que lo tenga modificar tus datos.",
+    "de": "Wallos wechselt zu Version 6. Deine Abos, Logos und Einstellungen bleiben, wie sie sind, aber vielleicht musst du dich neu anmelden. Wenn eine Kalender-App deine Zahlungen anzeigt, ersetze ihren Link durch den neuen von der Kalenderseite in Wallos: Der alte Link funktioniert weiter, aber jeder, der ihn hat, kann damit auch deine Daten ändern.",
+    "fr": "Wallos passe à la version 6. Vos abonnements, logos et réglages restent tels quels, mais vous devrez peut-être vous reconnecter. Si une application de calendrier affiche vos paiements, remplacez son lien par le nouveau, sur la page du calendrier de Wallos : l'ancien fonctionne encore, mais il permet à toute personne qui le possède de modifier vos données.",
+    "pt-BR": "O Wallos passa para a versão 6. Suas assinaturas, logotipos e configurações continuam como estão, mas talvez você precise entrar de novo. Se um app de calendário mostra seus pagamentos, troque o link dele pelo novo, na página do calendário do Wallos: o antigo ainda funciona, mas permite que qualquer pessoa que o tenha altere seus dados."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:362deed64b856c3f154fb9bfb5bab48832dd97f2ee258733c012e0b9767c1d61",
+    "template.toml": "sha256:79350c7917b7cce46aa90f392c219dce79c3454eed133b914ad96e67302b8c37"
+  }
+}

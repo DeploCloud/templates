@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "pdfcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.23.2",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.477Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cc295721ad466991b23570eb8e272bc2ab5f584fa8da22224b2cf3a27e0189f4",
+    "template.toml": "sha256:a255ff01ac3eb13eed749c9a9b0936bed52834c838523689375af2383f1232fb"
+  }
+}

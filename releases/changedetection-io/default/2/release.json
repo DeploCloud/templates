@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "changedetection-io",
+  "variant": "default",
+  "release": 2,
+  "version": "0.71.5",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.468Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "If you set a password, you have to sign in again after the update. Notifications, proxies and browsers on a private address, such as 192.168.1.5 or another app on the same server, are now refused. If you use one, add the variable ALLOW_IANA_PRIVATE_HOSTS with its name or address to this app and deploy it again.",
+    "it": "Se hai impostato una password, dopo l'aggiornamento devi accedere di nuovo. Notifiche, proxy e browser su un indirizzo privato, come 192.168.1.5 o un'altra app sullo stesso server, ora vengono rifiutati. Se ne usi uno, aggiungi a questa app la variabile ALLOW_IANA_PRIVATE_HOSTS con il suo nome o indirizzo e rifai il deploy.",
+    "es": "Si pusiste una contraseña, tendrás que iniciar sesión de nuevo después de actualizar. Las notificaciones, los proxies y los navegadores en una dirección privada, como 192.168.1.5 u otra app del mismo servidor, ahora se rechazan. Si usas uno, añade a esta app la variable ALLOW_IANA_PRIVATE_HOSTS con su nombre o dirección y vuelve a desplegarla.",
+    "de": "Wenn du ein Passwort festgelegt hast, musst du dich nach dem Update neu anmelden. Benachrichtigungen, Proxys und Browser unter einer privaten Adresse, zum Beispiel 192.168.1.5 oder eine andere App auf demselben Server, werden jetzt abgelehnt. Wenn du so etwas nutzt, füge dieser App die Variable ALLOW_IANA_PRIVATE_HOSTS mit dem Namen oder der Adresse hinzu und stelle sie neu bereit.",
+    "fr": "Si vous avez défini un mot de passe, vous devrez vous reconnecter après la mise à jour. Les notifications, proxys et navigateurs sur une adresse privée, comme 192.168.1.5 ou une autre app du même serveur, sont maintenant refusés. Si vous en utilisez, ajoutez à cette app la variable ALLOW_IANA_PRIVATE_HOSTS avec le nom ou l'adresse concernés, puis redéployez.",
+    "pt-BR": "Se você definiu uma senha, precisará entrar de novo depois da atualização. Notificações, proxies e navegadores em um endereço privado, como 192.168.1.5 ou outro app no mesmo servidor, agora são recusados. Se você usa um, adicione a este app a variável ALLOW_IANA_PRIVATE_HOSTS com o nome ou endereço dele e faça o deploy de novo."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:fbc51a2537d8fa8f3bc329ec7fdd9c89a6520ea1241cdf49a6a9306cc12d9378",
+    "template.toml": "sha256:ce0db06c2ac834ed5484e46901ec52102b6fb6da3d0314ede3bcb910af1a6f6a"
+  }
+}

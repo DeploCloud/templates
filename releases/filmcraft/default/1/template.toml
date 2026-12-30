@@ -1,0 +1,54 @@
+[config]
+
+[[config.domains]]
+serviceName = "filmcraft"
+port = 80
+host = "${domain}"
+
+[[config.mounts]]
+filePath = "filmcraft-start.sh"
+content = """
+#!/bin/sh
+set -e
+v=0.21.1
+sum=76ac2218397c3a1452dd3b9c7f434be1040820e9d4eff0d6c25f272276200854
+site=/usr/share/nginx/html
+if [ ! -f "$site/.filmcraft-$v" ]; then
+  rm -rf /tmp/filmcraft /tmp/filmcraft.zip
+  wget -q -O /tmp/filmcraft.zip "https://github.com/storytold/filmcraft/releases/download/v$v/filmcraft-web-$v.zip"
+  [ "$(sha256sum /tmp/filmcraft.zip | cut -d ' ' -f 1)" = "$sum" ]
+  unzip -q /tmp/filmcraft.zip -d /tmp/filmcraft
+  rm -rf "$site"/*
+  cp -a "/tmp/filmcraft/filmcraft-web-$v/." "$site/"
+  touch "$site/.filmcraft-$v"
+  rm -rf /tmp/filmcraft /tmp/filmcraft.zip
+fi
+exec nginx -g "daemon off;"
+"""
+
+[[config.mounts]]
+filePath = "filmcraft.conf"
+content = """
+server {
+    listen 80 default_server;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    gzip on;
+    gzip_proxied any;
+    gzip_types application/wasm application/javascript text/javascript text/css application/json;
+    add_header X-Content-Type-Options "nosniff" always;
+
+    location ~* [.](wasm|js)$ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        add_header X-Content-Type-Options "nosniff" always;
+    }
+
+    location / {
+        add_header Cache-Control "no-cache";
+        add_header X-Content-Type-Options "nosniff" always;
+        try_files $uri $uri/ =404;
+    }
+}
+"""

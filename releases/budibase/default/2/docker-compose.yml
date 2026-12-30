@@ -1,0 +1,20 @@
+services:
+  budibase:
+    image: budibase/budibase:v4.6.0@sha256:5427faba683ecaa4a7dca5546d866292bf45ef53bc9011565b36d3c283ef0a4a
+    restart: unless-stopped
+    expose:
+      - 80
+    environment:
+      JWT_SECRET: ${JWT_SECRET}
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+      MINIO_ACCESS_KEY: ${MINIO_ACCESS_KEY}
+      MINIO_SECRET_KEY: ${MINIO_SECRET_KEY}
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      COUCHDB_USER: ${COUCHDB_USER}
+      COUCHDB_PASSWORD: ${COUCHDB_PASSWORD}
+      PLATFORM_URL: ${PLATFORM_URL}
+    volumes:
+      - budibase-data:/data
+
+volumes:
+  budibase-data: {}

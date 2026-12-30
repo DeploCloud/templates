@@ -1,0 +1,27 @@
+{
+  "type": "deplo-store-release",
+  "template": "budibase",
+  "variant": "default",
+  "release": 2,
+  "version": "4.6.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.467Z",
+  "auto": false,
+  "security": true,
+  "message": {
+    "en": "Budibase now refuses databases on a private address, such as 192.168.1.5 or another app on the same server. If you use one, add the variable BLACKLIST_IPS with the value 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128 to this app and deploy it again. If you installed a custom data source plugin, wait for the next version: in this one those plugins cannot connect.",
+    "it": "Budibase ora rifiuta i database su un indirizzo privato, come 192.168.1.5 o un'altra app sullo stesso server. Se ne usi uno, aggiungi a questa app la variabile BLACKLIST_IPS con il valore 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128 e rifai il deploy. Se hai installato un plugin per una sorgente dati personalizzata, aspetta la prossima versione: in questa quei plugin non riescono a collegarsi.",
+    "es": "Budibase ahora rechaza las bases de datos en una dirección privada, como 192.168.1.5 u otra app del mismo servidor. Si usas una, añade a esta app la variable BLACKLIST_IPS con el valor 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128 y vuelve a desplegarla. Si instalaste un plugin de fuente de datos personalizado, espera a la próxima versión: en esta esos plugins no pueden conectarse.",
+    "de": "Budibase lehnt jetzt Datenbanken unter einer privaten Adresse ab, zum Beispiel 192.168.1.5 oder eine andere App auf demselben Server. Wenn du so eine nutzt, füge dieser App die Variable BLACKLIST_IPS mit dem Wert 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128 hinzu und stelle sie neu bereit. Wenn du ein eigenes Plugin für Datenquellen installiert hast, warte auf die nächste Version: In dieser können solche Plugins keine Verbindung herstellen.",
+    "fr": "Budibase refuse maintenant les bases de données sur une adresse privée, comme 192.168.1.5 ou une autre app du même serveur. Si vous en utilisez une, ajoutez à cette app la variable BLACKLIST_IPS avec la valeur 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128, puis redéployez. Si vous avez installé un plugin de source de données personnalisé, attendez la prochaine version : dans celle-ci, ces plugins ne peuvent pas se connecter.",
+    "pt-BR": "O Budibase agora recusa bancos de dados em um endereço privado, como 192.168.1.5 ou outro app no mesmo servidor. Se você usa um, adicione a este app a variável BLACKLIST_IPS com o valor 0.0.0.0/8,127.0.0.0/8,169.254.0.0/16,::1/128 e faça o deploy de novo. Se você instalou um plugin de fonte de dados personalizado, espere a próxima versão: nesta, esses plugins não conseguem se conectar."
+  },
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:03ef9016ec2470c7d0a4d5517cb7e53b3330fc55b581e21c5af1d4ec5d227f23",
+    "template.toml": "sha256:07216dd7c341356b5201c6e0496a5bb66e77239582c285f9f5905456d17f72e1"
+  }
+}

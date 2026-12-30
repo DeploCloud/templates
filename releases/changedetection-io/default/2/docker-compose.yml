@@ -1,0 +1,14 @@
+services:
+  changedetection:
+    image: ghcr.io/dgtlmoon/changedetection.io:0.71.5@sha256:ec6510a6f983c9e472f88ab063c2b74b50d498b39ca57d0a1dd9c6051222b9be
+    restart: unless-stopped
+    expose:
+      - 5000
+    environment:
+      BASE_URL: ${BASE_URL}
+      USE_X_SETTINGS: ${USE_X_SETTINGS}
+    volumes:
+      - changedetection-data:/datastore
+
+volumes:
+  changedetection-data: {}

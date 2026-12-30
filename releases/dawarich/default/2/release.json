@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "dawarich",
+  "variant": "default",
+  "release": 2,
+  "version": "1.26.6",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.470Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:4d722c3100084b64bb950c4e74e6e8b13ebf72c3ab9003facf008c52587a9797",
+    "template.toml": "sha256:a12847b7c9a6dcd48b3cffc70a79db933d17fda220a1cd2fe366d37e5ff364e1"
+  }
+}

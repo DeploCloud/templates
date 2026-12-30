@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "filmcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.21.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.473Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:49de2b874a9d4c26941f6f1822278c600bee0a3288b8aea3c42d301b333e69b3",
+    "template.toml": "sha256:c4c1fb1be0b96bd538054cb0b1445a72015deb56830011b5977e9cecfac29bfc"
+  }
+}

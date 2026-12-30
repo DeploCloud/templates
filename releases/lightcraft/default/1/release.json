@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "lightcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.23.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.474Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:eb69396e416a418e9425fe798af27d6e6fc0e829ceb268d7504f2e9d340c0ff9",
+    "template.toml": "sha256:6b8f8503e2be874c2f81fd272fd6e7db6d158b083f8a696321766fb74ce3c884"
+  }
+}

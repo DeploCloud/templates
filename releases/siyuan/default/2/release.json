@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "siyuan",
+  "variant": "default",
+  "release": 2,
+  "version": "3.9.1",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.480Z",
+  "auto": true,
+  "security": true,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:28c00b841ad045ceaf31e790127b7e047fd174a649f034e4a4f5b68a5769f3f8",
+    "template.toml": "sha256:4989817d46a2a3add9c708f36d3eca27d271a19e050ca0b20c37d5ec9031e9c8"
+  }
+}

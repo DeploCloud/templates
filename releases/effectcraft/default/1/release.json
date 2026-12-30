@@ -1,0 +1,20 @@
+{
+  "type": "deplo-store-release",
+  "template": "effectcraft",
+  "variant": "default",
+  "release": 1,
+  "version": "0.26.0",
+  "minDeplo": "1.0.0-rc.12",
+  "publishedAt": "2026-12-30T16:22:43.471Z",
+  "auto": true,
+  "security": false,
+  "message": null,
+  "steps": {
+    "before": [],
+    "after": []
+  },
+  "files": {
+    "docker-compose.yml": "sha256:cc10bbf83c5fa8f509684b2dd11593db67ceecccc61c28e335c929406fe6698a",
+    "template.toml": "sha256:2e129ed3f1147a7197c807df0a71d11c7042f8cbec93e5aef514379036fc1442"
+  }
+}
