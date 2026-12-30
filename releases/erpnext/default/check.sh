@@ -12,14 +12,15 @@ api() {
 }
 add() { api "resource/$1" -H "Content-Type: application/json" --data "$2" >/dev/null; }
 login() { api method/login --data-urlencode "usr=$1" --data-urlencode "pwd=$2" >/dev/null; }
+# The first start still makes the site, every other one migrates it.
+for _ in $(seq 54); do
+  [ "$(docker inspect -f '{{.State.Status}}' "$3-create-site-1")" = exited ] && api method/ping >/dev/null 2>&1 && break
+  sleep 5
+done
 case $1 in
 seed)
   password=$(docker exec "$3-frontend-1" printenv ADMIN_PASSWORD)
-  # The first start still makes the site, which takes a few minutes.
-  for _ in $(seq 50); do
-    [ "$(docker inspect -f '{{.State.Status}}' "$3-create-site-1")" = exited ] && login Administrator "$password" 2>/dev/null && break
-    sleep 5
-  done
+  login Administrator "$password"
   add User '{"email": "keeper@example.com", "first_name": "Keeper", "new_password": "Kept-by-Deplo-2026", "send_welcome_email": 0,
     "roles": [{"role": "System Manager"}, {"role": "Sales User"}, {"role": "Sales Master Manager"}]}'
   login keeper@example.com Kept-by-Deplo-2026

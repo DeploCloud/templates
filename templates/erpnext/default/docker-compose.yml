@@ -1,6 +1,6 @@
 services:
   backend:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     volumes:
       - sites:/home/frappe/frappe-bench/sites
@@ -15,7 +15,7 @@ services:
         condition: service_completed_successfully
 
   configurator:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: "no"
     entrypoint:
       - bash
@@ -49,7 +49,7 @@ services:
         condition: service_started
 
   create-site:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: "no"
     entrypoint:
       - bash
@@ -72,7 +72,7 @@ services:
           fi;
         done;
         if [ -d "sites/frontend" ]; then
-          echo "Site frontend already exists, skipping creation";
+          bench --site frontend migrate || exit 1;
         else
           bench new-site --mariadb-user-host-login-scope='%' --admin-password="$$ADMIN_PASSWORD" --db-root-username=root --db-root-password="$$DB_PASSWORD" --install-app erpnext --set-default frontend;
         fi;
@@ -108,7 +108,7 @@ services:
       - db-data:/var/lib/mysql
 
   frontend:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     command:
       - nginx-entrypoint.sh
@@ -131,7 +131,7 @@ services:
       - websocket
 
   queue-long:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     command:
       - bench
@@ -149,7 +149,7 @@ services:
         condition: service_completed_successfully
 
   queue-short:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     command:
       - bench
@@ -177,7 +177,7 @@ services:
       - redis-queue-data:/data
 
   scheduler:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     command:
       - bench
@@ -190,7 +190,7 @@ services:
         condition: service_completed_successfully
 
   websocket:
-    image: frappe/erpnext:v16.64.0@sha256:687f0e57dea9835d79404aa74e8d7391efe18f2ae141e85be53e4de9e5384db0
+    image: frappe/erpnext:v16.64.2@sha256:fe348cace65fb7d28a0b774d7df57007cec03d2ab3056ffd6c9907af00fb7de6
     restart: unless-stopped
     command:
       - node
