@@ -10,11 +10,11 @@ services:
       - -c
       - |
         set -e
-        v=0.22.0
+        v=0.23.0
         if [ "$$(cat /usr/share/nginx/.designcraft-version 2>/dev/null)" != "$$v" ]; then
           cd /tmp
           curl -fsSL -o web.zip "https://github.com/storytold/designcraft/releases/download/v$$v/designcraft-web-$$v.zip"
-          echo "8c7359147ee37299e06c3b3a1bac14bdae28abe1f69f6c0a05522358959ddaa9  web.zip" | sha256sum -c -
+          echo "3d00ca5335d5caba4a801e899c62714db619f210a7c3eb3e38bdf6de5a4a1b55  web.zip" | sha256sum -c -
           rm -rf "designcraft-web-$$v" && unzip -q web.zip && rm web.zip
           rm -rf /usr/share/nginx/html && mv "designcraft-web-$$v" /usr/share/nginx/html
           echo "$$v" > /usr/share/nginx/.designcraft-version
