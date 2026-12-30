@@ -1,6 +1,6 @@
 services:
   meshcentral:
-    image: ghcr.io/ylianst/meshcentral:1.3.2-slim@sha256:c29b53e741caefd40bf045cbdb214510f5037557b8da484349d8878d29a3957f
+    image: ghcr.io/ylianst/meshcentral:1.3.3-slim@sha256:a986e724f020597c60b4992c423bd344834b27548513f5892ff3ff7ebec9206c
     restart: unless-stopped
     expose:
       - 4430
