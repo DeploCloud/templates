@@ -1,6 +1,6 @@
 services:
   kutt:
-    image: kutt/kutt:v3.2.6@sha256:fa3d24a89b04e0feb542ed7d3c77993d58dbcc1406e5291a369595d543886146
+    image: kutt/kutt:v3.2.10@sha256:17b447cf8541ce42ea25a928c24dec95fdfbdbeb59f8c302590b7674058eb93b
     restart: unless-stopped
     expose:
       - 3000
