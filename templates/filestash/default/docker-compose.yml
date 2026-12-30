@@ -1,6 +1,6 @@
 services:
   filestash:
-    image: machines/filestash:latest@sha256:ab84ae917d5a2ac172d1033451d716ae7d533dc7c6aa56258b1cab11f9ea98e2
+    image: machines/filestash:latest@sha256:59d1e489ae915e771aecb1c36a919a098c234b0f056e0552af8649c134c71530
     restart: unless-stopped
     # Give the local storage backend a persisted home instead of "/".
     command: ["/bin/sh", "-c", "mkdir -p /app/data/state/files && exec /app/filestash"]
