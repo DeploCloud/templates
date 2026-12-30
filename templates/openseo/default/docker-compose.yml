@@ -20,7 +20,7 @@ services:
         condition: service_started
 
   openseo-runtime:
-    image: ghcr.io/every-app/open-seo-standalone:0.1.36@sha256:beda3c212c50adf4774a2be4616ca49d54fb2f2526acc99ef422efe49cb65c0c
+    image: ghcr.io/every-app/open-seo-standalone:0.1.38@sha256:cb6bc7ea918b4bce1a1c79a5fd1aa904249dc93baad97c9c47de64c52b63972a
     restart: unless-stopped
     # Upstream runs init.sh in a sidecar sharing this network namespace; here it runs in-process instead.
     command:
@@ -67,7 +67,7 @@ services:
 
   # Unprefixed: the app's generated configuration calls http://crawl-gateway:8090.
   crawl-gateway:
-    image: ghcr.io/every-app/open-seo-standalone:0.1.36@sha256:beda3c212c50adf4774a2be4616ca49d54fb2f2526acc99ef422efe49cb65c0c
+    image: ghcr.io/every-app/open-seo-standalone:0.1.38@sha256:cb6bc7ea918b4bce1a1c79a5fd1aa904249dc93baad97c9c47de64c52b63972a
     restart: unless-stopped
     command: ["node", "/opt/standalone/crawl-gateway.mjs"]
     volumes:
